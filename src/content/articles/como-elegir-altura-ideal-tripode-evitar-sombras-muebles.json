@@ -1,0 +1,196 @@
+{
+  "id": 150,
+  "slug": "como-elegir-altura-ideal-tripode-evitar-sombras-muebles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Cómo Elegir la Altura del Trípode para Evitar Sombras y Paralaje",
+  "metaDescription": "Estrategias de posicionamiento en estancias amuebladas o con pilares para proyectar una línea continua sin zonas muertas.",
+  "primaryKeyword": "altura ideal tripode nivel laser habitacion amueblada",
+  "secondaryKeywords": [
+    "altura ideal tripode nivel laser habitacion amueblada guia",
+    "altura ideal tripode nivel laser habitacion amueblada trucos obra",
+    "altura ideal tripode nivel laser habitacion amueblada paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver altura ideal tripode nivel laser habitacion amueblada con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch BT 250",
+    "Bosch BT 150"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía técnica · Trípodes y posicionamiento",
+    "range": "0,55 m – 2,50 m altura útil",
+    "precision": "Evita errores de transferencia",
+    "beamType": "Compatible 1/4\" y 5/8\"",
+    "powerSource": "Columna de manivela"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En habitaciones amuebladas o con pilares, la altura ideal del trípode es aquella que sitúa el plano horizontal del láser al menos 5 a 10 cm por encima del obstáculo más alto del perímetro (normalmente 1,20–1,45 m sobre mesas y respaldos, o 2,15 m por encima de puertas y armarios bajos) o exactamente a la cota de trabajo libre de sombras para evitar mover el equipo.",
+  "products": [
+    {
+      "name": "Bosch BT 250",
+      "badge": "Mejor para Salvar Obstáculos",
+      "bestFor": "Reformas en pisos amueblados, falsos techos y muebles altos",
+      "rangeSpec": "97 cm – 250 cm",
+      "precisionSpec": "Columna dentada con bloqueo",
+      "beamSpec": "Rosca universal 1/4\"",
+      "powerSpec": "Aluminio reforzado (3,4 kg)",
+      "priceRange": "110–140 €/$",
+      "keySpecs": [
+        "Altura máxima real de 2,50 m",
+        "Nivel de burbuja integrado en cabezal",
+        "Pies con puntas de goma y acero"
+      ],
+      "pros": [
+        "Supera fácilmente la altura de puertas (2,05 m) y armarios medianos sin usar puntal",
+        "Muy estable incluso con la columna central extendida al máximo",
+        "Manivela suave para ajustar la cota exacta al milímetro"
+      ],
+      "cons": [
+        "Plegado ocupa casi 1 metro y pesa más que un trípode ligero",
+        "Altura mínima de 97 cm, algo alta para replanteos bajos de suelo"
+      ],
+      "analysis": "El Bosch BT 250 es la solución más versátil cuando trabajas en estancias con mobiliario o pilares intermedios. Su alcance hasta 2,50 metros permite situar el plano láser por encima de la línea de visión de sofás, mesas, estanterías e incluso marcos de puerta, proyectando una referencia limpia en las cuatro paredes.",
+      "queryES": "Bosch BT 250 tripode nivel laser",
+      "queryUS": "Bosch BT250 Laser Tripod"
+    },
+    {
+      "name": "Bosch BT 150",
+      "badge": "Más Compacto y Ligero",
+      "bestFor": "Habitaciones pequeñas, baños, cocinas y transporte diario",
+      "rangeSpec": "55 cm – 157 cm",
+      "precisionSpec": "Columna telescópica con manivela",
+      "beamSpec": "Rosca 1/4\"",
+      "powerSpec": "Aluminio ligero (1,3 kg)",
+      "priceRange": "45–65 €/$",
+      "keySpecs": [
+        "Altura mínima 55 cm para encimeras bajas",
+        "Plegado ultracompacto",
+        "Cabezal inclinable 360°"
+      ],
+      "pros": [
+        "Muy ligero y fácil de abrir en pasillos o baños estrechos",
+        "Permite bajar hasta 55 cm para nivelar zócalos o muebles bajos",
+        "Excelente precio para uso frecuente en interiores"
+      ],
+      "cons": [
+        "Con 157 cm de altura máxima no libra armarios altos ni puertas abiertas",
+        "Menos rígido si lo apoyas sobre alfombras gruesas"
+      ],
+      "analysis": "El Bosch BT 150 encaja perfectamente en cuartos de baño, cocinas y habitaciones despejadas donde no necesitas superar los 1,55 metros. Su manivela central permite clavar la altura de mecanismos eléctricos o muebles altos sin tener que tocar las patas.",
+      "queryES": "Bosch BT 150 tripode nivel laser",
+      "queryUS": "Bosch BT150 Compact Tripod"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-producen-sombras-y-zonas-muertas",
+      "heading": "Por qué un obstáculo bloquea media pared y cómo calcular la altura libre",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel láser proyecta luz en línea recta. Cualquier silla, cabecero de cama, pilar exento o puerta entreabierta que se interponga entre el diodo y la pared crea un cono de sombra cónico que crece exponencialmente con la distancia. Una simple lámpara de pie a 1 metro del trípode puede dejar 2 metros de pared completamente a oscuras en el lado opuesto.",
+        "Antes de abrir las patas del trípode, haz un barrido visual rápido a la altura a la que pretendes proyectar. Si la estancia está amueblada, casi siempre conviene trabajar por encima de los 1,35 m (librando mesas de comedor, respaldos de sofás y encimeras) o por encima de los 2,10 m (librando hojas de puertas y frigoríficos)."
+      ],
+      "bullets": [
+        "Altura 0,90–1,05 m: zona crítica de sombras porque coincide con encimeras, mesas y respaldos.",
+        "Altura 1,25–1,45 m: zona limpia en la mayoría de salones y dormitorios estándar.",
+        "Altura 2,15–2,40 m: cota maestra libre de puertas, ideal para transferir niveles entre habitaciones."
+      ]
+    },
+    {
+      "id": "tabla-alturas-recomendadas-por-estancia",
+      "heading": "Alturas recomendadas según el tipo de estancia y obstáculos",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume las alturas de trípode más eficientes para evitar reubicaciones innecesarias durante la medición:"
+      ],
+      "table": {
+        "caption": "Altura óptima del cabezal del trípode según obstáculos de la estancia",
+        "headers": [
+          "Escenario",
+          "Obstáculo habitual",
+          "Altura ideal del láser",
+          "Soporte recomendado"
+        ],
+        "rows": [
+          [
+            "Salón amueblado",
+            "Sofá, mesa comedor (75–90 cm)",
+            "1,30 m – 1,50 m",
+            "Trípode estándar 1,5 m (BT 150)"
+          ],
+          [
+            "Cocina con isla",
+            "Encimera y grifo (90–120 cm)",
+            "1,45 m – 1,65 m",
+            "Trípode 1,6–2,5 m o soporte de pared"
+          ],
+          [
+            "Vivienda con puertas abiertas",
+            "Hojas de paso (2,03 m)",
+            "2,15 m – 2,35 m",
+            "Trípode alto 2,5 m (BT 250) o puntal"
+          ],
+          [
+            "Nave o garaje con pilares",
+            "Pilares estructurales",
+            "Desplazar en diagonal",
+            "Trípode fuera de la alineación del pilar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-del-desplazamiento-y-cota-auxiliar",
+      "heading": "Qué es el error de paralaje y cómo evitarlo al trasladar cotas",
+      "level": 2,
+      "paragraphs": [
+        "Si por culpa de un armario alto o un pilar no puedes librar la sombra subiendo el trípode, tendrás que trasladar el nivel a otro punto de la habitación. Aquí es donde aparece el error de transferencia o paralaje visual al marcar la línea: mirar la proyección del haz en ángulo oblicuo o marcar el borde superior del trazo en lugar del centro.",
+        "Para mover el trípode sin perder precisión, marca una línea fina con lápiz justo en el centro del haz en una pared visible desde ambas posiciones. Al recolocar el trípode en el nuevo punto, ajusta la manivela central hasta que la nueva proyección coincida exactamente con el centro de esa marca."
+      ],
+      "callout": {
+        "label": "Truco de medición",
+        "text": "Si el haz láser tiene un grosor de 2 mm a 8 metros, marca siempre con un portaminas de 0,5 mm en el centro exacto de la banda luminosa, nunca en el borde superior ni inferior."
+      }
+    },
+    {
+      "id": "donde-colocar-tripode-en-planta",
+      "heading": "Dónde situar el trípode en planta para minimizar sombras",
+      "level": 2,
+      "paragraphs": [
+        "La intuición lleva a poner el trípode en el centro geométrico de la habitación, pero en estancias con pilares centrales o mobiliario voluminoso suele ser la peor ubicación: un pilar cercano al láser proyecta una sombra gigantesca.",
+        "Coloca el trípode cerca de una esquina despejada (a unos 40–50 cm de ambas paredes). Desde una esquina, el ángulo de incidencia sobre los muebles es más favorable y reduces drásticamente el número de obstáculos que bloquean el paso hacia el resto del perímetro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no es buena idea extender la columna central de manivela al máximo si no hace falta?",
+      "answer": "La columna central es el punto menos rígido de cualquier trípode. Es mejor ganar altura abriendo primero las patas telescópicas y dejar la manivela solo para el ajuste fino de los últimos 10 o 15 centímetros."
+    },
+    {
+      "question": "¿Qué hago si mi trípode de 1,50 m no llega por encima de un mueble alto?",
+      "answer": "Puedes apoyar el soporte magnético del láser en una chapa metálica fijada con cinta de pintor a una puerta o pared, usar un puntal telescópico de suelo a techo o cambiar a un trípode de 2,50 m como el Bosch BT 250."
+    },
+    {
+      "question": "¿Afecta la altura del trípode a la precisión del nivel láser?",
+      "answer": "No afecta a la autonivelación del equipo, siempre que el suelo no vibre al caminar. Sin embargo, sobre tarimas flotantes o alfombras, un trípode muy alto amplifica cualquier vibración de tus pasos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

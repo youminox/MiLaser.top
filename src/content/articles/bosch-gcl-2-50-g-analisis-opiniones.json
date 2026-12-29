@@ -1,0 +1,210 @@
+{
+  "id": 67,
+  "slug": "bosch-gcl-2-50-g-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Bosch GCL 2-50 G: Análisis del Nivel Combinado hasta 50 m",
+  "metaDescription": "Review del Bosch GCL 2-50 G con líneas verdes, plomada y compatibilidad con receptor LR 7 hasta 50 metros + soporte giratorio RM 10.",
+  "primaryKeyword": "bosch gcl 2-50 g analisis",
+  "secondaryKeywords": [
+    "bosch gcl 2-50 g analisis amazon",
+    "bosch gcl 2-50 g analisis precio",
+    "bosch gcl 2-50 g analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch gcl 2-50 g analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GCL 2-50 G",
+    "Bosch GCL 2-15 G",
+    "DeWalt DCE088D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser Combinado (Líneas + Plomada)",
+    "range": "15 m (50 m con receptor LR 7)",
+    "precision": "±0,3 mm/m (líneas) / ±0,7 mm/m (plomada)",
+    "beamType": "Láser Verde 500–540 nm (Clase 2)",
+    "powerSource": "4× pilas AA 1,5 V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch Professional GCL 2-50 G es un nivel láser combinado de haz verde que proyecta dos líneas en cruz y dos puntos de plomada (techo y suelo) con precisión de ±0,3 mm/m. Su alcance base de 15 metros se amplía hasta 50 metros con el receptor Bosch LR 7, e incorpora carcasa IP64 y soporte magnético RM 10 con ajuste fino. Es la opción equilibrada para electricistas, instaladores de climatización y pladuristas que necesitan trasladar puntos verticales además de nivelar.",
+  "comparisonTable": {
+    "caption": "Comparativa del Bosch GCL 2-50 G frente a sus rivales directos de haz verde",
+    "headers": ["Modelo", "Alcance", "Precisión", "Haz / Óptica", "Protección / Energía"],
+    "rows": [
+      ["Bosch GCL 2-50 G", "15 m (50 m con LR 7)", "±0,3 mm/m", "Verde (Cruz + 2 puntos plomada)", "IP64 / 4× pilas AA"],
+      ["Bosch GCL 2-15 G", "15 m (sin receptor)", "±0,3 mm/m", "Verde (Cruz + 2 puntos plomada)", "IP54 / 3× pilas AA"],
+      ["DeWalt DCE088D1G", "30 m (50 m con detector)", "±0,3 mm/m", "Verde (Solo líneas cruzadas)", "IP65 / Batería Li-Ion 10.8V/12V"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GCL 2-50 G",
+      "badge": "Modelo Analizado",
+      "bestFor": "Electricistas, fontaneros, montadores de falsos techos y carpinteros",
+      "rangeSpec": "15 m (50 m con receptor LR 7)",
+      "precisionSpec": "±0,3 mm/m líneas / ±0,7 mm/m puntos",
+      "beamSpec": "Láser Verde 500–540 nm (<1 mW)",
+      "powerSpec": "4× AA 1,5 V (hasta 8 h en cruz + puntos)",
+      "priceRange": "210–265 €/$",
+      "keySpecs": [
+        "Compatible con receptor Bosch LR 7 hasta 50 m",
+        "Soporte magnético giratorio RM 10 con ajuste fino",
+        "Protección IP64 contra polvo y salpicaduras"
+      ],
+      "pros": [
+        "Puntos de plomada verdes mucho más visibles sobre forjados altos que los rojos",
+        "Modo receptor integrado para trabajar en terrazas, patios y naves grandes",
+        "Soporte RM 10 muy estable con imanes de neodimio potentes sobre perfiles metálicos"
+      ],
+      "cons": [
+        "Funciona únicamente con 4 pilas AA (no admite batería Bosch 12V como el GCL 2-50 CG)",
+        "Sin Bluetooth para control remoto desde el móvil"
+      ],
+      "analysis": "El Bosch GCL 2-50 G ocupa el punto dulce dentro del catálogo profesional de dos líneas de Bosch. Frente al veterano GCL 2-15 G, mejora la estanqueidad subiendo a IP64, refuerza la goma exterior con cristales láser empotrados y añade el modo pulso compatible con el receptor LR 7 para estirar la jornada hasta 50 metros en exterior. Su gran baza frente a un nivel de líneas estándar es la doble plomada verde: trasladar un punto del suelo al techo para centrar luminarias, bajantes o montantes de partición lleva apenas cinco segundos. El soporte giratorio RM 10 incluido en los packs habituales permite microajustar la línea vertical alrededor del punto de plomada inferior sin mover la base del trípode ni perder el eje.",
+      "queryES": "Bosch Professional GCL 2-50 G",
+      "queryUS": "Bosch GCL2-50G Green Line Laser"
+    },
+    {
+      "name": "Bosch Professional GCL 2-15 G",
+      "badge": "Alternativa Económica",
+      "bestFor": "Trabajos exclusivamente en interior de hasta 15 metros sin necesidad de receptor",
+      "rangeSpec": "15 m (sin soporte de receptor)",
+      "precisionSpec": "±0,3 mm/m líneas / ±0,7 mm/m puntos",
+      "beamSpec": "Láser Verde 500–540 nm (<1 mW)",
+      "powerSpec": "3× AA 1,5 V",
+      "priceRange": "155–190 €/$",
+      "keySpecs": [
+        "Cruz verde + 2 puntos de plomada",
+        "Incluye soporte giratorio RM 1",
+        "Bloqueo de péndulo para transporte"
+      ],
+      "pros": [
+        "Misma precisión de ±0,3 mm/m que el GCL 2-50 G a menor precio",
+        "Muy compacto y ligero para llevar en bolsa de herramientas",
+        "Sencillo de operar con un único botón de selección de modo"
+      ],
+      "cons": [
+        "No es compatible con receptores láser LR 6 ni LR 7",
+        "Protección IP54 inferior al IP64 del GCL 2-50 G"
+      ],
+      "analysis": "El Bosch GCL 2-15 G comparte la misma filosofía óptica que el 2-50 G —líneas cruzadas verdes más dos puntos de plomada—, pero recortado para presupuestos más ajustados y obras puramente interiores. Si instalas cocinas, alicatas baños o montas estanterías en viviendas de menos de 15 metros y nunca sales a replantear patios o fachadas, ofrece la misma nitidez y precisión. Sin embargo, en cuanto necesites alcance largo con detector o mayor resistencia al polvo de obra, el salto al GCL 2-50 G resulta mucho más rentable a medio plazo.",
+      "queryES": "Bosch Professional GCL 2-15 G",
+      "queryUS": "Bosch GCL 2-15 G Green Laser"
+    },
+    {
+      "name": "DeWalt DCE088D1G",
+      "badge": "Rival con Batería Li-Ion",
+      "bestFor": "Usuarios del ecosistema DeWalt 12V/10.8V que priorizan batería recargable",
+      "rangeSpec": "30 m (50 m con detector DE0892G)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 510–530 nm (Solo líneas)",
+      "powerSpec": "Batería Li-Ion 10.8V / 12V XR 2.0Ah incluida",
+      "priceRange": "275–330 €/$",
+      "keySpecs": [
+        "Batería y cargador incluidos en el kit",
+        "Carcasa IP65 resistente a caídas de 2 m",
+        "Soporte magnético integrado en el propio cuerpo"
+      ],
+      "pros": [
+        "Mayor alcance visible directo sin receptor (hasta 30 m en interior)",
+        "Autonomía superior y recarga rápida con batería 10.8V/12V XR",
+        "Protección IP65 y resistencia extrema a golpes"
+      ],
+      "cons": [
+        "Carece de puntos de plomada superior e inferior",
+        "Precio notablemente más alto y kit más voluminoso"
+      ],
+      "analysis": "El DeWalt DCE088D1G es el competidor directo más duro del Bosch GCL 2-50 G en obra pesada. A cambio de un precio superior, entrega una batería de litio de 2.0Ah con cargador, protección IP65 y un haz verde algo más brillante en interiores amplios (hasta 30 metros sin detector). Su limitación frente al Bosch es la ausencia de puntos de plomada dedicados: si tu oficio exige trasladar centros de focos desde el suelo al techo o alinear tuberías verticales con precisión puntual, el GCL 2-50 G sigue siendo más versátil.",
+      "queryES": "DeWalt DCE088D1G",
+      "queryUS": "DeWalt DW088LG 12V Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lineas-verdes-y-puntos-plomada",
+      "heading": "Líneas cruzadas verdes y doble punto de plomada: para qué sirve cada uno",
+      "level": 2,
+      "paragraphs": [
+        "La etiqueta «GCL» en Bosch significa Combi Laser (nivel láser combinado), porque integra dos herramientas en una sola carcasa. Por un lado, proyecta una línea horizontal y una línea vertical que se cruzan a 90° exactos con una precisión de ±0,3 mm/m. Por otro, emite dos puntos de plomada independientes —uno perpendicular hacia el suelo y otro hacia el techo— alineados con el eje vertical del péndulo.",
+        "En la práctica diaria, esta combinación resuelve tareas donde un nivel de líneas normal obliga a hacer malabares. Un electricista puede marcar en el suelo la posición exacta de una mesa de reuniones o una isla de cocina y proyectar instantáneamente el punto verde al forjado a 3,5 metros de altura para taladrar el soporte de la lámpara. De igual forma, un instalador de tabiquería puede situar el punto inferior sobre la marca del canal del suelo y girar el cuerpo del láser para lanzar la línea vertical hasta el techo."
+      ],
+      "bullets": [
+        "Modo cruz: líneas horizontal + vertical simultáneas para alicatados, muebles y ventanas.",
+        "Modo puntos + líneas: traslada ejes suelo-techo mientras mantienes referencia vertical.",
+        "Modo bloqueo de péndulo: permite inclinar el láser para replantear barandillas de escalera o cubiertas."
+      ]
+    },
+    {
+      "id": "alcance-50m-receptor-lr7",
+      "heading": "Modo receptor y alcance de 50 metros con el Bosch LR 7",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista en interiores, el GCL 2-50 G ofrece un alcance útil de 15 metros para las líneas y de 10 metros hacia arriba y abajo para los puntos de plomada. Aunque en estancias oscuras la línea verde sigue viéndose más allá de los 20 metros, la divergencia natural del haz hace que el grosor aumente y pierda definición para marcar con precisión milimétrica.",
+        "Para superar ese límite, el equipo incorpora un botón dedicado de modo receptor (pulso de alta frecuencia). Al activarlo y emparejarlo con el detector Bosch LR 7 —compatible tanto con haces rojos como verdes—, el alcance efectivo sube hasta los 50 metros. Esto te permite sacar cotas de nivelación en patios exteriores a plena luz del día, nivelar cercados de parcelas o alinear soleras en naves industriales sin tener que cambiar de herramienta."
+      ],
+      "callout": {
+        "label": "Compatibilidad importante",
+        "text": "El GCL 2-50 G solo funciona con receptores preparados para láser verde como el Bosch LR 7. Los detectores antiguos exclusivos para haz rojo (como el LR 2 o LR 6) no captan la frecuencia del diodo verde."
+      }
+    },
+    {
+      "id": "soporte-rm10-y-robustez-ip64",
+      "heading": "Soporte giratorio RM 10 y resistencia IP64 en obra",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel láser es tan rápido como su sistema de fijación. Bosch acompaña al GCL 2-50 G con el soporte magnético RM 10, una pieza muy bien pensada para trabajos de montaje. Sus dos imanes de gran fuerza se agarran con firmeza a perfiles metálicos de pladur, vigas IPN o cuadros eléctricos sin deslizarse hacia abajo por el peso del aparato.",
+        "La característica diferencial del RM 10 es la ruleta de ajuste fino lateral: una vez que colocas el láser sobre el punto de plomada del suelo, puedes girar milimétricamente la línea vertical hacia la izquierda o la derecha para hacerla coincidir con una marca lejana en la pared opuesta, sin que el punto inferior se mueva de su sitio. Además, la carcasa del propio GCL 2-50 G cuenta con certificación IP64 (estanca al polvo y protegida frente a salpicaduras) y cristales ópticos hundidos para evitar roturas si cae de lado."
+      ]
+    },
+    {
+      "id": "alimentacion-aa-vs-gcl-2-50-cg",
+      "heading": "Pilas AA frente a batería 12V: diferencias con el Bosch GCL 2-50 CG",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir el Bosch GCL 2-50 G con el GCL 2-50 CG, pero tienen diferencias claras en alimentación y conectividad. El GCL 2-50 G (el modelo aquí analizado) funciona exclusivamente con 4 pilas alcalinas AA de 1,5 V (o pilas recargables NiMH AA) y prescinde de Bluetooth. Ofrece unas 8 horas de autonomía en modo cruz con puntos, o hasta 18 horas usando solo puntos.",
+        "Por su parte, el GCL 2-50 CG incorpora tecnología Dual Power Source (funciona con baterías Bosch Professional de 12V o con 4 pilas AA mediante adaptador) y Bluetooth para encender/apagar líneas desde la app Levelling Remote o motorizar el soporte RM 3. Si ya tienes cargador y baterías de 12V de Bosch y trabajas solo en alturas grandes, el CG suma comodidad; si prefieres no cargar con maletines de baterías y buscas el mejor precio, el GCL 2-50 G cumple igual en precisión óptica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena comprar el Bosch GCL 2-50 G",
+    "paragraphs": [
+      "El Bosch GCL 2-50 G es una compra acertada si realizas instalaciones eléctricas, fontanería, climatización o carpintería interior y exterior ocasional. Los puntos de plomada te ahorran tiempo cada vez que necesitas subir referencias del suelo al techo, y el modo receptor te deja la puerta abierta a comprar el detector LR 7 cuando te toque nivelar en exteriores.",
+      "En cambio, si tu trabajo principal consiste en levantar tabiques de pladur de grandes dimensiones, alinear escuadras de 90° en habitaciones enteras o colocar techos continuos cada día, te resultará más productivo dar el salto directo a un nivel láser 3D (3× 360°) como el Bosch GLL 3-80 G o el Huepar B03CG."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch GCL 2-50 G incluye el receptor LR 7 en la caja?",
+      "answer": "No en el pack básico. El equipamiento estándar suele incluir el nivel GCL 2-50 G, el soporte giratorio RM 10, la placa reflectora verde, la pinza de techo DK 10 (según referencia), 4 pilas AA y funda o maletín L-BOXX. El receptor LR 7 se adquiere por separado o en kits combinados específicos."
+    },
+    {
+      "question": "¿Se puede usar con baterías recargables AA de NiMH?",
+      "answer": "Sí. Aunque Bosch especifica la autonomía con pilas alcalinas AA de 1,5 V, funciona sin problemas con pilas recargables NiMH AA de buena capacidad (2000–2500 mAh), aunque el indicador de batería puede mostrar un nivel ligeramente inferior al estar a 1,2 V nominales."
+    },
+    {
+      "question": "¿Qué rosca de trípode lleva el Bosch GCL 2-50 G?",
+      "answer": "El cuerpo del láser tiene rosca estándar de 1/4\" en la base para trípodes ligeros (como el Bosch BT 150). Al acoplarlo al soporte RM 10, dispones también de fijación para rosca de 1/4\" y ranura para tornillo o clavo en pared."
+    },
+    {
+      "question": "¿Qué precisión tiene en modo inclinado con el péndulo bloqueado?",
+      "answer": "Cuando bloqueas el péndulo mediante el interruptor lateral (posición intermedia o candado según versión), la autonivelación se desactiva para poder proyectar diagonales. En ese modo, la inclinación depende totalmente del ángulo al que orientes el soporte o el trípode."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "diferencia-laser-verde-vs-laser-rojo-visibilidad",
+    "como-usar-nivel-laser-autonivelante-desde-cero"
+  ]
+}

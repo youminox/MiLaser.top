@@ -1,0 +1,239 @@
+{
+  "id": 39,
+  "slug": "bosch-lr-6-receptor-laser-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Bosch LR 6 Professional: Análisis del Receptor para Láser Rojo",
+  "metaDescription": "Análisis del receptor compacto Bosch LR 6 para niveles de líneas rojas (GLL 3-80 / GLL 3-80 C). Cuándo basta con el LR 6 y cuándo exigir el LR 7.",
+  "primaryKeyword": "bosch lr 6 receptor laser",
+  "secondaryKeywords": [
+    "bosch lr 6 receptor laser amazon",
+    "bosch lr 6 receptor laser precio",
+    "bosch lr 6 receptor laser comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch lr 6 receptor laser con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch LR 6",
+    "Bosch LR 7",
+    "Bosch LR 1"
+  ],
+  "laserSpecBadge": {
+    "category": "Receptor Láser Rojo Compacto",
+    "range": "5 – 50 m (según nivel)",
+    "precision": "±1 mm (fina) / ±3 mm (gruesa)",
+    "beamType": "Láser Rojo 630–650 nm",
+    "powerSource": "2× AAA 1,5V (LR03)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch LR 6 Professional es el receptor compacto y económico diseñado exclusivamente para niveles de líneas rojas de Bosch (como GLL 3-80, GLL 3-80 C o GLL 3-50). Alcanza hasta 50 metros en exteriores con precisión de ±1 mm, aunque carece de compatibilidad con láser verde, pantalla trasera y retroiluminación frente al LR 7.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Bosch LR 6 frente a Bosch LR 7 y Bosch LR 1",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Bosch LR 6 Professional",
+        "5 – 50 m",
+        "±1 mm / ±3 mm",
+        "Solo Láser Rojo (líneas pulso)",
+        "IP54 · 2× AAA"
+      ],
+      [
+        "Bosch LR 7 Professional",
+        "5 – 50 m",
+        "±1 mm / ±3 mm",
+        "Rojo y Verde (líneas pulso)",
+        "IP54 · 2× AA"
+      ],
+      [
+        "Bosch LR 1 Professional",
+        "Hasta 200 m",
+        "±1 mm / ±3 mm",
+        "Solo Láser Rojo (rotativos GRL)",
+        "IP65 · 1× 9V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch LR 6 Professional",
+      "badge": "Análisis Principal",
+      "bestFor": "Profesionales con niveles Bosch de haz rojo (GLL 3-80, GLL 3-80 C, GCL 2-50) que buscan ligereza y ahorro",
+      "rangeSpec": "5 – 50 m",
+      "precisionSpec": "±1 mm (fina) / ±3 mm (gruesa)",
+      "beamSpec": "Solo Láser Rojo en modo pulso",
+      "powerSpec": "2× pilas AAA 1,5V",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Área de recepción 5 cm",
+        "Peso pluma de 120 g",
+        "Imanes superiores + IP54"
+      ],
+      "pros": [
+        "Misma precisión de ±1 mm y alcance de 50 m que el LR 7 en haz rojo",
+        "Muy compacto y ligero para llevar siempre en el bolsillo",
+        "Precio más contenido y menor volumen en el maletín L-BOXX"
+      ],
+      "cons": [
+        "Incompatible con cualquier nivel láser de haz verde",
+        "Pantalla LCD solo en el frontal y sin retroiluminación"
+      ],
+      "analysis": "El Bosch LR 6 Professional cumple una función muy clara dentro del catálogo azul de Bosch: dar ojos en exteriores a los miles de niveles de líneas rojas que siguen rindiendo a diario en reformas y albañilería. A diferencia del haz verde, la línea roja desaparece por completo en cuanto asoma el sol a más de 6 u 8 metros, haciendo imposible nivelar un patio, una valla o una fachada sin detector. Con el LR 6 recuperas hasta 50 metros de alcance útil (dependiendo del modelo emisor, por ejemplo 50 m con GLL 3-50 o hasta 120 m en diámetro con GLL 3-80 C) manteniendo una tolerancia fina de ±1 mm. Sus imanes superiores permiten fijarlo a perfilería metálica, su carcasa IP54 aguanta polvo y lluvia fina, y su tamaño reducido de apenas 120 gramos lo convierte en un accesorio que no da pereza llevar encima.",
+      "queryES": "Bosch Professional LR 6 receptor laser",
+      "queryUS": "Bosch LR6 Laser Receiver"
+    },
+    {
+      "name": "Bosch LR 7 Professional",
+      "badge": "Hermano Mayor Dual",
+      "bestFor": "Quienes usan niveles verdes (GLL 3-80 CG) o prevén actualizar su equipo en el futuro",
+      "rangeSpec": "5 – 50 m",
+      "precisionSpec": "±1 mm / ±3 mm",
+      "beamSpec": "Láser Rojo y Verde en modo pulso",
+      "powerSpec": "2× pilas AA 1,5V",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Ventana receptora de 8 cm",
+        "Doble pantalla retroiluminada",
+        "Incluye soporte de mira"
+      ],
+      "pros": [
+        "Compatible con haces rojos y verdes",
+        "Lectura mucho más cómoda gracias a la pantalla trasera con luz",
+        "Ventana de 8 cm más rápida de interceptar a larga distancia"
+      ],
+      "cons": [
+        "Algo más voluminoso y pesado que el LR 6",
+        "Sobreprecio de 20-30 €/$ si solo usas rojo"
+      ],
+      "analysis": "El Bosch LR 7 Professional es la evolución lógica del LR 6 cuando el presupuesto permite estirarse un poco más. Aunque comparte los mismos ±1 mm de precisión máxima y el mismo rango de 5 a 50 metros con niveles de líneas, el LR 7 añade tres mejoras prácticas en obra: compatibilidad con diodos verdes, una ventana receptora un 60 % más alta (8 cm frente a 5 cm) y doble pantalla LCD retroiluminada. Si ya tienes un nivel rojo pero sabes que tu próximo nivel será verde, comprar directamente el LR 7 te evita duplicar el gasto más adelante.",
+      "queryES": "Bosch Professional LR 7 receptor laser",
+      "queryUS": "Bosch LR7 Laser Receiver"
+    },
+    {
+      "name": "Bosch LR 1 Professional",
+      "badge": "Para Rotativos",
+      "bestFor": "Obra civil y topografía con niveles rotativos rojos Bosch GRL",
+      "rangeSpec": "Hasta 200 m",
+      "precisionSpec": "±1 mm / ±3 mm",
+      "beamSpec": "Solo Láser Rojo Rotativo",
+      "powerSpec": "1× pila 9V (6LR61)",
+      "priceRange": "120–150 €/$",
+      "keySpecs": [
+        "Alcance extremo hasta 200 m",
+        "Protección IP65",
+        "Pantalla LCD con luz"
+      ],
+      "pros": [
+        "Llega a distancias cuatro veces superiores que el LR 6",
+        "Sellado IP65 superior frente a lluvia intensa y barro",
+        "Doble cara de lectura con LEDs de alta visibilidad"
+      ],
+      "cons": [
+        "No sirve para niveles de líneas GLL ni GCL",
+        "Más grande y dependiente de pilas de 9V"
+      ],
+      "analysis": "Incluimos el Bosch LR 1 Professional para evitar el error de compra más habitual: confundir un receptor de líneas con uno de rotativo. Aunque ambos son rojos y de la misma marca, el LR 1 está pensado para captar el barrido giratorio de los niveles Bosch GRL hasta 200 metros de radio, mientras que el LR 6 está optimizado para el pulso continuo de los niveles de líneas GLL y GCL. No son intercambiables entre sí.",
+      "queryES": "Bosch Professional LR 1 receptor laser",
+      "queryUS": "Bosch LR1 Laser Receiver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseño-compacto-y-ventana-5cm",
+      "heading": "Diseño compacto y qué implica su ventana receptora de 5 cm",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al sacar el Bosch LR 6 Professional de su caja es su tamaño contenido: cabe en la palma de la mano y pesa alrededor de 120 gramos con pilas. Eso lo hace comodísimo para llevarlo sujeto al bolsillo o en el interior de un maletín L-BOXX junto al nivel sin ocupar apenas espacio.",
+        "El peaje de esa compacidad está en el área de recepción, que mide 50 mm (5 cm) frente a los 80 mm del LR 7. A 10 o 15 metros apenas notarás diferencia, pero cuando estás a 35 o 45 metros buscando la cota en una mira topográfica, una ventana de 5 cm exige subir y bajar el soporte con más suavidad para no pasarte del haz sin que el sensor llegue a pitar."
+      ],
+      "bullets": [
+        "Imanes superiores integrados para anclaje rápido en perfilería metálica de tabiquería seca.",
+        "Carcasa engomada con grado IP54 resistente al polvo de obra y lluvia ligera.",
+        "Botón de encendido, selector de precisión (±1 mm / ±3 mm) y control de volumen accesibles con guantes."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "En el Bosch LR 6 el soporte de mira NO siempre viene incluido en todas las referencias de venta (algunas cajas solo traen el receptor y pilas). Revisa la ficha del vendedor antes de confirmar el pedido si necesitas la pinza."
+      }
+    },
+    {
+      "id": "precision-y-visibilidad-pantalla",
+      "heading": "Precisión real y limitaciones de la pantalla frontal sin luz",
+      "level": 2,
+      "paragraphs": [
+        "En exactitud pura, el Bosch LR 6 no tiene nada que envidiar a modelos más caros: ofrece exactamente el mismo ajuste fino de ±1 mm y grueso de ±3 mm que el LR 7. Las flechas de dirección en el LCD muestran si estás por encima o por debajo del plano láser, y el tono acústico cambia de cadencia según la dirección para que puedas nivelar sin mirar la pantalla.",
+        "Donde sí se nota el recorte de precio es en la ausencia de retroiluminación y de pantalla trasera. En exteriores soleados el LCD monocromo se lee bien, pero en interiores oscuros, huecos de escalera o al final de la tarde tendrás que guiarte sobre todo por el sonido o acercar una linterna."
+      ],
+      "bullets": [
+        "Señal acústica con tres modos (alto, bajo y silencio) para adaptarse a cualquier entorno.",
+        "Indicador de nivel de batería en pantalla para evitar sorpresas en mitad del replanteo.",
+        "Desconexión automática tras unos minutos sin recibir señal láser."
+      ]
+    },
+    {
+      "id": "lr6-vs-lr7-cuando-elegir-cada-uno",
+      "heading": "Bosch LR 6 vs Bosch LR 7: cuándo basta con el LR 6",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre el LR 6 y el LR 7 se reduce a dos preguntas muy concretas: qué color de láser tienes hoy y cuánto usas el receptor a la semana. Si trabajas con un Bosch GLL 3-80 rojo o un GLL 3-50 rojo de forma esporádica en terrazas o pequeños patios, el LR 6 cumple con nota, ahorra dinero y abulta menos.",
+        "Por el contrario, si tu nivel es verde (GLL 3-80 CG, GCL 2-50 CG), si haces replanteos largos a más de 30 metros cada semana o si trabajas en garajes con poca luz donde necesitas retroiluminación y doble pantalla, pagar la diferencia por el LR 7 es una inversión mucho más inteligente."
+      ]
+    },
+    {
+      "id": "autonomia-pilas-aaa-y-mantenimiento",
+      "heading": "Autonomía con pilas AAA y cuidados de la ventana óptica",
+      "level": 2,
+      "paragraphs": [
+        "El Bosch LR 6 se alimenta con dos pilas AAA de 1,5V que rinden alrededor de 30 horas de uso continuo gracias a la ausencia de retroiluminación. Si trabajas a diario en exteriores, conviene llevar un juego de repuesto en el maletín porque las pilas AAA se agotan antes que las AA del LR 7.",
+        "Mantén limpia la ventana receptora frontal con un paño de microfibra seco: una película de polvo de cemento o gotas secas de mortero dispersan el haz rojo y reducen el alcance útil por debajo de los 30 metros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar el Bosch LR 6 Professional",
+    "paragraphs": [
+      "Confirma que tu nivel Bosch sea de haz rojo y cuente con modo receptor (GLL 3-80, GLL 3-80 C, GLL 3-50, GLL 2-80 P, GCL 2-50 o GCL 2-50 C). Modelos domésticos verdes de bricolaje o niveles sin modo pulso no activarán el receptor.",
+      "Comprueba también en la descripción de Amazon si la oferta incluye el soporte de fijación para mira o si corresponde a la versión básica solo con pilas, ya que la referencia varía según el distribuidor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch LR 6 detecta niveles láser de haz verde?",
+      "answer": "No. El fotodiodo del Bosch LR 6 está filtrado únicamente para longitudes de onda rojas (630–650 nm). Si tienes un nivel Bosch verde como el GLL 3-80 CG necesitas obligatoriamente el Bosch LR 7."
+    },
+    {
+      "question": "¿Qué pilas usa el Bosch LR 6 y cuánto duran?",
+      "answer": "Funciona con 2 pilas alcalinas AAA de 1,5V. Ofrece alrededor de 30 horas de autonomía en uso continuo gracias a su pantalla sin retroiluminación y al apagado automático."
+    },
+    {
+      "question": "¿Es compatible el Bosch LR 6 con el nivel Bosch GLL 3-80 C?",
+      "answer": "Sí, es 100 % compatible con el GLL 3-80 C (haz rojo) activando el modo receptor en el nivel, permitiendo trabajar hasta 120 metros de diámetro (60 m de radio nominal, 50 m recomendados en obra)."
+    },
+    {
+      "question": "¿Puedo usar el Bosch LR 6 con un nivel rotativo GRL?",
+      "answer": "No. Los niveles rotativos de Bosch necesitan receptores específicos para barrido rotativo como el Bosch LR 1 Professional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos"
+  ]
+}

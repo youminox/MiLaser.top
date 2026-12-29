@@ -1,0 +1,201 @@
+{
+  "id": 88,
+  "slug": "por-que-nivel-laser-proyecta-linea-doble-borrosa-halo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Por Qué mi Nivel Láser Proyecta una Línea Doble o Borrosa",
+  "metaDescription": "Polvo de yeso en el cristal cónico, condensación interna o prisma fisurado tras golpe: diagnóstico y limpieza segura paso a paso.",
+  "primaryKeyword": "nivel laser linea doble o borrosa solucion",
+  "secondaryKeywords": [
+    "nivel laser linea doble o borrosa solucion guia",
+    "nivel laser linea doble o borrosa solucion trucos obra",
+    "nivel laser linea doble o borrosa solucion paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver nivel laser linea doble o borrosa solucion con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar B03CG",
+    "Bosch GLL 2-15 G"
+  ],
+  "laserSpecBadge": {
+    "category": "Diagnóstico Óptico y Mantenimiento",
+    "range": "Niveles de líneas 2D y 360°",
+    "precision": "Recuperación de nitidez original",
+    "beamType": "Diodo rojo 635 nm / verde 515 nm",
+    "powerSource": "Limpieza en seco / Alcohol isopropílico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un nivel láser proyecta una línea doble, un halo difuso o un trazo borroso, el 80 % de las veces se debe a polvo de yeso, grasa de dedos o microgotas de pintura depositadas sobre la ventana óptica o el prisma cónico. Si tras limpiar con aire suave y alcohol isopropílico persiste una segunda línea nítida y paralela a más de 5 metros, la lente colimadora o el prisma interno se han fisurado o desalineado tras un golpe.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Huepar B03CG",
+      "badge": "Torretas Reemplazables",
+      "bestFor": "Instaladores de pladur y reformas en ambientes polvorientos que valoran un nivel 3×360° robusto con mantenimiento sencillo",
+      "rangeSpec": "25–40 m (60 m con receptor)",
+      "precisionSpec": "±3 mm / 10 m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "155–195 €/$",
+      "keySpecs": [
+        "3 planos completos de 360°",
+        "Carcasa sellada IP54",
+        "Torretas metálicas desmontables",
+        "Soporte magnético incluido"
+      ],
+      "pros": [
+        "Las torretas atornilladas facilitan el acceso limpio a los cristales cónicos si se ensucian con yeso",
+        "Diodo Osram verde de haz fino y nítido incluso a 15 metros en interiores"
+      ],
+      "cons": [
+        "Si el prisma interno recibe un impacto directo sin protector, requiere recambio completo de torreta"
+      ],
+      "analysis": "El Huepar B03CG destaca en trabajos de tabiquería seca y lijado donde el polvo de pasta de juntas acaba cubriendo cualquier herramienta. A diferencia de modelos totalmente termosellados, sus cubiertas protectoras metálicas se retiran con cuatro tornillos estándar para limpiar el cristal cónico con seguridad sin descalibrar el péndulo.",
+      "queryES": "Huepar B03CG nivel laser 360",
+      "queryUS": "Huepar B03CG 3D Laser Level"
+    },
+    {
+      "name": "Bosch Professional GLL 2-15 G",
+      "badge": "Óptica Protegida IP64",
+      "bestFor": "Albañiles y electricistas que buscan un nivel de cruz verde muy resistente al polvo fino y golpes leves",
+      "rangeSpec": "15 m (sin receptor)",
+      "precisionSpec": "±0,3 mm / m",
+      "beamSpec": "Láser Verde 500–540 nm",
+      "powerSpec": "4× AA / Li-Ion opcional",
+      "priceRange": "135–175 €/$",
+      "keySpecs": [
+        "Protección IP64 contra polvo",
+        "Ventana empotrada antigolpes",
+        "Bloqueo de péndulo seguro",
+        "Incluye soporte LB 10"
+      ],
+      "pros": [
+        "El diseño de ventana frontal empotrada protege el cristal cilíndrico frente a salpicaduras y arañazos",
+        "Sellado IP64 superior que evita la entrada de polvo de yeso hacia el espejo interior"
+      ],
+      "cons": [
+        "Proyecta cruz frontal (horizontal + vertical), no planos completos de 360°"
+      ],
+      "analysis": "Si tu nivel actual ha quedado inservible por entrada de polvo interno o fisura del prisma, el Bosch GLL 2-15 G reduce drásticamente ese riesgo gracias a su chasis IP64 y a sus cristales hundidos dentro de la goma protectora. Al prescindir de torretas cónicas expuestas, es mucho menos propenso a sufrir arañazos o halos por suciedad.",
+      "queryES": "Bosch Professional GLL 2-15 G",
+      "queryUS": "Bosch GLL 2-15 G Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-principales-linea-doble-o-halo",
+      "heading": "Las 4 causas reales de una línea doble, fantasma o borrosa",
+      "level": 2,
+      "paragraphs": [
+        "El haz que sale de un diodo láser es originalmente un punto colimado muy estrecho. Para transformarlo en una línea recta o en un plano de 360 grados, el nivel hace pasar ese haz a través de una lente cilíndrica (en los niveles de cruz) o sobre un prisma cónico reflectante (en las torretas 360°). Cualquier obstáculo microscópico o alteración geométrica en ese camino óptico divide o difracta la luz.",
+        "Antes de asumir que el equipo está averiado, conviene distinguir entre un problema superficial en el cristal exterior y un daño interno en el módulo óptico:"
+      ],
+      "bullets": [
+        "Polvo de yeso, masilla o grasa en el cristal: las partículas adheridas desvían parte de los fotones en ángulos aleatorios, generando un halo luminoso alrededor de la línea principal o una segunda línea tenue.",
+        "Condensación por choque térmico: sacar el nivel del maletero frío en invierno y encenderlo en un baño con humedad o estufa de obra empaña la cara interna de la ventana, volviendo el trazo ancho y difuso.",
+        "Fisura o desplazamiento de la lente tras una caída: un golpe seco puede rajar el prisma cónico o mover décimas de milímetro la lente colimadora. El resultado son dos líneas casi igual de brillantes que se separan progresivamente con la distancia.",
+        "Incidencia muy rasante sobre pared rugosa: proyectar el láser casi paralelo a una pared con gotelé, ladrillo visto o azulejo brillante crea sombras y reflejos dobles que parecen un fallo del nivel pero son puro efecto óptico del muro."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-rapido-sintomas",
+      "heading": "Tabla de diagnóstico rápido según el aspecto del haz",
+      "level": 2,
+      "paragraphs": [
+        "Proyecta el nivel sobre una cartulina blanca lisa situada a 3 metros y luego a 8 metros de distancia en una habitación en penumbra. El comportamiento del haz te dará el veredicto exacto en menos de un minuto."
+      ],
+      "table": {
+        "caption": "Diagnóstico óptico de fallos en la proyección del haz láser",
+        "headers": [
+          "Síntoma observado",
+          "Causa más probable",
+          "Prueba de confirmación",
+          "Solución"
+        ],
+        "rows": [
+          [
+            "Halo difuso o neblina alrededor de la línea",
+            "Suciedad superficial, huellas o polvo de yeso en la ventana",
+            "Gira o inclina ligeramente el nivel: las manchas del halo cambian de forma",
+            "Limpieza suave con pera de aire, microfibra y alcohol isopropílico"
+          ],
+          [
+            "Línea gruesa y borrosa uniforme en todo el recorrido",
+            "Condensación interna o lente desenfocada",
+            "Deja el equipo 2 horas en ambiente seco y templado",
+            "Secado ambiental con funda abierta; si persiste, servicio técnico"
+          ],
+          [
+            "Dos líneas nítidas paralelas que se separan con la distancia",
+            "Prisma cónico fisurado o colimador desplazado por golpe",
+            "A 10 m la separación entre ambas líneas es mayor que a 2 m",
+            "Sustitución de torreta o recalibración óptica en SAT"
+          ],
+          [
+            "Parpadeo o línea doble solo en una esquina de la pared",
+            "Reflejo en la pintura brillante o pilar de la torreta",
+            "Apunta a una cartulina mate perpendicular al haz",
+            "Recoloca el nivel para evitar ángulos rasantes inferiores a 15°"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-segura-paso-a-paso",
+      "heading": "Cómo limpiar el cristal y el prisma sin rayar el recubrimiento",
+      "level": 2,
+      "paragraphs": [
+        "Las ventanas de los niveles láser llevan recubrimientos antirreflejo muy delicados (y en modelos económicos son de policarbonato óptico, no de vidrio mineral). Limpiarlos en seco frotando con la camiseta o con papel de cocina convierte el polvo de yeso o sílice en una lija fina que raya la superficie de forma irreversible.",
+        "Sigue este protocolo de tres pasos para recuperar la nitidez de fábrica sin dañar la óptica:"
+      ],
+      "bullets": [
+        "Paso 1 — Retira el polvo suelto sin contacto: utiliza una pera de aire manual (como las de fotografía) o un pincel de pelo muy suave. Evita los compresores de taller, ya que su aire contiene microgotas de aceite y agua a alta presión que pueden colarse hacia el péndulo.",
+        "Paso 2 — Disuelve la película de grasa o yeso: humedece ligeramente (nunca empapes) un bastoncillo de algodón o una gamuza de microfibra óptica con alcohol isopropílico al 99 % o líquido limpiagafas sin siliconas.",
+        "Paso 3 — Secado en espiral suave: limpia desde el centro hacia los bordes con pasadas circulares sin apretar y seca con la parte seca de la microfibra."
+      ],
+      "callout": {
+        "label": "Advertencia crítica",
+        "text": "Nunca uses acetona, disolvente universal, aguarrás ni limpiacristales con amoniaco sobre la ventana del nivel láser. Estos productos atacan químicamente los plásticos ópticos y las juntas de estanqueidad IP54/IP65, dejando el cristal opaco de forma permanente."
+      }
+    },
+    {
+      "id": "cuando-es-averia-mecanica-y-calibracion",
+      "heading": "Cuándo no tiene arreglo casero y qué hacer tras una caída",
+      "level": 2,
+      "paragraphs": [
+        "Si después de limpiar meticulosamente la ventana exterior y descartar condensación sigues viendo una línea doble nítida (una línea principal brillante y una copia paralela ligeramente más débil separada varios milímetros a 5–10 m), el problema está dentro del bloque óptico. Suele ocurrir cuando el nivel cae al suelo con el péndulo desbloqueado o recibe un golpe directo en la torreta.",
+        "Un prisma cónico fisurado o una lente colimadora despegada de su casquillo no se pueden recolocar a ojo en casa: cualquier desviación de una décima de grado provoca errores de nivelación de varios centímetros a 10 metros. En equipos de gama profesional (Bosch, Leica, DeWalt, Topcon) merece la pena solicitar presupuesto en el servicio técnico oficial para sustituir el módulo o la torreta y certificar la calibración. En niveles de entrada por debajo de 100 €, el coste de reparación suele igualar el de una unidad nueva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi nivel láser verde hace la línea mucho más gruesa a 15 metros?",
+      "answer": "Todo haz láser tiene una divergencia natural: a 15 metros es normal que la línea mida entre 4 y 6 mm de grosor. Sin embargo, si supera los 8–10 mm y presenta bordes difusos o halo, suele deberse a suciedad en el cristal de salida o empañamiento interno."
+    },
+    {
+      "question": "¿Puedo usar aire comprimido en spray para limpiar el nivel láser?",
+      "answer": "Con mucha precaución. Si inclinas el bote de aire comprimido puede expulsar propelente líquido helado sobre la lente y provocar choque térmico o manchas químicas. Es mucho más seguro usar una pera de aire manual de goma."
+    },
+    {
+      "question": "¿Una línea doble significa que el nivel está descalibrado?",
+      "answer": "No necesariamente en precisión angular, aunque sí indica un defecto óptico o suciedad. Aun así, si la línea doble apareció tras una caída, debes comprobar siempre la calibración horizontal y vertical en pared antes de volver a trabajar con él."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 132,
+  "slug": "como-replantear-suelo-radiante-espesor-mortero-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Controlar Espesores de Recrecido en Suelo Radiante con Láser",
+  "metaDescription": "Garantiza el recubrimiento mínimo normativo sobre los tubos de suelo radiante marcando testigos perimetrales con láser 360°.",
+  "primaryKeyword": "nivelar suelo radiante con nivel laser 360",
+  "secondaryKeywords": [
+    "nivelar suelo radiante con nivel laser 360 guia",
+    "nivelar suelo radiante con nivel laser 360 trucos obra",
+    "nivelar suelo radiante con nivel laser 360 paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver nivelar suelo radiante con nivel laser 360 con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Huepar FL360G"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivelación de recrecidos y soleras con láser 360°",
+    "range": "20–30 m diámetro (120 m con receptor)",
+    "precision": "±0,2 mm/m a ±0,3 mm/m",
+    "beamType": "Plano horizontal 360° láser verde",
+    "powerSource": "Batería Li-Ion 12V o 3.7V USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar el espesor del mortero en suelo radiante con un nivel láser 360°, estaciona el equipo en el centro de la estancia y mide los puntos más altos del panel aislante o de las tuberías instaladas. Toma ese punto crítico como referencia para sumar el recubrimiento mínimo exigido (habitualmente 45 mm sobre tetón o tubo según norma UNE-EN 1264) y traslada esa cota exacta al zócalo perimetral y a los trípodes de nivelación.",
+  "products": [
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Estándar de Soladores",
+      "bestFor": "Replanteo de recrecidos en viviendas completas y naves con conectividad",
+      "rangeSpec": "30 m (120 m receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3 planos 360° láser verde",
+      "powerSpec": "Batería Bosch 12V Li-Ion / 4× AA",
+      "priceRange": "460–540 €/$",
+      "keySpecs": [
+        "Precisión de ±0,2 mm/m",
+        "Control CAL Guard ante golpes",
+        "Tres planos 360° completos"
+      ],
+      "pros": [
+        "Plano horizontal inferior cercano al suelo para medir cotas bajas cómodamente",
+        "Doble alimentación: batería 12V recargable o pilas AA con adaptador",
+        "Alerta de descalibración si sufre un golpe durante el vertido"
+      ],
+      "cons": [
+        "Precio elevado para uso ocasional",
+        "Para autonivelar en vertido continuo conviene protegerlo de salpicaduras de mortero"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es una herramienta muy valorada por aplicadores de mortero autonivelante y soladores profesionales gracias a su tolerancia de ±0,2 mm/m. Al proyectar tres planos continuos de 360 grados, permite marcar todo el perímetro de las habitaciones conectadas desde el pasillo central y cruzar referencias en puertas y pasos de dilatación sin mover el trípode.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL 3-80 CG 12V Green 360 Laser"
+    },
+    {
+      "name": "Huepar FL360G",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Reformas de pisos y control de espesores de recrecido con bajo presupuesto",
+      "rangeSpec": "30 m (60 m receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "1 plano horizontal 360° + 1 vertical 130° verde",
+      "powerSpec": "Batería Li-Ion recargable USB-C",
+      "priceRange": "95–130 €/$",
+      "keySpecs": [
+        "Plano horizontal 360° de alta visibilidad",
+        "Carga directa por puerto USB-C",
+        "Modo pulso compatible con receptor Huepar"
+      ],
+      "pros": [
+        "Coste muy contenido para disponer de un plano horizontal continuo 360°",
+        "Ligero y fácil de fijar en paredes mediante soporte magnético",
+        "Batería interna recargable sin depender de pilas alcalinas"
+      ],
+      "cons": [
+        "Solo incluye un plano de 360° (el vertical no es continuo)",
+        "Protección IP54 básica frente a mortero proyectado"
+      ],
+      "analysis": "Si solo necesitas un plano horizontal continuo para marcar las cotas de la banda perimetral y comprobar los trípodes de nivelación en una reforma, el Huepar FL360G resuelve la tarea con solvencia por una fracción del precio de los equipos 3D. Su línea verde de 360 grados mantiene una precisión de ±3 mm a 10 metros, más que suficiente para controlar recubrimientos de mortero cementoso o anhidrita.",
+      "queryES": "Huepar FL360G nivel laser 360",
+      "queryUS": "Huepar FL360G 360 Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "importancia-recubrimiento-minimo-suelo-radiante",
+      "heading": "Por qué el espesor del mortero define el rendimiento y la durabilidad",
+      "level": 2,
+      "paragraphs": [
+        "En una instalación de suelo radiante, un error de apenas 10 milímetros en la cota del recrecido tiene consecuencias caras. Si el mortero queda por debajo del espesor mínimo sobre la coronación del tubo, aparecen grietas por retracción térmica sobre los circuitos y puntos calientes incómodos al pisar. Por el contrario, si el solado queda excesivamente grueso en un extremo por falta de nivelación previa del forjado, aumenta la inercia térmica y se dispara el consumo de la bomba de calor.",
+        "La norma UNE-EN 1264 establece de forma general un recubrimiento mínimo de 45 mm por encima de la parte superior del tubo para morteros cementosos convencionales (y alrededor de 30–35 mm en autonivelantes de anhidrita o morteros aditivados de alta conductividad). Un nivel láser de 360 grados permite localizar exactamente dónde el forjado está más alto antes de pedir la cuba de mortero."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de hormigonar",
+        "text": "Nunca tomes la cota de referencia solo en la entrada de la vivienda. El punto crítico que manda sobre toda la planta es siempre la cresta más alta del tubo o del panel aislante en toda la superficie conectada."
+      }
+    },
+    {
+      "id": "paso-a-paso-replanteo-cotas-360",
+      "heading": "Paso a paso: cómo replantear el suelo radiante con láser 360°",
+      "level": 2,
+      "paragraphs": [
+        "Antes de iniciar el bombeo del mortero, con el aislante, los tubos presurizados y la banda perimetral de polietileno ya colocados, sitúa el nivel láser 360° en un trípode estable en un punto central desde donde el haz barra todas las estancias posibles por los huecos de puerta.",
+        "Enciende exclusivamente el plano horizontal de 360 grados. Usa un metro plegable o una mira telescópica apoyada verticalmente sobre la parte superior de los tubos en varios puntos de cada habitación (esquinas, centros y pasillos) para anotar la distancia desde la coronación del tubo hasta el plano del haz láser."
+      ],
+      "bullets": [
+        "Localiza la lectura más pequeña (por ejemplo, 82,0 cm desde el tubo hasta el haz láser): ese es el punto más elevado del forjado.",
+        "Resta el espesor de recubrimiento requerido (por ejemplo, 4,5 cm): 82,0 - 4,5 = 77,5 cm.",
+        "Esa medida (77,5 cm por debajo del haz láser) es la cota exacta de acabado de todo el recrecido.",
+        "Marca en la banda perimetral o coloca trípodes de nivelación regulables ajustados exactamente a 77,5 cm bajo la línea verde."
+      ]
+    },
+    {
+      "id": "tabla-espesores-y-tolerancias-mortero",
+      "heading": "Tabla de espesores recomendados y control con testigos",
+      "level": 2,
+      "paragraphs": [
+        "Según el tipo de conglomerante que vayas a verter, el margen de espesor mínimo sobre tubo varía. Verifica siempre la ficha técnica del fabricante del mortero y la prescripción de proyecto antes de fijar las patas de los testigos."
+      ],
+      "table": {
+        "caption": "Espesores habituales sobre tubo en suelo radiante y control láser",
+        "headers": [
+          "Tipo de mortero / recrecido",
+          "Recubrimiento mínimo sobre tubo",
+          "Espesor total aprox. (con tetón)",
+          "Frecuencia de testigos láser"
+        ],
+        "rows": [
+          [
+            "Mortero semiseco tradicional (CT)",
+            "45 mm",
+            "65–70 mm",
+            "Maestras cada 2,0–2,5 m + perímetro"
+          ],
+          [
+            "Autonivelante cementoso aditivado",
+            "30–35 mm",
+            "50–55 mm",
+            "Trípodes cada 2,5–3,0 m"
+          ],
+          [
+            "Autonivelante de anhidrita (CA)",
+            "30–35 mm",
+            "48–55 mm",
+            "Trípodes cada 3,0 m + pasos de puerta"
+          ],
+          [
+            "Sistema seco / baja altura",
+            "15–20 mm (mortero especial)",
+            "30–35 mm",
+            "Control estricto cada 1,5 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-durante-vertido",
+      "heading": "Errores frecuentes durante el vertido y cómo proteger el equipo",
+      "level": 2,
+      "paragraphs": [
+        "El error más común durante el bombeo del autonivelante es confiar en una marca hecha a lápiz sobre la banda perimetral de espuma: cuando el mortero fluido choca contra la pared o el operario pasa la barra de desaireación, la banda se mueve o se mancha. Por eso resulta mucho más fiable distribuir trípodes plásticos de nivelación (arañas) en el centro de cada estancia ajustados al milímetro con el láser.",
+        "Otro fallo habitual es colocar el trípode del láser dentro de la zona que se va a verter sin tener vía de salida, o apoyarlo sobre el propio panel aislante de poliestireno expandido: al pisar cerca del trípode, el aislante cede ligeramente y desplaza el haz horizontal varios milímetros. Fija el láser con un soporte magnético a un perfil metálico o marco de puerta firme."
+      ],
+      "bullets": [
+        "No apoyes el trípode sobre las planchas de EPS; usa un puntal telescópico suelo-techo o soporte de pared.",
+        "Marca un testigo físico en un marco de puerta para verificar de un vistazo que el láser no se ha movido tras un golpe.",
+        "Limpia cualquier salpicadura de mortero de la lente antes de que fragüe."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un nivel láser de líneas cruzadas normal para nivelar suelo radiante?",
+      "answer": "Puede servir en una habitación pequeña girándolo sobre un trípode bien nivelado, pero es mucho más lento y propenso a errores al rotar el cabezal. Un nivel de 360 grados proyecta todo el plano perimetral a la vez, ahorrando tiempo y evitando desfases entre paredes."
+    },
+    {
+      "question": "¿A qué altura conviene colocar el nivel láser para marcar los testigos?",
+      "answer": "Entre 80 cm y 110 cm sobre el suelo terminado es la altura más cómoda para leer el metro sin agacharse en exceso y mantener la línea por encima de obstáculos como colectores o mangueras de bombeo."
+    },
+    {
+      "question": "¿Cuánta precisión necesito en el nivel láser para un recrecido de suelo radiante?",
+      "answer": "Con ±0,3 mm/m (±3 mm a 10 metros) es suficiente para cumplir sobradamente las tolerancias de planimetría en soleras antes de colocar tarima o porcelánico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

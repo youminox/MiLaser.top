@@ -1,0 +1,197 @@
+{
+  "id": 244,
+  "slug": "como-evitar-interferencias-dos-niveles-laser-misma-obra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Cómo Evitar Interferencias con Dos Niveles Láser en la Misma Obra",
+  "metaDescription": "Usa modo enmascaramiento de haz (beam masking), distintas rpm de rotación y canales de frecuencia para trabajar sin lecturas cruzadas.",
+  "primaryKeyword": "interferencias dos niveles laser receptores obra",
+  "secondaryKeywords": [
+    "interferencias dos niveles laser receptores obra guia",
+    "interferencias dos niveles laser receptores obra trucos obra",
+    "interferencias dos niveles laser receptores obra paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver interferencias dos niveles laser receptores obra con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GRL 600 CHV",
+    "DeWalt DCE079D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Gestión de Tajos Múltiples",
+    "range": "Diámetro hasta 600–800 m",
+    "precision": "Evita errores de cota cruzada",
+    "beamType": "Rotativos + Receptores Digitales",
+    "powerSource": "Beam Masking / RPM / Frecuencias"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que un receptor capte por error la señal de otro nivel láser en la misma obra, debes activar el enmascaramiento de haz (beam masking) en los cuadrantes que apuntan hacia el tajo vecino, separar físicamente las cotas de trabajo (altura del plano en más de 15 cm), ajustar distintas velocidades de rotación (rpm) o usar equipos con filtros de frecuencia y color diferentes (rojo 635 nm frente a verde 515 nm).",
+  "products": [
+    {
+      "name": "Bosch Professional GRL 600 CHV",
+      "badge": "Beam Masking por App",
+      "bestFor": "Obras grandes con varios equipos rotativos simultáneos y control Bluetooth",
+      "rangeSpec": "600 m (diámetro con LR 60)",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Láser Rojo 635 nm (150/300/600 rpm)",
+      "powerSpec": "Batería Bosch 18V / 4× D",
+      "priceRange": "1.150–1.400 €/$",
+      "keySpecs": [
+        "Enmascaramiento de haz vía app Levelling Remote",
+        "Tres velocidades de giro seleccionables",
+        "Receptor LR 60 con lectura milimétrica"
+      ],
+      "pros": [
+        "Permite apagar el haz en sectores concretos sin colocar pantallas físicas",
+        "Cambio rápido de rpm para evitar lecturas erráticas con receptores vecinos",
+        "Carcasa IP68 resistente a polvo y lluvia intensa"
+      ],
+      "cons": [
+        "Inversión elevada orientada a empresas constructoras",
+        "El receptor LR 60 es específico para su modulación"
+      ],
+      "analysis": "El Bosch GRL 600 CHV resuelve de raíz el problema de las interferencias cruzadas gracias al enmascaramiento electrónico desde el móvil. Si dos contratas trabajan en parcelas contiguas o en dos fases de la misma nave, basta con desactivar los 90° o 180° que miran hacia el otro equipo.",
+      "queryES": "Bosch Professional GRL 600 CHV",
+      "queryUS": "Bosch GRL 600 CHV Rotary Laser"
+    },
+    {
+      "name": "DeWalt DCE079D1G",
+      "badge": "Haz Verde Diferenciado",
+      "bestFor": "Equipos de trabajo que comparten obra con rotativos rojos tradicionales",
+      "rangeSpec": "600 m (diámetro con receptor)",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Láser Verde 515 nm (150/300/600/1200 rpm)",
+      "powerSpec": "Batería DeWalt 18V / 20V MAX",
+      "priceRange": "850–1.050 €/$",
+      "keySpecs": [
+        "Diodo verde incompatible con receptores solo-rojo",
+        "Cuatro velocidades hasta 1200 rpm",
+        "Protección IP67"
+      ],
+      "pros": [
+        "Al trabajar en 515 nm no dispara receptores estándar filtrados para 635 nm",
+        "Compatible con baterías 18V/20V XR habituales en obra",
+        "Modo escaneo sectorial configurable desde el mando"
+      ],
+      "cons": [
+        "En exteriores muy lejanos exige receptor compatible con láser verde",
+        "Sin control de enmascaramiento por aplicación móvil"
+      ],
+      "analysis": "Usar un rotativo verde como el DeWalt DCE079D1G mientras otra cuadrilla emplea un rotativo rojo clásico crea una barrera óptica natural: los receptores con filtro pasabanda de 635 nm ignoran el haz verde de 515 nm y viceversa, eliminando pitidos falsos en el mira.",
+      "queryES": "DeWalt DCE079D1G nivel laser rotativo",
+      "queryUS": "DeWalt DCE079D1G Green Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-cruzan-dos-laseres",
+      "heading": "Por qué un receptor láser capta la señal del equipo vecino",
+      "level": 2,
+      "paragraphs": [
+        "Un receptor digital estándar (célula fotoeléctrica) no «lee» el número de serie del emisor: simplemente detecta pulsos rápidos de luz en una banda de longitud de onda concreta (normalmente rojo de 635 nm o verde de 515 nm) y comprueba que la cadencia encaje con un barrido rotativo o una frecuencia de pulso compatible.",
+        "Cuando dos cuadrillas instalan sus niveles rotativos a una altura similar en una misma excavación o nave industrial, el receptor montado en la mira puede recibir dos barridos por segundo en lugar de uno, o peor aún, enganchar el haz del equipo vecino situado a distinta cota de referencia. El resultado en la pantalla del receptor es una flecha que salta bruscamente de arriba abajo o un pitido continuo errático que puede provocar un error de varios centímetros en la rasante."
+      ],
+      "table": {
+        "caption": "Métodos efectivos para aislar dos niveles láser en la misma obra",
+        "headers": [
+          "Técnica aplicada",
+          "Efectividad",
+          "Cuándo utilizarla"
+        ],
+        "rows": [
+          [
+            "Enmascaramiento de haz (Beam Masking)",
+            "Muy alta (99 %)",
+            "Cuando ambos equipos están en zonas adyacentes con línea de vista directa"
+          ],
+          [
+            "Separación vertical de plano (> 20 cm)",
+            "Alta",
+            "Cuando los tajos no se superponen en altura y el operador vigila la ventana"
+          ],
+          [
+            "Longitud de onda distinta (Rojo vs Verde)",
+            "Muy alta",
+            "Con receptores dedicados de filtro óptico estrecho (635 nm / 515 nm)"
+          ],
+          [
+            "Pantalla física opaca en trípode",
+            "Alta",
+            "Con rotativos básicos sin función electrónica de apagado sectorial"
+          ],
+          [
+            "Cambio de RPM (ej. 300 vs 600 rpm)",
+            "Media",
+            "Solo útil en receptores modernos con rechazo de frecuencia; no infalible"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "beam-masking-electronico-y-fisico",
+      "heading": "Enmascaramiento de haz (Beam Masking) y pantallas físicas",
+      "level": 2,
+      "paragraphs": [
+        "La solución más limpia en obra civil es impedir que la luz del láser A llegue a la zona donde trabaja el receptor B. Los rotativos avanzados como el Bosch GRL 600 CHV o los Leica Rugby serie 600/800 incorporan enmascaramiento electrónico de cuadrantes: el diodo se apaga automáticamente durante los grados de giro que apuntan hacia el tajo vecino y vuelve a encenderse en tu zona de trabajo.",
+        "Si trabajas con un modelo básico que no tiene esta función, puedes fabricar en treinta segundos una pantalla opaca fijando un trozo de cartón grueso, chapa o cinta aislante negra en una varilla auxiliar junto al trípode (nunca pegada al cristal giratorio del cabezal para no desequilibrarlo). Incluso un camión o caseta de obra aparcado entre ambos emisores actúa como barrera perfecta."
+      ],
+      "callout": {
+        "label": "Precaución crítica en obra",
+        "text": "En zonas con cristaleras, fachadas de vidrio o chapas metálicas brillantes, el haz puede rebotar y alcanzar el receptor vecino por la espalda aunque hayas tapado la línea directa. Orienta la ventana del receptor siempre hacia tu propio emisor."
+      }
+    },
+    {
+      "id": "diferencia-altura-rpm-y-color",
+      "heading": "Separación de cotas, velocidades de giro y filtros de color",
+      "level": 2,
+      "paragraphs": [
+        "Otra práctica sencilla consiste en montar los dos trípodes a alturas claramente distintas: por ejemplo, el equipo de saneamiento a 1,10 m sobre el terreno y el equipo de cimentación a 1,85 m. Como la ventana de captación de la mayoría de receptores mide entre 50 y 120 mm de alto, una separación vertical de 30 o 40 centímetros evita que ambos haces incidan simultáneamente en la célula cuando tomas lectura.",
+        "Además, en equipos de líneas cruzadas con modo pulso (10 kHz) frente a rotativos (300–600 rpm), la señal suele ser incompatible entre receptores dedicados. No obstante, algunos receptores universales captan tanto pulsos continuos como rotativos: en ese caso, la separación física o el cambio de color (rojo frente a verde con filtro óptico) sigue siendo la garantía más segura."
+      ],
+      "bullets": [
+        "Comprueba siempre la altura de instrumento (HI) en un punto fijo conocido antes de empezar cada tanda de mediciones.",
+        "No mezcles receptores universales baratos en obras con dos o más rotativos activos simultáneamente.",
+        "Coordina con el encargado del tajo contiguo hacia dónde apunta cada cuadrante enmascarado."
+      ]
+    },
+    {
+      "id": "interferencias-luminicas-ajenas",
+      "heading": "Falsas lecturas por balizas de maquinaria y luz estroboscópica",
+      "level": 2,
+      "paragraphs": [
+        "No todas las interferencias provienen de otro nivel láser. En obras con excavadoras, grúas o camiones en marcha atrás, las balizas rotativas LED ámbar y ciertos tubos fluorescentes industriales parpadean a frecuencias que pueden confundir a receptores de gama básica si inciden directamente sobre la ventana fotoeléctrica.",
+        "Para descartar si un pitido extraño viene del láser vecino o de una luminaria de obra, tapa brevemente el visor del receptor con la mano orientándolo hacia el suelo o activa el filtro antirreflejos si tu receptor dispone de modo de banda estrecha."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pueden interferir entre sí dos niveles láser de líneas cruzadas en una habitación?",
+      "answer": "A simple vista no interfieren electrónicamente: solo verás dos líneas proyectadas en la pared. El único problema práctico es que el operario confunda la línea de un equipo con la del otro si están a alturas muy próximas; usa un equipo rojo y otro verde o apaga el que no necesites."
+    },
+    {
+      "question": "¿Cambiar de 300 rpm a 600 rpm evita que el otro receptor lea mi láser?",
+      "answer": "Solo en parte. La mayoría de receptores profesionales aceptan un rango amplio de velocidades (de 150 a 1200 rpm), por lo que seguirán pitando igual. El cambio de rpm ayuda únicamente a identificar visualmente cuál es tu haz o en receptores con bloqueo de frecuencia."
+    },
+    {
+      "question": "¿Qué hago si mi receptor capta un reflejo del láser vecino en una ventana?",
+      "answer": "Cambia el trípode de posición para que la fachada acristalada quede detrás del ángulo muerto, activa el enmascaramiento de haz en ese cuadrante o coloca una pantalla opaca junto al trípode."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": 70,
+  "slug": "modo-prioridad-primer-blanco-vs-ultimo-blanco-telemetro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Prioridad al Primer Blanco vs Último Blanco en Telémetros Láser",
+  "metaDescription": "Por qué tu telémetro mide los árboles del fondo en vez del poste cercano y cómo activar correctamente el modo First Target / PinSeeker.",
+  "primaryKeyword": "prioridad primer objetivo telemetro laser flaglock",
+  "secondaryKeywords": [
+    "prioridad primer objetivo telemetro laser flaglock guia",
+    "prioridad primer objetivo telemetro laser flaglock trucos obra",
+    "prioridad primer objetivo telemetro laser flaglock paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver prioridad primer objetivo telemetro laser flaglock con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Nikon Forestry Pro II",
+    "Bushnell Tour V6 Shift"
+  ],
+  "laserSpecBadge": {
+    "category": "Telémetros Ópticos",
+    "range": "5–1.600 m",
+    "precision": "±0,3 a ±1 m",
+    "beamType": "IR 905 nm (Clase 1)",
+    "powerSource": "CR2 3V Litio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo de prioridad al primer blanco (First Target, PinSeeker o Flaglock) ordena al algoritmo del telémetro mostrar la distancia más corta cuando el haz infrarrojo recibe múltiples ecos simultáneos, evitando medir árboles o edificios detrás de un poste estrecho. Por el contrario, el modo último blanco (Distant Target) descarta ramas u obstáculos cercanos para medir con precisión un talud, torre o copa forestal situada detrás.",
+  "products": [
+    {
+      "name": "Nikon Forestry Pro II",
+      "badge": "Referencia Forestal y Obra",
+      "bestFor": "Topógrafos, ingenieros forestales y técnicos de tendidos eléctricos",
+      "rangeSpec": "7,5–1.600 m",
+      "precisionSpec": "±0,3 m (<700 m)",
+      "beamSpec": "IR 905 nm + Doble pantalla LCD",
+      "powerSpec": "1× CR2 3V",
+      "priceRange": "420–480 €/$",
+      "keySpecs": [
+        "Conmutación directa Primer / Distante",
+        "Inclinómetro integrado ±89°",
+        "Protección IPX4 impermeable"
+      ],
+      "pros": [
+        "Cambia entre First Target y Distant Target desde un botón dedicado",
+        "Muestra distancia horizontal, real y altura entre dos puntos",
+        "Óptica multicapa de 6 aumentos muy luminosa al amanecer"
+      ],
+      "cons": [
+        "Precio elevado frente a telémetros recreativos",
+        "Sin estabilizador óptico activo en aumentos largos"
+      ],
+      "analysis": "El Nikon Forestry Pro II destaca precisamente por ofrecer un selector físico real entre prioridad al primer objetivo y prioridad al objetivo distante, algo ausente en modelos básicos. En trabajo de campo entre maleza densa, activar el modo Distant Target permite medir el tronco principal ignorando las hojas situadas a diez metros del operador, mientras que First Target aísla piquetes de replanteo o cables frente a una ladera.",
+      "queryES": "Nikon Forestry Pro II telemetro",
+      "queryUS": "Nikon Forestry Pro II Laser Rangefinder"
+    },
+    {
+      "name": "Bushnell Tour V6 Shift",
+      "badge": "Mejor PinSeeker con Vibración",
+      "bestFor": "Medición rápida de banderas, postes y referencias aisladas",
+      "rangeSpec": "5–1.180 m (450 m a bandera)",
+      "precisionSpec": "±0,9 m (1 yarda)",
+      "beamSpec": "IR 905 nm + PinSeeker JOLT",
+      "powerSpec": "1× CR2 3V",
+      "priceRange": "330–380 €/$",
+      "keySpecs": [
+        "Visual JOLT con anillo rojo",
+        "Resistencia IPX6 mejorada",
+        "Imán BITE integrado en carcasa"
+      ],
+      "pros": [
+        "Confirmación táctil por vibración al enganchar el primer objeto",
+        "Excelente rechazo de fondos con árboles densos",
+        "Sellado superior contra lluvia intensa"
+      ],
+      "cons": [
+        "No incluye modo de prioridad al último blanco para atravesar ramas",
+        "Lectura pensada en yardas o metros sin funciones topográficas de altura"
+      ],
+      "analysis": "Aunque nació para golf, el algoritmo PinSeeker con Visual JOLT del Bushnell Tour V6 Shift es una referencia para entender la prioridad al primer blanco. Al barrer horizontalmente el retículo sobre un poste fino delante de un bosque, el procesador retiene el eco más cercano y dispara una doble vibración junto a un destello rojo en el visor para confirmar que no estás midiendo el fondo.",
+      "queryES": "Bushnell Tour V6 Shift telemetro",
+      "queryUS": "Bushnell Tour V6 Shift Rangefinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-telemetro-mide-fondo-divergencia-haz",
+      "heading": "Por qué el telémetro mide los árboles del fondo y no el poste cercano",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un medidor láser de interiores con punto rojo visible milimétrico, un telémetro óptico de exteriores emplea un diodo infrarrojo de 905 nm con una divergencia de haz mucho mayor. A 150 metros de distancia, ese cono invisible puede ensancharse hasta alcanzar entre 40 y 80 centímetros de diámetro, superando fácilmente el grosor de una piqueta topográfica, un poste de vallado o una farola.",
+        "Cuando apuntas a un objeto estrecho, una fracción pequeña del pulso láser rebota en el poste y regresa rápido al fotodiodo receptor, mientras que el resto del haz pasa por los lados, golpea la masa arbórea o el edificio del fondo y devuelve un segundo eco más intenso. Si el equipo trabaja en modo estándar o de señal más fuerte, interpretará el retorno masivo del fondo como el objetivo principal y mostrará una distancia errónea."
+      ],
+      "bullets": [
+        "Divergencia típica en telémetros de 905 nm: entre 1,5 y 4 milirradianes (mrad).",
+        "A 200 m, un haz de 3 mrad cubre un círculo de 60 cm de ancho sobre el objetivo.",
+        "La reflectividad del fondo (pared clara o follaje denso) suele generar un pulso de retorno más energético que un tubo metálico estrecho."
+      ],
+      "callout": {
+        "label": "Dato físico de campo",
+        "text": "Un telémetro no mide un punto infinitesimal: promedia o clasifica los múltiples ecos recibidos dentro de la ventana temporal de cada disparo."
+      }
+    },
+    {
+      "id": "como-funciona-prioridad-primer-blanco",
+      "heading": "Cómo funciona la prioridad al primer blanco (First Target / PinSeeker)",
+      "level": 2,
+      "paragraphs": [
+        "El modo de prioridad al primer blanco modifica el umbral de discriminación temporal del receptor APD (fotodiodo de avalancha). En lugar de quedarse con el pico de energía más alto, el microprocesador busca el primer pulso de retorno válido que supere el ruido de fondo y descarta cualquier eco posterior que llegue unos nanosegundos más tarde.",
+        "En la práctica de obra o campo, este modo suele combinarse con una medición continua o barrido (scan). Al mantener pulsado el botón de disparo y desplazar lentamente la retícula desde el fondo hacia el poste, la pantalla actualiza la lectura en tiempo real y bloquea el valor mínimo detectado, emitiendo en muchos modelos una vibración o un icono de bandera."
+      ],
+      "bullets": [
+        "Úsalo para medir postes de luz, torretas, vértices de fachada aislados, banderas o estacas de replanteo.",
+        "Evita usarlo si hay hierba alta, cables sueltos o ramas justo delante de la lente, porque el algoritmo bloqueará esa obstrucción cercana.",
+        "En distancias superiores a 300 m sobre objetivos delgados, apoya los codos o usa un monopie para que el barrido sea estable."
+      ]
+    },
+    {
+      "id": "cuando-activar-prioridad-ultimo-blanco",
+      "heading": "Cuándo activar la prioridad al último blanco (Distant Target)",
+      "level": 2,
+      "paragraphs": [
+        "La prioridad al último blanco invierte exactamente la lógica anterior: ante dos o más rebotes válidos dentro del mismo disparo, el equipo ignora el eco más cercano y muestra la distancia correspondiente al retorno más lejano. Es una herramienta indispensable en trabajos forestales, líneas eléctricas en zonas boscosas y levantamientos en taludes con matorral.",
+        "Imagina que necesitas medir la distancia hasta un lindero o un edificio situado al otro lado de una alambrada o detrás de un seto con huecos. Con el modo estándar o First Target, el haz se quedará atrapado en los alambres o las hojas a tres metros de ti. Activando Distant Target, la fracción del haz que logra atravesar los claros hasta el muro trasero será la que gobierne la lectura final."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre First Target, Modo Estándar y Distant Target",
+        "headers": [
+          "Modo de prioridad",
+          "Eco seleccionado",
+          "Escenario ideal en obra o campo",
+          "Error típico si se usa mal"
+        ],
+        "rows": [
+          [
+            "Primer Blanco (First / PinSeeker)",
+            "Retorno más cercano (menor tiempo de vuelo)",
+            "Postes, farolas, piquetes o esquinas con cielo/bosque detrás",
+            "Bloquea ramas, lluvia intensa o alambradas cercanas"
+          ],
+          [
+            "Estándar / Señal más fuerte",
+            "Retorno con mayor amplitud energética",
+            "Fachadas amplias, muros lisos y taludes despejados",
+            "Salta al fondo si el objetivo ocupa menos del 40% del haz"
+          ],
+          [
+            "Último Blanco (Distant Target)",
+            "Retorno más lejano dentro del rango válido",
+            "Troncos tras maleza, linderos detrás de vallas o nieve ligera",
+            "Mide un edificio lejano si te sales ligeramente del objetivo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-medir-sin-fallos",
+      "heading": "Protocolo paso a paso para activar y verificar el modo correcto",
+      "level": 2,
+      "paragraphs": [
+        "Antes de confiar una cota crítica a la libreta o al plano, conviene verificar qué icono aparece activo en el visor interno. Cada fabricante utiliza una simbología distinta: Nikon emplea dos flechas apuntando al primer o segundo bloque, Bushnell muestra un círculo rodeando la bandera cuando engancha el primer blanco, y Leica o Vortex indican el modo en el menú de configuración rápida.",
+        "La técnica más fiable cuando dudas de si has captado el poste o el fondo consiste en realizar dos lecturas consecutivas: primero apunta deliberadamente al fondo que hay detrás del poste para conocer su distancia exacta, y después barre sobre el poste con el modo First Target activado. Si la cifra cae de golpe en una magnitud coherente (por ejemplo, pasa de 184 m a 126 m), tienes certeza absoluta de haber aislado el primer objetivo."
+      ],
+      "bullets": [
+        "Paso 1: Limpia la lente emisora y receptora; una gota de agua o huella dispersa el haz y genera falsos ecos cercanos en modo First Target.",
+        "Paso 2: Selecciona First Target para objetos estrechos recortados contra un fondo lejano, o Distant Target si miras a través de vegetación.",
+        "Paso 3: Mantén pulsado el botón de medición en modo barrido durante 2 segundos pasando suavemente de izquierda a derecha sobre el blanco.",
+        "Paso 4: Contrasta la lectura midiendo el fondo adyacente para confirmar que existe un salto neto de distancia."
+      ],
+      "callout": {
+        "label": "Truco con niebla o lluvia ligera",
+        "text": "Las gotas de lluvia y las partículas de polvo en suspensión devuelven ecos falsos a pocos metros. Si llueve ligeramente y tu equipo tiene modo Distant Target o Rain, actívalo para evitar lecturas erráticas de 10 o 15 metros."
+      }
+    },
+    {
+      "id": "diferencias-entre-marcas-nombres-comerciales",
+      "heading": "Cómo llaman las marcas a estos modos en sus fichas técnicas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los motivos por los que muchos usuarios creen que su telémetro no tiene prioridad al primer blanco es la ausencia de un estándar comercial en la nomenclatura. Mientras los fabricantes de óptica topográfica y forestal usan términos descriptivos de física de señal, las marcas orientadas al deporte o a la caza utilizan nombres comerciales registrados.",
+        "Al revisar el manual de tu equipo, busca referencias a prioridad de objetivo cercano o lejano, discriminación de múltiples blancos o modos de escaneo inteligente. Si el equipo carece de selector manual, comprueba al menos si dispone de modo Scan continuo para interpretar tú mismo la variación de metros al desplazar la retícula."
+      ],
+      "bullets": [
+        "Nikon: First Target Priority y Distant Target Priority.",
+        "Bushnell: PinSeeker con Visual JOLT (primer blanco).",
+        "Vortex / Leupold: HCD con modo First o Last Target según serie.",
+        "Gogogo / Mileseey / TecTecTec: Flag Lock o Pin Acquisition (primer blanco)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi telémetro marca 12 metros cuando intento medir una torre a 200 metros?",
+      "answer": "Ocurre porque tienes activado el modo de prioridad al primer blanco (o Flaglock) y el borde del haz está tocando una rama, un cable cercano o incluso el cristal sucio de una ventana desde la que estás midiendo. Cambia a modo estándar o Distant Target, o desplázate un paso para despejar la línea de visión."
+    },
+    {
+      "question": "¿Funciona el modo primer blanco detrás de un cristal de coche o ventana?",
+      "answer": "No de forma fiable. El vidrio refleja parte del pulso infrarrojo de 905 nm y atenúa el resto. En modo First Target es muy habitual que el telémetro mida la distancia hasta el propio cristal (0 a 5 metros) o devuelva un error de lectura."
+    },
+    {
+      "question": "¿Qué diferencia hay entre PinSeeker y el modo Scan normal?",
+      "answer": "El modo Scan normal actualiza la distancia en tiempo real según dónde apunte el centro de la señal más fuerte, obligándote a leer la cifra mínima al vuelo. PinSeeker o First Target combina ese barrido con un filtro lógico que retiene automáticamente el eco más cercano y confirma el bloqueo por vibración o icono."
+    },
+    {
+      "question": "¿Es mejor un medidor láser de obra tipo Bosch GLM que un telémetro óptico para postes?",
+      "answer": "Para interiores y distancias de hasta 50–100 metros sobre superficies amplias, un distanciometro de obra con punto rojo o cámara es mucho más preciso (±1,5 mm). Sin embargo, en exteriores a 150–600 metros con sol intenso y sin punto de apoyo, un telémetro óptico de 905 nm con First Target es el único capaz de captar postes finos al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": 306,
+  "slug": "codigos-error-medidor-laser-bosch-glm-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Códigos de Error en Bosch GLM (204, 220, 255, 256): Soluciones",
+  "metaDescription": "Tabla completa con el significado y la solución inmediata para cada código de fallo habitual en medidores Bosch Professional GLM.",
+  "primaryKeyword": "codigos de error bosch glm soluciones",
+  "secondaryKeywords": [
+    "codigos de error bosch glm soluciones guia",
+    "codigos de error bosch glm soluciones trucos obra",
+    "codigos de error bosch glm soluciones paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver codigos de error bosch glm soluciones con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Diagnóstico Medidores Láser",
+    "range": "Gama Bosch GLM 30 / 40 / 50 / 80 / 120 / 150",
+    "precision": "Códigos de error y calibración",
+    "beamType": "Rojo 635 nm / Verde 515 nm",
+    "powerSource": "Pilas AA/AAA o Li-Ion 3,7 V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos de error más habituales en un medidor láser Bosch GLM (como Error 204, 255 o 256) no indican una avería grave, sino problemas de cálculo matemático o de retorno de señal óptica. El código 255 señala señal de recepción demasiado débil (superficie oscura o exceso de distancia) y el 256 indica señal saturada por reflejo directo en espejo, vidrio o metal pulido.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Recomendado Obra",
+      "bestFor": "Profesionales que buscan máxima visibilidad verde y protección IP65",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA o batería BA 3.7V",
+      "priceRange": "140–170 €/$",
+      "keySpecs": ["Haz verde 515 nm", "IP65 + caída 1,5 m", "Bluetooth MeasureOn"],
+      "pros": [
+        "Láser verde hasta 4 veces más visible que el rojo en interiores iluminados",
+        "Carcasa reforzada con goma amortiguadora y certificación IP65"
+      ],
+      "cons": [
+        "La batería Li-Ion BA 3.7V suele venderse aparte en el kit básico con pilas AA"
+      ],
+      "analysis": "Si tu antiguo medidor Bosch muestra errores recurrentes tras una caída o necesitas mayor visibilidad sin recurrir constantemente a la placa reflectante en interiores, el GLM 50-27 CG es el salto natural dentro de la gama azul. Su óptica sellada IP65 protege el fotodiodo frente al polvo fino de yeso y rozas, que suele ser el responsable de muchos fallos de lectura tras meses de obra.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Bosch Professional GLM 40",
+      "badge": "Compacto Fiable",
+      "bestFor": "Mediciones rápidas de interiores, tasaciones y presupuestos",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "85–110 €/$",
+      "keySpecs": ["40 m alcance", "IP54", "Memoria 10 mediciones"],
+      "pros": [
+        "Muy sencillo de manejar y prácticamente inmune a bloqueos de software",
+        "Cabe en cualquier bolsillo del pantalón de trabajo"
+      ],
+      "cons": [
+        "Sin inclinómetro digital para mediciones indirectas de ángulo"
+      ],
+      "analysis": "Para quienes buscan un distanciómetro de respaldo robusto y sin menús complejos, el GLM 40 mantiene una precisión de ±1,5 mm hasta 40 metros con una electrónica muy estable. Es ideal para comprobar cotas rápidas cuando no necesitas conectividad Bluetooth ni inclinómetro integrado.",
+      "queryES": "Bosch Professional GLM 40",
+      "queryUS": "Bosch GLM 40 Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-completa-codigos-error-bosch-glm",
+      "heading": "Tabla completa de códigos de error en medidores Bosch GLM",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un distanciómetro Bosch Professional detecta que una medición no cumple los parámetros internos de seguridad óptica o matemática, muestra un código numérico en pantalla acompañado del icono de advertencia. Identificar si se trata de un error de entorno (luz, superficie, temperatura) o de un fallo interno de hardware te evita enviar el equipo al servicio técnico sin necesidad.",
+        "La siguiente tabla reúne los códigos presentes en modelos como GLM 30, GLM 40, GLM 50 C, GLM 50-27 CG, GLM 80, GLM 120 C y GLM 150 C:"
+      ],
+      "table": {
+        "caption": "Diccionario de códigos de error Bosch GLM y solución inmediata en obra",
+        "headers": ["Código en pantalla", "Causa técnica exacta", "Solución paso a paso"],
+        "rows": [
+          ["Error 204 / Err", "Error de cálculo (ej. cateto mayor que la hipotenusa en Pitágoras o división imposible)", "Repite la secuencia de Pitágoras asegurando que la medición inclinada sea siempre mayor que la horizontal"],
+          ["Error 220 / Batería", "Tensión de pilas o batería insuficiente para excitar el diodo láser", "Sustituye las pilas AA/AAA por un juego nuevo o recarga la batería Li-Ion"],
+          ["Error 252 / Termómetro", "Temperatura interna fuera de rango (por debajo de -10 °C o por encima de +45 °C)", "Deja el equipo a la sombra o en interior 10–15 minutos hasta que estabilice su temperatura"],
+          ["Error 255", "Señal de retorno demasiado débil (superficie negra, muy rugosa, sol intenso o distancia excesiva)", "Usa una tablilla reflectante o cartón blanco en el punto de destino, o acorta el tramo"],
+          ["Error 256", "Señal saturada por reflejo excesivo (espejo, cristal, acero inoxidable o azulejo brillante)", "Cambia el ángulo de incidencia o pega un trozo de cinta de carrocero mate sobre el punto"],
+          ["Error 257", "Medición fuera del rango de trabajo (objetivo a menos de 0,05 m o más lejos del límite)", "Aléjate al menos 15 cm del objetivo o divide la medición larga en dos tramos"],
+          ["Error 260 / Defecto", "Fallo de hardware en el módulo láser o en el inclinómetro tras impacto", "Retira las pilas 2 minutos. Si persiste al encender, requiere revisión en SAT Bosch"]
+        ]
+      }
+    },
+    {
+      "id": "como-resolver-error-255-y-256-en-obra",
+      "heading": "Cómo resolver los errores 255 y 256 sin perder tiempo en la medición",
+      "level": 2,
+      "paragraphs": [
+        "El 80 % de los avisos que aparecen en obra corresponden al dúo 255 y 256. Ambos tienen que ver con la cantidad de fotones que regresan a la lente receptora situada junto al emisor láser.",
+        "Cuando aparece el Error 255, la lente no recibe suficiente luz de retorno. Esto ocurre al apuntar a fachadas oscuras, ladrillo visto poroso, telas asfálticas o simplemente en exteriores a mediodía, donde la radiación solar ahoga el punto láser. Colocar un folio blanco, una tarjeta de visita o una placa reflectante específica sobre la pared objetivo suele resolver el fallo al instante y además mejora la repetibilidad de la lectura.",
+        "El caso opuesto es el Error 256: la lente recibe un destello tan intenso que satura el fotodiodo. Pasa constantemente al medir hacia ventanas, espejos de baño, carpintería de aluminio anodizado o grifería cromada. La solución más rápida es inclinar el medidor unos grados respecto a la perpendicular o adherir un trozo pequeño de cinta de pintor mate donde incide el punto."
+      ],
+      "bullets": [
+        "Evita apoyar el dedo cerca de la ventana óptica frontal: una obstrucción parcial genera lecturas falsas o error 255.",
+        "Limpia el cristal frontal con un paño de microfibra seco; el polvo de yeso dispersa el haz dentro de la propia carcasa."
+      ]
+    },
+    {
+      "id": "errores-de-calculo-204-y-pitagoras",
+      "heading": "Por qué salta el Error 204 al medir alturas con Pitágoras",
+      "level": 2,
+      "paragraphs": [
+        "El Error 204 aparece casi siempre al utilizar la función de medición indirecta por teorema de Pitágoras (simple o doble). El procesador del GLM exige una coherencia geométrica estricta: la hipotenusa (medida diagonal hacia arriba o abajo) debe ser matemáticamente mayor que el cateto horizontal (medida perpendicular a la fachada).",
+        "Si te mueves ligeramente entre la primera y la segunda pulsación, o si disparas la supuesta línea horizontal hacia un saliente más cercano que el plano de la fachada, el cálculo resulta negativo o imposible y el equipo bloquea la cifra con el código 204."
+      ],
+      "callout": {
+        "label": "Truco de precisión en Pitágoras",
+        "text": "Apoya siempre la base trasera del GLM sobre una superficie firme o un trípode y usa el modo de medición continua (tracking) para encontrar el valor mínimo exacto en el disparo horizontal perpendicular a la pared."
+      }
+    },
+    {
+      "id": "cuando-es-un-fallo-interno-y-como-actuar",
+      "heading": "Cómo distinguir un fallo temporal de una avería real (Error 260)",
+      "level": 2,
+      "paragraphs": [
+        "Si tras una caída aparece el código 260 o el mensaje 'Error' fijo nada más pulsar el botón de medición incluso apuntando a una pared blanca a 2 metros, es probable que el prisma interno o el conector del diodo se hayan desplazado.",
+        "Antes de darlo por perdido, realiza un reinicio completo: extrae las pilas (o desconecta la batería) durante al menos dos minutos, limpia las lentes con aire suave y prueba a medir en interior sobre una cartulina mate a 1 metro de distancia. Si el error vuelve a salir de inmediato o la pantalla muestra lecturas desplazadas más de 5 mm respecto a un flexómetro metálico, el equipo necesita calibración o sustitución en servicio técnico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Bosch GLM da Error 255 incluso a poca distancia en la calle?",
+      "answer": "La luz solar directa contiene mucha radiación infrarroja y roja que satura el filtro óptico del medidor, impidiéndole distinguir su propio punto láser de retorno. Usa una placa reflectante en el objetivo, busca sombra sobre el punto de impacto o utiliza un modelo con mira digital como el GLM 120 C / 150-27 C para exteriores."
+    },
+    {
+      "question": "¿El Error 252 por temperatura estropea el medidor láser?",
+      "answer": "No, es una protección preventiva del propio equipo. Por debajo de -10 °C o por encima de +45 °C el cristal del diodo láser varía su longitud de onda y perdería precisión. En cuanto lo guardas unos minutos en cabina o a la sombra, vuelve a operar con normalidad."
+    },
+    {
+      "question": "¿Cómo se quita un error bloqueado en pantalla en un Bosch GLM?",
+      "answer": "Pulsa el botón rojo/C (borrar/apagar) una vez para limpiar la medición fallida. Si el equipo no responde, mantén pulsado el botón de apagado durante 3 segundos o retira las pilas durante un par de minutos para forzar el reinicio de la placa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

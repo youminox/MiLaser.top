@@ -1,0 +1,202 @@
+{
+  "id": 72,
+  "slug": "como-usar-placa-reflectante-magnetica-techo-suspendido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Cómo Usar la Placa Reflectante Magnética en Techos Suspendidos",
+  "metaDescription": "Multiplica la visibilidad del haz a más de 15 m y lee desviaciones en milímetros pegando la diana imantada a la perfilería metálica.",
+  "primaryKeyword": "como usar tarjeta reflectante magnetica nivel laser",
+  "secondaryKeywords": [
+    "como usar tarjeta reflectante magnetica nivel laser guia",
+    "como usar tarjeta reflectante magnetica nivel laser trucos obra",
+    "como usar tarjeta reflectante magnetica nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como usar tarjeta reflectante magnetica nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar GL01G",
+    "Leica GZM 26"
+  ],
+  "laserSpecBadge": {
+    "category": "Accesorios Ópticos",
+    "range": "15–50 m en interior",
+    "precision": "Lectura en mm / pulgadas",
+    "beamType": "Verde (515 nm) o Rojo (635 nm)",
+    "powerSource": "Pasiva (Sin pilas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar una placa reflectante magnética en techos suspendidos, pega su borde superior imantado al perfil perimetral o a la T principal galvanizada, asegurándote de que la línea cero de la escala coincida con la cota de referencia del techo. La lámina microprismática amplifica el brillo del haz láser a más de 15 metros y te permite leer al milímetro cuánto debes subir o bajar cada varilla roscada.",
+  "products": [
+    {
+      "name": "Huepar GL01G",
+      "badge": "Mejor Calidad-Precio Láser Verde",
+      "bestFor": "Techos suspendidos, tabiquería metálica y naves con láser verde",
+      "rangeSpec": "Amplifica hasta 30–40 m",
+      "precisionSpec": "Escala milimétrica con cero central",
+      "beamSpec": "Específica para haz verde (515–520 nm)",
+      "powerSpec": "Pasiva + 2 imanes superiores + pie plegable",
+      "priceRange": "9–14 €/$",
+      "keySpecs": [
+        "Lámina verde fluorescente de alta ganancia",
+        "Imanes superiores para T de techo",
+        "Soporte abatible para suelo o alicatado"
+      ],
+      "pros": [
+        "Multiplica la visibilidad del haz verde bajo focos de obra intensos",
+        "Permite colgarse bocabajo de perfiles metálicos de techo con firmeza",
+        "Incluye escala en centímetros/milímetros y pulgadas en una misma cara"
+      ],
+      "cons": [
+        "El plástico del soporte abatible es fino si recibe golpes fuertes",
+        "No sustituye a un receptor electrónico a plena luz solar directa"
+      ],
+      "analysis": "La Huepar GL01G es la tarjeta reflectante más práctica para cuadrillas de falso techo y pladur que trabajan con niveles láser verdes. Su lámina retrorreflectante devuelve la luz directamente hacia el ojo del instalador en lugar de dispersarla, haciendo visible una línea tenue a 20 o 25 metros en pasillos largos. Sus dos imanes integrados en la parte superior agarran sin resbalar sobre la chapa galvanizada de ángulos L y perfiles T24.",
+      "queryES": "Huepar GL01G placa reflectante verde",
+      "queryUS": "Huepar GL01G Green Laser Target Plate"
+    },
+    {
+      "name": "Leica GZM 26",
+      "badge": "Referencia de Precisión",
+      "bestFor": "Replanteos exigentes con medidores láser y niveles rojos",
+      "rangeSpec": "Hasta 100 m con medidor / 30 m nivel",
+      "precisionSpec": "Retícula de alta definición en mm",
+      "beamSpec": "Optimizada para láser rojo",
+      "powerSpec": "Pasiva + pie magnético y ranura",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Doble cara gris/roja de alto contraste",
+        "Imán integrado + orificio para clavo",
+        "Construcción rígida profesional"
+      ],
+      "pros": [
+        "Contraste excelente tanto para nivelación como para puntería con distanciómetro",
+        "Escala muy nítida sin deformaciones ópticas",
+        "Material grueso que no se dobla en la caja de herramientas"
+      ],
+      "cons": [
+        "Cuesta más del doble que tarjetas genéricas",
+        "Color optimizado para haz rojo (en haz verde rinde mejor una tarjeta verde)"
+      ],
+      "analysis": "La Leica GZM 26 está pensada tanto para nivelación de techos como para servir de diana reflectante en mediciones largas con distanciómetros en exteriores o naves. Su rigidez estructural y la precisión de su serigrafía evitan errores de paralaje al leer desviaciones de 1 o 2 milímetros en techos acústicos de gran formato.",
+      "queryES": "Leica GZM 26 placa punteria",
+      "queryUS": "Leica GZM 26 Target Plate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-diana-reflectante-en-lugar-de-carton",
+      "heading": "Por qué una placa reflectante magnética supera a marcar sobre el perfil",
+      "level": 2,
+      "paragraphs": [
+        "Cuando montas un techo continuo o registrable en una oficina de más de 15 metros de largo con iluminación LED encendida, el haz de un nivel láser convencional se vuelve ancho y pálido sobre la chapa brillante del perfil galvanizado. Intentar adivinar el centro exacto del haz a ojo sobre metal reflector introduce errores de 3 a 5 milímetros que se notan luego en las juntas de las placas.",
+        "La placa reflectante está recubierta por una película microprismática que concentra la longitud de onda del láser (verde o rojo) y la devuelve con mucha mayor intensidad hacia tu ángulo de visión. Además, al llevar dos imanes en el canto superior, se adhiere con una mano al perfil T o al angular perimetral, dejando ambas manos libres para regular la horquilla o apretar la tuerca de la varilla roscada."
+      ],
+      "bullets": [
+        "Reduce el deslumbramiento sobre acero galvanizado nuevo.",
+        "Muestra la desviación exacta en milímetros sin necesidad de usar un flexómetro adicional.",
+        "Funciona sin pilas ni mantenimiento; cabe en el bolsillo del chaleco."
+      ]
+    },
+    {
+      "id": "regla-color-tarjeta-verde-vs-roja",
+      "heading": "Regla clave del color: tarjeta verde para láser verde, roja para láser rojo",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente en obra es utilizar la tarjeta roja que venía en la caja de un nivel antiguo con un nivel láser verde moderno, o viceversa. El filtro óptico de la lámina está teñido para absorber la luz ambiental de otros colores y reflejar únicamente la banda espectral de tu diodo.",
+        "Si proyectas un haz verde de 515 nm sobre una tarjeta roja, el pigmento rojo absorberá buena parte de la energía verde y verás la línea más apagada que sobre una pared blanca. Respeta siempre la correspondencia de color para obtener el máximo contraste."
+      ],
+      "table": {
+        "caption": "Compatibilidad óptica entre color del haz láser y placa reflectante",
+        "headers": [
+          "Color del nivel láser",
+          "Tarjeta recomendada",
+          "Ganancia visual a 20 m",
+          "Uso con medidor de distancia"
+        ],
+        "rows": [
+          [
+            "Láser Verde (515–520 nm)",
+            "Placa verde fluorescente (ej. Huepar GL01G)",
+            "Muy alta (×2 a ×3 visibilidad)",
+            "Mejora el retorno en fachadas oscuras o cristal"
+          ],
+          [
+            "Láser Rojo (635 nm)",
+            "Placa roja (ej. Leica GZM 26 / Bosch roja)",
+            "Alta en interior iluminado",
+            "Estándar para puntería a más de 40 m"
+          ],
+          [
+            "Combinación cruzada (Verde en placa roja)",
+            "No recomendada",
+            "Pérdida de contraste (absorción parcial)",
+            "Puede provocar errores de lectura o menor alcance"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-nivelar-techo-suspendido-con-placa",
+      "heading": "Paso a paso para nivelar un techo suspendido con la placa imantada",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento estándar en montaje de techos registrables o maestras de pladur consiste en establecer primero la cota de referencia del plano horizontal del láser respecto al techo terminado. Puedes colocar el nivel láser sobre un puntal telescópico a unos 10 o 15 cm por debajo de la cota final del perfil para trabajar con comodidad.",
+        "Supongamos que has fijado el haz láser exactamente 10 cm por debajo del perfil perimetral ya nivelado. Para nivelar los perfiles primarios o las T centrales en medio de la sala, solo tienes que pegar la placa magnética en la parte inferior del perfil que estás regulando y comprobar dónde cae la línea verde o roja sobre la escala."
+      ],
+      "bullets": [
+        "Paso 1: Fija el nivel láser en puntal o soporte de pared a una distancia fija conocida debajo del techo (por ejemplo, 10 cm exactos).",
+        "Paso 2: Pega la placa reflectante con sus imanes a la cara inferior del perfil T o maestra que vas a nivelar.",
+        "Paso 3: Observa en qué marca de la escala incide el haz. Si tu referencia de 10 cm coincide con la marca '10' (o con la línea '0' desplazada), el perfil está en cota.",
+        "Paso 4: Si el haz marca 9,4 cm, significa que el perfil está 6 mm bajo; aprieta el tensor o varilla hasta que el haz clave los 10,0 cm exactos.",
+        "Paso 5: Desliza la placa a lo largo del perfil cada 1,20 m para verificar que no hay panzas ni torsiones."
+      ],
+      "callout": {
+        "label": "Truco para evitar errores de suma",
+        "text": "Si tu placa tiene el cero en el borde superior de los imanes, coloca el nivel láser exactamente a la altura de la marca central (por ejemplo, en el 5 cm) tomando como referencia un perfil de pared ya fijado. Así solo tendrás que llevar todas las varillas hasta ese mismo número."
+      }
+    },
+    {
+      "id": "otros-usos-obra-suelos-alicatado-verticales",
+      "heading": "Otros usos prácticos: pestaña abatible en suelos, alicatado y tabiques",
+      "level": 2,
+      "paragraphs": [
+        "Además de los imanes superiores, la mayoría de tarjetas profesionales incorporan una pequeña pata trasera abatible que permite apoyarlas en vertical sobre el pavimento o sobre un peldaño. En trabajos de solado o recrecido con mortero autonivelante, puedes apoyar la placa en distintos puntos de la solera para leer al milímetro el espesor de recrecido necesario.",
+        "También resulta muy útil en replanteo de tabiques de pladur de gran altura cuando proyectas el haz vertical contra el techo: pegando la placa en la canal superior, localizas al instante el eje del montante sin forzar la vista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A partir de qué distancia merece la pena usar una placa reflectante magnética?",
+      "answer": "En interiores bien iluminados empieza a notarse a partir de los 10–12 metros, y se vuelve casi imprescindible entre 15 y 30 metros, especialmente si el techo recibe luz natural por ventanales o focos LED de obra."
+    },
+    {
+      "question": "¿La placa reflectante funciona a plena luz del sol en exteriores?",
+      "answer": "Mejora ligeramente la visibilidad hasta unos 8–10 metros a la sombra, pero a pleno sol directo de mediodía el ojo humano sigue sin distinguir el haz. Para exteriores soleados necesitas obligatoriamente un receptor láser electrónico (como un Bosch LR 7 o Huepar LR-6RG) y activar el modo pulso del nivel."
+    },
+    {
+      "question": "¿Cómo se calcula la altura real cuando los imanes están arriba de la tarjeta?",
+      "answer": "Las tarjetas invertibles para techos tienen impresa la escala con el cero en la parte superior (justo donde apoya el imán contra el perfil) o bien una escala centrada. Mide antes con un flexómetro la distancia desde el borde del imán hasta la línea de referencia que elijas y mantén ese mismo desplazamiento en toda la habitación."
+    },
+    {
+      "question": "¿Sirve la misma placa magnética para mejorar el alcance de un medidor láser de distancia?",
+      "answer": "Sí. Si intentas medir con un distanciómetro contra una viga negra, un cristal o una distancia superior a 40 metros en interior iluminado, pegar la placa magnética ofrece una superficie de retorno mucho más limpia que evita el clásico error de señal débil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 145,
+  "slug": "leica-disto-x3-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Leica DISTO X3: Análisis del Medidor IP65 para Obra Dura",
+  "metaDescription": "Review del Leica DISTO X3 (150 m, caídas de 2 m, inclinómetro 360° y compatibilidad P2P DST 360). Cuándo elegir el X3 frente al X4.",
+  "primaryKeyword": "leica disto x3 analisis",
+  "secondaryKeywords": [
+    "leica disto x3 analisis amazon",
+    "leica disto x3 analisis precio",
+    "leica disto x3 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en leica disto x3 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DISTO X3",
+    "Leica DISTO X4",
+    "Bosch GLM 50-27 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor Láser de Obra Pesada",
+    "range": "0,05 – 150 m",
+    "precision": "±1,0 mm (ISO 16331-1)",
+    "beamType": "Láser Rojo 635 nm",
+    "powerSource": "2× AA 1,5V (hasta 4000 med.)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Leica DISTO X3 es un distanciometro láser de 150 metros y precisión ±1,0 mm diseñado específicamente para soportar obra dura: resiste caídas de 2 metros, cuenta con sellado IP65 lavable bajo el grifo e integra inclinómetro de 360°, Bluetooth Smart y compatibilidad con el adaptador Leica DST 360 para mediciones 3D punto a punto (P2P). Frente al Leica DISTO X4, ofrece exactamente la misma resistencia y precisión, pero prescinde de la cámara visor digital para exteriores.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Leica DISTO X3 frente al X4 y al Bosch GLM 50-27 CG",
+    "headers": ["Modelo", "Alcance Máximo", "Precisión", "Sensor / Visor", "Protección / Energía"],
+    "rows": [
+      ["Leica DISTO X3", "150 m", "±1,0 mm", "Inclinómetro 360° · Sin cámara · P2P con DST 360", "IP65 · Caídas 2 m · 2× AA"],
+      ["Leica DISTO X4", "150 m", "±1,0 mm", "Inclinómetro 360° · Cámara Pointfinder 4× · P2P", "IP65 · Caídas 2 m · 2× AA"],
+      ["Bosch GLM 50-27 CG", "50 m", "±1,5 mm", "Inclinómetro 360° · Haz Verde (sin cámara)", "IP65 · Caídas 1,5 m · 2× AA / Li-Ion"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO X3",
+      "badge": "Blindado IP65 + Precisión ±1,0 mm",
+      "bestFor": "Arquitectos, jefes de obra, instaladores y carpinteros que trabajan en interiores exigentes, naves o reformas sucias y valoran poder ampliarlo a 3D con el DST 360",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AA 1,5V (4000 mediciones)",
+      "priceRange": "280–340 €/$",
+      "keySpecs": ["IP65 lavable", "Caídas 2 metros", "Inclinómetro 360°", "Compatible DST 360 P2P"],
+      "pros": [
+        "Precisión certificada ISO 16331-1 de ±1,0 mm (superior al ±1,5 mm de la mayoría de rivales)",
+        "Chasis reforzado con goma gruesa que sobrevive a caídas de 2 metros y se limpia bajo el agua (IP65)",
+        "Pantalla giratoria automática, inclinómetro 360° y Bluetooth compatible con app DISTO Plan",
+        "Ampliable en el futuro con el adaptador Leica DST 360 para medir distancias entre dos puntos inaccesibles (P2P)"
+      ],
+      "cons": [
+        "Sin cámara Pointfinder: en exteriores soleados a más de 15-20 metros cuesta ver el punto rojo",
+        "Precio elevado frente a medidores de 50-80 m si no vas a usar los 150 m ni el ecosistema DST 360"
+      ],
+      "analysis": "El Leica DISTO X3 es la definición de herramienta de obra indestructibles sin renunciar a la metrología suiza. Mientras un medidor convencional puede perder la calibración óptica tras caer desde una escalera al hormigón, el X3 monta su bloque láser sobre una estructura interna amortiguada certificada para impactos de hasta 2 metros y sellado IP65 hermético contra polvo de yeso y chorros de agua. Su precisión de ±1,0 mm en un rango de hasta 150 metros, sumada al inclinómetro de 360° y al modo Smart Horizontal, permite salvar obstáculos con total fiabilidad. Además, la pieza final abatible con detección automática y la posibilidad de acoplarlo al adaptador motorizado/manual Leica DST 360 lo convierten en una inversión escalable para levantamientos rápidos en AutoCAD.",
+      "queryES": "Leica DISTO X3 medidor laser",
+      "queryUS": "Leica DISTO X3 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Con Cámara Exterior Pointfinder",
+      "bestFor": "Quienes miden fachadas, cubiertas, parcelas o estructuras metálicas al aire libre bajo sol intenso",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo + Cámara Digital 4×",
+      "powerSpec": "2× AA 1,5V",
+      "priceRange": "390–460 €/$",
+      "keySpecs": ["Cámara Pointfinder 4×", "IP65", "Caídas 2 m", "Compatible DST 360"],
+      "pros": [
+        "La cámara con zoom 4× y cruceta en pantalla permite apuntar con sol cegador a 100 metros",
+        "Comparte exactamente la misma robustez IP65, precisión ±1,0 mm y compatibilidad DST 360 que el X3"
+      ],
+      "cons": [
+        "Cuesta alrededor de 100–120 €/$ más que el X3",
+        "Consume algo más de pilas cuando mantienes la pantalla de la cámara encendida continuamente"
+      ],
+      "analysis": "El Leica DISTO X4 es idéntico al X3 en carcasa, precisión y funciones, salvo por un añadido decisivo: el visor digital Pointfinder con cámara de 4 aumentos. Si trabajas casi siempre en interiores o naves techadas, pagar 110 € extra por el X4 no tiene sentido y el X3 es la compra inteligente; si mides fachadas al sol, el X4 es obligatorio.",
+      "queryES": "Leica DISTO X4 medidor laser",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch GLM 50-27 CG",
+      "badge": "Alternativa Haz Verde IP65",
+      "bestFor": "Reformas de interior donde prima ver el punto verde muy brillante a media distancia (hasta 50 m) por la mitad de presupuesto",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA / Li-Ion BA 3.7V",
+      "priceRange": "145–175 €/$",
+      "keySpecs": ["Haz verde muy visible", "IP65", "Caídas 1,5 m", "Bluetooth MeasureOn"],
+      "pros": [
+        "Cuesta casi la mitad que el Leica DISTO X3",
+        "El punto láser verde se localiza mucho más rápido en estancias muy iluminadas"
+      ],
+      "cons": [
+        "Alcance máximo de 50 m frente a los 150 m del DISTO X3",
+        "Sin compatibilidad con sistemas de medición 3D punto a punto (P2P)"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG es una alternativa excelente si tu presupuesto ronda los 150 € y no necesitas medir más allá de 50 metros ni usar accesorios P2P. Para grandes naves, precisión de ±1,0 mm y máxima durabilidad ante caídas de 2 metros, el Leica DISTO X3 sigue un escalón por encima.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ip65-y-resistencia-caidas",
+      "heading": "Construcción IP65 y resistencia a caídas de 2 metros: pensado para sobrevivir",
+      "level": 2,
+      "paragraphs": [
+        "La serie X de Leica Geosystems nació para cubrir un hueco claro: muchos arquitectos y contratistas rompían medidores de oficina (como el DISTO D2) en cuanto pisaban una obra en fase de estructura, demolición o solado. El DISTO X3 resuelve esa fragilidad con un recubrimiento elastomérico grueso, botones sellados con membrana y una óptica montada sobre amortiguadores internos.",
+        "Gracias a su certificación IP65, puedes limpiarlo directamente bajo el grifo después de una jornada entre barro, cemento o polvo fino de pladur sin temor a dañar la electrónica. Además, la pantalla a color gira automáticamente según la orientación del equipo, facilitando la lectura en posiciones incómodas."
+      ],
+      "callout": {
+        "label": "Garantía y certificación ISO",
+        "text": "La precisión de ±1,0 mm del Leica DISTO X3 está certificada bajo la norma ISO 16331-1, lo que garantiza que el alcance de 150 m y la tolerancia se mantienen en condiciones reales de obra y no solo en laboratorio oscuro."
+      }
+    },
+    {
+      "id": "inclinometro-360-y-smart-horizontal",
+      "heading": "Inclinómetro de 360° y modo Smart Horizontal para salvar obstáculos",
+      "level": 2,
+      "paragraphs": [
+        "El sensor de inclinación integrado de 360° convierte al X3 en algo más que una cinta métrica láser. Con el modo Smart Horizontal puedes apuntar por encima de un palé, una furgoneta o un muro intermedio y obtener al instante la distancia horizontal real entre tu posición y la pared objetivo, sin importar el ángulo de disparo.",
+        "También incluye perfil de alturas, cálculo de áreas y volúmenes, función Pitágoras de 2 y 3 puntos, y memoria de las últimas 20 mediciones. La pieza final abatible trasera detecta automáticamente cuándo la despliegas a 90° o 180°, evitando errores al medir diagonales de carpintería desde rincones."
+      ],
+      "bullets": [
+        "Smart Horizontal: dispara por encima de obstáculos y obtén la cota horizontal exacta.",
+        "Seguimiento de alturas: útil en cubiertas inclinadas o desniveles de forjado.",
+        "Bluetooth Smart + App DISTO Plan: exporta croquis acotados en PDF o DXF directamente desde obra."
+      ]
+    },
+    {
+      "id": "ecosistema-p2p-con-leica-dst-360",
+      "heading": "El as en la manga: medición 3D punto a punto (P2P) con el adaptador DST 360",
+      "level": 2,
+      "paragraphs": [
+        "Lo que realmente separa al Leica DISTO X3 de cualquier Bosch GLM o DeWalt de gama media es su compatibilidad con el adaptador Leica DST 360 (vendido aparte o en kit completo con trípode TRI 120). Al acoplar el X3 sobre este soporte con codificadores angulares horizontales y verticales, el medidor pasa a medir coordenadas 3D.",
+        "Esto permite, desde una única estación fija en el suelo, disparar al extremo izquierdo y derecho de una viga en el techo, a dos esquinas de una cubierta o a las diagonales de una fachada, y el sistema calcula la distancia exacta entre esos dos puntos inaccesibles (función P2P) y la exporta como plano CAD en la app DISTO Plan."
+      ]
+    },
+    {
+      "id": "x3-vs-x4-cual-comprar",
+      "heading": "Leica DISTO X3 vs X4: ¿Merece la pena ahorrar los 110 € de la cámara?",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta más repetida al evaluar el X3 es si conviene estirarse hasta el Leica DISTO X4. La respuesta depende al 100% de dónde trabajes. En interiores, naves industriales, garajes, obras en reforma y días nublados hasta unos 20-25 metros, el punto rojo de alta intensidad del X3 se ve sin problemas y el X3 te ofrece exactamente la misma precisión (±1,0 mm), resistencia IP65 y compatibilidad P2P ahorrando más de 100 €.",
+        "Solo debes elegir el X4 si mides habitualmente fachadas, patios o tejados a pleno sol a más de 15 metros, donde ningún ojo humano distingue un punto láser rojo sobre ladrillo o piedra clara sin ayuda de una cámara digital."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit del Leica DISTO X3 elegir en Amazon",
+    "paragraphs": [
+      "El Leica DISTO X3 se vende en formato estándar (medidor, funda de cinturón, correa de mano y 2 pilas AA) y en el kit profesional X-Pack junto al adaptador DST 360 y trípode TRI 120 en maletín rígido.",
+      "Si solo necesitas un medidor todoterreno para levantamientos interiores y replanteos diarios, compra la unidad suelta. Si realizas levantamientos de fachadas complejas, escaleras helicoidales o mediciones de cubiertas para CAD, el kit con DST 360 amortiza su precio en dos o tres proyectos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Leica DISTO X3 tiene cámara o visor para exteriores?",
+      "answer": "No. El Leica DISTO X3 no incorpora cámara digital; ese es precisamente el rasgo que lo diferencia del modelo superior Leica DISTO X4. En exteriores soleados a más de 15 metros necesitarás usar una tablilla reflectante."
+    },
+    {
+      "question": "¿Qué pilas utiliza el Leica DISTO X3 y cuántas mediciones dura?",
+      "answer": "Funciona con 2 pilas alcalinas AA estándar de 1,5V (también admite NiMH recargables de buena calidad) y ofrece hasta 4.000 mediciones por juego de pilas."
+    },
+    {
+      "question": "¿Es compatible el Leica DISTO X3 con AutoCAD o archivos DXF?",
+      "answer": "Sí, mediante Bluetooth Smart se conecta a la aplicación gratuita Leica DISTO Plan (iOS y Android), que permite exportar planos y mediciones en formato DXF, DWG, PDF o Excel."
+    },
+    {
+      "question": "¿Se puede usar la función P2P sin comprar el adaptador DST 360?",
+      "answer": "No. La medición punto a punto (P2P) requiere obligatoriamente los sensores angulares del adaptador Leica DST 360 para conocer el ángulo horizontal y vertical exacto entre dos disparos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

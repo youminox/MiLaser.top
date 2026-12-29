@@ -1,0 +1,269 @@
+{
+  "id": 247,
+  "slug": "niveles-laser-carpinteros-cocinas-armarios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Mejores Niveles Láser para Carpinteros y Montadores de Cocinas",
+  "metaDescription": "Qué nivel 360° o de líneas elegir para muebles altos, encimeras, armarios empotrados y palillería con precisión milimétrica.",
+  "primaryKeyword": "niveles laser para carpinteros y cocinas",
+  "secondaryKeywords": [
+    "niveles laser para carpinteros y cocinas amazon",
+    "niveles laser para carpinteros y cocinas precio",
+    "niveles laser para carpinteros y cocinas comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en niveles laser para carpinteros y cocinas con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Huepar B03CG",
+    "Bosch GLL 2-15 G",
+    "Leica Lino L6G"
+  ],
+  "laserSpecBadge": {
+    "category": "Carpintería, Cocinas y Mobiliario",
+    "range": "15 m a 35 m (interior)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "Láser Verde 3×360° / Cruz",
+    "powerSource": "Li-Ion 12V / USB-C / AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar cocinas, encimeras y armarios empotrados sin descuadres entre módulos, el equipo ideal es un nivel láser verde de 3 planos 360° con precisión de ±0,2 mm/m como el Bosch GLL 3-80 CG o el Leica Lino L6G. Si buscas máxima rentabilidad en reformas diarias, el Huepar B03CG ofrece 3×360° con carga USB-C a menos de la mitad de precio, mientras que el Bosch GLL 2-15 G cubre carpintería ligera en frentes únicos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de niveles láser recomendados para carpinteros y montadores de cocinas",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Bosch Professional GLL 3-80 CG",
+        "30 m (120 m receptor)",
+        "±0,2 mm/m",
+        "3 × 360° Verde (500–540 nm)",
+        "IP54 · 12V GBA o 4× AA"
+      ],
+      [
+        "Leica Lino L6G",
+        "35 m (70 m receptor)",
+        "±0,2 mm/m",
+        "3 × 360° Verde (525 nm)",
+        "IP54 · Li-Ion / AA / Red"
+      ],
+      [
+        "Huepar B03CG",
+        "25 m (60 m receptor)",
+        "±0,3 mm/m",
+        "3 × 360° Verde (515 nm)",
+        "IP54 · Li-Ion USB-C 5200 mAh"
+      ],
+      [
+        "Bosch Professional GLL 2-15 G",
+        "15 m",
+        "±0,3 mm/m",
+        "Cruz Verde frontal (H + V)",
+        "IP64 · 4× AA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Referencia en Montaje de Cocinas",
+      "bestFor": "Montadores profesionales de cocinas en L/U, islas y carpintería de alto nivel",
+      "rangeSpec": "30 m (120 m con LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3 × 360° Láser Verde",
+      "powerSpec": "Batería 12V GBA / 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Precisión ±0,2 mm/m en los 3 planos",
+        "Alerta CAL Guard vía Bluetooth",
+        "Líneas muy finas para enrasar herrajes y bisagras"
+      ],
+      "pros": [
+        "Permite nivelar módulos altos y bajos en paredes en L sin mover el trípode",
+        "Diodo verde nítido sobre melamina blanca, roble o granito",
+        "Compatible con baterías Bosch Professional 12V de taladros y atornilladores"
+      ],
+      "cons": [
+        "Precio elevado frente a opciones 3D de marcas chinas",
+        "El soporte BM 1 o maletín L-BOXX encarece algunos kits"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es el estándar de facto entre montadores de cocinas y carpinteros de obra por dos razones concretas: su tolerancia de ±0,2 mm/m y la compatibilidad con el ecosistema de baterías de 12V que ya llevan en la furgoneta para atornilladores compactos. Al proyectar un plano horizontal de 360° y dos planos verticales perpendiculares a 90° exactos, permite replantear simultáneamente el zócalo de los muebles bajos, la altura de la encimera, los rieles de los muebles altos y la escuadra exacta de una península o isla sin recalcular cotas. Su función CAL Guard vigila golpes durante el transporte para evitar que instales una cocina completa con un ligero desplome invisible a simple vista.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "Leica Lino L6G",
+      "badge": "Mejor Óptica y Ajuste Fino",
+      "bestFor": "Ebanistas, instaladores de armarios empotrados de techo a suelo y vestidores",
+      "rangeSpec": "35 m (70 m con RGR 200)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3 × 360° Láser Verde (525 nm)",
+      "powerSpec": "Batería Li-Ion / 3× AA / Cable AC",
+      "priceRange": "460–540 €/$",
+      "keySpecs": [
+        "Triple fuente de alimentación sin interrupciones",
+        "Ajuste excéntrico del punto de plomada vertical",
+        "Óptica de haz fino de alta visibilidad"
+      ],
+      "pros": [
+        "La rotación fina de su base magnética alinea puertas y jambas en segundos",
+        "Haz sumamente fino que no emborrona las marcas de lápiz sobre madera",
+        "Puede trabajar conectado a la red eléctrica si se agota la batería"
+      ],
+      "cons": [
+        "Es el modelo más caro de la comparativa",
+        "Menos accesorios económicos compatibles que Bosch o Huepar"
+      ],
+      "analysis": "El Leica Lino L6G destaca especialmente cuando el trabajo exige alinear puertas de armarios empotrados, frentes de cajones o listones de palillería de suelo a techo. Su base giratoria permite pivotar los dos planos verticales de 360° manteniendo fijo el punto de plomada inferior, lo que agiliza enormemente cuadrar un bastidor o un marco respecto a una pared existente sin perder la posición inicial. Además, su óptica suiza produce una línea verde muy delgada incluso a 10–15 metros, evitando el error de lectura que provocan los diodos gruesos cuando marcas sobre melamina o madera barnizada.",
+      "queryES": "Leica Lino L6G",
+      "queryUS": "Leica Lino L6G 360 Green Laser"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "Mejor Calidad-Precio 3×360°",
+      "bestFor": "Carpinteros autónomos y reformistas que buscan 3 planos 360° con bajo presupuesto",
+      "rangeSpec": "25 m (60 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3 × 360° Láser Verde Osram",
+      "powerSpec": "Batería Li-Ion 5200 mAh USB-C",
+      "priceRange": "140–175 €/$",
+      "keySpecs": [
+        "Diodo verde Osram de alto brillo",
+        "Carga directa por puerto USB-C incluso en uso",
+        "Incluye base magnética pivotante 360°"
+      ],
+      "pros": [
+        "Coste muy inferior al de Bosch o Leica manteniendo 3 planos completos",
+        "Puerto USB-C universal que permite cargar en la furgoneta",
+        "Ventanas de goma protectoras reemplazables si se rayan"
+      ],
+      "cons": [
+        "Tolerancia de ±0,3 mm/m frente a ±0,2 mm/m de la gama alta",
+        "Carcasa algo menos refinada en botones y gomas"
+      ],
+      "analysis": "El Huepar B03CG se ha ganado un hueco sólido en el sector de las reformas y montaje de mobiliario porque ofrece exactamente la misma geometría de proyección 3×360° que un equipo de 450 euros por menos de 175 euros. Sus diodos Osram ofrecen buena nitidez bajo focos LED de cocina, y la batería de 5.200 mAh con carga USB-C aguanta una jornada entera colocando muebles altos, frentes de armario y rodapiés. Aunque su tolerancia es de ±0,3 mm/m, en cocinas domésticas de 3 a 5 metros la diferencia real es inferior a 0,5 mm, perfectamente asumible si colocas el trípode en el centro de la estancia.",
+      "queryES": "Huepar B03CG",
+      "queryUS": "Huepar B03CG 3D Green Laser Level"
+    },
+    {
+      "name": "Bosch Professional GLL 2-15 G",
+      "badge": "Compacto para Frente Único",
+      "bestFor": "Carpintería interior, estanterías, puertas de paso y cocinas lineales",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde (1H + 1V)",
+      "powerSpec": "4× AA",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Protección IP64 contra serrín y humedad",
+        "Soporte magnético LB 10 muy compacto",
+        "Bloqueo de péndulo para pasamanos de escalera"
+      ],
+      "pros": [
+        "Cabe en cualquier caja de herramientas de mano",
+        "Resiste mejor el serrín fino gracias al sellado IP64",
+        "Muy rápido de desplegar para colgar muebles en una sola pared"
+      ],
+      "cons": [
+        "No proyecta 360°, obliga a girar el equipo en cocinas en L o U",
+        "Sin batería recargable de serie (funciona con 4 pilas AA)"
+      ],
+      "analysis": "Si tu trabajo principal consiste en montar cocinas lineales de un solo frente, colocar baldas, colgar muebles de baño o aplomar marcos de puertas interiores, el Bosch GLL 2-15 G evita cargar con un voluminoso nivel 3D. Su carcasa IP64 soporta sin problemas el serrín fino de la sierra de calar o ingletadora, y el soporte LB 10 se fija rápidamente a perfiles o escuadras metálicas. Su única limitación real aparece al pasar a cocinas en U o islas centrales, donde no tener líneas de 360° obliga a girar manualmente el aparato y perder referencia continua.",
+      "queryES": "Bosch Professional GLL 2-15 G",
+      "queryUS": "Bosch GLL55G Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-carpintero-necesita-360-y-no-solo-cruz",
+      "heading": "Por qué un nivel 3×360° multiplica la velocidad al montar una cocina",
+      "level": 2,
+      "paragraphs": [
+        "En el montaje de una cocina moderna intervienen decenas de referencias cruzadas: nivelar las patas regulables de los cascos bajos, fijar la regleta metálica de los muebles altos, aplomar las columnas de horno y frigorífico, y escuadrar la campana extractora o una isla central. Con un nivel de cruz frontal de 2 líneas tienes que girar continuamente el trípode de pared a pared, arriesgándote a mover las patas o perder la cota.",
+        "Un nivel láser 3×360° proyecta un plano horizontal continuo en las cuatro paredes y dos planos verticales a 90° que recorren suelo, paredes y techo. Eso te permite comprobar al mismo tiempo la línea de corte de la encimera en dos paredes en ángulo y la vertical del costado del módulo torre sin tocar el instrumento."
+      ],
+      "bullets": [
+        "Muebles bajos y encimeras: el plano horizontal marca la cota superior exacta de las patas antes de apoyar la encimera.",
+        "Muebles altos y campanas: traslada la altura exacta de las escuadras de cuelgue en forma de L o U de una sola vez.",
+        "Islas y penínsulas: las dos líneas verticales a 90° permiten transferir la escuadra exacta desde la pared principal hasta el suelo."
+      ]
+    },
+    {
+      "id": "precision-necesaria-herrajes-bisagras-palilleria",
+      "heading": "Precisión y grosor del haz al trabajar sobre madera y melamina",
+      "level": 2,
+      "paragraphs": [
+        "La carpintería de mobiliario tiene tolerancias mucho más estrechas que la albañilería gruesa: una desviación de 3 mm en un frente de 4 metros se nota en la holgura desigual entre puertas y cajones, y provoca que el copete de la encimera abra junta en una esquina.",
+        "Por eso conviene exigir una tolerancia de ±0,2 a ±0,3 mm/m y prestar atención al grosor real de la línea proyectada. Los diodos verdes de gama alta (Bosch, Leica) mantienen un trazo de entre 1,5 y 2,5 mm en estancias de hasta 10 metros, lo que permite apoyar directamente la marca de lápiz de carpintero o el perfil de aluminio sin dudas sobre dónde está el centro."
+      ],
+      "callout": {
+        "label": "Truco de montador de cocinas",
+        "text": "Para nivelar muebles bajos con patas regulables, sitúa la línea horizontal del láser exactamente a 10 o 15 cm por encima de la cota final de los cascos y usa un taco calibrado o metro apoyado sobre cada módulo: así no tapas el haz con tu propio cuerpo ni con las herramientas."
+      }
+    },
+    {
+      "id": "armarios-empotrados-palilleria-rodapies",
+      "heading": "Cómo sacar partido al láser en armarios empotrados y palillería",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar un armario empotrado de suelo a techo en una vivienda antigua, casi nunca encontrarás ni el suelo a nivel ni las paredes a plomo. Proyectar un plano vertical 360° paralelo a la pared trasera te permite medir en las cuatro esquinas cuántos milímetros tienes que cepillar o regruesar las tapetas laterales antes de cortarlas en la sierra de mesa.",
+        "En trabajos decorativos de palillería de madera o paneles acústicos, la línea vertical continua elimina la necesidad de ir comprobando cada listón con el nivel de burbuja: colocas el primer listón a plomo perfecto con el láser y mantienes la referencia visual cada 3 o 4 piezas para evitar que el patrón derive."
+      ]
+    },
+    {
+      "id": "accesorios-imprescindibles-carpinteria",
+      "heading": "Accesorios que realmente ahorran tiempo en carpintería interior",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel láser para cocinas rinde el doble si lo acompañas de una barra telescópica suelo-techo o un trípode compacto con columna de cremallera. La barra telescópica permite colocar el láser justo a la altura de los muebles altos (entre 1,50 y 2,10 m) sin ocupar espacio en el centro de la cocina, donde necesitas mover tableros, ingletadora y caballetes."
+      ],
+      "bullets": [
+        "Plataforma elevadora de tijera: clave para bajar el haz horizontal a pocos centímetros del suelo y nivelar rodapiés o guías inferiores de puertas correderas.",
+        "Tarjeta magnética verde: multiplica la visibilidad del punto cuando trabajas junto a grandes ventanales.",
+        "Pinza con mordaza ancha: permite sujetar el láser directamente a un tablero vertical o a una escalera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el nivel láser adecuado para tu taller o furgoneta",
+    "paragraphs": [
+      "Si montas cocinas completas, vestidores o carpintería a medida varias veces por semana, invierte en un 3×360° verde con precisión de ±0,2 mm/m como el Bosch GLL 3-80 CG o el Leica Lino L6G. La fiabilidad de su péndulo y el ahorro de tiempo en obras con ángulos en L o U amortizan la diferencia de precio en las primeras instalaciones.",
+      "Si estás empezando o haces montajes ocasionales, el Huepar B03CG te da los mismos tres planos de 360° con carga USB-C por menos de 180 €. Y si solo necesitas colgar muebles en una pared recta, instalar puertas de paso o poner estanterías, un modelo de cruz compacto IP64 como el Bosch GLL 2-15 G será más ligero y resistente al polvo de serrín."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor un láser verde o rojo para montar muebles y cocinas?",
+      "answer": "El láser verde es claramente superior en interiores iluminados con focos LED o cerca de ventanas de cocina, ya que el ojo humano percibe el verde hasta 4 veces más brillante que el rojo a igualdad de potencia."
+    },
+    {
+      "question": "¿Necesito un láser 4D (16 líneas) para montar cocinas o basta con 3D (12 líneas)?",
+      "answer": "Un 3D de 3×360° (12 líneas) cubre el 95% de las necesidades de carpintería y cocinas. El 4D añade una segunda línea horizontal pegada al suelo que solo resulta realmente diferencial si colocas suelos laminados o tarimas sobre rastreles con mucha frecuencia."
+    },
+    {
+      "question": "¿Cómo protejo el nivel láser del serrín fino de la ingletadora?",
+      "answer": "Elige al menos protección IP54 (idealmente IP64 o IP65), limpia las ventanas ópticas solo con soplador de aire suave o paño de microfibra sin frotar en seco y guarda siempre el equipo en su maletín con el péndulo bloqueado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

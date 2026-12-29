@@ -1,0 +1,224 @@
+{
+  "id": 268,
+  "slug": "glosario-tecnico-medicion-laser-topografia-obra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Glosario Técnico de Medición Láser y Topografía de Obra",
+  "metaDescription": "Diccionario claro de más de 40 términos esenciales: divergencia, cota, plomada nadir, ISO 16333-1, modo pulso, Pointfinder, P2P y Slope.",
+  "primaryKeyword": "glosario terminos medicion laser y topografia",
+  "secondaryKeywords": [
+    "glosario terminos medicion laser y topografia guia",
+    "glosario terminos medicion laser y topografia trucos obra",
+    "glosario terminos medicion laser y topografia paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver glosario terminos medicion laser y topografia con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO X4",
+    "Bosch GLL 3-80 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Glosario Técnico",
+    "range": "40+ términos de obra y óptica",
+    "precision": "Normativa ISO 16333-1 / 17123-6",
+    "beamType": "Líneas, Puntos y Telémetros IR",
+    "powerSource": "Referencia profesional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dominar el vocabulario técnico de medición láser —desde la norma ISO 16333-1 y la divergencia del haz hasta conceptos de obra como cota de nivel, plomada nadir, modo pulso, tecnología P2P (punto a punto) o compensación Slope— evita errores de replanteo y te permite comparar especificaciones reales entre distanciómetros, niveles 3D y telémetros ópticos sin dejarte engañar por cifras comerciales.",
+  "sections": [
+    {
+      "id": "terminos-de-optica-y-fisica-del-laser",
+      "heading": "Términos de óptica, diodo y normativa de precisión",
+      "level": 2,
+      "paragraphs": [
+        "Al leer la ficha técnica de un medidor o nivel láser, los fabricantes mezclan siglas físicas y estándares de laboratorio. Entender qué mide exactamente cada parámetro te permite saber si un equipo mantendrá la exactitud a 30 metros o si el grosor de la línea te obligará a adivinar el centro del trazo."
+      ],
+      "bullets": [
+        "Clase 2 (IEC 60825-1): clasificación de seguridad ocular para láseres visibles de hasta 1 mW; el reflejo natural del parpadeo protege la retina ante exposiciones accidentales breves.",
+        "Divergencia del haz: apertura progresiva del punto o línea láser conforme aumenta la distancia (medida en milirradianes, mrad). A mayor divergencia, más grueso se vuelve el punto rojo o verde a 40 m.",
+        "Longitud de onda (nm): determina el color del haz. 635–650 nm corresponde al láser rojo, 515–520 nm al verde (hasta 4 veces más visible para el ojo humano) y 905 nm al infrarrojo invisible usado en telémetros ópticos.",
+        "ISO 16333-1: norma internacional que certifica la precisión y el alcance real de los distanciómetros láser en condiciones estándar (reflectividad del 100 % y temperatura controlada) y en condiciones desfavorables.",
+        "Tiempo de vuelo (ToF) vs Cambio de fase: los telémetros de largo alcance miden el tiempo de ida y vuelta de un pulso infrarrojo (ToF), mientras que los medidores de obra milimétricos calculan el desfase de onda modulada."
+      ]
+    },
+    {
+      "id": "tabla-glosario-nivelacion-y-replanteo",
+      "heading": "Diccionario esencial de nivelación y replanteo en obra",
+      "level": 2,
+      "paragraphs": [
+        "En albañilería, pladur, carpintería y topografía de parcela se utilizan términos heredados de la nivelación óptica tradicional adaptados a los equipos láser 360° y rotativos."
+      ],
+      "table": {
+        "caption": "Términos clave de nivelación láser y su significado práctico en obra",
+        "headers": [
+          "Término técnico",
+          "Definición práctica",
+          "Aplicación habitual"
+        ],
+        "rows": [
+          [
+            "Cota / Cota de nivel",
+            "Altura exacta de un punto respecto a un plano horizontal de referencia (ej. +1,00 m desde suelo terminado)",
+            "Trasladar niveles de pavimento, enchufes y falsos techos entre estancias"
+          ],
+          [
+            "Plomada Nadir / Cenit",
+            "Puntos láser proyectados verticalmente hacia el suelo (nadir) y hacia el techo (cenit)",
+            "Alinear pilares, bajantes, luminarias y ejes de tabiquería entre plantas"
+          ],
+          [
+            "Modo Pulso (Pulse Mode)",
+            "Modulación de alta frecuencia del haz para que sea detectado por un receptor electrónico externo",
+            "Trabajar en exteriores soleados hasta 50–120 m cuando la línea no se ve"
+          ],
+          [
+            "Pendiente manual / Bloqueo de péndulo",
+            "Inmovilización mecánica del compensador para proyectar líneas inclinadas sin que parpadeen",
+            "Replanteo de barandillas de escalera, rampas y cubiertas inclinadas"
+          ],
+          [
+            "Ortogonalidad / Escuadra 90°",
+            "Perpendicularidad exacta entre dos planos verticales cruzados en un nivel 3D",
+            "Arranque de tabiques de pladur, solados y mobiliario de cocina"
+          ],
+          [
+            "Tolerancia de autonivelación",
+            "Ángulo máximo de inclinación del soporte (normalmente ±3° o ±4°) que el péndulo corrige solo",
+            "Evita errores de nivel ocultos si el trípode queda ligeramente torcido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "funciones-avanzadas-distanciometros",
+      "heading": "Funciones matemáticas y modos de medición en distanciómetros",
+      "level": 2,
+      "paragraphs": [
+        "Los medidores de distancia actuales van mucho más allá de pulsar un botón para obtener una longitud lineal. Conocer sus modos internos ahorra escaleras, andamios y errores de cálculo."
+      ],
+      "bullets": [
+        "Medición continua (Tracking / Mín-Máx): dispara lecturas constantes mientras mueves el punto láser; imprescindible para hallar la perpendicular exacta a una pared (distancia mínima) o la diagonal de un hueco (distancia máxima).",
+        "Pitágoras (2 y 3 puntos): cálculo indirecto de una altura o anchura inaccesible midiendo la hipotenusa y la base horizontal.",
+        "Tecnología P2P (Point-to-Point): presente en equipos avanzados con adaptador DST 360 (como Leica DISTO X4), permite medir la distancia entre dos puntos lejanos cualesquiera en el espacio sin desplazarse.",
+        "Pointfinder (Visor de cámara): cámara digital con retícula y zoom (2× o 4×) integrada en la pantalla del medidor para apuntar en exteriores a pleno sol donde es imposible ver el punto láser.",
+        "Pestaña abatible (End-piece): pieza trasera desplegable a 90° y 180° con sensor automático que ajusta el punto cero al apoyar en esquinas o ranuras."
+      ],
+      "callout": {
+        "label": "Diferencia entre Tracking y Pitágoras",
+        "text": "Si usas Pitágoras a mano alzada a 20 metros, un error de 1° al apuntar el ángulo recto falsea varios centímetros la altura. Usa siempre la función Tracking para asegurarte de capturar el cateto horizontal mínimo perpendicular a la fachada."
+      }
+    },
+    {
+      "id": "terminos-telemetros-opticos-y-topografia",
+      "heading": "Vocabulario de telémetros ópticos y topografía forestal",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas de la medición interior a los telémetros monocular de largo alcance (500 a 2.000 metros), aparecen conceptos propios de la óptica balística, forestal y topográfica:"
+      ],
+      "bullets": [
+        "Slope (Distancia compensada): corrige la distancia inclinada (Line of Sight) calculando la proyección horizontal real según el ángulo de tiro.",
+        "Prioridad de primer objetivo vs objetivo lejano: algoritmo que decide si el telémetro muestra la distancia a una rama cercana o al tronco/mástil situado detrás.",
+        "Medición de 3 puntos (Forestal): calcula la altura total de un árbol o torre combinando la distancia horizontal y los ángulos a la base y a la copa, incluso si no ves la base directamente.",
+        "Recubrimiento FMC (Fully Multi-Coated): múltiples capas antirreflejo en todas las superficies aire-vidrio de las lentes para maximizar la luminosidad al amanecer o atardecer.",
+        "Grado IP (Ingress Protection): código de dos cifras (ej. IP54, IP65, IP67) donde el primer dígito indica resistencia al polvo (0–6) y el segundo al agua o inmersión (0–9)."
+      ]
+    },
+    {
+      "id": "equipos-referencia-que-integran-estas-tecnologias",
+      "heading": "Dos equipos reales donde ver estas tecnologías aplicadas",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres comprobar cómo se materializan especificaciones como el Pointfinder, la norma ISO 16333-1, el modo pulso o la tecnología 3×360° en obra real, estos dos modelos representan el estándar actual."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Referencia Exteriores + P2P",
+      "bestFor": "Arquitectos, topógrafos de obra y mediciones de fachadas a pleno sol",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm + Cámara Pointfinder 4×",
+      "powerSpec": "2× AA",
+      "priceRange": "460–540 €/$",
+      "keySpecs": [
+        "Visor digital Pointfinder con zoom 4×",
+        "Certificación IP65 + caídas 2 m",
+        "Compatible con adaptador P2P DST 360"
+      ],
+      "pros": [
+        "Permite medir hasta 150 m bajo sol directo apuntando desde la pantalla",
+        "Precisión de ±1,0 mm y compatible con medición punto a punto (P2P)"
+      ],
+      "cons": [
+        "Precio elevado para uso exclusivo en interiores",
+        "El adaptador DST 360 para P2P se vende aparte"
+      ],
+      "analysis": "El Leica DISTO X4 reúne prácticamente todos los términos avanzados de este glosario en un solo instrumento: precisión ISO de ±1,0 mm, cámara Pointfinder para exteriores, inclinómetro de 360°, pestaña trasera inteligente y capacidad de expansión P2P mediante el trípode inteligente DST 360.",
+      "queryES": "Leica DISTO X4 medidor laser",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Estándar 3×360° Verde",
+      "bestFor": "Pladuristas, soladores e instaladores que trabajan con receptor y escuadras 90°",
+      "rangeSpec": "30 m (120 m con receptor LR 7)",
+      "precisionSpec": "±2,0 mm / 10 m",
+      "beamSpec": "3 planos verdes 360° (515 nm)",
+      "powerSpec": "Batería Li-Ion 12V o 4× AA",
+      "priceRange": "430–510 €/$",
+      "keySpecs": [
+        "Modo pulso integrado para receptor LR 7",
+        "Sistema CAL Guard de aviso de descalibración",
+        "Autonivelación ±4° y bloqueo pendular"
+      ],
+      "pros": [
+        "Tres planos completos de 360° con excelente visibilidad verde",
+        "Doble alimentación (batería 12V Bosch o pilas AA)"
+      ],
+      "cons": [
+        "Requiere receptor LR 7 aparte para alcanzar los 120 m",
+        "Peso y volumen superiores a un nivel de cruz básico"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG ejemplifica conceptos clave como la ortogonalidad a 90° entre planos verticales, el modo pulso para receptores externos hasta 120 m y la vigilancia electrónica de calibración CAL Guard frente a golpes térmicos o caídas.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser Level"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué significa que un medidor cumple la norma ISO 16333-1?",
+      "answer": "Garantiza que la precisión (±1,5 mm, por ejemplo) y el alcance máximo han sido probados siguiendo un protocolo estándar internacional tanto en condiciones favorables de laboratorio como en condiciones desfavorables de luz y baja reflectividad."
+    },
+    {
+      "question": "¿Para qué sirve el modo pulso en un nivel láser?",
+      "answer": "Hace parpadear el haz a alta frecuencia (imperceptible al ojo) para que un receptor láser electrónico pueda localizar la línea a 50, 80 o 120 metros en exteriores soleados donde el ojo humano ya no ve la luz."
+    },
+    {
+      "question": "¿Qué diferencia hay entre plomada nadir y punto de escuadra?",
+      "answer": "La plomada nadir proyecta un punto vertical directo hacia el suelo bajo el equipo; la escuadra marca líneas horizontales o verticales perpendiculares a 90 grados entre sí."
+    },
+    {
+      "question": "¿Es mejor un láser verde de 515 nm que uno rojo de 635 nm en precisión?",
+      "answer": "No en precisión ni en alcance físico, pero sí en visibilidad percibida: el ojo humano distingue el verde hasta cuatro veces mejor en ambientes luminosos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

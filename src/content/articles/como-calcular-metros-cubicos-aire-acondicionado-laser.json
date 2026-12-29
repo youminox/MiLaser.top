@@ -1,0 +1,205 @@
+{
+  "id": 43,
+  "slug": "como-calcular-metros-cubicos-aire-acondicionado-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Calcular Metros Cúbicos (m³) para Aire Acondicionado",
+  "metaDescription": "Usa la función de volumen de tu distanciómetro láser para dimensionar frigorías, BTU, extracción y radiadores sin quedarte corto.",
+  "primaryKeyword": "como calcular metros cubicos con medidor laser",
+  "secondaryKeywords": [
+    "como calcular metros cubicos con medidor laser guia",
+    "como calcular metros cubicos con medidor laser trucos obra",
+    "como calcular metros cubicos con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como calcular metros cubicos con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Leica DISTO D2"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Medición · Climatización",
+    "range": "0,05 – 100 m",
+    "precision": "±1,5 mm",
+    "beamType": "Distanciómetro Láser (Modo Volumen)",
+    "powerSource": "2× AAA / Li-Ion"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular los metros cúbicos (m³) con un medidor láser, selecciona el modo Volumen (icono de cubo 3D) y realiza tres disparos consecutivos: largo, ancho y altura libre hasta el techo. Con el volumen exacto, aplica entre 40 y 55 frigorías/m³ (o 160–220 BTU/m³) según el aislamiento y orientación solar para dimensionar tu aire acondicionado sin quedarte corto.",
+  "products": [
+    {
+      "name": "Bosch GLM 50-27 CG Professional",
+      "badge": "Máxima Visibilidad en Locales",
+      "bestFor": "Instaladores de climatización y electricistas en locales luminosos o naves con techos altos",
+      "rangeSpec": "0,05 – 50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA o batería BA 3.7V",
+      "priceRange": "140–170 €/$",
+      "keySpecs": [
+        "Haz verde 4× más visible",
+        "Modo volumen y Pitágoras 3D",
+        "IP65 + Bluetooth MeasureOn"
+      ],
+      "pros": [
+        "Punto láser verde perfectamente visible en techos de oficinas y escaparates",
+        "Resistencia extrema IP65 y caída hasta 1,5 m"
+      ],
+      "cons": [
+        "Precio superior al de modelos domésticos rojos",
+        "Algo más voluminoso en el bolsillo que un D2"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG brilla en instalaciones de climatización porque su diodo verde se ve con nitidez incluso en locales comerciales con focos LED o naves con techos de 4 a 6 metros de altura. Permite calcular el volumen (m³) en tres clics y volcar los datos directamente al móvil para elaborar el presupuesto térmico.",
+      "queryES": "Bosch Professional GLM 50-27 CG medidor laser",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Precisión Suiza de Bolsillo",
+      "bestFor": "Técnicos de HVAC e ingenieros que valoran alcance de 100 m y pieza final abatible",
+      "rangeSpec": "0,05 – 100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× pilas AAA",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Alcance real de 100 m",
+        "Pieza final inteligente para esquinas",
+        "Bluetooth Smart + App DISTO Plan"
+      ],
+      "pros": [
+        "Alcanza 100 metros para grandes salones y naves",
+        "Pieza trasera abatible que detecta automáticamente el cero desde esquinas"
+      ],
+      "cons": [
+        "Haz rojo menos visible que el verde en zonas muy soleadas",
+        "Certificación IP54 frente al IP65 del Bosch"
+      ],
+      "analysis": "El Leica DISTO D2 es un clásico entre técnicos de climatización y arquitectura. Sus 100 metros de alcance sobran para cubicar oficinas diáfanas, y su pieza final desplegable permite apoyar el medidor justo en el vértice de las esquinas o marcos de ventana para obtener mediciones de largo, ancho y alto sin margen de error.",
+      "queryES": "Leica DISTO D2 medidor laser",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-m3-y-no-solo-m2",
+      "heading": "Por qué dimensionar por metros cúbicos (m³) en vez de metros cuadrados",
+      "level": 2,
+      "paragraphs": [
+        "La regla popular de calcular '100 frigorías por metro cuadrado' funciona solo en pisos estándar con techos de 2,50 metros. En cuanto entras en un piso antiguo con techos de 3,30 metros, un loft abuhardillado o un local comercial de 4 metros de altura, usar únicamente los m² provoca que el equipo de aire acondicionado se quede corto y funcione al 100 % sin alcanzar la consigna.",
+        "El aire frío pesa más y tiende a acumularse en la parte baja, pero toda la masa de aire caliente bajo el techo aporta carga térmica y recirculación. Medir el volumen real en m³ con un distanciómetro láser lleva menos de 15 segundos y evita errores costosos tanto en splits domésticos como en conductos, extractores de baño/cocina o radiadores de calefacción."
+      ],
+      "bullets": [
+        "Selecciona el icono de cubo en tu medidor láser (modo Volumen).",
+        "Asegúrate de que el punto de referencia esté fijado en la base trasera del equipo.",
+        "Dispara primero la longitud de la estancia (de pared a pared).",
+        "Dispara la anchura perpendicular (también de pared a pared).",
+        "Coloca el medidor plano sobre el suelo o una mesa firme (sumando la altura si corresponde, mejor directamente desde el suelo) y apunta verticalmente al techo."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Al medir la altura hasta el techo, apoya el medidor en el suelo junto a la pared para mantenerlo perfectamente vertical; si lo sostienes a pulso en el aire puedes inclinar el haz 5° y falsear la altura."
+      }
+    },
+    {
+      "id": "tabla-frigorias-btu-por-metro-cubico",
+      "heading": "Tabla de conversión: de metros cúbicos a frigorías, BTU y vatios",
+      "level": 2,
+      "paragraphs": [
+        "Con el volumen en m³ en la pantalla de tu láser, multiplica ese valor por el factor térmico que corresponda al nivel de aislamiento y exposición solar de la estancia. En España se trabaja habitualmente en frigorías/hora (fg/h) o kW térmicos, mientras que en Latinoamérica y fichas americanas se utiliza el estándar BTU/h (1 frigoría equivale aproximadamente a 3,97 BTU, redondeando a 4 BTU)."
+      ],
+      "table": {
+        "caption": "Factores de dimensionamiento térmico según aislamiento y carga solar (por m³)",
+        "headers": [
+          "Condición de la estancia",
+          "Frigorías / m³",
+          "BTU / m³",
+          "Ejemplo para 60 m³ (24 m² × 2,5 m)"
+        ],
+        "rows": [
+          [
+            "Buen aislamiento, poca ventana, orientación norte",
+            "40 fg/m³",
+            "160 BTU/m³",
+            "2.400 fg (9.600 BTU → equipo 2.500 fg)"
+          ],
+          [
+            "Aislamiento medio, vivienda estándar",
+            "45 – 50 fg/m³",
+            "180 – 200 BTU/m³",
+            "2.700 – 3.000 fg (12.000 BTU)"
+          ],
+          [
+            "Última planta, gran cristalera al sur/oeste",
+            "55 – 60 fg/m³",
+            "220 – 240 BTU/m³",
+            "3.300 – 3.600 fg (equipo 3.500 fg)"
+          ],
+          [
+            "Local comercial, cocina o mucha ocupación",
+            "65 – 75 fg/m³",
+            "260 – 300 BTU/m³",
+            "3.900 – 4.500 fg (15.000–18.000 BTU)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "otros-usos-de-los-m3-extraccion-y-calefaccion",
+      "heading": "Otros usos prácticos de la función volumen: extracción y calefacción",
+      "level": 2,
+      "paragraphs": [
+        "El cálculo de metros cúbicos con láser no sirve solo para aire acondicionado. Si estás instalando un extractor en un baño sin ventana, una campana de cocina o un sistema de ventilación mecánica, la normativa y los fabricantes expresan el caudal necesario en m³/h multiplicando el volumen del local por el número de renovaciones por hora recomendadas.",
+        "Por ejemplo, un baño de 2,20 × 1,80 × 2,40 m tiene un volumen de 9,50 m³. Para lograr entre 8 y 10 renovaciones por hora necesitas un extractor de al menos 95 m³/h efectivos. Del mismo modo, para dimensionar radiadores de agua o emisores eléctricos en habitaciones con techos altos, calcular 35 a 45 vatios por m³ resulta mucho más preciso que guiarse por la superficie del suelo."
+      ],
+      "bullets": [
+        "Baños y aseos: 8 – 10 renovaciones/hora × m³ del baño.",
+        "Cocinas domésticas: 10 – 15 renovaciones/hora × m³ de la cocina.",
+        "Calefacción estándar: 35 – 45 W por cada m³ en zonas climáticas templadas (hasta 55 W/m³ en zonas frías o mal aisladas)."
+      ]
+    },
+    {
+      "id": "espacios-irregulares-y-buhardillas",
+      "heading": "Cómo cubicar estancias en forma de L o techos abuhardillados",
+      "level": 2,
+      "paragraphs": [
+        "No todas las estancias son cajas rectangulares perfectas. En un salón en forma de 'L' o con zona de comedor anexa, no intentes hacer una sola medición diagonal: divide mentalmente el espacio en dos rectángulos independientes, usa el modo Volumen para el bloque principal, anota o guarda el dato, repite con el segundo bloque y suma ambos resultados con el botón '+' del medidor.",
+        "En buhardillas con techo inclinado, mide el largo y el ancho normales, y toma la altura media (altura mínima en el muro bajo + altura máxima en la cumbrera, dividido entre 2). Multiplicar esa altura media por la superficie en planta te dará el volumen real de aire con una desviación mínima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas frigorías o BTU necesito si mi salón mide 75 metros cúbicos?",
+      "answer": "En una vivienda con aislamiento estándar (45-50 fg/m³), 75 m³ requieren entre 3.375 y 3.750 frigorías (alrededor de 13.500–15.000 BTU). Lo recomendable es instalar un equipo comercial de 3.500 frigorías (o 15.000 / 18.000 BTU si tiene grandes cristaleras al sol)."
+    },
+    {
+      "question": "¿Cómo activo el cálculo de metros cúbicos en un medidor láser?",
+      "answer": "Pulsa el botón de funciones (generalmente marcado con 'Func' o un icono geométrico) hasta que en la pantalla aparezca el dibujo de un cubo tridimensional. El aparato te pedirá tres disparos seguidos —largo, ancho y alto— y mostrará directamente los m³ en la línea inferior."
+    },
+    {
+      "question": "¿Qué pasa si el techo es oscuro o tiene vigas de madera?",
+      "answer": "Los techos muy oscuros absorben parte del haz láser. Si el medidor da error al apuntar arriba a más de 4 metros, coloca una hoja blanca en el suelo o en una pértiga, o usa un medidor de haz verde de mayor potencia como el Bosch GLM 50-27 CG."
+    },
+    {
+      "question": "¿Se descuentan los muebles al calcular los m³ para aire acondicionado?",
+      "answer": "No. Los armarios o sofás no reducen la carga térmica de las paredes, ventanas y techo, por lo que siempre se mide el volumen bruto de pared a pared y de suelo a techo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

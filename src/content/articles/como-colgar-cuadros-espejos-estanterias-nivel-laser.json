@@ -1,0 +1,201 @@
+{
+  "id": 49,
+  "slug": "como-colgar-cuadros-espejos-estanterias-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Colgar Cuadros, Espejos y Estanterías con Nivel Láser",
+  "metaDescription": "Crea galerías simétricas y baldas flotantes al milímetro sin llenar la pared de rayas de lápiz ni confiar en techos torcidos.",
+  "primaryKeyword": "como colgar cuadros alineados con nivel laser",
+  "secondaryKeywords": [
+    "como colgar cuadros alineados con nivel laser guia",
+    "como colgar cuadros alineados con nivel laser trucos obra",
+    "como colgar cuadros alineados con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como colgar cuadros alineados con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch Quigo Green",
+    "Bosch Atino"
+  ],
+  "laserSpecBadge": {
+    "category": "Bricolaje y Decoración",
+    "range": "10–15 m",
+    "precision": "±0,8 mm/m",
+    "beamType": "Cruz láser verde / rojo",
+    "powerSource": "2× AAA o AA"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar cuadros, espejos y estanterías alineados con nivel láser, sitúa el aparato a 1,5–2 metros de la pared sobre un trípode o pinza, activa la autonivelación y proyecta la cruz horizontal a la altura deseada (145–155 cm para el centro de cuadros). Marca directamente los puntos de taladro sobre el haz verde o rojo sin medir desde techos ni rodapiés.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch Quigo Green",
+      "badge": "Más Cómodo en Hogar",
+      "bestFor": "Colgar cuadros, espejos y baldas en interiores luminosos",
+      "rangeSpec": "12 m",
+      "precisionSpec": "±0,8 mm/m",
+      "beamSpec": "Láser Verde 515 nm (cruz)",
+      "powerSpec": "2× AAA (1,5 V)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Pinza universal MM 2 incluida",
+        "Autonivelación ±4° en 6 s",
+        "Modo inclinación para escaleras"
+      ],
+      "pros": [
+        "Diodo verde cuatro veces más visible que el rojo junto a ventanas",
+        "Incluye pinza MM 2 para sujetarlo a estanterías o respaldos de sillas",
+        "Manejo con una sola tapa deslizante sin menús"
+      ],
+      "cons": [
+        "Rosca de 1/4\" sin base magnética integrada",
+        "Alcance limitado a 12 metros en interior"
+      ],
+      "analysis": "El Bosch Quigo Green resuelve el 95 % de las tareas de decoración doméstica porque proyecta una cruz nítida con un solo gesto al abrir su tapa frontal. Su pinza MM 2 permite fijarlo al borde de una mesa o escalera cuando no tienes trípode a mano, y la función de bloqueo del péndulo facilita proyectar líneas inclinadas paralelas al pasamanos de una escalera.",
+      "queryES": "Bosch Quigo Green Nivel Laser",
+      "queryUS": "Bosch Quigo Green Cross Line Laser"
+    },
+    {
+      "name": "Bosch Atino",
+      "badge": "Todo en Uno para Pared",
+      "bestFor": "Colgar cuadros sin trípode pegándolo directo al tabique",
+      "rangeSpec": "2,2 m (cinta) / láser lineal",
+      "precisionSpec": "±0,3°",
+      "beamSpec": "Láser Rojo 635 nm (1 línea)",
+      "powerSpec": "1× AA (1,5 V)",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Almohadilla de gel reutilizable",
+        "Cinta métrica integrada de 2 m",
+        "Nivelación visual por anillo LED"
+      ],
+      "pros": [
+        "Se adhiere a paredes lisas y azulejos sin dejar marcas ni necesitar trípode",
+        "Integra flexómetro para medir la separación exacta entre tacos",
+        "Muy ligero para trabajar con una mano"
+      ],
+      "cons": [
+        "No autonivela por péndulo; requiere girar el cuerpo según el LED verde",
+        "La almohadilla pierde agarre sobre gotelé muy grueso"
+      ],
+      "analysis": "El Bosch Atino sustituye al conjunto de nivel de burbuja, metro y lápiz cuando vas a colgar espejos o marcos en pasillos estrechos donde no cabe un trípode. Se fija con su almohadilla de gel o con dos pequeños pasadores para pladur, y permite estirar la cinta métrica en la misma dirección que el haz láser para marcar dos taladros equidistantes.",
+      "queryES": "Bosch Atino Nivel Laser",
+      "queryUS": "Bosch Atino Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-medir-desde-techo-ni-rodapie",
+      "heading": "Por qué nunca debes medir desde el techo o el rodapié",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al colgar una composición de cuadros o una estantería larga es tomar el metro y marcar 40 centímetros desde el techo o 150 centímetros desde el suelo en dos extremos. En la mayoría de viviendas, tanto antiguas como de obra nueva, los falsos techos de pladur y los forjados presentan desviaciones de entre 5 y 15 milímetros en apenas tres metros de pared.",
+        "Si trasladas esa pendiente invisible a un espejo panorámico o a una balda flotante, el ojo humano detecta de inmediato el descuadre respecto a los marcos de puertas o el mobiliario. Un nivel láser de líneas cruzadas referencia la línea horizontal a la gravedad real mediante un péndulo interno, garantizando que el objeto quede a plomo y a nivel con independencia de las irregularidades constructivas."
+      ],
+      "bullets": [
+        "Desviación típica de un techo de yeso: 4 a 12 mm cada 3 metros.",
+        "Error visual perceptible por el ojo humano en cuadros cercanos: a partir de 2 mm.",
+        "Precisión estándar de un láser doméstico autonivelante: ±0,5 a ±0,8 mm por metro."
+      ],
+      "callout": {
+        "label": "Regla de oro en decoración",
+        "text": "Cuando el techo esté muy caído respecto a un cuadro ancho, alinea el láser a nivel real y verifica visualmente si conviene repartir 2 mm en cuadros pequeños cercanos al techo, pero nunca inclines una balda porque los objetos rodarán o deslizarán."
+      }
+    },
+    {
+      "id": "alturas-recomendadas-y-distancias",
+      "heading": "Alturas estándar y separaciones para cuadros, espejos y baldas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encender el láser, conviene definir la cota de referencia. En museos y estudios de interiorismo se utiliza la altura media de la vista humana como eje central de las composiciones, mientras que las estanterías y espejos de baño responden a criterios ergonómicos y de mobiliario inferior.",
+        "Ten en cuenta que la altura de la línea láser no siempre coincide con la altura del clavo o taco: primero proyectas la línea donde irá el borde superior del marco o el eje de los soportes traseros, y luego trasladas esa cota."
+      ],
+      "table": {
+        "caption": "Cotas de referencia recomendadas para colgar elementos en pared",
+        "headers": ["Elemento", "Altura de referencia", "Separación recomendada", "Tipo de fijación"],
+        "rows": [
+          ["Cuadro individual (eje central)", "145–155 cm desde el suelo", "15–20 cm sobre el respaldo del sofá", "Cuelgafácil o taco de 6 mm"],
+          ["Galería en cuadrícula", "Eje central del conjunto a 150 cm", "5–8 cm entre marcos", "Taco de 5–6 mm según peso"],
+          ["Espejo de cuerpo entero", "Borde superior a 185–195 cm", "10–15 cm del suelo si apoya", "2 tacos metálicos o SX 8 mm"],
+          ["Estantería / balda flotante", "Cara superior a 130–160 cm", "Mínimo 30 cm sobre escritorio", "Tacos Ø 8 mm con soporte oculto"],
+          ["Televisor en pared (VESA)", "Centro de pantalla a 105–115 cm", "Según altura del sofá", "Tacos Ø 10 mm en ladrillo / vuelco en pladur"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-colgar-cuadros-en-linea",
+      "heading": "Paso a paso para alinear una galería de cuadros sin marcas extra",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el nivel láser sobre un trípode ligero o sujétalo con su pinza a una silla estable a una distancia de entre 1,5 y 2,5 metros de la pared. Cuanto más perpendicular esté el equipo respecto al tabique, menor será la distorsión del ancho del haz sobre la pintura.",
+        "Enciende el equipo con el péndulo desbloqueado para que autonivele; el diodo parpadeará si la superficie supera los 4 grados de inclinación hasta que lo coloques más recto."
+      ],
+      "bullets": [
+        "1. Mide la distancia desde el borde superior del cuadro hasta el diente o alcayata trasera (por ejemplo, 4 cm).",
+        "2. Sube o baja el trípode hasta que la línea horizontal del láser coincida con la altura deseada para el borde superior del marco, o réstale directamente esos 4 cm para proyectar la línea exacta de los clavos.",
+        "3. Pega una tira corta de cinta de carrocero en la zona donde irán los taladros para no manchar la pared si rectificas medidas.",
+        "4. Usa la línea vertical de la cruz láser para centrar los cuadros respecto al sofá o a un pilar, deslizando el trípode lateralmente o usando un metro desde el eje.",
+        "5. Cuelga los marcos y deja el láser encendido un minuto adicional para comprobar que las aristas superiores quedan perfectamente paralelas al haz."
+      ]
+    },
+    {
+      "id": "estanterias-y-espejos-pesados",
+      "heading": "Cómo replantear estanterías flotantes y espejos de doble anclaje",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un cuadro ligero con un único punto central, las baldas flotantes y los espejos grandes llevan dos o más anclajes rígidos. Un error de apenas 3 milímetros entre el taco izquierdo y el derecho impedirá que el soporte metálico oculto entre recto o dejará la estantería caída hacia un lado.",
+        "Proyecta la línea horizontal justo a la altura de los orificios de los soportes. Con el flexómetro apoyado sobre la propia línea luminosa, marca la distancia exacta entre los centros de los taladros. Antes de perforar con el taladro, verifica con un detector de metales y tensión que no pasan tubos de cobre ni cables eléctricos en vertical sobre interruptores o enchufes."
+      ],
+      "callout": {
+        "label": "Truco para anclajes traseros ocultos",
+        "text": "Pega una tira de cinta de carrocero en la parte trasera del espejo cubriendo ambos colgadores, perfora la cinta con un punzón justo en el punto de apoyo del tornillo, despégala y colócala sobre la línea láser en la pared para taladrar sin margen de error."
+      }
+    },
+    {
+      "id": "truco-escaleras-modo-inclinado",
+      "heading": "Colgar cuadros siguiendo la pendiente de una escalera",
+      "level": 2,
+      "paragraphs": [
+        "En tramos de escalera, colocar cuadros completamente escalonados requiere calcular la altura de cada peldaño, o bien bloquear el péndulo del nivel láser para proyectar una línea paralela al pasamanos. Casi todos los niveles de líneas cruzadas incluyen un modo manual o de inclinación.",
+        "Para activarlo, desliza el interruptor a la posición intermedia (candado cerrado) e inclina el cabezal sobre la rótula del trípode hasta que la línea láser siga exactamente el ángulo de la barandilla o del zanquín de la escalera. Una vez fijada la rótula, marca los puntos de colgado a una distancia fija medida en vertical desde el propio haz inclinado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué nivel láser elegir para colgar cuadros y bricolaje",
+    "paragraphs": [
+      "Para uso doméstico ocasional no necesitas un láser 3D de 360 grados. Un modelo compacto de líneas cruzadas con haz verde y pinza de sujeción cubre pasillos, salones y baños con precisión de sobra. Prioriza el diodo verde si tu vivienda tiene ventanales grandes.",
+      "Si además de colgar cuadros planeas alicatar una cocina o montar tabiques de pladur en el futuro, te compensa dar el salto a un modelo con rosca estándar de 1/4\" y mayor alcance, como los recogidos en nuestra guía de niveles láser para bricolaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar un nivel láser sin trípode para colgar cuadros?",
+      "answer": "Sí. Puedes apoyarlo sobre una estantería estable, una pila de libros o la parte superior de una escalera de tijera, aunque la opción más cómoda sin trípode es usar una pinza multiusos (como la MM 2) fijada a una silla o a una puerta abierta."
+    },
+    {
+      "question": "¿Es mejor láser verde o rojo para colgar cosas en casa?",
+      "answer": "El láser verde es hasta cuatro veces más perceptible para el ojo humano en habitaciones iluminadas con luz natural. En pasillos interiores o habitaciones con persianas bajadas el haz rojo se ve perfectamente, pero junto a ventanas el verde ahorra tiempo y fatiga visual."
+    },
+    {
+      "question": "¿A qué altura se cuelga un cuadro sobre el sofá?",
+      "answer": "La regla práctica es dejar entre 15 y 25 centímetros entre la parte superior del respaldo del sofá y el borde inferior del marco, manteniendo el centro visual del cuadro o composición en torno a 145–155 cm desde el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

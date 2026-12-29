@@ -1,0 +1,209 @@
+{
+  "id": 133,
+  "slug": "bosch-grl-400-h-vs-topcon-rl-h5a",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Bosch GRL 400 H vs Topcon RL-H5A: Duelo de Rotativos",
+  "metaDescription": "Enfrentamos los dos niveles láser rotativos más vendidos para obra civil: 400 m vs 800 m, precisión angular, facilidad de uso y precio.",
+  "primaryKeyword": "bosch grl 400 h vs topcon rl-h5a",
+  "secondaryKeywords": [
+    "bosch grl 400 h vs topcon rl-h5a amazon",
+    "bosch grl 400 h vs topcon rl-h5a precio",
+    "bosch grl 400 h vs topcon rl-h5a comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en bosch grl 400 h vs topcon rl-h5a con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GRL 400 H",
+    "Topcon RL-H5A"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa de niveles láser rotativos horizontales",
+    "range": "400 m vs 800 m (diámetro con receptor)",
+    "precision": "±0,08 mm/m vs ±0,05 mm/m (±1,5 mm a 30 m)",
+    "beamType": "Láser rojo rotativo 635 nm (600 rpm)",
+    "powerSource": "Pilas D (LR20) o pack NiMH recargable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Topcon RL-H5A supera al Bosch GRL 400 H en alcance (800 m frente a 400 m de diámetro), precisión (±1,5 mm frente a ±2,4 mm a 30 m), sellado (IP66 vs IP56) e incluye pendiente manual en un eje hasta ±5°. El Bosch GRL 400 H responde con un manejo de un solo botón prácticamente infalible para cuadrillas de albañilería y un precio de adquisición más accesible en kits completos.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Bosch GRL 400 H frente a Topcon RL-H5A",
+    "headers": [
+      "Especificación",
+      "Bosch Professional GRL 400 H",
+      "Topcon RL-H5A"
+    ],
+    "rows": [
+      [
+        "Diámetro de trabajo con receptor",
+        "400 m (radio 200 m)",
+        "800 m (radio 400 m)"
+      ],
+      [
+        "Precisión horizontal",
+        "±0,08 mm/m (±2,4 mm a 30 m)",
+        "±10 arcseg (±1,5 mm a 30 m)"
+      ],
+      [
+        "Función de pendiente manual",
+        "No (solo plano horizontal 0°)",
+        "Sí, eje simple hasta ±5°"
+      ],
+      [
+        "Velocidad de rotación",
+        "600 rpm",
+        "600 rpm"
+      ],
+      [
+        "Protección polvo/agua",
+        "IP56",
+        "IP66"
+      ],
+      [
+        "Autonomía estimada",
+        "30 h (pilas) / 20 h (NiMH)",
+        "Hasta 100 h (4× D alcalinas) / 60 h (BT-79Q)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Topcon RL-H5A",
+      "badge": "Ganador Obra Civil",
+      "bestFor": "Movimiento de tierras, excavaciones extensas, rampas y pavimentación de precisión",
+      "rangeSpec": "800 m (diámetro)",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Láser rojo 635 nm rotativo (600 rpm)",
+      "powerSpec": "4× D alcalinas (100 h) o batería BT-79Q (60 h)",
+      "priceRange": "690–850 €/$",
+      "keySpecs": [
+        "Alcance de 800 m con receptor LS-80L / LS-100D",
+        "Pendiente manual en un eje hasta ±5°",
+        "Sellado IP66 contra lluvia intensa"
+      ],
+      "pros": [
+        "Doble de alcance (800 m) que cubre grandes parcelas sin mover el trípode",
+        "Precisión topográfica de ±1,5 mm a 30 m para soleras industriales",
+        "Autonomía sobresaliente de hasta 100 horas con cuatro pilas tipo D"
+      ],
+      "cons": [
+        "Precio entre 150 y 250 € superior al Bosch equivalente",
+        "La pendiente manual requiere ajustar el eje X manualmente con flechas"
+      ],
+      "analysis": "El Topcon RL-H5A es la referencia indiscutible en excavación ligera y obra civil por su equilibrio entre alcance extremo y robustez japonesa. Sus 800 metros de diámetro permiten cubrir naves logísticas, campos deportivos o urbanizaciones enteras desde un único punto fijo, reduciendo errores acumulativos por cambio de estación. Además, la posibilidad de inclinar el plano hasta ±5 grados en un eje resulta fundamental para replantear rampas de garaje, pendientes de drenaje en patios o soleras con caída hacia sumideros. Con certificación IP66 soporta tormentas repentinas sin detener el tajo y su alerta de altura (HI) detiene el haz si un camión o vibrador golpea el trípode.",
+      "queryES": "Topcon RL-H5A nivel laser rotativo",
+      "queryUS": "Topcon RL-H5A Self-Leveling Rotary Laser"
+    },
+    {
+      "name": "Bosch Professional GRL 400 H",
+      "badge": "Mejor Simplicidad",
+      "bestFor": "Cimentaciones residenciales, encofrados, piscinas y cuadrillas sin perfil topográfico",
+      "rangeSpec": "400 m (diámetro)",
+      "precisionSpec": "±0,08 mm/m (±2,4 mm a 30 m)",
+      "beamSpec": "Láser rojo 635 nm rotativo (600 rpm)",
+      "powerSpec": "2× D (LR20) o pack NiMH recargable",
+      "priceRange": "520–640 €/$ (con maletín y LR 1)",
+      "keySpecs": [
+        "Operación con un único botón en el cabezal",
+        "Sistema ADS de aviso ante golpes o vibraciones",
+        "Protección IP56 y asa ergonómica"
+      ],
+      "pros": [
+        "Curva de aprendizaje nula: encender y nivelar en segundos",
+        "Más ligero y compacto en el maletín que el Topcon",
+        "Servicio técnico y repuestos Bosch muy extendidos en ferreterías"
+      ],
+      "cons": [
+        "Sin función de pendiente para rampas o caídas de agua",
+        "Menor alcance (400 m) y autonomía más ajustada (30 h)"
+      ],
+      "analysis": "El Bosch GRL 400 H está diseñado bajo la filosofía de eliminar cualquier botón innecesario que pueda confundir a un operario en obra. Solo cuenta con encendido y desactivación del aviso de choque (ADS), por lo que en cuanto lo colocas sobre el trípode, autonivela dentro de ±5 grados y empieza a girar a 600 rpm. Sus 400 metros de diámetro con el receptor LR 1 cubren de sobra cualquier vivienda unifamiliar, piscina, zapata o nave mediana. Si no necesitas inclinaciones de plano ni trabajar a más de 200 metros de distancia del trípode, su menor precio y facilidad de uso lo convierten en una herramienta muy rentable.",
+      "queryES": "Bosch Professional GRL 400 H",
+      "queryUS": "Bosch GRL 400 H Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alcance-real-y-precision-en-obra",
+      "heading": "Alcance de 400 m vs 800 m y precisión a 30 metros",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, duplicar el diámetro de trabajo de 400 metros (Bosch) a 800 metros (Topcon) parece innecesario para una reforma urbana, pero en movimiento de tierras o cimentación de naves marca la diferencia. A 150 metros de distancia del trípode, el haz del Bosch GRL 400 H empieza a acercarse a su límite de 200 metros de radio y el receptor tarda más en fijar la señal si hay calima o polvo en suspensión; el Topcon RL-H5A trabaja en esa zona con total holgura.",
+        "En cuanto a exactitud, el Topcon firma ±1,5 mm a 30 metros frente a los ±2,4 mm a 30 metros del Bosch. En excavación de zanjas o rellenos de zahorra esa diferencia de 0,9 mm es irrelevante, pero en el extendido de soleras de hormigón fratasado con láser o en nivelación de placas de anclaje metálicas, el plus de precisión de Topcon se agradece."
+      ]
+    },
+    {
+      "id": "pendiente-manual-rampas-y-drenajes",
+      "heading": "Pendiente manual (±5°): la ventaja clave del Topcon RL-H5A",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia funcional más importante entre ambos equipos es que el Bosch GRL 400 H es estrictamente horizontal: siempre busca el plano a cero grados y no permite inclinar el cabezal. Resulta perfecto para cimientos, muros de contención y forjados planos, pero te obliga a calcular cotas con calculadora si haces un patio con caída.",
+        "El Topcon RL-H5A permite desactivar la autonivelación en un eje y ajustar una pendiente manual de hasta ±5 grados mediante las flechas del teclado mientras el otro eje permanece autonivelado. Así puedes dar un 1,5% o 2% de caída directa a una rampa de acceso o una canalización de pluviales y seguir usando el receptor en cota cero."
+      ],
+      "callout": {
+        "label": "Consejo de uso con receptores",
+        "text": "Tanto el Bosch LR 1 como los receptores Topcon LS-80L / LS-100D funcionan con láser rojo de 635 nm, pero cada fabricante optimiza la banda de recepción a sus rpm. Compra siempre el kit que incluya receptor y mira oficial."
+      }
+    },
+    {
+      "id": "resistencia-autonomia-y-aviso-de-choque",
+      "heading": "Resistencia IP66 vs IP56, baterías y protección antichoque",
+      "level": 2,
+      "paragraphs": [
+        "En obra abierta la lluvia y el barro no avisan. El Topcon RL-H5A cuenta con grado IP66, lo que garantiza estanqueidad frente a chorros de agua intensos y polvo denso, mientras que el Bosch GRL 400 H ofrece IP56, suficiente para llovizna y salpicaduras pero algo más sensible a lavado directo.",
+        "En autonomía la balanza también se inclina hacia Topcon: sus cuatro pilas alcalinas tipo D alcanzan hasta 100 horas de uso continuo (60 horas con su batería recargable BT-79Q), frente a las 30 horas aproximadas del Bosch con dos pilas D. Ambos equipos incorporan alerta de cambio de altura (ADS en Bosch, alerta HI en Topcon) para detener el giro si alguien tropieza con una pata del trípode."
+      ],
+      "bullets": [
+        "Bosch GRL 400 H: peso aproximado de 1,8 kg, muy manejable para subir a andamios.",
+        "Topcon RL-H5A: peso de 2,3 kg con baterías, mayor aplomo frente a ráfagas de viento en trípode.",
+        "Ambos montan rosca estándar de 5/8\" compatible con cualquier trípode de aluminio de obra."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-actividad",
+      "heading": "Cuál comprar según tu tipo de obra",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Bosch GRL 400 H si eres constructor de vivienda unifamiliar, instalador de piscinas o albañil que busca un rotativo sencillo, fiable y con un precio más contenido para sacar niveles planos diarios sin complicaciones de configuración.",
+        "Elige el Topcon RL-H5A si realizas excavaciones, pavimentación exterior, rampas, naves industriales o trabajas habitualmente en fincas grandes donde los 800 metros de alcance, la precisión de ±1,5 mm a 30 m y la función de pendiente te ahorrarán horas de cálculo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué debe incluir el kit antes de añadir al carrito",
+    "paragraphs": [
+      "Ninguno de estos rotativos está pensado para usarse a simple vista en exteriores. Asegúrate de elegir la referencia de kit completo: en Bosch suele incluir el receptor LR 1 con pinza de mira, maletín rígido y pilas/batería (a menudo también trípode BT 170 HD y mira GR 240 en los packs Set).",
+      "En el caso del Topcon RL-H5A, comprueba si el vendedor incluye el receptor LS-80L o el más moderno LS-100D con pantalla milimétrica digital, además del cargador si optas por la versión con batería recargable BT-79Q."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven el Bosch GRL 400 H o el Topcon RL-H5A para interiores como tabiques de pladur?",
+      "answer": "Se pueden usar en interiores grandes para sacar cotas horizontales en el perímetro, pero al tener un haz rojo que gira a 600 rpm en un solo plano horizontal, no proyectan líneas verticales ni escuadras. Para tabiquería interior es mucho más práctico un nivel de líneas 360°."
+    },
+    {
+      "question": "¿Se puede ver el láser rojo del Bosch GRL 400 H o Topcon RL-H5A a pleno sol?",
+      "answer": "No. A plena luz del día el ojo humano deja de ver el punto rojo giratorio a los 5 o 10 metros. En exteriores es obligatorio trabajar con el receptor electrónico acoplado a la mira graduada."
+    },
+    {
+      "question": "¿Qué diferencia práctica hay entre IP56 e IP66 en un nivel rotativo?",
+      "answer": "Ambos protegen contra el polvo y la lluvia, pero el IP66 del Topcon resiste chorros de agua a presión desde cualquier ángulo (lluvia torrencial continua), mientras que el IP56 del Bosch soporta salpicaduras y lluvia moderada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "diferencia-nivel-laser-lineas-360-vs-nivel-rotativo",
+    "como-usar-nivel-laser-rotativo-tripode-receptor-mira"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": 144,
+  "slug": "como-cambiar-punto-referencia-medidor-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Punto de Referencia del Medidor Láser: Base, Punta y Trípode",
+  "metaDescription": "Evita errores de 10 cm en cada medida aprendiendo cuándo seleccionar referencia trasera, delantera, rosca de trípode o pestaña abatible.",
+  "primaryKeyword": "punto de referencia medidor laser como configurar",
+  "secondaryKeywords": [
+    "punto de referencia medidor laser como configurar guia",
+    "punto de referencia medidor laser como configurar trucos obra",
+    "punto de referencia medidor laser como configurar paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver punto de referencia medidor laser como configurar con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Bosch GLM 50-27 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Técnica de Medición Láser",
+    "range": "0,05 – 150 m",
+    "precision": "±1,5 mm",
+    "beamType": "Láser Rojo / Verde",
+    "powerSource": "AA / AAA / Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El punto de referencia del medidor láser indica desde qué parte física de la carcasa empieza a contar la distancia (base trasera, punta delantera, rosca de trípode o pestaña abatible de esquina). Por defecto todos los medidores vienen configurados en la base trasera, pero si no cambias el icono al apoyar el frontal o montarlo en trípode cometerás un error sistemático exacto a la longitud del aparato (entre 10 y 15 cm).",
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Pieza Final Automática",
+      "bestFor": "Mediciones desde rincones estrechos, marcos de ventanas o esquinas donde es fácil olvidar cambiar la referencia manualmente",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA 1,5V",
+      "priceRange": "155–185 €/$",
+      "keySpecs": ["Detección automática de pestaña", "ISO 16331-1", "Bluetooth Smart", "100 m alcance"],
+      "pros": [
+        "Detecta automáticamente cuándo despliegas la pieza trasera a 90° o 180° y ajusta la referencia sin tocar botones",
+        "Evita errores humanos de +4 cm al medir diagonales desde esquinas de aluminio o madera"
+      ],
+      "cons": [
+        "Sin rosca de trípode integrada ni sensor de inclinación",
+        "Pantalla monocroma básica frente a modelos con pantalla a color"
+      ],
+      "analysis": "El Leica DISTO D2 resuelve el fallo más común en obra con su pieza final inteligente: al abrir la pestaña trasera para encajarla en una esquina o jamba, un sensor interno cambia el punto cero automáticamente al extremo de la varilla, evitando olvidos que arruinan un pedido de carpintería.",
+      "queryES": "Leica DISTO D2 medidor laser",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch GLM 50-27 CG",
+      "badge": "4 Puntos de Referencia + IP65",
+      "bestFor": "Profesionales que alternan entre apoyos en pared, esquinas, mediciones desde el borde de una mesa y uso frecuente sobre trípode 1/4\"",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA / Batería Li-Ion BA 3.7V",
+      "priceRange": "145–175 €/$",
+      "keySpecs": ["4 referencias seleccionables", "Rosca 1/4\" integrada", "IP65", "Láser verde alta visibilidad"],
+      "pros": [
+        "Permite elegir entre base trasera, punta delantera, rosca de trípode y pestaña de esquina",
+        "Láser verde mucho más visible en reformas iluminadas que el rojo convencional"
+      ],
+      "cons": [
+        "La selección de referencia es manual mediante botón (requiere revisar el icono en pantalla)",
+        "Alcance de 50 m suficiente en interior, pero limitado en grandes fachadas exteriores"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG ofrece las cuatro referencias completas en un cuerpo compacto IP65. Su rosca de trípode de 1/4\" centrada permite realizar mediciones indirectas de Pitágoras o triangulaciones sin introducir errores por desplazamiento de la base.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "los-cuatro-puntos-de-referencia-y-sus-iconos",
+      "heading": "Los 4 puntos de referencia de un medidor láser y cuándo usar cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los distanciometros profesionales actuales muestran en un lateral de la pantalla un pequeño icono con la silueta del aparato y una flecha o línea parpadeante que señala el plano cero. Entender qué significa cada posición evita errores de 10 a 15 centímetros que pueden echar a perder el corte de una encimera, una mampara de ducha o un premarco.",
+        "Por seguridad, la mayoría de marcas (Bosch, Leica, DeWalt, Huepar) reinician el punto de referencia a la base trasera cada vez que apagas y vuelves a encender el equipo, aunque algunos modelos conservan la última configuración mientras no retires las pilas. Acostúmbrate a mirar el icono antes del primer disparo de la mañana."
+      ],
+      "table": {
+        "caption": "Comparativa práctica de los 4 puntos de referencia en un medidor láser",
+        "headers": ["Punto de Referencia", "Desde dónde mide", "Cuándo usarlo en obra", "Error si te olvidas de cambiarlo"],
+        "rows": [
+          ["Base trasera (Por defecto)", "Parte inferior/trasera del equipo", "Apoyando la base contra una pared, suelo o mesa para medir hacia enfrente", "Ninguno (es la posición estándar)"],
+          ["Punta delantera (Frontal)", "Borde superior por donde sale el láser", "Midiendo desde el canto de un escalón, repisa o borde de forjado hacia afuera", "Mide la longitud del equipo de más (~11–14 cm)"],
+          ["Rosca de trípode (1/4\")", "Centro exacto de la rosca inferior", "Mediciones sobre trípode, Pitágoras, inclinación o triangulación desde estación fija", "Error de ~4–6 cm respecto a la base"],
+          ["Pestaña abatible (Esquina)", "Punta extrema de la patilla desplegada", "Diagonales de ventanas, huecos interiores y rincones donde no cabe la carcasa", "Error de ~3–5 cm si no la detecta auto"]
+        ]
+      }
+    },
+    {
+      "id": "como-cambiar-la-referencia-segun-la-marca",
+      "heading": "Cómo cambiar el punto de referencia paso a paso en Bosch, Leica y Huepar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante dibuja un icono ligeramente distinto, la lógica del botón de referencia es prácticamente idéntica en todo el mercado. Normalmente encontrarás un botón específico con el dibujo del medidor y una flecha en su base o parte superior."
+      ],
+      "bullets": [
+        "En Bosch Professional (GLM 40, GLM 50-27 C/CG, GLM 150-27 C): pulsa brevemente el botón con el icono de referencia (o accede al icono superior en pantallas a color) para ciclar entre base trasera, trípode, punta delantera y patilla trasera.",
+        "En Leica DISTO (D2, X3, X4): pulsa el botón de referencia situado en la fila inferior del teclado para alternar entre base trasera y delantera; si despliegas la pieza final trasera a 90° o 180°, el sensor magnético cambia automáticamente al extremo de la pestaña.",
+        "En Huepar, Mileseey y Tacklife: busca el botón marcado con un rectángulo vertical y una línea en la base/punta (a menudo compartido con el cambio de unidades mediante pulsación larga; una pulsación corta cambia la referencia)."
+      ],
+      "callout": {
+        "label": "Truco rápido de verificación",
+        "text": "Si dudas de qué referencia está activa, apoya la base del medidor sobre una mesa y dispara hacia una regla o flexómetro situado a 50 cm exactos: verás al instante si la pantalla marca 50,0 cm (base) o unos 38,0 cm (punta)."
+      }
+    },
+    {
+      "id": "cuando-usar-punta-delantera-y-rosca-tripode",
+      "heading": "Errores críticos al usar la punta delantera y la rosca de trípode",
+      "level": 2,
+      "paragraphs": [
+        "La referencia delantera es la gran olvidada de los medidores láser y, sin embargo, resulta indispensable cuando quieres medir la altura libre desde el borde de un balcón hacia el suelo, o cuando apoyas la parte frontal del aparato al ras del canto de un mueble para medir hacia el fondo de la habitación sin poder meter la mano detrás.",
+        "Por su parte, la referencia de trípode cobra todo su sentido en mediciones de Pitágoras o triangulación. Cuando inclinas el medidor sobre la rótula de un trípode para medir la altura de una fachada en dos o tres disparos, el centro de giro está en la rosca de 1/4\". Si dejas activa la referencia trasera, al inclinar el equipo hacia arriba la base baja varios centímetros mientras el centro óptico permanece fijo, introduciendo errores angulares notables."
+      ]
+    },
+    {
+      "id": "pestana-abatible-para-diagonales-y-rincones",
+      "heading": "Cómo exprimir la pestaña abatible en huecos de ventanas y diagonales",
+      "level": 2,
+      "paragraphs": [
+        "Cuando mides la diagonal de un marco de ventana, el hueco de una puerta o el interior de un cajón de carpintería, la carcasa rectangular del medidor no llega hasta el vértice exacto de la esquina porque choca con las paredes laterales. Ahí es donde entra la pestaña abatible trasera.",
+        "Al abrirla a 90° puedes apoyarla firmemente contra el canto exterior de una jamba o encimera para medir desde el borde exacto sin que el medidor se caiga. Si la despliegas completamente a 180°, la punta fina entra hasta el fondo de cualquier rincón a 90°. Recuerda comprobar tras cerrarla que el icono de la pantalla vuelve a la base trasera normal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi medidor láser marca 12 cm de menos o de más de repente?",
+      "answer": "En el 99% de los casos se debe a que pulsaste sin querer el botón de punto de referencia y cambiaste de la base trasera a la punta delantera (o viceversa). Revisa el icono lateral de la pantalla antes de pensar que el láser está descalibrado."
+    },
+    {
+      "question": "¿Todos los medidores láser guardan el punto de referencia al apagarse?",
+      "answer": "No. La mayoría de modelos profesionales (como Bosch y Leica) vuelven automáticamente a la referencia trasera tras apagar el equipo para evitar que el siguiente usuario mida mal sin darse cuenta."
+    },
+    {
+      "question": "¿Cómo sé si la pestaña trasera de mi Leica DISTO se ha activado sola?",
+      "answer": "Al desplegar la pieza final a 90° o 180°, escucharás un ligero clic o pitido y verás en la pantalla que el icono muestra la patilla extendida. Si no cambia, limpia el hueco de la bisagra de polvo metálico o yeso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

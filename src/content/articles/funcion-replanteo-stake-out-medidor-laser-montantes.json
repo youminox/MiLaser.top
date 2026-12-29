@@ -1,0 +1,159 @@
+{
+  "id": 168,
+  "slug": "funcion-replanteo-stake-out-medidor-laser-montantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Función Replanteo (Stake-Out) en Medidores Láser Paso a Paso",
+  "metaDescription": "Aprende a marcar distancias repetitivas exactas (cada 40 o 60 cm) para perfiles de pladur, vallas y luminarias usando la función a/b.",
+  "primaryKeyword": "funcion replanteo stake out medidor laser",
+  "secondaryKeywords": [
+    "funcion replanteo stake out medidor laser guia",
+    "funcion replanteo stake out medidor laser trucos obra",
+    "funcion replanteo stake out medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver funcion replanteo stake out medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Bosch GLM 50-27 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Medición Láser",
+    "range": "0,05 – 100 m",
+    "precision": "±1,5 mm",
+    "beamType": "Distanciómetro con Modo Stake-Out",
+    "powerSource": "2× AA / AAA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La función replanteo (Stake-Out o a/b) de un medidor láser te permite programar una distancia fija repetitiva —por ejemplo 40 cm o 60 cm— o dos tramos alternos (a y b) para marcar en serie montantes de pladur, rastreles, postes de valla o focos sin usar cinta métrica ni sumar mentalmente múltiplos. Al deslizar el medidor sobre la guía, el equipo emite un pitido y muestra flechas en pantalla cada vez que alcanzas exactamente el múltiplo programado.",
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Stake-Out Sencillo",
+      "bestFor": "Instaladores de tabiquería seca, carpinteros y electricistas que replantean distancias iguales de 40 o 60 cm",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "155–185 €/$",
+      "keySpecs": ["Función Stake-Out a/b", "Pieza final automática", "Bluetooth Smart"],
+      "pros": [
+        "Permite configurar dos distancias distintas 'a' y 'b' (por ejemplo, distancia de borde + paso estándar)",
+        "Aviso acústico progresivo que acelera el pitido conforme te acercas a la marca exacta"
+      ],
+      "cons": [
+        "Láser rojo menos visible que el verde en naves muy iluminadas"
+      ],
+      "analysis": "El Leica DISTO D2 popularizó la función Stake-Out con doble parámetro 'a/b' en un cuerpo de bolsillo. Su lectura acústica progresiva permite marcar montantes en canales de pladur prácticamente sin apartar la vista del lápiz y la guía.",
+      "queryES": "Leica DISTO D2",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch GLM 50-27 CG",
+      "badge": "Láser Verde IP65",
+      "bestFor": "Obra exigente con mucha luz ambiental donde se necesita gran visibilidad y resistencia IP65",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA / Li-Ion 3.7V",
+      "priceRange": "155–185 €/$",
+      "keySpecs": ["Modo replanteo en menú visual", "Diodo verde de alta visibilidad", "IP65 contra polvo y agua"],
+      "pros": [
+        "Pantalla a color con gráfico claro que indica hacia qué lado mover el medidor",
+        "Resiste polvo de yeso y caídas de 1,5 m sobre hormigón"
+      ],
+      "cons": [
+        "Solo configura una distancia repetitiva única (no doble intervalo a/b como algunos DISTO)"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG integra una función de replanteo visual muy intuitiva en su pantalla a color, acompañada de un diodo verde excelente para interiores luminosos y una carcasa IP65 pensada para sobrevivir al polvo fino del pladur.",
+      "queryES": "Bosch GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-para-que-sirve-stake-out",
+      "heading": "Qué resuelve exactamente el modo Stake-Out (replanteo a/b)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tienes que marcar 18 montantes metálicos cada 60 cm a lo largo de un pasillo de 11 metros, hacerlo con flexómetro tiene dos inconvenientes clásicos: necesitas a un compañero que sujete el inicio de la cinta o ir arrastrando la marca de metro en metro acumulando errores de medio milímetro en cada salto.",
+        "La función Stake-Out convierte el medidor láser en una regla digital sin límite de longitud. Defines el intervalo de separación (por ejemplo 0,600 m), apuntas el láser hacia un tope fijo al final de la pared (o hacia una tarjeta reflectante) y vas deslizando el medidor hacia atrás o hacia delante: en cada múltiplo exacto (0,60 m, 1,20 m, 1,80 m, 2,40 m...) la pantalla se pone en verde o muestra dos flechas enfrentadas y suena un pitido continuo."
+      ]
+    },
+    {
+      "id": "pasos-practicos-marcar-montantes",
+      "heading": "Cómo usarlo paso a paso para montantes de pladur y rastreles",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener marcas limpias y sin errores de referencia en un tabique de yeso laminado, sigue esta secuencia:",
+        "Primero, coloca una superficie plana y perpendicular en el extremo donde empieza la modulación (una pared existente, una escuadra grande de albañil sujeta al canal o una diana magnética). Segundo, entra en el menú de funciones de tu distanciómetro, selecciona el icono de replanteo (suelen ser dos banderitas o líneas verticales equidistantes) e introduce el paso deseado (0,400 m o 0,600 m en placa estándar de 1,20 m)."
+      ],
+      "bullets": [
+        "Verifica que el punto de referencia de medición del aparato esté configurado en la base trasera del medidor.",
+        "Apoya el lateral o la base del medidor sobre el canal inferior del suelo mirando hacia el extremo de inicio.",
+        "Desliza el equipo lentamente: cuando la pantalla muestre '0.000' respecto al siguiente múltiplo y el pitido sea continuo, traza una raya con lápiz justo en la base trasera del medidor."
+      ],
+      "callout": {
+        "label": "Truco para arranque con medio ancho de perfil",
+        "text": "En modelos con doble parámetro 'a' y 'b' (como Leica DISTO), programa 'a' con la distancia desde el muro hasta el eje del primer montante (por ejemplo 0,58 m si descuentas el grueso de la primera placa) y 'b' con 0,60 m para todos los siguientes."
+      }
+    },
+    {
+      "id": "tabla-pasos-estandar-obra",
+      "heading": "Distancias habituales de replanteo en construcción e instalaciones",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo del oficio, el modo Stake-Out se utiliza con modulaciones distintas. Tener claras las medidas estándar evita tener que recalcular en obra."
+      ],
+      "table": {
+        "caption": "Modulaciones estándar recomendadas para programar en la función Stake-Out",
+        "headers": ["Aplicación en Obra", "Paso programado (b)", "Referencia de medición", "Ventaja frente a cinta"],
+        "rows": [
+          ["Tabique pladur modulación estándar", "0,600 m (60 cm)", "Base trasera del medidor", "Cero error acumulado en tiradas > 6 m"],
+          ["Tabique reforzado / alicatado pesado", "0,400 m (40 cm)", "Base trasera del medidor", "Replanteo rápido en suelo y techo"],
+          ["Rastreles de tarima o friso", "0,350 – 0,500 m", "Base trasera o esquina", "Alineación directa sobre solera"],
+          ["Postes de vallado en parcela", "2,000 – 2,500 m", "Pared o tablón de inicio", "Evita cintas de 25 m combadas por viento"]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-al-replantear",
+      "heading": "Errores frecuentes que provocan descuadres en la modulación",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más repetido al estrenar la función replanteo es no fijarse en el punto de referencia activo en la pantalla (parte delantera vs. parte trasera del medidor). Si el equipo está midiendo desde el frontal pero tú haces la marca con el lápiz en la parte trasera donde apoyas la mano, desplazarás toda la modulación 11 o 12 centímetros.",
+        "También es fundamental mantener el haz láser paralelo al canal o pared. Si apuntas en diagonal hacia la pared opuesta porque hay un obstáculo en medio, el efecto coseno acortará ligeramente la separación real entre montantes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todos los medidores láser baratos incluyen función replanteo (Stake-Out)?",
+      "answer": "No. Los modelos básicos de entrada (20–40 €/$) solo miden distancia simple, continua, área, volumen y Pitágoras. La función Stake-Out suele aparecer a partir de la gama media-profesional (Bosch GLM 50-27 C/CG, Leica DISTO D2, Makita LD050P o equivalentes)."
+    },
+    {
+      "question": "¿Qué significa exactamente el modo 'a/b' frente al replanteo simple?",
+      "answer": "El replanteo simple repite siempre la misma distancia 'a' (ej. 60, 120, 180 cm). El modo 'a/b' permite definir una primera distancia 'a' distinta (ej. 30 cm para salvar un pilar o arrancar media placa) y luego repetir 'b' indefinidamente (60, 60, 60 cm) o alternar tramos a-b-a-b."
+    },
+    {
+      "question": "¿Puedo usar el replanteo en exteriores para marcar postes de valla?",
+      "answer": "Sí, pero en exteriores soleados el ojo pierde el punto láser rojo o verde a partir de 10–15 metros. Coloca una tarjeta reflectante grande en el poste de referencia y trabaja a primera hora o usa un medidor con cámara buscadora digital si las tiradas superan los 25 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

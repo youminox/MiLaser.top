@@ -1,0 +1,265 @@
+{
+  "id": 283,
+  "slug": "sistemas-medicion-laser-punto-a-punto-p2p-3d",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Sistemas de Medición Láser Punto a Punto (P2P 3D)",
+  "metaDescription": "Guía de compra de equipos P2P (Leica DISTO S910, X6 y X4 + DST 360) para medir fachadas, tejados y exportar planos DXF a CAD.",
+  "primaryKeyword": "medidores laser punto a punto p2p 3d",
+  "secondaryKeywords": [
+    "medidores laser punto a punto p2p 3d amazon",
+    "medidores laser punto a punto p2p 3d precio",
+    "medidores laser punto a punto p2p 3d comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en medidores laser punto a punto p2p 3d con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DISTO S910",
+    "Leica DISTO X6",
+    "Leica DST 360",
+    "Leica DISTO X4"
+  ],
+  "laserSpecBadge": {
+    "category": "Medición P2P 3D y Exportación CAD",
+    "range": "150 m a 300 m",
+    "precision": "±1,0 mm | ±2–10 mm P2P a 10 m",
+    "beamType": "Rojo 635 nm + Pointfinder 4x",
+    "powerSource": "Batería Li-Ion / 2× AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los sistemas de medición láser Punto a Punto (P2P) miden la distancia y dos ángulos (horizontal y vertical) desde una única estación fija sobre trípode para calcular la distancia real en 3D entre dos puntos cualesquiera del espacio, incluso si están en altura o separados por obstáculos. Equipos como el Leica DISTO S910, el DISTO X6 o el conjunto DISTO X4 + adaptador DST 360 permiten levantar fachadas, cubiertas y exportar coordenadas DXF directamente a AutoCAD.",
+  "comparisonTable": {
+    "caption": "Comparativa de sistemas láser P2P 3D disponibles",
+    "headers": [
+      "Sistema / Modelo",
+      "Alcance",
+      "Precisión P2P a 10 m",
+      "Exportación CAD / App",
+      "Requiere adaptador externo"
+    ],
+    "rows": [
+      [
+        "Leica DISTO S910",
+        "300 m",
+        "±10 mm (Smart Base integrada)",
+        "DXF directo en memoria + Wi-Fi",
+        "No (base P2P integrada, mejor con trípode)"
+      ],
+      [
+        "Leica DISTO X6 + DST 360-X",
+        "250 m",
+        "±2 mm (con DST 360-X)",
+        "DXF 3D / CSV via DISTO Plan",
+        "Sí (adaptador Leica DST 360-X)"
+      ],
+      [
+        "Leica DISTO X4 + DST 360",
+        "150 m",
+        "±2 mm (con DST 360)",
+        "DXF 2D/3D via DISTO Plan",
+        "Sí (adaptador Leica DST 360)"
+      ],
+      [
+        "Adaptador Leica DST 360",
+        "Según DISTO",
+        "±2 mm a 10 m (encoders)",
+        "Vía Bluetooth del DISTO X3/X4/X6",
+        "Accesorio obligatorio para X3/X4/X6"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO S910",
+      "badge": "Todo en Uno P2P sin Adaptadores",
+      "bestFor": "Arquitectos, topógrafos de edificación y medidores de cubiertas",
+      "rangeSpec": "300 m",
+      "precisionSpec": "±1,0 mm | ±10 mm P2P a 10 m",
+      "beamSpec": "Láser Rojo 635 nm + Pointfinder 4x",
+      "powerSpec": "Batería Li-Ion integrada",
+      "priceRange": "1.350–1.600 €/$",
+      "keySpecs": [
+        "Smart Base abatible integrada",
+        "Guarda archivos DXF 3D directamente en el equipo",
+        "WLAN y Bluetooth integrados"
+      ],
+      "pros": [
+        "No necesita ningún adaptador externo para hacer mediciones P2P desde un trípode estándar",
+        "Captura hasta 30 puntos por archivo DXF directamente en su memoria interna",
+        "Alcance líder de 300 metros con cámara digital Pointfinder 4x"
+      ],
+      "cons": [
+        "Protección IP54 menor que la gama X (IP65)",
+        "Precio elevado y diseño más voluminoso para llevar en el bolsillo"
+      ],
+      "analysis": "El Leica DISTO S910 fue el pionero en integrar la tecnología P2P dentro del propio distanciómetro mediante su Smart Base desplegable. Sin añadir módulos externos, basta montarlo en un trípode estable para medir la anchura de un tejado desde la calle, calcular áreas poligonales inclinadas y guardar el levantamiento en formato DXF listo para abrir en AutoCAD. Su visor Pointfinder 4x permite apuntar con exactitud a cornisas o vértices a más de 100 metros bajo sol intenso.",
+      "queryES": "Leica DISTO S910 medidor laser",
+      "queryUS": "Leica DISTO S910 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X6",
+      "badge": "Nueva Generación Pantalla Táctil",
+      "bestFor": "Profesionales de obra exigentes, carpintería metálica y muros cortina",
+      "rangeSpec": "250 m",
+      "precisionSpec": "±1,0 mm | ±2 mm P2P (con DST 360-X)",
+      "beamSpec": "Láser Rojo + Pointfinder 4x IPS",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "620–750 €/$ (solo medidor)",
+      "keySpecs": [
+        "Pantalla táctil resistente a arañazos",
+        "Botón lateral de disparo rápido",
+        "IP65 y caídas de 2 m"
+      ],
+      "pros": [
+        "Pantalla IPS muy luminosa y rápida de operar con gestos o botones físicos",
+        "Junto al adaptador DST 360-X alcanza una precisión P2P muy superior (±2 mm a 10 m)",
+        "Carga rápida USB-C y resistencia IP65 lavable bajo el grifo"
+      ],
+      "cons": [
+        "Requiere comprar el adaptador DST 360-X aparte para desbloquear el modo P2P",
+        "El kit completo con trípode TRI 120 y adaptador supera los 1.100 euros"
+      ],
+      "analysis": "El Leica DISTO X6 actualiza la plataforma X con un procesador más veloz, pantalla táctil de 2,8 pulgadas y alcance ampliado hasta 250 metros. Para medición de mano es una bestia todoterreno IP65, pero su verdadero salto técnico aparece al acoplarlo al adaptador inteligente DST 360-X: el conjunto mide coordenadas X, Y, Z con encoders metálicos de alta resolución, logrando errores de apenas ±2 mm a 10 metros en levantamientos P2P.",
+      "queryES": "Leica DISTO X6 medidor laser",
+      "queryUS": "Leica DISTO X6 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Kit P2P Calidad-Precio",
+      "bestFor": "Reformas integrales, instaladores de ventanas, cocinas y escaleras",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm | ±2 mm P2P (con DST 360)",
+      "beamSpec": "Láser Rojo + Pointfinder 4x",
+      "powerSpec": "2× pilas AA",
+      "priceRange": "420–490 €/$ (solo medidor)",
+      "keySpecs": [
+        "Cámara Pointfinder 4x para exteriores",
+        "Compatible con adaptador DST 360",
+        "IP65 resistente a agua y polvo"
+      ],
+      "pros": [
+        "Puerta de entrada más económica a la medición P2P 3D con cámara integrada",
+        "Funciona con pilas AA estándar fáciles de reemplazar en cualquier obra",
+        "Muy compacto cuando lo desmontas del adaptador para medir interiores normales"
+      ],
+      "cons": [
+        "Sin adaptador DST 360 no realiza mediciones Punto a Punto",
+        "Depende de la app móvil DISTO Plan para visualizar y exportar los planos DXF"
+      ],
+      "analysis": "El Leica DISTO X4 combinado con el adaptador DST 360 es el paquete favorito de quienes fabrican cerramientos, barandillas de vidrio o muebles de cocina complejos sin paredes a escuadra. Al montar el X4 en el cabezal motorizado manualmente DST 360, puedes disparar a las cuatro esquinas de una ventana inaccesible o a los peldaños de una escalera helicoidal y obtener el plano acotado al milímetro en la tablet mediante Bluetooth.",
+      "queryES": "Leica DISTO X4 medidor laser",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DST 360",
+      "badge": "El Adaptador Clave",
+      "bestFor": "Propietarios de DISTO X3, X4 o X6 que quieren dar el salto a 3D",
+      "rangeSpec": "Giro horizontal 360° / vertical -64° a +90°",
+      "precisionSpec": "±2 mm a 10 m",
+      "beamSpec": "Soporte con ajuste fino micrométrico",
+      "powerSpec": "Alimentación pasiva / Comunicación directa",
+      "priceRange": "520–620 €/$",
+      "keySpecs": [
+        "Cuerpo metálico robusto con rosca 1/4\"",
+        "Tornillos de ajuste fino en ambos ejes",
+        "Convierte los X3/X4/X6 en estación P2P"
+      ],
+      "pros": [
+        "Precisión P2P cinco veces mayor que la Smart Base del S910 a corta/media distancia",
+        "Ruedas micrométricas para apuntar a aristas finas sin vibraciones",
+        "Maletín rígido incluido en el kit Pro Pack junto al trípode TRI 120"
+      ],
+      "cons": [
+        "Solo es compatible con Leica DISTO X3, X4 y X6 (en versión DST 360-X)",
+        "No tiene motores internos; el apuntado es manual"
+      ],
+      "analysis": "El Leica DST 360 no es un simple trípode: es un goniómetro metálico de precisión que lee exactamente cuánto giras el distanciómetro en horizontal y en vertical. Cuando acoplas un DISTO X3 o X4, los pines traseros transmiten esos ángulos al procesador del láser. Así un medidor de bolsillo pasa a calcular distancias entre dos puntos remotos en el aire con una repetibilidad de ±2 mm a 10 metros.",
+      "queryES": "Leica DST 360 adaptador P2P",
+      "queryUS": "Leica DST 360 Smart Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-medicion-punto-a-punto-p2p",
+      "heading": "Qué es exactamente la medición Punto a Punto (P2P) y cómo calcula en 3D",
+      "level": 2,
+      "paragraphs": [
+        "Con un distanciómetro tradicional solo puedes medir la distancia entre el punto donde apoyas el aparato y el punto donde impacta el láser. Si necesitas saber cuánto mide la anchura de un balcón en un cuarto piso o la diagonal real de una cubierta inclinada, tienes que subir físicamente hasta allí con una cinta métrica.",
+        "Un sistema P2P resuelve esto mediante trigonometría esférica desde una única posición fija en el suelo. Al disparar al Punto A (por ejemplo, la esquina izquierda de una cornisa) y luego girar el equipo hacia el Punto B (la esquina derecha), el sistema registra la distancia y los dos ángulos (azimut y elevación) de cada disparo. Con esas coordenadas polares convierte ambos puntos a un espacio 3D (X, Y, Z) y calcula la distancia exacta en línea recta entre A y B."
+      ],
+      "bullets": [
+        "Distancia P2P: anchura de fachadas, ventanas en altura o vigas de nave sin usar escaleras.",
+        "P2L (Punto a Línea): medición de desplomes o distancias perpendiculares respecto a un eje definido.",
+        "Área inteligente: cálculo de superficies poligonales irregulares e inclinadas con múltiples vértices."
+      ]
+    },
+    {
+      "id": "flujo-de-trabajo-autocad-dxf",
+      "heading": "Del disparo en obra al plano DXF en AutoCAD o Revit",
+      "level": 2,
+      "paragraphs": [
+        "La verdadera rentabilidad de un sistema P2P aparece cuando eliminas el croquis a mano alzada en libreta. Tanto el DISTO S910 de forma autónoma como los DISTO X4 y X6 enlazados por Bluetooth con la aplicación DISTO Plan en iOS o Android permiten capturar nubes de puntos acotadas.",
+        "Al finalizar el levantamiento de una habitación descuadrada, una escalera o una fachada, exportas el archivo en formato DXF 2D o 3D. Al abrirlo en AutoCAD, BricsCAD o SketchUp, todas las aristas y puntos medidos mantienen sus coordenadas reales a escala 1:1, evitando errores de transcripción al taller."
+      ],
+      "callout": {
+        "label": "Requisito de estabilidad en obra",
+        "text": "En mediciones P2P el trípode es el centro del sistema de coordenadas. Si golpeas una pata con el pie o el suelo cede mínimamente entre el disparo A y el disparo B, toda la geometría posterior quedará desplazada. Usa siempre un trípode sólido sobre suelo firme."
+      }
+    },
+    {
+      "id": "s910-vs-x4-x6-con-dst360",
+      "heading": "S910 autónomo frente a la combinación DISTO X4/X6 + DST 360",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre el veterano Leica DISTO S910 o la dupla moderna formada por DISTO X4/X6 y adaptador DST 360 depende del tipo de obra que ejecutes. El S910 es más rápido de desplegar si vas saltando de un punto a otro y prefieres guardar los DXF directamente en el medidor sin sacar el móvil ni la tablet.",
+        "Sin embargo, los adaptadores DST 360 y DST 360-X ofrecen una precisión angular cinco veces superior a 10 metros (±2 mm frente a ±10 mm del S910) gracias a sus tornillos de ajuste fino y cuerpo metálico. Para carpintería metálica, vidriería o fabricación de encimeras donde 3 milímetros importan, el conjunto X4/X6 + DST 360 es claramente superior."
+      ]
+    },
+    {
+      "id": "limitaciones-y-buenas-practicas-p2p",
+      "heading": "Limitaciones reales del P2P y cómo evitar errores de cierre",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la medición Punto a Punto ahorra horas de andamios, no sustituye a una estación total topográfica en distancias superiores a 50-60 metros cuando se exige tolerancia milimétrica. Al tratarse de un cálculo basado en ángulos desde un único vértice, el error crece de forma proporcional a la distancia entre el trípode y la fachada.",
+        "Para minimizar esa dispersión angular, coloca el trípode aproximadamente frente al centro de la superficie a medir, evitando ángulos de incidencia demasiado rasantes respecto a la pared. Dispara siempre usando el temporizador de 2-5 segundos o el botón remoto desde la tablet para que el cabezal no vibre al pulsar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit P2P comprar según tu presupuesto y precisión",
+    "paragraphs": [
+      "Si tu prioridad es la máxima precisión a corta y media distancia para fabricar elementos a medida (ventanas, barandillas, revestimientos) y buscas el mejor equilibrio económico, elige el kit Leica DISTO X4 + DST 360 (a menudo vendido como Pro Pack con trípode TRI 120).",
+      "Si realizas levantamientos arquitectónicos de grandes fachadas y cubiertas donde necesitas 250-300 metros de alcance y pantalla de gran visibilidad, el Leica DISTO X6 con DST 360-X es la plataforma más avanzada y resistente del mercado, mientras que el DISTO S910 sigue siendo ideal si quieres trabajar sin depender de ninguna app móvil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede medir en P2P a mano alzada sin trípode?",
+      "answer": "No. Para que los ángulos entre el primer disparo y el segundo correspondan al mismo origen de coordenadas, el medidor debe rotar sobre un punto fijo rígido. A pulso, cualquier movimiento de la mano de pocos milímetros arruinaría el cálculo 3D."
+    },
+    {
+      "question": "¿El Leica DISTO X3 sirve para P2P con el adaptador DST 360?",
+      "answer": "Sí, el DISTO X3 también es compatible con el DST 360. No obstante, al carecer de cámara apuntadora Pointfinder, en exteriores o distancias superiores a 25 metros te resultará muy difícil localizar el punto rojo sin visor digital, por lo que para P2P se recomienda el X4 o el X6."
+    },
+    {
+      "question": "¿Es compatible el adaptador DST 360 antiguo con el nuevo DISTO X6?",
+      "answer": "El DISTO X6 utiliza la versión actualizada DST 360-X debido al rediseño de la pantalla y los contactos traseros; no es intercambiable directamente con el adaptador antiguo de los modelos X3/X4."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

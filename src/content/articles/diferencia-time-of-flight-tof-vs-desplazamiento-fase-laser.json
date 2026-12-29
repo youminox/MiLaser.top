@@ -1,0 +1,175 @@
+{
+  "id": 114,
+  "slug": "diferencia-time-of-flight-tof-vs-desplazamiento-fase-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Tiempo de Vuelo (ToF) vs Desplazamiento de Fase en Láser",
+  "metaDescription": "Por qué un distanciómetro de arquitectura logra ±1 mm a 100 m mientras un telémetro óptico de 1.000 m tiene tolerancia de ±0,5 m.",
+  "primaryKeyword": "diferencia medidor laser fase vs tiempo de vuelo",
+  "secondaryKeywords": [
+    "diferencia medidor laser fase vs tiempo de vuelo guia",
+    "diferencia medidor laser fase vs tiempo de vuelo trucos obra",
+    "diferencia medidor laser fase vs tiempo de vuelo paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver diferencia medidor laser fase vs tiempo de vuelo con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D5",
+    "Nikon Forestry Pro II"
+  ],
+  "laserSpecBadge": {
+    "category": "Física de Medición Láser",
+    "range": "0,05 – 1.600 m",
+    "precision": "±1 mm (Fase) / ±0,3 m (ToF)",
+    "beamType": "635 nm Visible vs 905 nm IR",
+    "powerSource": "Li-Ion / CR2 3V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los distanciómetros de obra usan desplazamiento de fase (modulación continua de onda en 635 nm) para lograr ±1 mm de precisión hasta 200 m, aunque son sensibles al sol intenso. Los telémetros ópticos de largo alcance usan tiempo de vuelo (ToF, pulsos infrarrojos de 905 nm) cronometrando el ida y vuelta del pulso: alcanzan más de 1.000 m bajo sol fuerte, pero su tolerancia es de ±0,3 a ±1 metro.",
+  "products": [
+    {
+      "name": "Leica DISTO D5",
+      "badge": "Referencia Desplazamiento de Fase",
+      "bestFor": "Arquitectos, ingenieros y fachadistas que exigen precisión milimétrica hasta 200 metros",
+      "rangeSpec": "0,05 – 200 m",
+      "precisionSpec": "±1,0 mm (ISO 16331-1)",
+      "beamSpec": "635 nm Rojo + Visor Digital IPS 4×",
+      "powerSpec": "Batería Li-Ion recargable USB-C",
+      "priceRange": "520–590 €/$",
+      "keySpecs": [
+        "Certificación ISO 16331-1 de alcance y precisión real",
+        "Buscador digital con cámara 4× para exteriores",
+        "Sensor de inclinación 360° y Bluetooth Smart"
+      ],
+      "pros": [
+        "Precisión milimétrica constante en mediciones de replanteo",
+        "Cámara digital que permite apuntar sin ver el punto rojo a simple vista",
+        "Lectura fiable sobre superficies oscuras o poco reflectantes"
+      ],
+      "cons": [
+        "Precio profesional elevado frente a telémetros ToF",
+        "Alcance máximo limitado a 200 m por física de modulación de fase"
+      ],
+      "analysis": "El Leica DISTO D5 exprime la tecnología de desplazamiento de fase hasta su techo práctico en mano alzada: 200 metros con ±1,0 mm de tolerancia certificada bajo norma ISO 16331-1. Para superar el límite visual del haz rojo de 635 nm al sol, integra un visor digital con zoom 4× y pantalla IPS de alto contraste que muestra la cruz de puntería exactamente donde incide el láser de fase.",
+      "queryES": "Leica DISTO D5 medidor laser",
+      "queryUS": "Leica DISTO D5 Laser Distance Meter"
+    },
+    {
+      "name": "Nikon Forestry Pro II",
+      "badge": "Referencia Tiempo de Vuelo (ToF)",
+      "bestFor": "Topografía forestal, líneas eléctricas y levantamientos de gran distancia al aire libre",
+      "rangeSpec": "7,5 – 1.600 m",
+      "precisionSpec": "±0,3 m (< 1.000 m)",
+      "beamSpec": "905 nm Infrarrojo (Clase 1)",
+      "powerSpec": "1× CR2 3V",
+      "priceRange": "440–490 €/$",
+      "keySpecs": [
+        "Alcance de hasta 1.600 m con respuesta en 0,3 segundos",
+        "Medición de altura de 3 puntos y separación real",
+        "Doble pantalla: OLED interno + LCD lateral externo"
+      ],
+      "pros": [
+        "Mide más de un kilómetro y medio a plena luz solar",
+        "Modo prioridad al primer objetivo o al más lejano entre ramas",
+        "Cuerpo estanco IPX4 para lluvia y campo"
+      ],
+      "cons": [
+        "No sirve para interiores ni distancias cortas (< 7,5 m)",
+        "Su precisión de ±0,3 m impide usarlo para carpintería o replanteo de obra"
+      ],
+      "analysis": "El Nikon Forestry Pro II ejemplifica el potencial del tiempo de vuelo (ToF) con pulsos infrarrojos de 905 nm. Al emitir ráfagas cortísimas de alta potencia instantánea (seguras para la vista en Clase 1), atraviesa la luz solar sin saturarse y mide copas de árboles, torres de alta tensión o taludes a más de un kilómetro en 0,3 segundos, asumiendo una tolerancia decamétrica propia de la topografía rápida.",
+      "queryES": "Nikon Forestry Pro II telemetro",
+      "queryUS": "Nikon Forestry Pro II Laser Rangefinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-desplazamiento-de-fase",
+      "heading": "Cómo mide el desplazamiento de fase (arquitectura y obra)",
+      "level": 2,
+      "paragraphs": [
+        "La luz viaja a unos 300.000 kilómetros por segundo. Cronometrar directamente cuánto tarda un pulso en recorrer 10 centímetros supone medir intervalos de 0,66 nanosegundos, algo imposible con electrónica portátil de bajo coste sin errores enormes.",
+        "Para lograr precisión milimétrica en distancias de 5 cm a 200 m, los distanciómetros de construcción (Bosch GLM, Leica DISTO, DeWalt DW) no miden el tiempo bruto de un pulso aislado, sino que emiten un haz continuo modulado en varias frecuencias de radiofrecuencia (típicamente entre decenas y cientos de megahercios).",
+        "Al rebotar en la pared y volver al fotodiodo receptor, el equipo compara el desfase (la diferencia de ángulo entre la onda sinusoidal enviada y la recibida) en múltiples frecuencias simultáneas. A partir de ese desplazamiento de fase calcula la distancia con una resolución inferior al milímetro."
+      ],
+      "callout": {
+        "label": "Por qué falla al sol sin cámara",
+        "text": "Como el haz de fase es continuo y de baja potencia (< 1 mW, Clase 2), el ruido luminoso del sol en exteriores puede ahogar la señal modulada de retorno antes de alcanzar los 40 metros."
+      }
+    },
+    {
+      "id": "como-funciona-tiempo-de-vuelo-tof",
+      "heading": "Cómo mide el tiempo de vuelo o ToF (largo alcance)",
+      "level": 2,
+      "paragraphs": [
+        "Los telémetros monoculares de exteriores (Nikon, Bushnell, Leica Rangemaster) utilizan la técnica Time of Flight (ToF) por pulsos. En lugar de mantener el diodo encendido de forma continua, disparan ráfagas ultracortas de luz infrarroja de 905 nm (invisible al ojo humano) de apenas unos nanosegundos de duración.",
+        "Un cronómetro digital de alta velocidad (TDC, Time-to-Digital Converter) cuenta el tiempo exacto transcurrido entre la salida del pulso y la detección del eco reflejado. Como la energía se concentra en micro-pulsos muy intensos pero con un ciclo de trabajo mínimo, cumplen la estricta normativa ocular Clase 1 y a la vez superan con facilidad el ruido del sol de mediodía hasta 1.000 o 2.000 metros.",
+        "El peaje de esta arquitectura es la resolución temporal: cada nanosegundo de incertidumbre en el flanco de subida del pulso o en el reloj equivale a 15 centímetros de error, lo que explica por qué su precisión comercial oscila entre ±0,3 m y ±1,0 m."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-fase-vs-tof",
+      "heading": "Comparativa técnica directa: Fase vs Tiempo de Vuelo (ToF)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos dispositivos se denominan coloquialmente «medidores láser», sus aplicaciones en obra y topografía no se solapan casi nunca."
+      ],
+      "table": {
+        "caption": "Diferencias físicas y operativas entre Desplazamiento de Fase y ToF",
+        "headers": ["Parámetro técnico", "Desplazamiento de Fase", "Tiempo de Vuelo (ToF)"],
+        "rows": [
+          ["Longitud de onda habitual", "635 nm (Rojo visible) / 515 nm (Verde)", "905 nm (Infrarrojo invisible)"],
+          ["Distancia mínima de medida", "0,05 – 0,15 m", "4 – 10 m"],
+          ["Alcance máximo típico", "25 – 200 m (300 m con placa)", "600 – 2.000+ m"],
+          ["Precisión nominal", "±1,0 a ±2,0 mm", "±0,3 a ±1,0 m"],
+          ["Clase de seguridad láser", "Clase 2 (< 1 mW continuo)", "Clase 1 (pulsos seguros)"],
+          ["Comportamiento bajo sol directo", "Limitado sin visor con cámara", "Excelente hasta >1.000 m"],
+          ["Tiempo de respuesta", "0,5 – 2,5 segundos", "0,2 – 0,5 segundos"]
+        ]
+      }
+    },
+    {
+      "id": "que-tecnologia-necesita-tu-proyecto",
+      "heading": "Cuándo elegir cada tecnología sin equivocarte de equipo",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a medir habitaciones, cocinas, ventanas, fachadas para carpintería metálica, superficies de pintura o replanteos de obra donde 3 milímetros de desvío arruinan el encaje de una pieza, necesitas obligatoriamente un distanciómetro de desplazamiento de fase. Si además trabajas al aire libre, elige uno con visor digital con cámara (como el Leica DISTO D5 o Bosch GLM 150-27 C).",
+        "Por el contrario, si realizas inventarios forestales, medición de fincas rústicas, tendidos eléctricos, cálculo de distancias de tiro o levantamientos topográficos rápidos entre 20 y 1.500 metros donde medio metro de margen es irrelevante, un telémetro ToF con óptica 6× es la herramienta correcta."
+      ],
+      "bullets": [
+        "Nunca compres un telémetro ToF para medir interiores: por debajo de 5–7 metros ni siquiera devuelve lectura.",
+        "No esperes medir 150 metros a pleno sol con un medidor de fase económico sin cámara: el ojo no verá el punto rojo a partir de 20 metros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué los móviles modernos llevan sensores ToF si son menos precisos?",
+      "answer": "Los sensores LiDAR/ToF de teléfonos y tabletas usan matrices de emisores de muy corto alcance (hasta 5 metros) pensadas para crear mallas 3D rápidas de realidad aumentada, no para sustituir a un distanciómetro profesional de ±1 mm."
+    },
+    {
+      "question": "¿Influye el color de la pared igual en un medidor de fase que en uno ToF?",
+      "answer": "Sí, aunque de forma distinta. En ambos casos las superficies blancas o claras reflejan mejor que las negras mates o húmedas. En exteriores, un telémetro ToF a 1.000 m solo alcanza su distancia máxima sobre fachadas claras o rocas, reduciéndose a la mitad sobre árboles oscuros."
+    },
+    {
+      "question": "¿Existe algún equipo híbrido que combine milímetros en obra y 1.000 metros en campo?",
+      "answer": "No en formato portátil económico. Las estaciones totales topográficas combinan medición de fase de alta precisión con prismas reflectantes para alcanzar varios kilómetros, pero cuestan miles de euros y requieren trípode y prisma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

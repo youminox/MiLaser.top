@@ -1,0 +1,223 @@
+{
+  "id": 146,
+  "slug": "como-bloquear-pendulo-nivel-laser-lineas-inclinadas-escalera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Modo Manual / Péndulo Bloqueado: Trazar Barandillas y Escaleras",
+  "metaDescription": "Cuándo y cómo activar el bloqueo de inclinación de tu nivel láser para instalar pasamanos, zócalos en pendiente o pintura geométrica.",
+  "primaryKeyword": "modo manual inclinado nivel laser escaleras",
+  "secondaryKeywords": [
+    "modo manual inclinado nivel laser escaleras guia",
+    "modo manual inclinado nivel laser escaleras trucos obra",
+    "modo manual inclinado nivel laser escaleras paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver modo manual inclinado nivel laser escaleras con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar BOX-1G",
+    "Bosch UniversalLevel 3"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía técnica · Líneas inclinadas",
+    "range": "10–25 m interior",
+    "precision": "±0,3–0,5 mm/m (autonivelado)",
+    "beamType": "Láser Verde / Rojo",
+    "powerSource": "AA / Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para trazar líneas inclinadas en escaleras o barandillas debes activar el modo manual manteniendo el interruptor lateral en posición de candado cerrado y encender el láser desde el botón superior de modo. Así el péndulo interno queda inmovilizado, no parpadea ni pita por superar los 4° de autonivelación y puedes inclinar el trípode libremente según la pendiente exacta del tramo.",
+  "products": [
+    {
+      "name": "Huepar BOX-1G",
+      "badge": "Mejor con Bloqueo Dedicado",
+      "bestFor": "Instaladores, carpinteros y bricolaje exigente que trazan rampas y pasamanos",
+      "rangeSpec": "25 m",
+      "precisionSpec": "±2 mm a 10 m",
+      "beamSpec": "Láser Verde Osram 510–520 nm",
+      "powerSpec": "4× AA alcalinas",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Interruptor deslizante de bloqueo",
+        "Rosca 1/4\" para rótula",
+        "IP54"
+      ],
+      "pros": [
+        "El botón superior permite encender el haz con el péndulo bloqueado al instante",
+        "Diodo verde muy visible sobre paredes blancas de cajas de escalera",
+        "Carcasa compacta con buen agarre para montar en cabezal inclinable"
+      ],
+      "cons": [
+        "No incluye rótula de bola en el kit básico; conviene usar trípode fotográfico o de obra con inclinación",
+        "Consume pilas rápido si trabajas a máxima potencia todo el día"
+      ],
+      "analysis": "El Huepar BOX-1G resuelve muy bien el trabajo en pendiente porque separa físicamente el seguro del péndulo del botón de proyección. Con el deslizador en posición bloqueada, basta pulsar dos segundos el botón superior para proyectar la cruz inclinada sin pitidos de error. Su haz verde mantiene nitidez hasta 25 metros en interiores iluminados.",
+      "queryES": "Huepar BOX-1G nivel laser verde",
+      "queryUS": "Huepar BOX-1G Green Cross Line Laser Level"
+    },
+    {
+      "name": "Bosch UniversalLevel 3",
+      "badge": "Más Cómodo en Escaleras",
+      "bestFor": "Reformas domésticas, zócalos en pendiente y pintura geométrica",
+      "rangeSpec": "10 m",
+      "precisionSpec": "±0,5 mm/m",
+      "beamSpec": "Láser Rojo 650 nm + plomada",
+      "powerSpec": "3× AA",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Modo inclinación integrado",
+        "Ángulo de apertura 120°",
+        "Base con rosca 1/4\""
+      ],
+      "pros": [
+        "Apertura vertical de 120° que cubre varios peldaños desde una distancia corta",
+        "Transición muy intuitiva entre modo autonivelante y modo manual",
+        "Incluye punto de plomada superior e inferior para alinear postes de arranque"
+      ],
+      "cons": [
+        "Láser rojo menos visible si la escalera tiene lucernario o luz solar directa",
+        "Alcance limitado a 10 m en interior"
+      ],
+      "analysis": "El Bosch UniversalLevel 3 destaca en cajas de escalera estrechas gracias a su gran ángulo de apertura. Al activar el interruptor de inclinación, la electrónica avisa con un parpadeo lento cada pocos segundos para recordarte que la línea ya no está a nivel real, evitando errores al volver a colocar estanterías o cuadros.",
+      "queryES": "Bosch UniversalLevel 3 nivel laser",
+      "queryUS": "Bosch UniversalLevel 3 Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-modo-manual-pendulo-bloqueado",
+      "heading": "Qué ocurre dentro del nivel láser al bloquear el péndulo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de niveles láser de líneas cruzadas utilizan un péndulo suspendido por gravedad que se estabiliza automáticamente dentro de un margen de ±3° a ±4°. Si inclinas la carcasa más allá de ese límite en modo normal, el péndulo choca contra las paredes internas y el equipo activa una alarma visual o sonora para evitar que marques una falsa horizontal.",
+        "El modo manual o de péndulo bloqueado inmoviliza mecánicamente ese conjunto óptico mediante una pinza o leva interna. De ese modo, el diodo emite un haz recto rígido respecto a la carcasa, permitiendo orientar el plano láser en cualquier ángulo entre 0° y 90° sin dañar la suspensión ni disparar alertas de fuera de nivel."
+      ],
+      "bullets": [
+        "Protege los cojinetes del péndulo frente a golpes mientras manipulas la inclinación.",
+        "Elimina el parpadeo de error típico al superar los 4° de pendiente.",
+        "Permite fijar pendientes constantes de 30° a 40°, habituales en escaleras residenciales."
+      ],
+      "callout": {
+        "label": "Advertencia mecánica",
+        "text": "Nunca inclines bruscamente un nivel láser mientras el péndulo sigue libre: los golpes repetidos contra los topes internos acaban descentrando la calibración de fábrica."
+      }
+    },
+    {
+      "id": "como-activar-bloqueo-inclinacion-paso-a-paso",
+      "heading": "Paso a paso para trazar una barandilla o zócalo en escalera",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encender el equipo, prepara una referencia real sobre la propia escalera. Coloca un listón recto apoyado sobre los mamperlanes (los bordes delanteros de los peldaños) o mide la altura deseada desde el primer y el último escalón, por ejemplo 90 cm en vertical desde la nariz de cada peldaño.",
+        "Monta el nivel láser sobre un trípode con cabezal de tres ejes o una rótula de bola. Si usas un trípode básico sin inclinación, te resultará casi imposible afinar el ángulo con precisión milimétrica porque la rosca fija de 1/4\" solo permite girar en horizontal."
+      ],
+      "bullets": [
+        "1. Mantén el interruptor lateral en posición OFF / Candado cerrado para asegurar el péndulo.",
+        "2. Pulsa y mantén presionado el botón superior (modo láser) durante 2 a 3 segundos hasta que el haz se encienda.",
+        "3. Orienta el trípode frente a la pared de la escalera y afloja el mando de inclinación lateral del cabezal.",
+        "4. Haz coincidir la línea proyectada con las dos marcas de referencia (primer y último peldaño) y aprieta la rótula.",
+        "5. Marca los puntos de taladro para los soportes del pasamanos o traza el corte del zócalo inclinado."
+      ]
+    },
+    {
+      "id": "comparativa-modos-y-accesorios-inclinacion",
+      "heading": "Qué accesorio usar para fijar el ángulo sin que se mueva",
+      "level": 2,
+      "paragraphs": [
+        "El mayor problema en obra al trabajar con líneas inclinadas no es el láser, sino el soporte. Una pinza magnética simple suele cabecear por el peso de las pilas cuando la inclinas 35°. Elegir el soporte adecuado reduce a la mitad el tiempo de replanteo."
+      ],
+      "table": {
+        "caption": "Soportes recomendados para proyectar planos inclinados en escaleras",
+        "headers": [
+          "Accesorio",
+          "Precisión de ajuste",
+          "Estabilidad en 35°",
+          "Aplicación ideal"
+        ],
+        "rows": [
+          [
+            "Trípode con cabezal 3D",
+            "Muy alta (ajuste fino por palanca)",
+            "Excelente en rellanos",
+            "Barandillas largas y zócalos en rampa"
+          ],
+          [
+            "Rótula de bola con rosca 1/4\"",
+            "Media (requiere sujetar al apretar)",
+            "Alta en equipos ligeros (< 500 g)",
+            "Pintura geométrica y cuadros en escalera"
+          ],
+          [
+            "Soporte de pared con pinza y giro",
+            "Baja en pendiente lateral",
+            "Media (depende del perfil)",
+            "Tramos cortos de 2 a 3 metros"
+          ],
+          [
+            "Adaptador de ángulo digital",
+            "Máxima (lectura en grados)",
+            "Muy alta sobre base firme",
+            "Cubiertas inclinadas y carpintería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-modo-manual",
+      "heading": "Errores habituales al trabajar con el péndulo bloqueado",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en reformas es olvidar que el modo manual sigue activo al terminar la escalera. Algunos modelos básicos no parpadean en absoluto cuando están bloqueados, y si el operario pasa a colocar muebles altos o azulejos sin desbloquear el péndulo, arrastrará una caída de varios centímetros.",
+        "Otro error frecuente es colocar el láser demasiado pegado a la pared. Al inclinar un haz con ángulo de apertura limitado (90°–110°), si sitúas el equipo a 40 cm del muro solo cubrirás tres o cuatro peldaños. Aléjalo hacia el lado opuesto del hueco o colócalo en el rellano inferior mirando en diagonal para abarcar todo el tiro de escalera."
+      ],
+      "callout": {
+        "label": "Truco de replanteo",
+        "text": "En escaleras con peldaños irregulares, no tomes la pendiente de los escalones intermedios: usa siempre la nariz del primer peldaño y la del último como referencia maestra para que la barandilla quede visualmente recta."
+      }
+    },
+    {
+      "id": "aplicaciones-fuera-de-escaleras",
+      "heading": "Otros usos prácticos del bloqueo de inclinación",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las barandillas y los zócalos de escalera concentran el 80 % del uso, el péndulo bloqueado también resulta imprescindible en la instalación de desagües vistos con pendiente controlada (1,5 % a 2 %), en la alineación de placas de pladur bajo cubiertas abuhardilladas y en el encintado de paredes para pintura geométrica.",
+        "Para calcular una pendiente de desagüe sin inclinómetro digital, proyecta el haz bloqueado sobre una pared de 5 metros, marca el punto de partida y baja el extremo opuesto exactamente 7,5 cm u 10 cm según la caída requerida antes de fijar las abrazaderas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un láser para escaleras",
+    "paragraphs": [
+      "No todos los niveles láser básicos incluyen modo manual real. Algunos modelos económicos bloquean el péndulo en posición OFF y cortan por completo la alimentación del diodo, por lo que no sirven para líneas inclinadas.",
+      "Verifica siempre en la ficha técnica que especifique 'modo inclinación', 'pendulum lock' o 'función diagonal', y prioriza un diodo verde con ángulo de apertura vertical igual o superior a 120° si trabajas en viviendas con buena entrada de luz natural."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi nivel láser parpadea cuando intento inclinarlo en una escalera?",
+      "answer": "Parpadea porque sigue en modo autonivelante y ha superado su margen de compensación (normalmente ±4°). Para evitarlo, coloca el interruptor principal en posición bloqueada/candado cerrado y enciende el haz desde el botón superior de modo."
+    },
+    {
+      "question": "¿Se estropea el nivel láser por usarlo inclinado durante horas?",
+      "answer": "No, siempre que el péndulo esté correctamente bloqueado mediante el modo manual. Lo que daña la mecánica interna es inclinar el aparato más de 5° con el péndulo libre o transportarlo sin activar el seguro."
+    },
+    {
+      "question": "¿Puedo usar el modo manual para comprobar si una pared está a plomo?",
+      "answer": "No. En modo manual la línea láser es recta, pero no tiene referencia gravitatoria de verticalidad ni horizontalidad. Para comprobar plomos debes usar siempre el modo autonivelante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

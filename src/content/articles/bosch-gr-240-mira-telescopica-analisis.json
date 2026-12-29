@@ -1,0 +1,195 @@
+{
+  "id": 167,
+  "slug": "bosch-gr-240-mira-telescopica-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Bosch GR 240: Análisis de la Mira Telescópica 2,4 m de Aluminio",
+  "metaDescription": "Análisis de la regla graduada Bosch GR 240 (lectura en mm y desviación cero) para niveles ópticos y rotativos GRL 400 H / Topcon.",
+  "primaryKeyword": "bosch gr 240 mira telescopica",
+  "secondaryKeywords": [
+    "bosch gr 240 mira telescopica amazon",
+    "bosch gr 240 mira telescopica precio",
+    "bosch gr 240 mira telescopica comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch gr 240 mira telescopica con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GR 240",
+    "Bosch GR 500",
+    "Bosch GRL 400 H"
+  ],
+  "laserSpecBadge": {
+    "category": "Mira Telescópica de Obra",
+    "range": "Hasta 2,4 m (2 tramos)",
+    "precision": "Escala mm + Desviación 0",
+    "beamType": "Compatible Receptores / Ópticos",
+    "powerSource": "Aluminio Anodizado (Sin baterías)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Bosch Professional GR 240 es la mira telescópica de 2,4 metros más equilibrada para trabajar con niveles láser rotativos y receptores electrónicos en soleras, encofrados y replanteo de obra. Fabricada en aluminio anodizado de dos tramos con burbuja circular integrada, ofrece una cara frontal con escala en milímetros y una escala trasera deslizante de desviación cero (+/-) que permite leer directamente cuántos centímetros sobran o faltan sin hacer restas mentales.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Bosch GR 240 frente a la mira de 5 metros y su socio láser habitual",
+    "headers": ["Modelo", "Longitud / Alcance", "Tramos / Escalas", "Uso Principal", "Peso / Material"],
+    "rows": [
+      ["Bosch GR 240", "1,30 – 2,40 m", "2 tramos / mm + escala +/- cero", "Receptores láser y soleras", "1,0 kg / Aluminio anodizado"],
+      ["Bosch GR 500", "1,22 – 5,00 m", "5 tramos / cm + E-topografía", "Niveles ópticos y excavaciones", "1,5 kg / Aluminio anodizado"],
+      ["Bosch GRL 400 H", "400 m (diámetro láser)", "Rotativo H + Receptor LR 1", "Emisor compatible con GR 240", "2,0 kg / IP56"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GR 240",
+      "badge": "Modelo Analizado",
+      "bestFor": "Operarios de niveles láser rotativos, control de soleras, rellenos de zahorra y comprobación rápida de rasantes",
+      "rangeSpec": "2,40 m máx.",
+      "precisionSpec": "Lectura en mm / +/-",
+      "beamSpec": "Doble cara (mm + Desviación)",
+      "powerSpec": "2 tramos telescópicos",
+      "priceRange": "55–75 €/$",
+      "keySpecs": ["Escala de desviación cero (+/-)", "Burbuja circular de aplome", "Funda de transporte incluida"],
+      "pros": [
+        "Su escala trasera deslizante (+/-) permite fijar el cero en la cota objetivo y leer el error directo en milímetros",
+        "Solo dos tramos telescópicos: cero holguras molestas al moverla rápido por la obra y muy ligera (1 kg)",
+        "Perfil rectangular rígido compatible con casi todas las mordazas de receptores Bosch, Leica, Topcon y DeWalt"
+      ],
+      "cons": [
+        "Sus 2,4 metros se quedan cortos en zanjas profundas de saneamiento o taludes con desniveles superiores a 2 metros",
+        "No incluye escala topográfica tipo E para lecturas rápidas a más de 40 metros con nivel óptico clásico"
+      ],
+      "analysis": "La Bosch GR 240 está diseñada específicamente pensando en quien usa un receptor láser sobre una losa, un patio o una cimentación superficial. Mientras que las miras topográficas de 5 metros están pensadas para mirar por el ocular de un nivel óptico a 60 metros, en el día a día con un láser rotativo rara vez necesitas estirar la regla por encima de la cabeza. Con la GR 240 tienes una longitud plegada cómoda de 1,30 metros y una extensión máxima de 2,40 metros con un único botón de bloqueo metálico que no coge holgura con el polvo de obra. Su verdadero punto diferencial es la cinta métrica trasera con desplazamiento cero: apoyas la mira en el punto de referencia, centras el receptor al pitido continuo, igualas la escala en 0 y a partir de ese instante cualquier lectura sobre el terreno te dice exactamente '+15 mm' (sobra tierra) o '-20 mm' (falta relleno) sin tener que sacar la calculadora ni memorizar cotas.",
+      "queryES": "Bosch GR 240",
+      "queryUS": "Bosch GR 240 Grade Rod"
+    },
+    {
+      "name": "Bosch Professional GR 500",
+      "badge": "Para Zanjas y Ópticos",
+      "bestFor": "Movimiento de tierras, excavaciones profundas, saneamiento y niveles ópticos (GOL 20/26/32)",
+      "rangeSpec": "5,00 m máx.",
+      "precisionSpec": "Escala E + mm trasera",
+      "beamSpec": "5 tramos telescópicos",
+      "powerSpec": "Aluminio reforzado 1,5 kg",
+      "priceRange": "75–95 €/$",
+      "keySpecs": ["Alcance de hasta 5 metros", "Graduación E en bloques de 1 cm", "Nivel esférico incluido"],
+      "pros": [
+        "Alcanza zanjas y vaciados de sótano de hasta 4,5 metros de profundidad sin cambiar el láser de sitio",
+        "Cara frontal con patrón E de alto contraste ideal para lectura óptica a larga distancia"
+      ],
+      "cons": [
+        "Con cinco tramos y 5 metros desplegados flexa ligeramente con viento y es más lenta de recoger",
+        "Carece de la escala deslizante de desviación cero pensada para receptores láser"
+      ],
+      "analysis": "La Bosch GR 500 es la hermana mayor orientada a obra civil y nivelación óptica clásica. Si excavas zanjas de saneamiento, zapatas profundas o trabajas con un nivel óptico Bosch GOL o Topcon AT-B4, sus 5 metros de alcance y su graduación en E resultan indispensables. Sin embargo, para el 80% de las soleras, aceras y replanteos con láser rotativo en superficie, sus cuatro uniones telescópicas resultan más aparatosas que la GR 240.",
+      "queryES": "Bosch GR 500",
+      "queryUS": "Bosch GR 500 Measuring Rod"
+    },
+    {
+      "name": "Bosch Professional GRL 400 H",
+      "badge": "Socio Láser Ideal",
+      "bestFor": "Pareja natural de la GR 240 en kits de nivelación exterior horizontal hasta 400 metros",
+      "rangeSpec": "400 m (diámetro)",
+      "precisionSpec": "±0,08 mm/m",
+      "beamSpec": "Rotativo Rojo 635 nm + LR 1",
+      "powerSpec": "2× D / NiMH",
+      "priceRange": "520–630 €/$",
+      "keySpecs": ["Receptor LR 1 con mordaza", "Autonivelación horizontal ±5°", "Protección IP56"],
+      "pros": [
+        "El soporte del receptor LR 1 encaja con ajuste milimétrico sobre el perfil de la GR 240",
+        "Precisión de ±0,08 mm/m con alarma automática de choque (ADS)"
+      ],
+      "cons": [
+        "En muchos packs de Amazon se vende por separado respecto a la mira GR 240"
+      ],
+      "analysis": "La mira GR 240 cobra todo su sentido cuando se empareja con un emisor rotativo como el Bosch GRL 400 H (o equivalentes de Leica, Topcon o DeWalt). La mordaza del receptor LR 1 abraza el perfil de aluminio de la GR 240 sin resbalar, permitiendo subir o bajar el detector con una sola mano mientras mantienes la mira vertical gracias a su nivel esférico.",
+      "queryES": "Bosch GRL 400 H",
+      "queryUS": "Bosch GRL 400 H Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-aluminio-y-tramos",
+      "heading": "Construcción en aluminio anodizado y mecánica de dos tramos",
+      "level": 2,
+      "paragraphs": [
+        "En una obra real, una regla graduada pasa el día apoyada sobre grava, cemento húmedo, ferralla y dentro de la furgoneta junto a palas o puntales. Bosch fabrica la GR 240 con un perfil hueco de aluminio anodizado de sección rectangular reforzada que resiste golpes laterales sin abollarse con facilidad y no se oxida tras lavarla con manguera.",
+        "Al dividirse únicamente en dos tramos (1,30 m recogida y 2,40 m extendida por completo), se evita el principal defecto de las miras baratas de cuatro o cinco tramos: el juego mecánico en los encajes y los botones de bloqueo que se atascan con arena fina. El pestillo de enclavamiento de la GR 240 ofrece un clic sólido y mantiene la alineación rígida incluso con un receptor pesado sujeto arriba."
+      ],
+      "bullets": [
+        "Longitud mínima recogida: 1,30 m (cabe en la mayoría de furgonetas y maleteros con asiento abatible).",
+        "Peso ligero de 1,0 kg que reduce la fatiga cuando tomas decenas de puntos en una jornada.",
+        "Base inferior metálica plana preparada para apoyar en hormigón, adoquín o tierra compactada."
+      ]
+    },
+    {
+      "id": "como-usar-escala-desviacion-cero",
+      "heading": "El secreto de la escala de desviación cero (+/-) para receptores láser",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios primerizos solo miran la cara graduada en centímetros y milímetros de la GR 240, pero su verdadera ventaja está en el lateral o cara opuesta: la escala de corte y relleno (Cut & Fill) con referencia cero móvil.",
+        "El procedimiento en obra es inmediato: colocas la mira sobre tu cota maestra (por ejemplo, la cabeza de una estaca de rasante), deslizas el receptor hasta oír el pitido continuo del plano láser y, sin mover la mira, ajustas la cinta móvil de la GR 240 para que el '0' coincida con la marca del soporte. Desde ese momento, al caminar por el terreno, si el soporte marca '+3 cm' en zona roja o positiva sabes que debes rebajar 3 cm de tierra; si marca '-2 cm', debes aportar 2 cm de zahorra."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Aunque la tinta serigrafiada sobre el aluminio anodizado aguanta muy bien el roce, evita deslizar la mordaza del receptor apretada a medio roscar directamente sobre los números. Afloja siempre un par de vueltas el tornillo de la pinza antes de subir o bajar el detector por la mira."
+      }
+    },
+    {
+      "id": "compatibilidad-receptores-y-niveles-opticos",
+      "heading": "Compatibilidad con receptores de otras marcas y niveles ópticos",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente antes de comprar es si la Bosch GR 240 sirve únicamente para receptores azules de Bosch. La respuesta es no: su ancho de perfil estándar es totalmente compatible con las pinzas de sujeción de Leica (RE120/RE140/RE160), Topcon (LS-80X/LS-100D), DeWalt, Stanley, Hilti y receptores universales de Amazon como Huepar o Firecore.",
+        "También incluye una escala clásica en milímetros desde la base hacia arriba pensada para lecturas cercanas con niveles ópticos (tipo Bosch GOL 20 D o GOL 26 D) en distancias de hasta 30 o 40 metros, aunque si tu uso principal es topografía óptica a 80–100 metros te resultará más legible la graduación en bloques E de la Bosch GR 500."
+      ]
+    },
+    {
+      "id": "importancia-burbuja-esferica-integrada",
+      "heading": "Por qué la burbuja de aplome marca la diferencia en la precisión",
+      "level": 2,
+      "paragraphs": [
+        "De poco sirve tener un láser rotativo calibrado a ±0,08 mm/m si sostienes la mira inclinada 5 grados hacia delante o hacia un lado. Una inclinación aparentemente pequeña a 2 metros de altura introduce un error trigonométrico de casi 8 milímetros en la lectura de cota.",
+        "La Bosch GR 240 integra un nivel de burbuja circular (ojo de buey) en su cuerpo para que el operario mantenga la regla perfectamente vertical en cada punto de control. Es un detalle sencillo que garantiza repetibilidad entre distintos operarios de la cuadrilla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Bosch GR 240 vs GR 500: cuál comprar según tu trabajo",
+    "paragraphs": [
+      "Elige la Bosch GR 240 si trabajas principalmente con láser rotativo o láser de líneas con receptor en soleras, patios, pavimentación, jardinería, rampas y replanteo de estructuras sobre rasante. Es más rápida, más rígida, pesa medio kilo menos y su escala de desviación cero agiliza el trabajo en pareja.",
+      "Salta a la Bosch GR 500 únicamente si ejecutas excavaciones profundas de más de 2,4 metros de desnivel o si tu herramienta principal es un nivel óptico tradicional con el que necesitas leer bloques E desde larga distancia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Bosch GR 240 viene con el soporte para el receptor incluido?",
+      "answer": "No. La mira incluye su funda de transporte y el nivel esférico integrado, pero la mordaza o soporte de sujeción siempre viene incluida con el receptor láser (por ejemplo, con el Bosch LR 1, LR 6 o LR 7), ya que cada receptor tiene su propio rail trasero."
+    },
+    {
+      "question": "¿Sirve para el receptor Bosch LR 6 o LR 7 de niveles de líneas?",
+      "answer": "Sí, tanto la mordaza de los receptores para láser de líneas (LR 6, LR 7) como la de los receptores para láser rotativo (LR 1, LR 1G, LR 2) abrazan sin problema el perfil de aluminio de la GR 240."
+    },
+    {
+      "question": "¿Qué longitud tiene cuando está completamente plegada?",
+      "answer": "Mide aproximadamente 1,30 metros recogida, por lo que entra cómodamente en la zona de carga de cualquier furgoneta comercial o en el maletero de un coche familiar abatiendo un asiento."
+    },
+    {
+      "question": "¿Se borran los números con el roce de la mordaza?",
+      "answer": "Las escalas están protegidas en un perfil ligeramente rebajado respecto a las aristas exteriores de aluminio, lo que reduce mucho el desgaste directo por rozamiento si la transportas dentro de su funda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos"
+  ]
+}

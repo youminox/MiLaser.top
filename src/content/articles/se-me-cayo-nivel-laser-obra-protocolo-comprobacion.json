@@ -1,0 +1,209 @@
+{
+  "id": 272,
+  "slug": "se-me-cayo-nivel-laser-obra-protocolo-comprobacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Se Me Cayó el Nivel Láser en Obra: Protocolo Inmediato",
+  "metaDescription": "Lista de 5 comprobaciones rápidas (oscilación del péndulo, nitidez de torreta, test 180° y alerta CAL Guard) antes de seguir trabajando.",
+  "primaryKeyword": "se me cayo el nivel laser como saber si esta bien",
+  "secondaryKeywords": [
+    "se me cayo el nivel laser como saber si esta bien guia",
+    "se me cayo el nivel laser como saber si esta bien trucos obra",
+    "se me cayo el nivel laser como saber si esta bien paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver se me cayo el nivel laser como saber si esta bien con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "DeWalt DCE089D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Protocolo de Revisión",
+    "range": "Test a 5 – 10 m",
+    "precision": "Tolerancia ±0,3 mm/m",
+    "beamType": "Péndulo magnético",
+    "powerSource": "Diagnóstico en obra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu nivel láser acaba de caer al suelo en la obra, no lo uses para marcar cotas hasta completar cinco comprobaciones: 1) inspecciona cristales y torretas; 2) verifica que el péndulo oscile libremente sin roces ni ruidos metálicos; 3) comprueba si parpadea la alerta CAL Guard; 4) ejecuta un test de giro a 180° en el plano horizontal; y 5) verifica la plomada vertical con un hilo físico a 5 metros.",
+  "comparisonTable": {
+    "caption": "Lista de verificación rápida tras una caída del nivel láser",
+    "headers": [
+      "Paso",
+      "Qué comprobar",
+      "Señal de alarma (no seguir usando)",
+      "Tiempo estimado"
+    ],
+    "rows": [
+      [
+        "1. Inspección visual",
+        "Cristales de torretas 360°, juntas de goma y carcasa",
+        "Grieta en el prisma, humedad interna o carcasa abierta",
+        "30 segundos"
+      ],
+      [
+        "2. Juego del péndulo",
+        "Desbloqueo suave y amortiguación magnética en 3–4 s",
+        "Rozamiento, sonido de golpe seco o línea que tiembla sin parar",
+        "1 minuto"
+      ],
+      [
+        "3. Test horizontal 180°",
+        "Diferencia de altura de la línea entre dos paredes a 5 m",
+        "Desviación superior a 3 mm en total (1,5 mm/m × 2)",
+        "3 minutos"
+      ],
+      [
+        "4. Test vertical (plomada)",
+        "Comparación del haz vertical frente a plomada física de cordel",
+        "Separación superior a 1,5–2 mm en una altura de 2,5 m",
+        "3 minutos"
+      ],
+      [
+        "5. Alerta electrónica",
+        "Testigo LED CAL Guard (Bosch) o parpadeo fuera de rango",
+        "LED rojo intermitente tras encender en superficie plana",
+        "30 segundos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Con Alerta CAL Guard",
+      "bestFor": "Profesionales que necesitan un sistema electrónico que avise si el equipo sufrió un impacto grave",
+      "rangeSpec": "30 m (120 m receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Láser Verde",
+      "powerSpec": "Batería 12V / 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Monitorización CAL Guard",
+        "Bluetooth Levelling Remote",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Registra impactos fuertes y cambios de temperatura en memoria mediante LED rojo y app",
+        "Excelente precisión de ±0,2 mm/m para falsos techos y tabiquería de gran formato"
+      ],
+      "cons": [
+        "Precio elevado frente a modelos de gama media sin telemetría de impactos",
+        "Las torretas sobresalen y conviene protegerlas siempre en su maletín L-BOXX"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG incorpora una de las funciones más útiles en obra cuando varias personas manipulan la herramienta: el sistema CAL Guard. Un sensor interno monitoriza aceleraciones bruscas y caídas aunque el nivel estuviera apagado y con el péndulo bloqueado; si detecta un golpe por encima del umbral seguro, enciende un testigo rojo y te avisa en el móvil de que debes comprobar la calibración antes de fiarte de la línea.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Chasis Blindado de Obra",
+      "bestFor": "Instaladores que trabajan en altura y buscan máxima absorción de golpes",
+      "rangeSpec": "30 m (60 m receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Láser Verde",
+      "powerSpec": "Batería 12V XR",
+      "priceRange": "390–450 €/$",
+      "keySpecs": [
+        "Sobremoldeado goma gruesa",
+        "IP65 agua y polvo",
+        "Péndulo con bloqueo seguro"
+      ],
+      "pros": [
+        "Carcasa con goma de alto espesor y sellado IP65 diseñada para resistir caídas de hasta 1-2 metros",
+        "Base magnética integrada muy estable sobre perfiles metálicos de pladur"
+      ],
+      "cons": [
+        "No incluye alerta electrónica de registro de golpes como el sistema CAL Guard",
+        "Algo más voluminoso y pesado que otros niveles 3D compactos"
+      ],
+      "analysis": "Si sufres caídas frecuentes por trabajar en escaleras o andamios, el DeWalt DCE089D1G destaca por su chasis sobremoldeado y sellado IP65. Sus cristales están algo más protegidos por el reborde de goma que en otros niveles 3×360°, reduciendo el riesgo de rotura directa del prisma en un vuelco accidental sobre solera de hormigón.",
+      "queryES": "DeWalt DCE089D1G",
+      "queryUS": "DeWalt DW089LG 12V Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeros-auxilios-bloqueo-e-inspeccion",
+      "heading": "1. Bloquea el péndulo de inmediato e inspecciona cristales y chasis",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel láser autónomo suspende sus diodos y espejos sobre un péndulo con rodamientos de alta precisión. Si el aparato cae encendido (con el péndulo suelto), el latigazo interno multiplica el riesgo de doblar el eje o desprender un imán amortiguador. Si cae bloqueado, el impacto se reparte mejor, pero nunca des por hecho que ha salido ileso.",
+        "Antes de volver a encenderlo, desliza el interruptor a la posición de bloqueo y revisa las ventanas de salida del haz. Busca fisuras en el vidrio de las torretas, suciedad adherida en el prisma cónico o deformaciones en las esquinas de goma. Un cristal agrietado dispersa la luz y genera líneas dobles o borrosas a partir de los 4 metros."
+      ],
+      "bullets": [
+        "No sacudas el aparato para comprobar si suena algo suelto: podrías dañar los topes de goma internos.",
+        "Si cayó sobre barro o agua, seca el exterior con un paño limpio antes de abrir el compartimento de la batería."
+      ]
+    },
+    {
+      "id": "comprobacion-mecanica-pendulo-y-cal-guard",
+      "heading": "2. Comprueba la oscilación del péndulo y la alerta CAL Guard",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el nivel sobre una mesa firme o un trípode bien asentado y desbloquea el péndulo. Observa la línea proyectada en una pared a 3 o 4 metros: en condiciones normales, el haz debe oscilar suavemente dos o tres veces y quedar completamente quieto en menos de 4 segundos gracias a los imanes de Foucault.",
+        "Si la línea tarda más de 6 segundos en estabilizarse, vibra de forma errática o queda inclinada sin activar el parpadeo de fuera de rango, el rodamiento del péndulo está rozando o deformado. En modelos equipados con telemetría como Bosch CAL Guard, fíjate si el LED dedicado parpadea en rojo: indica que el acelerómetro interno registró una deceleración superior a la tolerancia de fábrica."
+      ]
+    },
+    {
+      "id": "test-horizontal-180-grados-en-obra",
+      "heading": "3. Test horizontal de 180 grados (el método de las dos paredes)",
+      "level": 2,
+      "paragraphs": [
+        "Este es el único método fiable en obra para saber si el plano horizontal sigue nivelado. Necesitas un pasillo o habitación de al menos 5 metros entre dos paredes paralelas (A y B). No necesitas saber si el suelo está a nivel, porque la prueba compara el láser contra sí mismo.",
+        "Sitúa el nivel a unos 60 cm de la pared A, mirando hacia ella. Enciéndelo, espera a que autonivele y marca con un lápiz fino el centro exacto de la línea horizontal en la pared A (Marca A1). Gira el aparato 180° sobre su eje vertical sin moverlo de sitio y marca la línea proyectada en la pared B opuesta (Marca B1). Ahora traslada el trípode y el láser al otro extremo, a 60 cm de la pared B. Apunta hacia B, ajusta la altura del trípode hasta que el haz coincida exactamente con B1, gira 180° hacia la pared A y haz una nueva marca (A2)."
+      ],
+      "callout": {
+        "label": "Cómo interpretar el resultado",
+        "text": "Mide con un metro la distancia vertical entre A1 y A2. Para un láser estándar de ±0,3 mm/m en una sala de 5 metros, la diferencia máxima admisible es de 3 mm (5 m × 0,3 mm/m × 2). Si supera los 4 mm, el nivel está descalibrado y no debes usarlo para techos ni alicatados."
+      }
+    },
+    {
+      "id": "test-vertical-y-nitidez-del-haz",
+      "heading": "4. Comprobación del plano vertical con plomada tradicional y nitidez",
+      "level": 2,
+      "paragraphs": [
+        "En niveles de líneas cruzadas o 3D, un golpe lateral puede dejar perfecto el plano horizontal pero inclinar el diodo vertical. Para verificarlo en tres minutos, cuelga una plomada física de albañil (un cordel con peso metálico) desde una altura mínima de 2,5 metros junto a una pared.",
+        "Proyecta el haz vertical del láser a unos 2 metros de distancia de forma que coincida con el cordel en la parte inferior. Si al mirar la parte superior el láser se separa más de 1,5 mm respecto al hilo físico, el diodo vertical o su espejo han sufrido un desplazamiento. Aprovecha también para revisar el grosor de la línea: si notas un halo fantasma paralelo al haz principal, el cristal de la torreta se ha movido."
+      ]
+    },
+    {
+      "id": "cuando-enviar-a-servicio-tecnico",
+      "heading": "5. Qué hacer si falla alguna prueba: servicio técnico frente a sustitución",
+      "level": 2,
+      "paragraphs": [
+        "Si el nivel supera los márgenes de tolerancia tras la caída, detén el replanteo de inmediato. Seguir trabajando con una desviación de 1 mm/m supone arrastrar 1 centímetro de error en una nave de 10 metros, lo que arruinará el encuentro de la perfilería de pladur o las juntas del suelo porcelánico.",
+        "Para equipos profesionales de marcas como Bosch, DeWalt, Leica, Hilti o Makita con precio superior a 250 €, merece la pena enviarlo al servicio técnico oficial para recalibración en banco óptico y sustitución de juntas IP. En modelos económicos de menos de 120 €, el coste de mano de obra y portes suele acercarse al de un equipo nuevo con garantía."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mi nivel láser se cayó apagado y con el péndulo bloqueado, puede haberse descalibrado?",
+      "answer": "Sí. Aunque el bloqueo protege los rodamientos principales del péndulo, un impacto fuerte sobre hormigón puede deformar ligeramente el soporte del diodo o mover el prisma cónico de la torreta. Haz siempre el test de las dos paredes antes de marcar."
+    },
+    {
+      "question": "¿Puedo usar un nivel de burbuja manual para comprobar si mi nivel láser está bien?",
+      "answer": "No es recomendable. Un nivel de burbuja de mano tiene una precisión habitual de ±0,5 a ±1,0 mm/m, que es peor que la de un nivel láser profesional (±0,2 a ±0,3 mm/m). El único método fiable en obra es el test de inversión de 180° o una plomada de gravedad."
+    },
+    {
+      "question": "¿Qué significa que la línea láser se vea más ancha o doble después de un golpe?",
+      "answer": "Suele indicar que el cristal protector de la ventana tiene una microfisura, que el espejo interno se ha desencajado parcialmente o que la lente colimadora del diodo se ha desplazado. Requiere reparación en servicio técnico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

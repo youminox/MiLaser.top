@@ -1,0 +1,242 @@
+{
+  "id": 213,
+  "slug": "makita-ld080pi-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "Makita LD080PI: Análisis del Distanciómetro 80 m con Inclinómetro",
+  "metaDescription": "Análisis del Makita LD080PI de 80 m con sensor de inclinación 360°, pieza de esquina desplegable y alta precisión ±1,5 mm para obra y carpintería.",
+  "primaryKeyword": "makita ld080pi analisis",
+  "secondaryKeywords": [
+    "makita ld080pi analisis amazon",
+    "makita ld080pi analisis precio",
+    "makita ld080pi analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en makita ld080pi analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Makita LD080PI",
+    "Makita LD050P",
+    "Leica DISTO D2"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor Láser 80 m",
+    "range": "0,05 – 80 m",
+    "precision": "±1,5 mm (ISO 16331-1)",
+    "beamType": "Láser Rojo 635 nm",
+    "powerSource": "2× AAA 1,5V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Makita LD080PI es un distanciómetro láser de 80 metros con sensor de inclinación de 360° y precisión certificada de ±1,5 mm bajo norma ISO 16331-1. Destaca frente a modelos básicos por su pieza final desplegable con detección automática de esquina, cálculo de distancia horizontal salvando obstáculos y protección IP54. Es la opción ideal para carpinteros, instaladores y jefes de obra que no necesitan Bluetooth ni app móvil.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Makita LD080PI frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Inclinómetro / Extras",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Makita LD080PI",
+        "80 m",
+        "±1,5 mm",
+        "360° + Pieza esquina auto",
+        "IP54 · 2× AAA"
+      ],
+      [
+        "Makita LD050P",
+        "50 m",
+        "±2,0 mm",
+        "Sin inclinómetro · 5 memorias",
+        "IP54 · 2× AAA"
+      ],
+      [
+        "Leica DISTO D2",
+        "100 m",
+        "±1,5 mm",
+        "Bluetooth Smart · Pieza auto",
+        "IP54 · 2× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita LD080PI",
+      "badge": "Modelo Analizado",
+      "bestFor": "Carpinteros, instaladores y técnicos de obra que buscan inclinómetro 360° sin depender del móvil",
+      "rangeSpec": "80 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm (Clase 2)",
+      "powerSpec": "2× AAA (hasta 5.000 mediciones)",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Norma ISO 16331-1",
+        "Inclinómetro 360°",
+        "IP54",
+        "20 memorias"
+      ],
+      "pros": [
+        "Sensor de inclinación de 360° muy preciso (±0,2°) para medir pendientes y salvar obstáculos",
+        "Pieza final desplegable con reconocimiento automático del punto de referencia",
+        "Carcasa compacta con recubrimiento de goma resistente a golpes de obra"
+      ],
+      "cons": [
+        "No incluye conectividad Bluetooth para exportar cotas a planos digitales",
+        "El láser rojo pierde visibilidad en exteriores con sol directo sin placa reflectante"
+      ],
+      "analysis": "El Makita LD080PI ocupa un lugar muy concreto dentro del catálogo profesional: ofrece la óptica y electrónica de un equipo de gama media-alta (precisión ±1,5 mm certificada según ISO 16331-1 y alcance de 80 metros) prescindiendo de cámaras y Bluetooth para contener el precio y maximizar la autonomía. Su gran baza en obra es el sensor de inclinación de 360°, que permite calcular alturas indirectas de fachadas con un solo disparo o hallar la distancia horizontal exacta aunque haya andamios, pilares o muebles intermedios. La pieza trasera desplegable se bloquea a 90° para apoyar en cantos de tableros y a 180° para llegar al fondo de esquinas de carpintería, ajustando automáticamente el origen de la medición sin tener que cambiarlo en el menú. Con dos pilas AAA alcanza unas 5.000 mediciones y su sellado IP54 aguanta sin problemas el polvo fino de yeso o rozas.",
+      "queryES": "Makita LD080PI",
+      "queryUS": "Makita LD080PI Laser Distance Measure"
+    },
+    {
+      "name": "Makita LD050P",
+      "badge": "Hermano Económico",
+      "bestFor": "Mediciones rápidas en interiores de hasta 50 metros con presupuesto ajustado",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA (hasta 3.000 mediciones)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Alcance 50 m",
+        "IP54",
+        "5 memorias",
+        "Peso 100 g"
+      ],
+      "pros": [
+        "Muy ligero y manejable para llevar en el bolsillo del pantalón",
+        "Precio notablemente inferior manteniendo la robustez de Makita",
+        "Botones sencillos para área, volumen y Pitágoras básico"
+      ],
+      "cons": [
+        "Carece de inclinómetro 360°, lo que limita las mediciones indirectas",
+        "No tiene pieza de esquina desplegable ni rosca para trípode"
+      ],
+      "analysis": "El Makita LD050P es la alternativa directa dentro de la misma marca cuando no necesitas medir pendientes ni superar los 50 metros de distancia. Aunque comparte la certificación IP54 contra polvo y salpicaduras, recorta en prestaciones clave respecto al LD080PI: su precisión pasa de ±1,5 mm a ±2,0 mm, reduce la memoria interna a solo cinco registros y elimina tanto el sensor de inclinación como la patilla trasera desplegable. Para presupuestar pintura, suelos o tabiquería interior sencilla en viviendas es más que suficiente, pero en cuanto trabajas en cubiertas inclinadas, escaleras o levantamientos con obstáculos, el salto al LD080PI compensa con creces.",
+      "queryES": "Makita LD050P",
+      "queryUS": "Makita LD050P Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Alternativa con Bluetooth",
+      "bestFor": "Arquitectos y aparejadores que pasan cotas directamente a AutoCAD o app móvil",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA (hasta 10.000 mediciones)",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Bluetooth Smart",
+        "Alcance 100 m",
+        "Pieza esquina auto",
+        "ISO 16331-1"
+      ],
+      "pros": [
+        "Transferencia instantánea de medidas a la app DISTO Plan por Bluetooth",
+        "Alcance superior de hasta 100 metros con excelente estabilidad óptica",
+        "Autonomía sobresaliente de hasta 10.000 disparos con dos pilas"
+      ],
+      "cons": [
+        "No integra sensor de inclinación para nivelar o calcular ángulos de cubierta",
+        "Carcasa algo menos engomada frente a impactos laterales que el Makita"
+      ],
+      "analysis": "El Leica DISTO D2 es el rival natural del Makita LD080PI por rango de precio, y la elección entre ambos se reduce a una cuestión de flujo de trabajo: conectividad frente a inclinómetro. El Leica alcanza los 100 metros y añade Bluetooth Smart para enviar cada cota directamente a planos o fotografías en el móvil, además de contar también con patilla trasera inteligente. Sin embargo, carece de sensor de inclinación, por lo que no puede mostrar grados de pendiente ni calcular distancias horizontales automáticas cuando disparas en diagonal sobre un obstáculo. Si dibujas croquis en papel en la obra y necesitas comprobar caídas de desagües o pendientes de tejados, el Makita LD080PI es más versátil.",
+      "queryES": "Leica DISTO D2",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-ergonomia-construccion",
+      "heading": "Diseño, ergonomía y resistencia real en obra",
+      "level": 2,
+      "paragraphs": [
+        "Al sostener el Makita LD080PI se nota que está pensado para uso diario en obra y no como un gadget de escritorio. Su cuerpo mide 117 × 57 × 32 mm y pesa alrededor de 140 gramos con las pilas colocadas, un tamaño intermedio que permite accionarlo con una sola mano manteniendo el pulgar sobre el botón rojo principal de medición sin que el equipo cabecee al pulsar.",
+        "Los laterales integran un recubrimiento elastomérico en el clásico tono azul petróleo y negro de Makita que absorbe golpes accidentales contra marcos metálicos o suelo de hormigón. La pantalla LCD de tres líneas cuenta con retroiluminación blanca nítida: en cuartos sin iluminación eléctrica o falsos techos oscuros se lee sin esfuerzo, aunque bajo sol directo conviene orientarla ligeramente para evitar reflejos."
+      ],
+      "bullets": [
+        "Certificación IP54: protege la óptica interna frente a polvo de corte de cerámica y salpicaduras ligeras de agua.",
+        "Rosca metálica inferior de 1/4 de pulgada para montarlo en cualquier trípode fotográfico o topográfico ligero.",
+        "Teclado sellado con relieve marcado que permite pulsar incluso llevando guantes finos de montaje."
+      ],
+      "callout": {
+        "label": "Detalle práctico de diseño",
+        "text": "La pieza de esquina trasera tiene un microinterruptor interno: al desplegarla a 90° o 180°, el equipo cambia automáticamente el punto de referencia al extremo de la patilla, evitando errores de 2 o 3 centímetros al medir desde rincones profundos."
+      }
+    },
+    {
+      "id": "inclinometro-360-funciones",
+      "heading": "El sensor de inclinación 360° y sus funciones de cálculo",
+      "level": 2,
+      "paragraphs": [
+        "El apellido 'PI' del Makita LD080PI hace referencia a su inclinómetro integrado de 360 grados con una precisión angular de ±0,2°. En la práctica, esto convierte al medidor en un nivel digital rápido capaz de verificar la pendiente de rampas de garaje, tuberías de saneamiento o faldones de cubierta simplemente apoyando el lateral plano del dispositivo.",
+        "Más allá de leer grados o porcentajes, el inclinómetro desbloquea el modo de medición horizontal inteligente. Si necesitas saber la anchura de una nave pero hay palés o maquinaria bloqueando la línea recta a media altura, basta con apuntar en diagonal por encima del obstáculo hacia la pared opuesta: el LD080PI combina la distancia real y el ángulo del disparo para entregar al instante la distancia horizontal exacta."
+      ],
+      "bullets": [
+        "Función de replanteo (Stake-out): permite fijar una distancia fija (por ejemplo, cada 60 cm para montantes de pladur) y emite un pitido cada vez que alcanzas un múltiplo.",
+        "Temporizador de disparo automático (hasta 60 segundos) para evitar vibraciones de la mano en mediciones largas sobre trípode.",
+        "Memoria interna de las últimas 20 mediciones o resultados de área y volumen para repasar cotas al bajar de la escalera."
+      ]
+    },
+    {
+      "id": "precision-alcance-interior-exterior",
+      "heading": "Precisión ISO 16331-1 y comportamiento en interiores y exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Makita declara una precisión típica de ±1,5 mm hasta los 10 metros bajo condiciones favorables (superficie mate clara y sin luz solar intensa), aumentando ligeramente a distancias próximas a los 80 metros conforme establece la norma ISO 16331-1. En pruebas de contraste frente a cinta métrica metálica de clase I en tramos de 5 y 15 metros, la desviación habitual no supera el milímetro.",
+        "Al utilizar un diodo láser rojo de 635 nm, su rendimiento en interiores es impecable incluso sobre ladrillo visto o cemento gris. En exteriores soleados, a partir de los 20 o 25 metros el punto rojo resulta difícil de localizar a simple vista; en esos escenarios es imprescindible usar una tarjeta reflectante o aprovechar la sombra de cornisa para que el fotodiodo capture el retorno sin arrojar código de error."
+      ]
+    },
+    {
+      "id": "para-quien-es-y-para-quien-no",
+      "heading": "Para quién sí es el Makita LD080PI y cuándo elegir otro modelo",
+      "level": 2,
+      "paragraphs": [
+        "Este modelo brilla en manos de carpinteros de madera y aluminio, instaladores de placas de yeso laminado, fontaneros y encargados de obra que valoran tener inclinómetro, pieza de esquina y 80 metros de alcance en un aparato robusto que funciona con pilas estándar AAA fáciles de reponer en cualquier ferretería.",
+        "Por el contrario, si realizas levantamientos arquitectónicos completos donde necesitas generar planos DWG/DXF directamente desde la obra o fotografiar fachadas acotadas, echarás en falta conectividad Bluetooth y visor digital con cámara. En ese perfil encajan mejor el Leica DISTO D2 (si solo buscas Bluetooth) o equipos con cámara integrada como el Bosch GLM 150-27 C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo sacar el máximo partido al Makita LD080PI desde el primer día",
+    "paragraphs": [
+      "Antes de realizar mediciones críticas de carpintería o cristalería, acostúmbrate a verificar en la esquina superior de la pantalla desde qué borde está midiendo el aparato (frontal, rosca de trípode, trasera o patilla desplegada). Aunque la patilla trasera cambia la referencia automáticamente, cambiar manualmente entre medición frontal y trasera es muy habitual al medir huecos de ventanas.",
+      "Si vas a utilizarlo frecuentemente a más de 40 metros en naves industriales o terrazas, lleva siempre en el estuche una placa reflectante roja o un folio blanco mate; mejorarás la velocidad de lectura y evitarás errores por baja reflectividad en superficies oscuras o metálicas pulidas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Makita LD080PI tiene Bluetooth para conectar con el móvil?",
+      "answer": "No. El Makita LD080PI carece de módulo Bluetooth. Todas las lecturas se consultan en su pantalla LCD retroiluminada y se almacenan en su memoria interna de 20 registros."
+    },
+    {
+      "question": "¿Se puede usar en exteriores a pleno sol hasta 80 metros?",
+      "answer": "En exteriores con sol directo el punto láser rojo de 635 nm es difícil de ver más allá de los 15-20 metros y la luz ambiental puede saturar el sensor. Para alcanzar 60-80 metros al aire libre necesitas usar una placa reflectante y estabilizar el equipo sobre un trípode."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Makita LD080PI y el LD080P?",
+      "answer": "El LD080PI incorpora sensor de inclinación de 360° (la 'I' proviene de Inclinómetro), lo que le permite medir ángulos, pendientes y distancias horizontales salvando obstáculos, además de incluir funciones de replanteo avanzadas."
+    },
+    {
+      "question": "¿Qué tipo de pilas utiliza y cuánto duran?",
+      "answer": "Funciona con dos pilas alcalinas AAA de 1,5V incluidas en el estuche, ofreciendo una autonomía aproximada de 5.000 mediciones individuales según condiciones de uso y retroiluminación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

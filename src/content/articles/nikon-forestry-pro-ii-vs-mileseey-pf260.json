@@ -1,0 +1,197 @@
+{
+  "id": 197,
+  "slug": "nikon-forestry-pro-ii-vs-mileseey-pf260",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Nikon Forestry Pro II vs Mileseey PF260: Pro vs Económico",
+  "metaDescription": "Comparativa de óptica, medición de alturas de 3 puntos, pantalla exterior y presupuesto entre Nikon Forestry Pro II y Mileseey PF260 Tour.",
+  "primaryKeyword": "nikon forestry pro ii vs mileseey pf260",
+  "secondaryKeywords": [
+    "nikon forestry pro ii vs mileseey pf260 amazon",
+    "nikon forestry pro ii vs mileseey pf260 precio",
+    "nikon forestry pro ii vs mileseey pf260 comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en nikon forestry pro ii vs mileseey pf260 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Nikon Forestry Pro II",
+    "Mileseey PF260 Tour"
+  ],
+  "laserSpecBadge": {
+    "category": "Telémetros Ópticos / Forestal",
+    "range": "600 m vs 1600 m",
+    "precision": "±0,3 m vs ±0,5 m",
+    "beamType": "Láser IR 905 nm Clase 1",
+    "powerSource": "CR2 3V / Li-Ion USB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Nikon Forestry Pro II es la referencia profesional para inventarios forestales, medición de copas en 3 puntos y trabajos con lluvia gracias a su óptica de 6x, pantalla lateral retroiluminada y algoritmo Hyper Read de 0,3 s. El Mileseey PF260 Tour cuesta menos de un tercio y ofrece buen alcance en golf o topografía básica, pero carece de lectura de altura por 3 puntos y pantalla externa.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Nikon Forestry Pro II vs Mileseey PF260 Tour",
+    "headers": [
+      "Parámetro",
+      "Nikon Forestry Pro II",
+      "Mileseey PF260 Tour"
+    ],
+    "rows": [
+      ["Alcance máximo nominal", "7,5 – 1.600 m", "5 – 600 m (versión PF260 estándar/Tour)"],
+      ["Precisión de distancia", "±0,3 m (<1.000 m) / ±1,0 m (≥1.000 m)", "±0,5 m (hasta 600 m)"],
+      ["Aumentos y óptica", "6× (objetivo 21 mm, multitratada)", "6× (objetivo 24 mm, revestimiento básico)"],
+      ["Medición de altura 3 puntos", "Sí (base + copa, incluso con base oculta)", "No (solo altura por 2 puntos / ángulo)"],
+      ["Doble pantalla LCD externa", "Sí (panel lateral retroiluminado + interno)", "No (solo lectura en visor ocular)"],
+      ["Prioridad de objetivo", "Primer objeto y objeto más lejano", "Bloqueo de mástil / primer objeto"],
+      ["Resistencia climática", "Impermeable IPX4 / cámara estanca con nitrógeno", "IP54 (salpicaduras ligeras)"],
+      ["Alimentación", "1× pila de litio CR2 (3 V)", "Batería recargable USB / CR2 según lote"],
+      ["Precio orientativo", "420–490 €/$", "95–130 €/$"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nikon Forestry Pro II",
+      "badge": "Referencia Forestal Pro",
+      "bestFor": "Ingenieros forestales, tasadores, arboristas y tendidos eléctricos",
+      "rangeSpec": "7,5 – 1.600 m",
+      "precisionSpec": "±0,3 m",
+      "beamSpec": "IR 905 nm Clase 1",
+      "powerSpec": "1× CR2 (3 V)",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Cálculo de altura por 3 puntos (base-copa-distancia horizontal)",
+        "Pantalla lateral externa retroiluminada con registro de 250 mediciones",
+        "Respuesta Hyper Read de 0,3 segundos y prioridad de primer/último blanco"
+      ],
+      "pros": [
+        "La medición en 3 puntos permite calcular la altura exacta de un árbol aunque la base esté tapada por maleza",
+        "La pantalla lateral ahorra apartar el ojo o dictar datos a un compañero: muestra altura, distancia horizontal, ángulo e inclinación a la vez",
+        "Óptica Nikon luminosa y libre de empañamiento interno gracias al sellado con gas nitrógeno"
+      ],
+      "cons": [
+        "Precio elevado si solo necesitas medir distancias puntuales en campo abierto",
+        "No incluye rosca de trípode integrada en el cuerpo (exige adaptador externo)"
+      ],
+      "analysis": "El Nikon Forestry Pro II está diseñado específicamente para resolver el problema clásico del trabajo en bosque denso: medir un árbol cuando ramas y arbustos se interponen entre tu ojo y el tronco. Su selector de prioridad al blanco más lejano atraviesa huecos entre el follaje y descarta las hojas cercanas, mientras que la función de altura en tres puntos calcula la elevación real combinando una lectura horizontal al tronco con dos lecturas angulares a la base y a la copa. La pantalla LCD lateral retroiluminada marca una diferencia operativa enorme en jornadas de inventario: miras por el ocular, disparas en 0,3 segundos y lees la ficha completa en el costado sin perder el ritmo de marcha ni depender de iluminación natural.",
+      "queryES": "Nikon Forestry Pro II telemetro laser",
+      "queryUS": "Nikon Forestry Pro II Laser Rangefinder"
+    },
+    {
+      "name": "Mileseey PF260 Tour",
+      "badge": "Mejor Económico",
+      "bestFor": "Golf, inspección básica de fincas, postes y presupuestos ajustados",
+      "rangeSpec": "5 – 600 m",
+      "precisionSpec": "±0,5 m",
+      "beamSpec": "IR 905 nm Clase 1",
+      "powerSpec": "Batería recargable Li-Ion USB-C",
+      "priceRange": "95–130 €/$",
+      "keySpecs": [
+        "Medición de distancia lineal, horizontal, vertical y ángulo",
+        "Modo vibración al bloquear el objetivo (Flag Lock)",
+        "Cuerpo compacto ligero con batería recargable por USB"
+      ],
+      "pros": [
+        "Cuesta casi cuatro veces menos que el Nikon y ofrece mediciones fiables en campo abierto hasta 400–500 m",
+        "Batería recargable por USB que evita comprar pilas CR2 específicas",
+        "Incluye modo de dos puntos para estimar altura vertical rápida de postes o fachadas"
+      ],
+      "cons": [
+        "Sin modo de altura por 3 puntos ni selector de blanco lejano para atravesar matorral",
+        "Sin pantalla externa: obliga a anotar cada dato mirando por el ocular",
+        "Óptica menos contrastada al amanecer, al atardecer o bajo dosel arbóreo cerrado"
+      ],
+      "analysis": "El Mileseey PF260 Tour nació como un telémetro híbrido orientado a golf y uso exterior general, y ahí es donde brilla por relación coste-prestación. Permite medir distancia inclinada, distancia horizontal reducida y altura vertical de forma directa apuntando a la parte superior de un poste o edificio (método de dos puntos), además de incorporar vibración al fijar objetivos estrechos. Sin embargo, cuando lo llevas a un entorno forestal cerrado o necesitas documentar 150 árboles en una mañana, sus limitaciones aparecen rápido: no dispone de pantalla lateral, no guarda historial interno y le cuesta discriminar un tronco detrás de ramas bajas si no hay un hueco limpio.",
+      "queryES": "Mileseey PF260 telemetro laser",
+      "queryUS": "Mileseey PF260 Golf Laser Rangefinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-altura-2-puntos-vs-3-puntos",
+      "heading": "Altura en 2 puntos vs 3 puntos: la diferencia clave en campo",
+      "level": 2,
+      "paragraphs": [
+        "La confusión más común al comparar un telémetro forestal profesional como el Nikon Forestry Pro II con un modelo económico tipo Mileseey PF260 radica en cómo calculan la altura. El Mileseey utiliza trigonometría básica de dos pasos (o un solo disparo vertical desde el nivel del ojo), asumiendo que el suelo es plano o que puedes ver claramente la base y la copa desde el mismo plano.",
+        "El Nikon incorpora el modo de medición en 3 puntos, indispensable en silvicultura y tendidos eléctricos. Primero disparas al tronco a una altura despejada para fijar la distancia horizontal exacta; después apuntas a la base (aunque esté tapada por zarzas, solo necesitas el ángulo) y finalmente a la copa. El procesador calcula la altura real sin que la pendiente del terreno distorsione el resultado."
+      ],
+      "bullets": [
+        "En terreno llano y con visibilidad total (postes, torres de telecomunicaciones, fachadas): el sistema de 2 puntos del Mileseey resuelve el trabajo con un error de ±0,5 m.",
+        "En laderas con desnivel o bosque cerrado con sotobosque: el sistema de 3 puntos del Nikon evita errores de varios metros al separar la lectura de distancia de las lecturas angulares.",
+        "Además, el Nikon permite medir separación vertical entre dos puntos elevados (por ejemplo, distancia entre dos cables de alta tensión o altura de copa viva)."
+      ]
+    },
+    {
+      "id": "optica-velocidad-lectura-pantalla",
+      "heading": "Óptica, velocidad de disparo y comodidad de pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos equipos declaran 6 aumentos, la diferencia óptica se nota en cuanto baja la luz o hay niebla ligera. El tratamiento multicapa de las lentes Nikon entrega mayor contraste en fondos oscuros de corteza y follaje, algo fundamental para distinguir exactamente dónde termina la yema apical de un pino a 60 metros.",
+        "En ergonomía de campo, la pantalla LCD lateral del Forestry Pro II marca la diferencia frente a cualquier telémetro monocular convencional. Puedes realizar cuatro disparos seguidos y consultar todos los parámetros simultáneamente en el lateral del cuerpo, incluso con lluvia fina gracias a su sellado impermeable y cámara óptica rellena de nitrógeno."
+      ],
+      "callout": {
+        "label": "Criterio de compra",
+        "text": "Si vas a medir más de 30 objetivos por jornada o trabajas con lluvia frecuente, la pantalla lateral y el sellado del Nikon amortizan la diferencia de precio en pocos proyectos."
+      }
+    },
+    {
+      "id": "alcance-real-y-prioridad-objetivo",
+      "heading": "Alcance real y discriminación de ramas intermedias",
+      "level": 2,
+      "paragraphs": [
+        "El alcance nominal de 1.600 metros del Nikon frente a los 600 metros del Mileseey no significa que vayas a medir árboles a un kilómetro y medio; ningún ojo distingue un tronco individual a esa distancia con 6 aumentos. La ventaja real de esa potencia emisora extra es su capacidad para devolver señal sobre superficies poco reflectantes (corteza húmeda, roca oscura) a 150 o 300 metros.",
+        "Igualmente decisivo es el selector de prioridad de blanco. El Mileseey PF260 prioriza el primer objeto que intercepta el haz (pensado para cazar la bandera de golf delante de los árboles del fondo). El Nikon incluye conmutador entre primer objetivo y objetivo más lejano: en modo lejano ignora las ramas que cruzan por delante y devuelve la distancia al tronco principal."
+      ]
+    },
+    {
+      "id": "veredicto-segun-perfil-comprador",
+      "heading": "Veredicto: cuándo elegir Nikon Forestry Pro II y cuándo Mileseey PF260",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre ambos modelos no se decide por cuál es mejor en abstracto, sino por el tipo de obstáculo visual y la frecuencia de uso. Pagar más de 400 euros por el Nikon no tiene sentido si solo quieres comprobar la longitud de una parcela despejada o la altura aproximada de un mástil dos veces al mes.",
+        "Por el contrario, intentar realizar inventarios dasométricos, peritajes de arbolado urbano o inspecciones de líneas eléctricas con un telémetro sin modo de 3 puntos ni prioridad al blanco lejano acaba generando mediciones erráticas y pérdida de tiempo en campo."
+      ],
+      "bullets": [
+        "Compra el Nikon Forestry Pro II si eres ingeniero forestal, técnico de medio ambiente, arborista profesional o inspector de líneas eléctricas y necesitas altura en 3 puntos, registro de 250 datos y trabajo fiable bajo lluvia.",
+        "Compra el Mileseey PF260 Tour si buscas un telémetro económico y ligero para golf, medición rápida de fincas abiertas, cálculo de distancias hasta 400 m o estimaciones ocasionales de altura en terreno despejado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un telémetro óptico de exteriores",
+    "paragraphs": [
+      "Antes de decidirte por un telémetro óptico, verifica si necesitas distancia reducida a la horizontal (compensación por ángulo) o únicamente distancia lineal directa. En topografía expedita y tasación de terrenos con pendiente, medir sin compensación angular sobreestima la superficie real de la parcela.",
+      "Comprueba también el tipo de alimentación y la disponibilidad de repuestos. Las pilas CR2 ofrecen excelente rendimiento en frío extremo frente a algunas baterías de litio integradas, aunque los equipos USB-C como el Mileseey resultan más cómodos si trabajas cerca de vehículo o oficina y no quieres depender de pilas especiales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Mileseey PF260 sirve para medir la altura de árboles en un bosque?",
+      "answer": "Solo de forma aproximada si el árbol está aislado y ves perfectamente su base y su copa desde un terreno llano. Al no contar con medición de 3 puntos ni prioridad de objetivo lejano, falla con facilidad si hay maleza en la base o ramas entre medias."
+    },
+    {
+      "question": "¿Qué alcance real tiene el Nikon Forestry Pro II sobre un tronco de árbol?",
+      "answer": "Aunque su alcance máximo sobre dianas reflectantes es de 1.600 metros, sobre cortezas oscuras y húmedas en bosque ofrece lecturas muy fiables entre 300 y 600 metros sin necesidad de trípode."
+    },
+    {
+      "question": "¿Puedo usar alguno de estos dos telémetros en interiores de obra?",
+      "answer": "No son recomendables para interiores. El Nikon tiene una distancia mínima de medición de 7,5 metros y el Mileseey de 5 metros, con precisiones de ±30 a ±50 cm; para reformas o arquitectura debes usar un distanciómetro láser de mano con precisión milimétrica."
+    },
+    {
+      "question": "¿El Nikon Forestry Pro II permite exportar los 250 datos por Bluetooth?",
+      "answer": "No, el registro de hasta 250 mediciones del Nikon Forestry Pro II se consulta directamente en su pantalla LCD lateral para transcribirlo o revisarlo en campo, no incluye conectividad Bluetooth."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "diferencia-medidor-laser-arquitectura-vs-telemetro-optico",
+    "como-medir-altura-arbol-poste-telemetro-laser-3-puntos"
+  ]
+}

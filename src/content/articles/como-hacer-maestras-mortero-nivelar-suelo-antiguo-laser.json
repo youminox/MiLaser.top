@@ -1,0 +1,198 @@
+{
+  "id": 108,
+  "slug": "como-hacer-maestras-mortero-nivelar-suelo-antiguo-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Comprobar Desniveles y Hacer Maestras de Suelo con Láser",
+  "metaDescription": "Mapea la cota alta y baja de una estancia en 5 minutos proyectando un plano 360° y midiendo hacia el pavimento en cuadrícula.",
+  "primaryKeyword": "como nivelar un suelo antiguo con nivel laser",
+  "secondaryKeywords": [
+    "como nivelar un suelo antiguo con nivel laser guia",
+    "como nivelar un suelo antiguo con nivel laser trucos obra",
+    "como nivelar un suelo antiguo con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como nivelar un suelo antiguo con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar FL360G",
+    "Huepar S04CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Albañilería y Solados con Láser 360°",
+    "range": "20 – 30 m",
+    "precision": "±2 – 3 mm / 10 m",
+    "beamType": "Plano Horizontal 360° (Verde)",
+    "powerSource": "Batería Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar desniveles y ejecutar maestras de mortero en un suelo antiguo, coloca un nivel láser 360° en una esquina fija y proyecta un plano horizontal continuo a unos 50 cm del suelo. Mide con un metro en cuadrícula desde el haz hasta el pavimento para localizar la cota más alta (menor lectura en cm) y fija tus maestras tomando esa cota más el espesor mínimo de recrecido.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Huepar FL360G",
+      "badge": "Especial Solados (Base Baja)",
+      "bestFor": "Proyectar el plano horizontal a escasos centímetros del suelo o hacer maestras directas",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±3 mm / 10 m",
+      "beamSpec": "Láser Verde 360° (1 plano bajo)",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Torreta inferior muy próxima al pavimento",
+        "Plano horizontal completo 360°",
+        "Base elevadora incluida"
+      ],
+      "pros": [
+        "Permite medir directamente con una regla corta sin agacharse en exceso",
+        "Precio contenido si solo necesitas el plano horizontal de suelos"
+      ],
+      "cons": [
+        "Sin planos verticales para alinear tabiques o azulejos en esquina"
+      ],
+      "analysis": "El Huepar FL360G está optimizado para albañilería de suelos y rodapiés gracias a su diodo horizontal situado en la parte inferior del chasis. Al proyectar un anillo verde de 360° continuo por toda la habitación, puedes recorrer la estancia con un flexómetro y mapear la panza del forjado antiguo sin girar el láser ni una sola vez.",
+      "queryES": "Huepar FL360G nivel laser",
+      "queryUS": "Huepar FL360G 360 floor laser level"
+    },
+    {
+      "name": "Huepar S04CG",
+      "badge": "4D Profesional (Suelo + Techo)",
+      "bestFor": "Reformas integrales donde además de maestras de suelo vas a alicatar y escuadrar",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±2 mm / 10 m",
+      "beamSpec": "Láser Verde 4×360° (4D)",
+      "powerSpec": "Batería Li-Ion + Pilas AA",
+      "priceRange": "210–250 €/$",
+      "keySpecs": [
+        "Línea inferior a ras de suelo (1-2 cm)",
+        "Base elevadora micrométrica de aluminio",
+        "Pantalla LCD y control remoto"
+      ],
+      "pros": [
+        "La línea inferior 360° permite enrasar directamente el paso de la regla sobre las maestras",
+        "Incluye dos planos verticales a 90° para replantear baldosas tras nivelar"
+      ],
+      "cons": [
+        "Inversión mayor si solo vas a nivelar un garaje o terraza puntual"
+      ],
+      "analysis": "El Huepar S04CG es el formato 4D de referencia para soladores. Su torreta inferior proyecta el plano horizontal a escasos milímetros del suelo antiguo sobre una pequeña plataforma elevadora ajustable, de modo que ves la línea verde justo en la coronación de tus maestras de mortero o sobre los tetones de nivelación para pasta autonivelante.",
+      "queryES": "Huepar S04CG nivel laser 4D",
+      "queryUS": "Huepar S04CG 4D laser level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapeo-cuadricula-cota-alta-baja",
+      "heading": "Paso 1: Mapeo en cuadrícula para hallar la cota alta y el volumen real de mortero",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas antiguas con viguetas de madera, soleras hundidas o terrazo colocado hace décadas, nunca debes empezar a verter pasta autonivelante ni mortero a ojo. Un desnivel oculto de 4 centímetros en el centro de un salón puede duplicar el consumo de sacos previsto y dejar la puerta principal rozando.",
+        "Coloca el nivel láser 360° sobre un trípode bajo o una mesa estable en una esquina donde no vayas a pisar, enciende el plano horizontal y dibuja en papel una cuadrícula aproximada de 1 × 1 metro cubriendo toda la estancia. Apoya el flexómetro verticalmente sobre cada punto de la cuadrícula y anota la altura exacta a la que corta el haz láser."
+      ],
+      "bullets": [
+        "El punto con la lectura MÁS PEQUEÑA (por ejemplo, 48,2 cm) es la COTA MÁS ALTA del suelo existente (donde menos grueso de mortero cabe).",
+        "El punto con la lectura MÁS GRANDE (por ejemplo, 52,7 cm) es la COTA MÁS BAJA o el mayor hundimiento (en este ejemplo, 4,5 cm de desnivel respecto al punto alto).",
+        "Suma todas las diferencias respecto a la cota alta y divide entre el número de puntos para obtener el espesor medio real y calcular los sacos necesarios."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de fijar la cota final",
+        "text": "Comprueba siempre la altura libre bajo el marco de la puerta de entrada y las puertas balconeras. Si el punto más alto ya está justo respecto al barrido de la puerta, tendrás que cepillar la hoja o picar la zona abombada antes de recrecer."
+      }
+    },
+    {
+      "id": "eleccion-sistema-nivelacion-segun-desnivel",
+      "heading": "Qué sistema usar según los milímetros de desnivel medidos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que el mapeo con láser te ha dado la diferencia exacta entre el punto más alto y el más bajo, elige el material adecuado. Intentar rellenar 5 centímetros solo con pasta autonivelante estándar dispara el presupuesto y puede provocar fisuras por retracción si no es un producto de capa gruesa."
+      ],
+      "table": {
+        "caption": "Guía rápida de decisión tras medir el desnivel con láser",
+        "headers": [
+          "Desnivel máximo medido",
+          "Solución recomendada",
+          "Sistema de referencia láser"
+        ],
+        "rows": [
+          [
+            "3 a 10 mm",
+            "Mortero autonivelante capa fina",
+            "Pines/tetones de nivelación cortados a la medida del haz"
+          ],
+          [
+            "10 a 25 mm",
+            "Autonivelante capa gruesa o recrecido fino",
+            "Tetones plásticos + comprobación perimetral con láser"
+          ],
+          [
+            "25 a 70 mm",
+            "Mortero semiseco / arena y cemento con maestras",
+            "Maestras rígidas de mortero o perfiles metálicos guiados por láser 4D"
+          ],
+          [
+            "Más de 70 mm",
+            "Arlita / mortero ligero + capa de compresión",
+            "Marcas perimetrales en pared + maestras intermedias"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ejecutar-maestras-mortero-con-laser",
+      "heading": "Paso 2: Cómo hacer maestras de mortero paso a paso sin cuerdas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el desnivel supera los 2,5 centímetros, trabajar con maestras rígidas y mortero tradicional semiseco (1 parte de cemento por 4 de arena lavada) es mucho más económico y controlable que el autonivelante líquido. El láser sustituye por completo al nivel de burbuja largo y a las cuerdas atadas a clavos.",
+        "Supongamos que tu punto más alto marcaba 48,2 cm desde el láser y quieres dar un recrecido mínimo de 2,0 cm sobre ese punto alto. Tu lectura objetivo de suelo terminado será 48,2 − 2,0 = 46,2 cm en toda la habitación. Si tienes un láser 4D con línea rasante inferior (como el Huepar S04CG), ajusta su base elevadora para que el haz verde pase exactamente a esa cota terminada o a una altura fija cómoda (por ejemplo, +5,0 cm sobre la cota terminada para apoyar encima la regla)."
+      ],
+      "bullets": [
+        "1. Coloca montones de mortero fresco cada 1,20 metros formando hileras paralelas separadas unos 1,50 metros (algo menos que la longitud de tu regla de aluminio).",
+        "2. Apoya listones de madera limpios o reglas metálicas sobre los montones, o bien usa ladrillos/trozos de azulejo asentados en mortero como puntos guía.",
+        "3. Mide con el flexómetro desde el plano láser hasta la parte superior de cada punto guía (o mira dónde incide el haz sobre tu regla de control marcada con cinta aislante) y golpea suavemente con la maza de goma hasta clavar la cota exacta.",
+        "4. Une los puntos de cada hilera rellenando con mortero y enrasando con la regla de aluminio para dejar la maestra continua. Deja fraguar 24 horas antes de rellenar los paños intermedios."
+      ]
+    },
+    {
+      "id": "truco-regla-marcada-para-no-hacer-restas",
+      "heading": "El truco de la regla marcada para trabajar el doble de rápido",
+      "level": 2,
+      "paragraphs": [
+        "Estar leyendo milímetros en un flexómetro mientras sujetas la paleta y la maza acaba provocando errores de cálculo mental. En obra se utiliza una regla testigo: un listón recto de madera o un perfil de aluminio de 1 metro apoyado en vertical sobre la maestra.",
+        "Coloca el listón sobre el punto de cota terminada calculado y pega un trozo de cinta de carrocero blanca justo donde corta la línea láser, trazando una raya negra fina con rotulador. A partir de ese instante ya no lees números: apoyas el listón sobre cada montón de mortero y subes o bajas la pasta hasta que el haz verde coincida exactamente sobre la raya negra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo nivelar un suelo antiguo con un nivel láser de líneas cruzadas normal sin 360°?",
+      "answer": "Sí, pero resulta mucho más incómodo. Con un láser frontal de 120° tendrás que colocar el trípode en una esquina y girar la cabeza con cuidado, asegurándote de que la base esté nivelada o comprobando cada vez la altura del haz en un punto fijo de la pared para no arrastrar errores."
+    },
+    {
+      "question": "¿A qué altura conviene colocar el nivel láser para hacer maestras?",
+      "answer": "Si usas flexómetro o listón testigo, entre 40 y 60 cm del suelo es muy cómodo porque te permite ver el haz sin agacharte demasiado y sin que cubos o sacos tapen la proyección. Si usas un láser 4D con línea inferior rasante a 2 cm del suelo, puedes enrasar el mortero guiándote directamente por la luz verde sobre el canto de la regla."
+    },
+    {
+      "question": "¿Cómo evito que los montones de mortero tapen el láser mientras trabajo?",
+      "answer": "Sitúa el trípode en la esquina opuesta a la salida de la habitación y trabaja siempre en retroceso hacia la puerta. Mantén los cubos y la carretilla fuera de la trayectoria visual entre el láser y la maestra que estás nivelando en ese momento."
+    },
+    {
+      "question": "¿Es obligatorio usar puente de unión antes de echar las maestras sobre terrazo o baldosa antigua?",
+      "answer": "Sí. Sobre soportes poco porosos como terrazo pulido o gres antiguo, el mortero tradicional se despegaría al secar. Limpia bien la grasa, aplica una imprimación de agarre con árido de cuarzo o lechada adherente y vierte el mortero antes de que pierda mordiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

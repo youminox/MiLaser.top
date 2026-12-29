@@ -1,0 +1,196 @@
+{
+  "id": 214,
+  "slug": "como-hacer-levantamiento-as-built-instalaciones-ocultas-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Levantamiento As-Built de Instalaciones Ocultas con Fotos Láser",
+  "metaDescription": "Documenta tuberías y conducciones antes de cerrar tabiques superponiendo cotas Bluetooth sobre fotos reales desde la app de tu láser.",
+  "primaryKeyword": "levantamiento as built obra con medidor laser",
+  "secondaryKeywords": [
+    "levantamiento as built obra con medidor laser guia",
+    "levantamiento as built obra con medidor laser trucos obra",
+    "levantamiento as built obra con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver levantamiento as built obra con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Leica DISTO D5"
+  ],
+  "laserSpecBadge": {
+    "category": "Documentación As-Built",
+    "range": "0,05 – 50 / 200 m",
+    "precision": "±1,5 mm",
+    "beamType": "Láser + Bluetooth BLE",
+    "powerSource": "Li-Ion / USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un levantamiento as-built de instalaciones ocultas con láser, fotografía cada paramento antes de cerrar el tabique o falso techo, vincula tu distanciómetro por Bluetooth a una app como Bosch MeasureOn o Leica DISTO Plan, dibuja las cotas sobre la imagen desde dos ejes fijos (suelo y esquina estructural) y exporta el dossier en PDF.",
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Ideal Interiores",
+      "bestFor": "Electricistas, fontaneros y jefes de obra que documentan tabiquería interior en MeasureOn",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "Batería Li-Ion / 2× AA",
+      "priceRange": "150–175 €/$",
+      "keySpecs": [
+        "Bluetooth BLE",
+        "App MeasureOn",
+        "IP65"
+      ],
+      "pros": [
+        "Haz verde muy visible sobre ladrillo oscuro, hormigón y conductos metálicos",
+        "Transferencia instantánea de cotas sobre fotografías en Bosch MeasureOn"
+      ],
+      "cons": [
+        "Sin visor digital integrado para exteriores a larga distancia"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG agiliza el levantamiento as-built en reformas y obra nueva interior gracias a la estabilidad de su conexión Bluetooth con MeasureOn. Su láser verde se distingue con facilidad sobre rozas de ladrillo o instalaciones en techos altos, y su protección IP65 resiste el polvo de obra previo al cierre de pladur.",
+      "queryES": "Bosch GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D5",
+      "badge": "Gama Alta P2P",
+      "bestFor": "Ingenierías y direcciones facultativas que levantan naves o patios con visor cámara",
+      "rangeSpec": "200 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo + Visor 4×",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "460–520 €/$",
+      "keySpecs": [
+        "Visor digital 4×",
+        "Bluetooth 5.0",
+        "App DISTO Plan"
+      ],
+      "pros": [
+        "Visor con zoom 4× para apuntar a cajas de registro y bajantes en altura",
+        "Exportación directa a DXF/DWG y PDF desde DISTO Plan"
+      ],
+      "cons": [
+        "Inversión elevada para pequeñas reformas residenciales"
+      ],
+      "analysis": "El Leica DISTO D5 destaca cuando el as-built abarca naves industriales, cuartos de máquinas o fachadas donde el punto láser no se ve a simple vista. Su cámara con retícula permite clavar el disparo en una válvula o bandeja portacables a 40 metros de altura y volcar la cota directamente a DISTO Plan.",
+      "queryES": "Leica DISTO D5",
+      "queryUS": "Leica DISTO D5 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-as-built-tradicional",
+      "heading": "Por qué las fotos sueltas sin cotas láser no sirven tras cerrar el tabique",
+      "level": 2,
+      "paragraphs": [
+        "Hacer fotografías con el móvil antes de proyectar yeso o atornillar la segunda cara del pladur es una práctica habitual, pero resulta inútil seis meses después si no incluye referencias métricas exactas. Cuando un carpintero necesita fijar muebles altos de cocina o un técnico busca una arqueta o derivación oculta, una foto sin escala no indica si el tubo de agua pasa a 35 o a 55 centímetros de la esquina.",
+        "Un levantamiento as-built basado en fotogrametría rápida con medidor láser Bluetooth elimina la transcripción manual en papel y evita errores de lectura. Cada disparo queda fijado como una línea de cota editable directamente encima de la fotografía real del paramento."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-as-built",
+      "heading": "Protocolo paso a paso para documentar instalaciones antes del cierre",
+      "level": 2,
+      "paragraphs": [
+        "El momento crítico para realizar el levantamiento es justo después de completar las pruebas de estanqueidad de fontanería y el tendido de corrugados, con la pared limpia de escombros para poder apoyar la base del distanciómetro contra las referencias reales.",
+        "Sigue esta secuencia ordenada estancia por estancia para que cualquier operario pueda interpretar el plano años después:"
+      ],
+      "bullets": [
+        "1. Toma una foto frontal perpendicular al paramento completo, incluyendo al menos una esquina estructural y la línea de suelo terminado o forjado.",
+        "2. Abre el proyecto en Bosch MeasureOn o Leica DISTO Plan y traza primero las dos cotas de referencia principales (distancia desde esquina izquierda o derecha y cota desde el pavimento).",
+        "3. Dispara el láser perpendicularmente desde cada tubería, colector, caja de derivación o viga metálica hasta esos dos ejes fijos; la app rellenará el valor numérico al instante.",
+        "4. Añade etiquetas de color según el oficio (azul para agua fría, rojo para ACS/calefacción, amarillo para gas, gris para electricidad y telecomunicaciones).",
+        "5. Exporta la carpeta de cada estancia en formato PDF multipágina o imagen de alta resolución y compártela con la propiedad y el equipo de mantenimiento."
+      ],
+      "callout": {
+        "label": "Truco de obra con referencias fijas",
+        "text": "Nunca acotes respecto a elementos provisionales como premarcos de madera sueltos o nivel de recrecido sin ejecutar. Toma siempre como origen pilares de hormigón, esquinas maestras o el nivel de referencia marcado a +1,00 m."
+      }
+    },
+    {
+      "id": "tabla-errores-y-criterios-acotado",
+      "heading": "Qué cotas registrar según el tipo de instalación oculta",
+      "level": 2,
+      "paragraphs": [
+        "No todas las instalaciones requieren el mismo nivel de detalle. En la siguiente tabla se resumen las cotas mínimas indispensables para evitar perforaciones accidentales o demoliciones innecesarias en futuras reformas:"
+      ],
+      "table": {
+        "caption": "Matriz de acotado as-built recomendado por instalación",
+        "headers": [
+          "Instalación oculta",
+          "Ejes de referencia obligatorios",
+          "Tolerancia admisible"
+        ],
+        "rows": [
+          [
+            "Tuberías de agua y calefacción",
+            "Eje horizontal desde esquina + altura desde suelo terminado",
+            "±10 mm"
+          ],
+          [
+            "Suelo radiante (colectores y circuitos)",
+            "Distancia de paso entre tubos y zonas libres para fijaciones",
+            "±15 mm"
+          ],
+          [
+            "Cajas de derivación y pasos eléctricos",
+            "Centro de caja respecto a marco de puerta y altura al techo",
+            "±10 mm"
+          ],
+          [
+            "Refuerzos metálicos en tabiques de pladur",
+            "Borde inferior/superior y ancho útil para anclaje de cargas",
+            "±5 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consejos-iluminacion-superficies",
+      "heading": "Cómo medir tuberías curvas y fondos de rozas sin errores de rebote",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más frecuentes al hacer un as-built consiste en apuntar el láser directamente contra un tubo de cobre brillante o multicapa estrecho. A cierta distancia, el haz puede resbalar por la curvatura del tubo y leer la pared del fondo, falseando la medida en varios centímetros.",
+        "Para evitarlo, apoya una regla plana o una tarjeta reflectante tangente al lateral del tubo o caja y dispara contra ella, o bien utiliza la pieza trasera desplegable del distanciómetro apoyada directamente en la pared de referencia disparando hacia una superficie amplia y plana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Requisitos mínimos del equipo para levantamientos as-built",
+    "paragraphs": [
+      "Si vas a dedicar tu medidor a documentar instalaciones, prioriza la conectividad Bluetooth Low Energy (BLE) compatible con aplicaciones gratuitas sin suscripción forzosa para exportar PDF básicos. Un alcance de 40 a 50 metros en láser verde cubre sobradamente cualquier vivienda o local comercial.",
+      "En obras de gran volumen, como hospitales, hoteles o naves logísticas, conviene dar el salto a modelos con visor digital de cámara y batería recargable USB-C para disparar a bandejas y conductos en techos de más de 6 metros sin necesidad de subir a plataformas elevadoras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar fotos hechas previamente con el móvil e importarlas a la app del láser?",
+      "answer": "Sí. Tanto Bosch MeasureOn como Leica DISTO Plan permiten importar fotografías desde la galería del teléfono, trazar las líneas de cota encima y vincular las mediciones posteriores por Bluetooth."
+    },
+    {
+      "question": "¿Qué diferencia hay entre acotar sobre foto y hacer un plano CAD as-built?",
+      "answer": "La foto acotada es mucho más rápida en obra (2-3 minutos por pared) y conserva el contexto visual exacto de codos, válvulas y colores de tubo, mientras que el plano CAD ofrece una vista ortogonal limpia ideal para el proyecto final de ingeniería."
+    },
+    {
+      "question": "¿Sirve un medidor láser rojo económico sin Bluetooth para esto?",
+      "answer": "Técnicamente puedes medir y anotar los números a mano sobre una libreta o editar la foto en el móvil, pero el tiempo empleado se triplica y aumenta el riesgo de equivocarse al transcribir decimales en obra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

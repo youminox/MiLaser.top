@@ -1,0 +1,189 @@
+{
+  "id": 100,
+  "slug": "como-calcular-azulejos-porcelanato-merma-medidor-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Calcular Metros Cuadrados y Cajas de Azulejos sin Quedarte Corto",
+  "metaDescription": "Fórmulas con descuento de huecos y porcentajes reales de desperdicio (+10% recto, +15% trabado o diagonal) midiendo con láser.",
+  "primaryKeyword": "como calcular cajas de azulejos con medidor laser",
+  "secondaryKeywords": [
+    "como calcular cajas de azulejos con medidor laser guia",
+    "como calcular cajas de azulejos con medidor laser trucos obra",
+    "como calcular cajas de azulejos con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como calcular cajas de azulejos con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch UniversalDistance 50C",
+    "Huepar S04CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Medición y Replanteo",
+    "range": "0,05 – 50 m",
+    "precision": "±1,5 a ±2,0 mm",
+    "beamType": "Láser Rojo / Verde",
+    "powerSource": "Pilas AA / Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular cajas de azulejos o porcelanato con medidor láser, mide largo y ancho en tres puntos distintos para detectar paredes fuera de escuadra, obtén la superficie neta restando únicamente huecos mayores de 1 m², suma la merma según el tipo de colocación (+10% recto, +15% trabado o diagonal, +20% espiga) y divide el total entre los metros cuadrados que trae cada caja redondeando siempre hacia arriba.",
+  "products": [
+    {
+      "name": "Bosch UniversalDistance 50C",
+      "badge": "Medidor Láser con Suma de Áreas",
+      "bestFor": "Presupuestos rápidos de suelos y paredes",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "95–115 €/$",
+      "keySpecs": ["Función superficie de pared", "Bluetooth MeasureOn", "Pantalla a color"],
+      "pros": [
+        "Suma automáticamente paredes con la misma altura",
+        "Exporta croquis acotados al móvil para pedir material"
+      ],
+      "cons": [
+        "Sin visor digital para exteriores muy soleados",
+        "Haz rojo menos visible a partir de 25 metros"
+      ],
+      "analysis": "El Bosch UniversalDistance 50C agiliza el cálculo de alicatados gracias a su modo de superficie de pared, que mantiene fija la altura medida una sola vez y va sumando el ancho de cada paño. En reformas de baños y cocinas evita errores de transcripción al pasar medidas al móvil vía Bluetooth.",
+      "queryES": "Bosch UniversalDistance 50C",
+      "queryUS": "Bosch GLM165-40 Blaze Laser Measure"
+    },
+    {
+      "name": "Huepar S04CG",
+      "badge": "Nivel 4D para Replanteo de Suelos",
+      "bestFor": "Escuadrar y comprobar desplomes antes de alicatar",
+      "rangeSpec": "40 m (60 m receptor)",
+      "precisionSpec": "±2 mm / 10 m",
+      "beamSpec": "Láser Verde 515 nm (16 líneas)",
+      "powerSpec": "Li-Ion 7,4V + USB-C",
+      "priceRange": "210–250 €/$",
+      "keySpecs": ["Línea inferior a 8 mm del suelo", "Base elevadora", "4 planos 360°"],
+      "pros": [
+        "Línea horizontal rasante ideal para comprobar desniveles de solera",
+        "Proyecta escuadra de 90° en todo el perímetro para calcular cortes"
+      ],
+      "cons": [
+        "Más voluminoso que un nivel 3D estándar",
+        "Requiere receptor en terrazas con sol directo"
+      ],
+      "analysis": "Antes de comprar porcelanato rectificado, el Huepar S04CG permite verificar con su plano horizontal inferior si la solera tiene panzas y comprobar si las esquinas están a 90° reales. Detectar un descuadre de 4 cm a tiempo cambia por completo el porcentaje de merma que debes pedir.",
+      "queryES": "Huepar S04CG nivel laser 4D",
+      "queryUS": "Huepar S04CG 4D Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medicion-con-telemetro-laser-sin-errores-de-escuadra",
+      "heading": "Cómo medir suelos y paredes con láser sin fiarte de un solo dato",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al medir una estancia con un distanciómetro láser es tomar una única lectura de largo y ancho en el centro de la habitación. En obra nueva y sobre todo en reformas, las paredes rara vez son paralelas entre sí: un salón puede medir 4,12 m junto a la puerta y 4,19 m junto al ventanal. Si multiplicas usando la cota menor, te faltarán piezas en la última hilada.",
+        "Para obtener una base fiable, realiza tres mediciones paralelas en cada eje (junto a ambos extremos y en el centro) y quédate siempre con la mayor. Asegúrate de seleccionar en el medidor láser el punto de referencia trasero cuando apoyes la base del equipo contra el rodapié o el tabique; medir desde el frontal olvidando el cuerpo del aparato introduce un error sistemático de 10 a 12 cm en cada lectura."
+      ],
+      "bullets": [
+        "Apoya la placa trasera o el tope abatible en esquinas interiores para medir diagonales reales.",
+        "Activa el modo de medición continua (mínimo/máximo) al medir entre paredes abombadas para capturar la distancia real más larga.",
+        "Mide la altura del alicatado desde el nivel de suelo terminado hasta el falso techo o cenefa en al menos dos esquinas opuestas."
+      ],
+      "callout": {
+        "label": "Truco de replanteo con láser",
+        "text": "Si vas a colocar piezas de gran formato (60×120 cm o 90×90 cm), proyecta primero una cruz en el suelo con un nivel láser 360° paralelo a la pared principal. Medir la desviación hasta la esquina opuesta te dirá al instante si necesitas subir la merma del 10% al 15%."
+      }
+    },
+    {
+      "id": "formula-superficie-neta-descuento-de-huecos",
+      "heading": "Fórmula de superficie neta y cuándo descontar puertas o ventanas",
+      "level": 2,
+      "paragraphs": [
+        "En suelos, la superficie bruta equivale a largo máximo por ancho máximo, sumando aparte los entrantes de armarios empotrados o pasos de puerta si llevan el mismo pavimento. En paredes alicatadas, el cálculo cambia porque intervienen puertas, ventanas y zonas ocultas tras muebles fijos, aunque descontar todos los huecos al cien por cien suele jugar en contra.",
+        "El criterio profesional en alicatado es descontar únicamente los huecos que superen 1 m² de superficie individual, y aun así considerar que las mochetas, dinteles y jambas consumen piezas enteras que obligan a hacer cortes en L o en U. Además, el porcelanato que rodea un marco de ventana genera retales que casi nunca sirven para otro paño por diferencias de veta o sentido de fabricación."
+      ],
+      "bullets": [
+        "Puerta estándar (0,82 × 2,03 m = 1,66 m²): se descuenta del cómputo neto, salvo que alicates las jambas.",
+        "Ventana pequeña de baño (0,60 × 0,80 m = 0,48 m²): NO se descuenta; compensa los cortes perimetrales.",
+        "Zona tras muebles de cocina o bañera encastrada: descuéntala solo si el proyecto especifica dejar el paramento enfoscado sin revestir."
+      ]
+    },
+    {
+      "id": "porcentajes-reales-de-merma-segun-colocacion",
+      "heading": "Porcentajes de merma reales según formato y patrón de colocación",
+      "level": 2,
+      "paragraphs": [
+        "La merma o desperdicio no es un margen arbitrario: responde al tamaño de la pieza, a la geometría de la estancia y al patrón elegido. Un azulejo pequeño de 20×20 cm colocado a junta recta en un baño rectangular apenas genera un 7–8% de recorte, mientras que un porcelanato rectificado de 120×120 cm colocado a cartabón en un pasillo con pilares puede superar fácilmente el 18% de desperdicio.",
+        "Otro factor crítico es el lote o tono de cocción. Si calculas demasiado justo y te faltan dos cajas al final de la obra, conseguir exactamente el mismo calibre y tono semanas después puede ser imposible. Guardar media caja de repuesto para futuras reparaciones de fontanería forma parte de un buen cálculo inicial."
+      ],
+      "table": {
+        "caption": "Porcentaje de merma recomendado según patrón de colocación y formato",
+        "headers": ["Patrón de colocación", "Formato pequeño/medio (≤60×60)", "Gran formato (>60×120)", "Observaciones de obra"],
+        "rows": [
+          ["Junta recta (cuadrícula)", "+10%", "+12–15%", "Estancias rectangulares con pocos quiebros"],
+          ["Trabado / Matajunta (1/3 o 1/2)", "+12–15%", "+15–18%", "Imprescindible en imitación madera cerámica"],
+          ["Diagonal / Cartabón (45°)", "+15%", "+18–20%", "Pérdida alta en todo el perímetro de rodapié"],
+          ["Espiga (Herringbone)", "+18–20%", "+20–25%", "Doble corte angular en todos los encuentros"],
+          ["Rodapié cortado de la misma pieza", "+8–10% adicional", "+10–12% adicional", "Calcular perímetro lineal × altura de zócalo"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-calcular-cajas-y-rodapie",
+      "heading": "Cálculo paso a paso hasta obtener el número exacto de cajas",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos un salón-comedor de 6,40 m × 4,20 m (26,88 m²) donde se instalará porcelanato rectificado de 60×120 cm en patrón trabado al tercio, además de un rodapié de 8 cm cortado de las mismas placas. Con el medidor láser confirmamos un pilar central y un perímetro útil de 19,20 metros lineales descontando puertas.",
+        "Primero aplicamos la merma del 15% por colocación trabada en gran formato: 26,88 × 1,15 = 30,91 m². Después calculamos el rodapié: de una placa de 60×120 cm salen 6 tiras de 8×120 cm (descontando el espesor del disco de corte), lo que equivale a 7,20 metros lineales por placa. Para 19,20 ml necesitaremos 3 placas completas (2,16 m²) más 1 placa de margen por cortes a inglete: 2,88 m². Sumando 30,91 + 2,88 obtenemos 33,79 m² totales."
+      ],
+      "bullets": [
+        "Paso 1: Consulta los m² exactos por caja en la ficha técnica (ej. 1,44 m²/caja para 2 piezas de 60×120 cm).",
+        "Paso 2: Divide los m² totales con merma entre los m² de la caja: 33,79 / 1,44 = 23,46 cajas.",
+        "Paso 3: Redondea siempre al entero superior: 24 cajas (34,56 m² reales), dejando unas piezas de repuesto del mismo lote."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-pedir-porcelanato",
+      "heading": "Errores típicos al hacer el pedido y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso en obra no es pedir una caja de más, sino confundir metros cuadrados útiles con metros cuadrados de embalaje en piezas con formatos irregulares o hexágonos. En mosaicos enmallados y baldosas hexagonales, el fabricante suele indicar la cobertura teórica con junta de 2 mm; si tu colocador usa crucetas de 3 mm o si hay muchos remates contra paredes inclinadas, el rendimiento real varía.",
+        "También conviene revisar la tolerancia de escuadra de la propia estancia antes de cerrar el pedido. Si al proyectar un nivel láser ves que una pared se abre 3 cm en cuatro metros, tendrás que arrancar con media pieza en un lado para absorber la cuña y evitar tiras finas antiestéticas junto a la puerta, lo que dispara el consumo de cajas respecto al cálculo teórico sobre plano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramienta láser te ahorra más errores según tu proyecto",
+    "paragraphs": [
+      "Si solo necesitas cubicar habitaciones y generar presupuestos rápidos de azulejos, un distanciómetro láser de 40 o 50 metros con función de suma de superficies y Bluetooth (como el Bosch UniversalDistance 50C) es suficiente y cabe en el bolsillo. Te permite medir cada paño en segundos sin ayuda de otra persona.",
+      "En cambio, si vas a ejecutar tú mismo la colocación de porcelanato rectificado o gran formato, un nivel láser 360° con línea inferior rasante (como el Huepar S04CG) te permite replantear las maestras, comprobar la planitud de la solera y verificar escuadras antes de mezclar el primer saco de cemento cola."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta merma debo añadir si coloco porcelanato imitación madera?",
+      "answer": "Lo recomendable es sumar entre un 15% y un 18% de desperdicio. Aunque las lamas cerámicas se coloquen paralelas, el desfase aleatorio o a tercios genera muchos recortes en los extremos que no siempre encajan en la hilada siguiente sin repetir juntas."
+    },
+    {
+      "question": "¿Se descuentan los platos de ducha y bañeras al calcular azulejos de pared?",
+      "answer": "El plato de ducha no se descuenta porque sus paredes van alicatadas hasta el suelo o hasta el borde del propio plato. En bañeras encastradas solo se descuenta el hueco oculto si no se va a revestir por detrás, aunque muchos profesionales recomiendan alicatarlo igual para mejorar la impermeabilización."
+    },
+    {
+      "question": "¿Cuántas cajas extra conviene guardar como repuesto?",
+      "answer": "Para una reforma estándar de baño o cocina basta con guardar entre 2 y 4 piezas sueltas del mismo lote. En viviendas completas de más de 70 m² conviene almacenar 1 o 2 cajas cerradas del mismo calibre y tono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": 36,
+  "slug": "bosch-tp-320-puntal-telescopico-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Bosch TP 320: Análisis del Puntal Telescópico 3,20 m para Láser",
+  "metaDescription": "Pruebas de fijación suelo-techo, placa amortiguada y abrazadera deslizante del Bosch TP 320 frente al Huepar LP36.",
+  "primaryKeyword": "bosch tp 320 puntal telescopico",
+  "secondaryKeywords": [
+    "bosch tp 320 puntal telescopico amazon",
+    "bosch tp 320 puntal telescopico precio",
+    "bosch tp 320 puntal telescopico comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch tp 320 puntal telescopico con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch TP 320",
+    "Huepar LP36",
+    "Bosch BT 250"
+  ],
+  "laserSpecBadge": {
+    "category": "Puntal Telescópico",
+    "range": "10 – 320 cm",
+    "precision": "Muelle amortiguado",
+    "beamType": "Rosca 1/4\"-20",
+    "powerSource": "4 tramos aluminio (1,1 kg)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch Professional TP 320 es un puntal telescópico modular de 4 tramos que fija niveles láser entre 10 y 320 cm de altura haciendo presión entre suelo y techo. Destaca por su rapidez de montaje, su plato superior amortiguado por muelle y su mínima huella en obra, aunque frente al Huepar LP36 carece de trípode auxiliar y de adaptador de rosca 5/8\" incluido de serie.",
+  "comparisonTable": {
+    "caption": "Bosch TP 320 frente a Huepar LP36 y Bosch BT 250",
+    "headers": [
+      "Modelo",
+      "Altura máxima",
+      "Roscas incluidas",
+      "Sistema de sujeción",
+      "Extras de serie"
+    ],
+    "rows": [
+      [
+        "Bosch TP 320 Professional",
+        "320 cm (desde 10 cm)",
+        "1/4\"-20",
+        "4 tubos roscados + tramo telescópico con muelle",
+        "Abrazadera de soporte + bolsa transporte"
+      ],
+      [
+        "Huepar LP36",
+        "370 cm (desde 10 cm)",
+        "1/4\"-20 y 5/8\"-11",
+        "5 tubos roscados + varilla telescópica con pedal",
+        "Trípode estabilizador + placa techo + bolsa"
+      ],
+      [
+        "Bosch BT 250",
+        "250 cm (desde 97 cm)",
+        "1/4\"-20",
+        "Trípode autónomo de doble columna",
+        "No requiere techo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional TP 320",
+      "badge": "Estándar en Obra Seca",
+      "bestFor": "Montadores de pladur, carpinteros y reformistas en pisos hasta 3,20 m",
+      "rangeSpec": "10 a 320 cm",
+      "precisionSpec": "Fijación por resorte superior",
+      "beamSpec": "Abrazadera deslizante rápida",
+      "powerSpec": "Aluminio 1,1 kg",
+      "priceRange": "80–105 €/$",
+      "keySpecs": [
+        "4 secciones modulares de aluminio",
+        "Rosca estándar 1/4\"-20",
+        "Funda de transporte incluida"
+      ],
+      "pros": [
+        "Libera el suelo por completo al no tener patas abiertas donde tropezar",
+        "Permite colocar el nivel láser prácticamente a ras de suelo (10 cm) o pegado al techo",
+        "Plato superior con muelle que compensa pequeñas dilataciones y mantiene la tensión"
+      ],
+      "cons": [
+        "Solo trae rosca de 1/4\" (necesitas adaptador aparte si tu láser es de 5/8\")",
+        "La abrazadera plástica no tiene tornillo de microajuste fino en altura"
+      ],
+      "analysis": "El Bosch TP 320 lleva años siendo uno de los accesorios más vistos en obras de tabiquería seca y carpintería interior. Su planteamiento es sencillo y funcional: cuatro tramos de aluminio que se enroscan según la altura del cuarto, un tramo superior con muelle interno que aprietas contra el techo y una abrazadera deslizante con rosca de 1/4\" que bloqueas a la cota deseada. Con solo 1,1 kg de peso, se monta en menos de un minuto y permite pasar la línea láser por toda la estancia sin que las patas de un trípode estorben al paso de placas o carretillas. Su mayor punto mejorable es la abrazadera: cumple para sujetar equipos de 1 kg, pero carece de ajuste fino milimétrico y de rosca 5/8\".",
+      "queryES": "Bosch TP 320 puntal telescopico",
+      "queryUS": "Bosch TP 320 Telescopic Pole"
+    },
+    {
+      "name": "Huepar LP36",
+      "badge": "Más Completo por Precio",
+      "bestFor": "Quienes usan niveles 3D/4D pesados y buscan mayor altura o base trípode",
+      "rangeSpec": "10 a 370 cm",
+      "precisionSpec": "Ajuste altura fino + pedal",
+      "beamSpec": "Soporte con doble rosca",
+      "powerSpec": "Aluminio 2,9 kg (kit)",
+      "priceRange": "75–98 €/$",
+      "keySpecs": [
+        "Alcance hasta 3,70 metros",
+        "Roscas 1/4\"-20 y 5/8\"-11 incluidas",
+        "Pequeño trípode de apoyo en la base"
+      ],
+      "pros": [
+        "Alcanza 50 cm más que el Bosch TP 320 (3,70 m frente a 3,20 m)",
+        "Incluye mini-trípode inferior para estabilizar si no hay techo o para apoyarlo rápido",
+        "Cabezal deslizante más completo con ajuste fino y compatibilidad 1/4\" y 5/8\""
+      ],
+      "cons": [
+        "El kit completo pesa más del doble que el Bosch TP 320",
+        "Los acabados plásticos de algunas piezas auxiliares son más toscos"
+      ],
+      "analysis": "El Huepar LP36 compite directamente en precio con el Bosch TP 320 pero añade accesorios que marcan la diferencia en la práctica: llega hasta los 3,70 m, incorpora rosca de 5/8\" para niveles 4D grandes y suma un pequeño trípode en la base que permite mantener el mástil de pie incluso en zonas sin techo firme (hasta cierta altura). Si buscas máxima ligereza para llevar en mano, el Bosch TP 320 es más cómodo; si trabajas con niveles 3D/4D pesados o techos de más de 3,20 m, el Huepar ofrece más versatilidad por el mismo dinero.",
+      "queryES": "Huepar LP36 puntal telescopico",
+      "queryUS": "Huepar LP36 Telescopic Pole"
+    },
+    {
+      "name": "Bosch Professional BT 250",
+      "badge": "Alternativa Sin Techo",
+      "bestFor": "Estancias sin techo firme o locales comerciales de gran altura",
+      "rangeSpec": "97 a 250 cm",
+      "precisionSpec": "Doble columna de manivela",
+      "beamSpec": "Trípode autónomo",
+      "powerSpec": "3,4 kg",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "No necesita apoyo en techo",
+        "Altura máxima 250 cm",
+        "Ajuste vertical con manivela"
+      ],
+      "pros": [
+        "Funciona en naves abiertas, exteriores o bajo techos frágiles",
+        "Manivela mucho más precisa para regular la altura que una abrazadera deslizante"
+      ],
+      "cons": [
+        "Ocupa bastante espacio en el suelo",
+        "No permite bajar el láser por debajo de 97 cm"
+      ],
+      "analysis": "Cuando el techo es de escayola antigua, pladur sin estructura firme o supera los 3,20 metros, el TP 320 pierde su punto de apoyo. En esos escenarios el Bosch BT 250 resulta imprescindible pese a su mayor peso y precio, porque se sostiene por sí mismo hasta los 2,50 metros.",
+      "queryES": "Bosch BT 250 tripode",
+      "queryUS": "Bosch BT 250 Professional Tripod"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-modular-y-montaje-suelo-techo",
+      "heading": "Cómo funciona el sistema modular de 4 tramos y su plato amortiguado",
+      "level": 2,
+      "paragraphs": [
+        "El Bosch TP 320 no es un único tubo telescópico fino, sino un mástil modular compuesto por cuatro secciones rígidas de aluminio con uniones roscadas y un tramo superior extensible con muelle interno. En habitaciones de altura estándar (2,50 a 2,70 m) ni siquiera necesitas montar los cuatro tramos; con tres secciones y el extensor superior cubres la distancia con total rigidez.",
+        "La clave de su fijación está en la zapata superior basculante con resorte: al elevar el tubo hasta tocar el techo, comprimes el muelle unos centímetros y bloqueas la excéntrica de fijación. Esa presión continua mantiene el puntal firme sin depender de un techo perfectamente liso o horizontal."
+      ],
+      "bullets": [
+        "Longitud máxima montado: 320 cm (suficiente para la mayoría de viviendas y oficinas).",
+        "Altura mínima de colocación del láser: unos 10 cm sobre el suelo.",
+        "Incluye funda de lona compartimentada para guardar los tubos sin que se golpeen."
+      ],
+      "callout": {
+        "label": "Protege los techos pintados",
+        "text": "Si vas a acuñar el TP 320 contra un techo de pladur recién pintado o escayola delicada, intercala un taco de goma EVA o un trozo de madera fina bajo la zapata superior para repartir la presión y evitar marcas circulares."
+      }
+    },
+    {
+      "id": "abrazadera-deslizante-y-compatibilidad",
+      "heading": "La abrazadera deslizante: su punto fuerte y su principal límite",
+      "level": 2,
+      "paragraphs": [
+        "El soporte donde se atornilla el láser desliza libremente por cualquier tramo del puntal y se fija apretando una palomilla lateral. Esto permite mover la línea láser desde los 10 cm del pavimento hasta prácticamente tocar el techo en segundos, algo imposible con un trípode convencional.",
+        "Sin embargo, al no llevar engranaje de cremallera ni tornillo sinfín, ajustar la altura al milímetro requiere sujetar el láser con una mano mientras aflojas y vuelves a apretar la palomilla con la otra. Un truco muy extendido entre instaladores es acoplar un soporte magnético con microajuste (como el Huepar PV10+ o Bosch RM 10) a la abrazadera o directamente al tubo si es de acero, aunque al ser el TP 320 de aluminio el imán no pega y conviene usar la rosca."
+      ],
+      "table": {
+        "caption": "Comportamiento del Bosch TP 320 según tipo de techo",
+        "headers": [
+          "Tipo de techo",
+          "Estabilidad del TP 320",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Forjado de hormigón / vigueta",
+            "Excelente",
+            "Tensión firme directa con la zapata"
+          ],
+          [
+            "Pladur continuo atornillado",
+            "Buena",
+            "Buscar zona de perfil primario o usar tabla repartidora"
+          ],
+          [
+            "Falso techo registrable (placas)",
+            "No apto directo",
+            "Levantar una placa y apoyar en el perfil T o forjado"
+          ],
+          [
+            "Techo inclinado / abuhardillado",
+            "Media",
+            "Asegurar que la zapata basculante asienta plana"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-tp-320-frente-a-huepar-lp36",
+      "heading": "Bosch TP 320 vs Huepar LP36: qué ganas y qué pierdes",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, el Huepar LP36 parece superior porque incluye más accesorios (trípode base, rosca 5/8\" y 50 cm extra de altura). En el uso real en obra, muchos profesionales siguen prefiriendo el Bosch TP 320 por su ligereza extrema (1,1 kg frente a casi 3 kg del kit completo) y porque sus tubos y roscas tienen un ajuste más limpio cuando los montas y desmontas cada día.",
+        "Si tu nivel láser pesa menos de 1 kg, usa rosca 1/4\" y trabajas en viviendas con techos de hasta 3 metros, el Bosch TP 320 es más ágil. Si utilizas niveles 4D grandes de rosca 5/8\" o techos comerciales de 3,50 metros, el Huepar LP36 te evita comprar adaptadores y te da ese margen extra de altura."
+      ]
+    },
+    {
+      "id": "seguridad-y-revision-del-muelle",
+      "heading": "Revisión del muelle superior y precauciones de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dejar un nivel láser colgado a dos metros de altura durante toda la jornada, comprueba que las roscas entre los tramos de aluminio estén apretadas a tope y que la excéntrica de bloqueo del tramo extensible no patine al tirar hacia abajo. En obras con vibración de martillos demoledores o maquinaria pesada, revisa la tensión del resorte a mitad del día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿merece la pena el Bosch TP 320?",
+    "paragraphs": [
+      "El Bosch TP 320 es una herramienta muy rentable para cualquier instalador de pladur, falsos techos, puertas o mobiliario que trabaje en interiores con techos de hasta 3,20 metros. Ahorra espacio en estancias pequeñas y permite posicionar el haz a cualquier altura sin limitaciones.",
+      "Solo recuerda dos detalles antes de añadirlo al carrito: si tu nivel solo tiene rosca 5/8\" necesitarás un casquillo adaptador, y si trabajas con techos pintados delicados conviene llevar siempre una almohadilla protectora para la zapata superior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch TP 320 puede dañar un techo de pladur?",
+      "answer": "Si aprietas en exceso justo en medio de una placa sin perfil metálico detrás, puede marcar o abombar ligeramente el cartón-yeso. Ajusta la tensión solo lo necesario para que no deslice y coloca un trozo de goma o madera fina para repartir la carga."
+    },
+    {
+      "question": "¿Qué altura mínima tiene el Bosch TP 320 para poner el láser?",
+      "answer": "Gracias a que la abrazadera desliza hasta la parte inferior del primer tramo, puedes situar el nivel láser a unos 10 cm del suelo, muy útil para replanteos bajos o zócalos."
+    },
+    {
+      "question": "¿Sirve para el Bosch GLL 3-80 o niveles Huepar?",
+      "answer": "Sí, es totalmente compatible con el Bosch GLL 3-80 y con cualquier nivel láser que disponga de rosca hembra de 1/4\"-20 en su base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "diferencia-roscas-1-4-y-5-8-niveles-tripodes-laser",
+    "como-fijar-puntal-telescopico-sin-danar-techo-pladur"
+  ]
+}

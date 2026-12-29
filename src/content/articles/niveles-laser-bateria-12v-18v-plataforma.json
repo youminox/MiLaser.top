@@ -1,0 +1,268 @@
+{
+  "id": 243,
+  "slug": "niveles-laser-bateria-12v-18v-plataforma",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Niveles Láser a Batería 12V y 18V (Bosch, DeWalt y Makita)",
+  "metaDescription": "Aprovecha las baterías de tus herramientas inalámbricas: comparativa de niveles 360° en plataformas Bosch 12V/18V, DeWalt XR y Makita CXT.",
+  "primaryKeyword": "niveles laser bateria 12v 18v",
+  "secondaryKeywords": [
+    "niveles laser bateria 12v 18v amazon",
+    "niveles laser bateria 12v 18v precio",
+    "niveles laser bateria 12v 18v comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en niveles laser bateria 12v 18v con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "DeWalt DCE089D1G",
+    "DeWalt DCLE34031D1",
+    "Makita SK700GD"
+  ],
+  "laserSpecBadge": {
+    "category": "Niveles 360° de Plataforma",
+    "range": "30–40 m (100–120 m con receptor)",
+    "precision": "±0,2 mm/m a ±0,3 mm/m",
+    "beamType": "3× 360° Verde (12 líneas)",
+    "powerSource": "Baterías 12V / 18V / 20V MAX"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los niveles láser compatibles con baterías de 12V y 18V de plataforma permiten aprovechar los mismos paquetes de litio que ya usas en tu atornillador, radial o martillo perforador. Bosch (GLL 3-80 CG en 12V), DeWalt (DCE089D1G en 12V y DCLE34031D1 en 18V/20V) y Makita (SK700GD en 12V CXT) ofrecen autonomía para toda la jornada, carga rápida en obra y cuerpos mucho más robustos que los modelos a pilas.",
+  "comparisonTable": {
+    "caption": "Comparativa de niveles láser 3× 360° de plataforma 12V y 18V",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Plataforma / Protección"
+    ],
+    "rows": [
+      [
+        "Bosch GLL 3-80 CG",
+        "30 m (120 m rec.)",
+        "±0,2 mm/m",
+        "3× 360° Verde + Bluetooth",
+        "Bosch 12V (+ 4× AA) / IP54"
+      ],
+      [
+        "DeWalt DCE089D1G",
+        "30 m (60 m rec.)",
+        "±0,3 mm/m",
+        "3× 360° Verde",
+        "DeWalt 12V XR (10,8V) / IP65"
+      ],
+      [
+        "DeWalt DCLE34031D1",
+        "40 m (100 m rec.)",
+        "±0,3 mm/m",
+        "3× 360° Verde",
+        "DeWalt 18V XR / 20V MAX / IP54"
+      ],
+      [
+        "Makita SK700GD",
+        "35 m (70 m rec.)",
+        "±0,2 mm/m",
+        "3× 360° Verde + USB",
+        "Makita 12V CXT / IP54"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Más Preciso y Dual Power",
+      "bestFor": "Instaladores con herramientas Bosch 12V que exigen ±0,2 mm/m y control por móvil",
+      "rangeSpec": "30 m (120 m con receptor LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3× 360° Verde (12 líneas)",
+      "powerSpec": "Batería Bosch 12V (2,0 Ah) o 4× AA con adaptador",
+      "priceRange": "460–560 €/$",
+      "keySpecs": [
+        "Sistema Dual Power: batería 12V o pilas alcalinas AA",
+        "Calibración automática CAL Guard con aviso en app",
+        "Alcance de hasta 120 metros con receptor LR 7"
+      ],
+      "pros": [
+        "Precisión líder de ±0,2 mm/m ideal para carpintería fina y fachadas",
+        "Admite pilas AA de emergencia si dejas descargadas las baterías de 12V",
+        "App Levelling Remote para encender líneas y regular potencia sin tocar el trípode"
+      ],
+      "cons": [
+        "No compatible directamente con baterías Bosch 18V sin adaptador externo",
+        "Precio elevado si compras el kit completo con batería y maletín L-BOXX"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es el estándar de referencia para cuadrillas de pladur, falsos techos y carpintería que ya trabajan con la gama azul de 12V (atornilladores GSR/GSB). Su precisión de ±0,2 mm/m (2 mm cada 10 metros) supera a la mayoría de rivales de 360°, y su sistema Dual Power te permite trabajar con baterías GBA 12V de 2,0 Ah o 3,0 Ah —con una autonomía real de unas 6 horas con las tres líneas verdes activas— o tirar del adaptador AA1 en un apuro. Además, la función CAL Guard registra golpes térmicos o caídas y te avisa en el móvil si conviene revisar la calibración.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL 3-80 CG 12V Laser Level"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Máxima Resistencia IP65",
+      "bestFor": "Albañilería pesada, estructuras metálicas y obras polvorientas",
+      "rangeSpec": "30 m (60 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3× 360° Verde (12 líneas)",
+      "powerSpec": "Batería DeWalt 12V XR (10,8 V) 2,0 Ah",
+      "priceRange": "410–490 €/$",
+      "keySpecs": [
+        "Protección IP65 y ensayo de caída desde 2 metros",
+        "Soporte magnético integrado con rosca 1/4\" y 5/8\"",
+        "Control de brillo variable para ahorrar batería"
+      ],
+      "pros": [
+        "Chasis sobremoldeado extremadamente robusto para trato duro en obra",
+        "Estanqueidad IP65 frente a polvo de corte y salpicaduras de agua",
+        "Imanes de neodimio muy potentes en la parte trasera pivotante"
+      ],
+      "cons": [
+        "Usa plataforma 12V XR, incompatible con baterías DeWalt 18V/20V",
+        "Líneas algo más gruesas a larga distancia que Bosch o Leica"
+      ],
+      "analysis": "Pensado para sobrevivir a caídas de andamio y polvo de rozas, el DeWalt DCE089D1G combina tres planos verdes de 360° con una carcasa certificada IP65 y probada frente a impactos de 2 metros. Si ya tienes herramientas compactas DeWalt 12V XR (10,8V), aprovechas el mismo cargador y baterías de 2,0 Ah para obtener entre 5 y 7 horas de trabajo continuo con los tres haces encendidos. Su soporte magnético integrado facilita fijarlo directamente a perfiles de acero o montantes de pladur sin accesorios adicionales, y el bloqueo de péndulo protege el mecanismo al guardarlo en el maletín TSTAK.",
+      "queryES": "DeWalt DCE089D1G nivel laser",
+      "queryUS": "DeWalt DCE089D1G 12V Green Laser"
+    },
+    {
+      "name": "DeWalt DCLE34031D1",
+      "badge": "Plataforma 18V XR / 20V MAX",
+      "bestFor": "Quienes solo llevan baterías grandes de 18V/20V en la furgoneta",
+      "rangeSpec": "40 m (100 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3× 360° Verde (12 líneas)",
+      "powerSpec": "Batería DeWalt 18V XR / 20V MAX",
+      "priceRange": "450–540 €/$",
+      "keySpecs": [
+        "Compatible con toda la familia DeWalt 18V XR y 20V MAX",
+        "Alcance directo de 40 metros (100 m con receptor)",
+        "Autonomía superior a 11 horas con batería de 2,0 Ah"
+      ],
+      "pros": [
+        "Elimina por completo el cargador de 12V si toda tu herramienta es 18V XR",
+        "Autonomía brutal: con una batería de 5,0 Ah trabajas varios días seguidos",
+        "Mayor alcance visible directo (40 m) que el modelo de 12V"
+      ],
+      "cons": [
+        "Conjunto más pesado y voluminoso al montar baterías de 18V",
+        "Protección IP54 frente al IP65 del DCE089D1G"
+      ],
+      "analysis": "El DeWalt DCLE34031D1 resuelve la gran petición de los profesionales que no quieren cargar con dos tipos de baterías distintas en la obra: funciona directamente con las mismas baterías DeWalt 18V XR (20V MAX en América) de tu taladro percutor o sierra circular. Al disponer de mayor capacidad energética, ofrece un alcance directo de hasta 40 metros y supera las 11 horas de uso con una simple batería de 2,0 Ah (y más de 25 horas con una de 5,0 Ah). Es algo más voluminoso sobre soportes magnéticos ligeros si montas baterías grandes, pero para trabajar sobre trípode o puntal telescópico resulta imbatible en comodidad logística.",
+      "queryES": "DeWalt DCLE34031D1 nivel laser 18v",
+      "queryUS": "DeWalt DCLE34031D1 20V MAX Green Laser"
+    },
+    {
+      "name": "Makita SK700GD",
+      "badge": "Estabilidad y Ecosistema Makita 12V",
+      "bestFor": "Usuarios de Makita CXT 12V (y LXT 18V mediante adaptador USB/ADP05)",
+      "rangeSpec": "35 m (70 m con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3× 360° Verde 515 nm (3 niveles brillo)",
+      "powerSpec": "Batería Makita 12V max CXT (+ puerto USB-A)",
+      "priceRange": "440–530 €/$",
+      "keySpecs": [
+        "Precisión de ±0,2 mm/m y 35 metros de alcance directo",
+        "Selector de 3 modos de brillo (Eco / Normal / Brillante)",
+        "Base excéntrica integrada que mantiene la plomada sobre el punto"
+      ],
+      "pros": [
+        "El ajuste fino excéntrico gira el láser sin desplazar el punto de plomada",
+        "Línea verde muy definida y estable con 3 intensidades seleccionables",
+        "Admite alimentación externa de emergencia por puerto USB"
+      ],
+      "cons": [
+        "Requiere batería CXT de 12V (no encaja directamente la 18V LXT en la base)",
+        "Suele venderse en versión «Z» (solo cuerpo, sin batería ni cargador)"
+      ],
+      "analysis": "El Makita SK700GD es una joya de ingeniería óptica para usuarios de la plataforma azul verdosa. Además de igualar la precisión de ±0,2 mm/m del Bosch GLL 3-80 CG, incorpora una base giratoria excéntrica brillante: cuando ajustas la línea vertical con la rueda micrométrica, el láser pivota exactamente sobre el cruce de plomada inferior, evitando tener que recentrar el trípode. Funciona con baterías Makita 12V max CXT (logrando hasta 14 horas en modo Eco con una 4,0 Ah) e incluye puerto USB para alimentarlo con un powerbank o mediante el adaptador ADP05 conectado a una batería Makita 18V LXT.",
+      "queryES": "Makita SK700GD nivel laser 12v",
+      "queryUS": "Makita SK700GD 12V max CXT Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventajas-bateria-plataforma-vs-pilas",
+      "heading": "Por qué cambiar de pilas AA a baterías de plataforma 12V o 18V",
+      "level": 2,
+      "paragraphs": [
+        "Quien ha usado un nivel láser de tres planos verdes con pilas alcalinas AA conoce el problema: a las dos o tres horas de jornada intensa, las líneas pierden intensidad, el equipo empieza a parpadear por caída de tensión y terminas gastando un dineral en pilas cada mes. Además, las pilas recargables NiMH de 1,2 V entregan menos voltaje nominal que las alcalinas de 1,5 V, acortando aún más la autonomía.",
+        "Las baterías de litio de plataforma (12V o 18V) mantienen un voltaje estable durante toda la curva de descarga, se recargan al 80 % en menos de 30 minutos en el cargador rápido de tus otras herramientas y resisten mucho mejor el frío invernal de las obras abiertas."
+      ],
+      "bullets": [
+        "Ahorro anual importante en pilas desechables y cero residuos en obra.",
+        "Unificación de cargadores: con un solo cargador en la furgoneta alimentas atornillador, foco y nivel láser.",
+        "Indicador LED real de carga restante en la propia batería antes de subir al andamio."
+      ]
+    },
+    {
+      "id": "12v-vs-18v-peso-y-equilibrio",
+      "heading": "12V frente a 18V: el factor oculto del peso en soportes magnéticos",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parece lógico elegir siempre 18V porque es la batería que todo profesional tiene en mayor cantidad. Sin embargo, en niveles láser hay un matiz mecánico importante: el peso y el centro de gravedad. Una batería DeWalt 18V de 5,0 Ah pesa más de 600 gramos por sí sola, casi tanto como el propio nivel láser.",
+        "Si trabajas principalmente sobre un trípode pesado de rosca 5/8\", ese peso extra aporta incluso aplomo. En cambio, si cuelgas el nivel con imanes sobre un perfil fino de pladur (montante de 46 mm) o un puntal telescópico ligero, un sistema compacto de 12V (como Bosch GLL 3-80 CG o DeWalt DCE089D1G) se mantiene mucho más firme y evita que el soporte resbale por vibración."
+      ],
+      "callout": {
+        "label": "Consejo de obra",
+        "text": "Si compras un nivel de 18V/20V como el DeWalt DCLE34031D1, utiliza baterías compactas de 1,7 Ah PowerStack o 2,0 Ah cuando lo cuelgues de soportes magnéticos en pared, y reserva las baterías de 5,0 Ah para el trípode."
+      }
+    },
+    {
+      "id": "versiones-solo-cuerpo-vs-kit",
+      "heading": "Versiones «solo cuerpo» vs kit completo: cómo ahorrar al comprar",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las marcas profesionales comercializan estos niveles en dos variantes: la versión «solo cuerpo» (sufijo Z en Makita, N en DeWalt o Solo en Bosch) y el kit con batería, cargador, maletín y placa objetivo. Si ya dispones de dos o más baterías de 12V o 18V de la misma marca, comprar la versión solo cuerpo suele ahorrarte entre 100 y 160 €.",
+        "Fíjate únicamente en que el maletín incluido sea compatible con tu sistema modular de transporte (L-BOXX en Bosch, TSTAK en DeWalt o Makpac en Makita) para proteger el péndulo durante los traslados en furgoneta."
+      ]
+    },
+    {
+      "id": "cuidado-de-baterias-en-invierno",
+      "heading": "Mantenimiento de las baterías de litio en obra",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las celdas de litio de 12V y 18V aguantan cientos de ciclos, dejar una batería completamente descargada durante meses en invierno o exponerla al sol tras el parabrisas de la furgoneta por encima de 50 °C degrada su capacidad. Guarda siempre las baterías entre el 40 % y el 60 % de carga si no vas a usar el láser durante varias semanas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué plataforma elegir según las herramientas de tu taller",
+    "paragraphs": [
+      "La regla de oro en niveles de plataforma es sencilla: quédate en el ecosistema cuyas baterías ya tengas en la furgoneta. Si usas Bosch azul 12V, el Bosch GLL 3-80 CG es imbatible por su precisión de ±0,2 mm/m y su respaldo con pilas AA. Si eres usuario de Makita, el SK700GD destaca por su base excéntrica de plomada y su ajuste de brillo en tres pasos.",
+      "En el entorno DeWalt, elige el DCE089D1G si buscas la máxima dureza IP65 en formato 12V compacto, o da el salto al DCLE34031D1 si quieres usar directamente tus baterías de 18V XR / 20V MAX y disfrutar de más de 11 horas de autonomía continua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un adaptador de batería de 18V a 12V en un nivel láser?",
+      "answer": "No es recomendable usar adaptadores genéricos de terceros que reducen 18V a 12V, ya que algunos no regulan bien la corriente de pico o anulan la protección contra sobredescarga de la batería, pudiendo dañar la electrónica del diodo láser o la propia celda."
+    },
+    {
+      "question": "¿Qué autonomía real da una batería de 2,0 Ah en un nivel 3× 360° verde?",
+      "answer": "En plataforma 12V (2,0 Ah), con los tres planos verdes al máximo brillo suele ofrecer entre 5 y 6,5 horas continuas. En plataforma 18V (2,0 Ah), al tener mayor energía almacenada (36 Wh frente a 21,6 Wh), supera las 10–11 horas reales."
+    },
+    {
+      "question": "¿El nivel láser carga la batería cuando lo enchufas?",
+      "answer": "No. En plataformas profesionales Bosch 12V, DeWalt XR y Makita CXT, debes extraer la batería y colocarla en su cargador rápido externo (tarda unos 30–45 minutos), mientras sigues trabajando con una segunda batería."
+    },
+    {
+      "question": "¿Se puede usar una batería de 5,0 Ah o 6,0 Ah en un nivel láser de 18V?",
+      "answer": "Sí, es totalmente compatible a nivel eléctrico y te dará más de 25 horas de uso, aunque aumentará el peso total del conjunto y conviene usar un trípode estable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

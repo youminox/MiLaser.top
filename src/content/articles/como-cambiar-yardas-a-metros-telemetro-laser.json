@@ -1,0 +1,211 @@
+{
+  "id": 266,
+  "slug": "como-cambiar-yardas-a-metros-telemetro-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Cómo Cambiar de Yardas a Metros en un Telémetro Láser (Todas las Marcas)",
+  "metaDescription": "Combinaciones exactas de botones para pasar de YD a M en Nikon, Bushnell, Leica, Vortex y modelos genéricos de golf o caza.",
+  "primaryKeyword": "cambiar yardas a metros telemetro laser",
+  "secondaryKeywords": [
+    "cambiar yardas a metros telemetro laser guia",
+    "cambiar yardas a metros telemetro laser trucos obra",
+    "cambiar yardas a metros telemetro laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver cambiar yardas a metros telemetro laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Nikon Coolshot ProII Stabilized",
+    "Bushnell Tour V6 Shift"
+  ],
+  "laserSpecBadge": {
+    "category": "Configuración de Unidades",
+    "range": "YD ↔ M (1 yd = 0,9144 m)",
+    "precision": "Conversión exacta sin pérdida",
+    "beamType": "Telémetros ópticos IR 905 nm",
+    "powerSource": "Botón MODE / PWR / Interruptor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la mayoría de telémetros láser ópticos (Nikon, Vortex, Bushnell antiguos y marcas chinas), se cambia de yardas (YD) a metros (M) encendiendo la pantalla y manteniendo pulsado el botón MODE durante 2 o 3 segundos hasta que parpadee o cambie la letra junto al número. En modelos modernos de Bushnell (como Tour V5/V6), basta con pulsar el botón lateral o deslizar el conmutador físico Y/M bajo el ocular.",
+  "sections": [
+    {
+      "id": "por-que-vienen-en-yardas-por-defecto",
+      "heading": "Por qué muchos telémetros muestran yardas (YD) de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de telémetros ópticos de largo alcance nacen orientados al mercado estadounidense de golf y caza, donde la unidad estándar es la yarda (0,9144 metros). Si compras un equipo importado o tras cambiar la pila CR2 se reinicia la memoria volátil, es habitual encontrarse con la letra «Y» o «YD» en el visor.",
+        "Medir en yardas creyendo que son metros introduce un error del 8,56 % en cada lectura: en una parcela de 100 metros reales, el visor marcaría 109,4 yardas, arruinando cualquier cubicación o cálculo de pendiente. Afortunadamente, el cambio a metros (M) es puramente digital y no afecta en absoluto a la calibración del láser."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de comprobación",
+        "text": "Si quieres verificar al instante en qué unidad está midiendo tu telémetro sin mirar la letra pequeña del visor, apunta a una pared conocida a 10 metros exactos: si marca 10.0 está en metros; si marca 10.9 o 11 está en yardas."
+      }
+    },
+    {
+      "id": "tabla-combinacion-botones-por-marca",
+      "heading": "Combinación de botones exacta por marca y modelo",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante agrupa el cambio de unidades en un botón distinto para evitar pulsaciones accidentales en mitad de una medición. Consulta la tabla siguiente según tu marca:"
+      ],
+      "table": {
+        "caption": "Guía rápida para cambiar de YD a M en los principales telémetros láser",
+        "headers": [
+          "Marca / Serie",
+          "Método de cambio (YD ↔ M)",
+          "Observación importante"
+        ],
+        "rows": [
+          [
+            "Nikon (Coolshot, Forestry Pro II, Monarch)",
+            "Mantener pulsado MODE 2–3 segundos",
+            "En Forestry Pro II también se cambia desde el menú interno con PWR/MODE"
+          ],
+          [
+            "Bushnell Tour V5 / V6 / Pro X3",
+            "Botón/interruptor físico Y/M o mantener botón lateral",
+            "Algunos modelos llevan un deslizador Y/M en el lateral izquierdo o compartimento"
+          ],
+          [
+            "Bushnell antiguos (Tour V3, V4, Legend)",
+            "Mantener pulsado PWR/Fire o MODE 3 segundos",
+            "En V4 se mantiene pulsado el botón superior hasta que parpadee Y/M"
+          ],
+          [
+            "Vortex (Crossfire, Ranger, Razor HD)",
+            "Mantener pulsado MEASURE o MENU 3 segundos",
+            "Navega con Measure hasta la pantalla de unidades (YD/M) y pulsa Menu"
+          ],
+          [
+            "Leica Rangemaster / Pinmaster",
+            "Pulsar botón secundario hasta entrar en menú «EU / US»",
+            "EU corresponde a metros (m) y US a yardas (yd)"
+          ],
+          [
+            "Genéricos Amazon (Mileseey, Suaoki, Gogogo, Boblov)",
+            "Mantener pulsado MODE (M) 2–3 segundos",
+            "En modelos con dos botones, suele requerir tener la pantalla activa primero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-nikon-y-bushnell",
+      "heading": "Paso a paso detallado en Nikon y Bushnell",
+      "level": 2,
+      "paragraphs": [
+        "En los telémetros Nikon (como el Forestry Pro II o la gama Coolshot), primero debes despertar la pantalla realizando una pulsación corta en el botón de encendido/medición (PWR). Mientras los números o la retícula estén visibles en el visor, mantén presionado el botón MODE (situado normalmente detrás o al lado del botón principal) durante unos 2 segundos. Verás que el indicador lateral cambia de «YD» a «m».",
+        "En los Bushnell más recientes como el Tour V6 Shift, el cambio se ha simplificado todavía más: basta con mantener pulsado el botón superior de disparo o accionar el selector de unidades en el menú rápido tras mantener presionado el botón lateral de modo, dependiendo de la revisión regional."
+      ],
+      "bullets": [
+        "Asegúrate de que el telémetro no esté apagado (en reposo); el cambio de unidad solo responde cuando la retícula OLED/LCD está encendida.",
+        "No sueltes el botón MODE al primer segundo: la mayoría de firmwares exigen entre 2 y 3 segundos continuos para evitar cambios involuntarios.",
+        "En modelos con pantalla lateral secundaria (como el Nikon Forestry Pro II), el cambio también se refleja simultáneamente en la pantalla externa."
+      ]
+    },
+    {
+      "id": "problemas-comunes-y-bloqueo-de-unidades",
+      "heading": "Qué hacer si el telémetro no responde o vuelve a yardas",
+      "level": 2,
+      "paragraphs": [
+        "Si mantienes pulsado MODE durante varios segundos y la unidad no cambia, comprueba primero el nivel de la pila CR2: cuando la tensión cae por debajo de 2,6 V algunos telémetros permiten disparar el láser pero bloquean la escritura en memoria EEPROM para cambiar ajustes. También verifica si el modelo dispone de un pequeño interruptor deslizante físico oculto bajo la goma lateral o dentro de la tapa de la batería.",
+        "Si el equipo vuelve a yardas cada vez que cambias la pila, es un comportamiento normal en gamas económicas sin memoria no volátil; simplemente repite la pulsación larga de 2 segundos tras insertar la pila nueva."
+      ]
+    },
+    {
+      "id": "modelos-recomendados-con-cambio-rapido",
+      "heading": "Telémetros con cambio instantáneo y lectura clara en metros",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas un telémetro óptico donde alternar entre metros y yardas sea inmediato y la lectura en el visor resulte nítida incluso al atardecer, estos dos modelos destacan por su ergonomía de botones y claridad de pantalla."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Nikon Coolshot ProII Stabilized",
+      "badge": "Visor OLED + Estabilizador",
+      "bestFor": "Mediciones a pulso sin trípode hasta 1.000 m con lectura instantánea en metros",
+      "rangeSpec": "1.090 m",
+      "precisionSpec": "±0,75 m",
+      "beamSpec": "IR 905 nm + Óptica 6× estabilizada",
+      "powerSpec": "1× pila CR2",
+      "priceRange": "390–450 €/$",
+      "keySpecs": [
+        "Estabilización óptica VR (-80% vibración)",
+        "Visor OLED rojo de alto contraste",
+        "Cambio YD/M en 2 s con botón MODE"
+      ],
+      "pros": [
+        "La estabilización óptica permite apuntar a postes y dianas finas a mano alzada",
+        "Retícula roja autoajustable muy legible sobre fondos oscuros"
+      ],
+      "cons": [
+        "Precio elevado para un uso ocasional",
+        "Enfoque principal en golf y distancias medias, sin cálculo de 3 puntos forestal"
+      ],
+      "analysis": "El Nikon Coolshot ProII Stabilized resuelve el mayor problema de los telémetros de largo alcance a mano alzada: el temblor del pulso. Su sistema óptico VR congela la imagen en el visor y permite cambiar de yardas a metros en dos segundos manteniendo pulsado el botón MODE, guardando la preferencia en memoria incluso al reemplazar la pila CR2.",
+      "queryES": "Nikon Coolshot ProII Stabilized telemetro",
+      "queryUS": "Nikon Coolshot ProII Stabilized Rangefinder"
+    },
+    {
+      "name": "Bushnell Tour V6 Shift",
+      "badge": "Más Rápido en Campo",
+      "bestFor": "Mediciones veloces en exteriores con compensación de pendiente activable",
+      "rangeSpec": "1.188 m",
+      "precisionSpec": "±0,9 m",
+      "beamSpec": "IR 905 nm + Óptica 6×",
+      "powerSpec": "1× pila CR2",
+      "priceRange": "320–380 €/$",
+      "keySpecs": [
+        "Selector físico de pendiente Slope-Switch",
+        "Carcasa impermeable IPX6",
+        "Lectura clara en metros o yardas"
+      ],
+      "pros": [
+        "Velocidad de adquisición casi instantánea",
+        "Imán BITE muy práctico para fijar a estructuras metálicas"
+      ],
+      "cons": [
+        "Display LCD negro que pierde algo de contraste al anochecer frente al OLED",
+        "Sin rosca inferior para trípode"
+      ],
+      "analysis": "El Bushnell Tour V6 Shift destaca por su rapidez de respuesta y por separar físicamente el interruptor de pendiente (Slope) del cambio de unidades, evitando confusiones en campo. Una vez configurado en metros, mantiene la unidad fija de forma estable.",
+      "queryES": "Bushnell Tour V6 Shift telemetro",
+      "queryUS": "Bushnell Tour V6 Shift Laser Rangefinder"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El telémetro pierde precisión si lo cambio de yardas a metros?",
+      "answer": "No. El sensor interno mide el tiempo de vuelo de la luz y realiza el cálculo matemático exacto (1 yarda = 0,9144 metros) antes de mostrar el número en pantalla."
+    },
+    {
+      "question": "¿Qué significa que ponga «EU» o «US» en lugar de M o YD?",
+      "answer": "En marcas europeas como Leica, «EU» significa sistema métrico (metros) y «US» significa sistema imperial (yardas)."
+    },
+    {
+      "question": "¿Por qué mi telémetro Mileseey o genérico no cambia al pulsar MODE?",
+      "answer": "Asegúrate de pulsar primero el botón de disparo para encender la pantalla. Con el visor apagado, el botón MODE no responde; mantenlo pulsado 3 segundos mientras los dígitos estén visibles."
+    },
+    {
+      "question": "¿Cómo sé si una distancia en pantalla está en pies (FT), yardas (YD) o metros (M)?",
+      "answer": "Junto al número principal aparece siempre la letra «M», «Y/YD» o «FT/F». En caso de duda, mide un objeto a exactamente 3 metros: marcará 3.0 en metros, 3.3 en yardas o 9.8 en pies."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

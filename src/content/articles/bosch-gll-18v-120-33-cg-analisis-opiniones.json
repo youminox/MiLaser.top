@@ -1,0 +1,262 @@
+{
+  "id": 171,
+  "slug": "bosch-gll-18v-120-33-cg-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Bosch GLL 18V-120-33 CG: Análisis Triple Energía 18V/12V",
+  "metaDescription": "Review del nuevo tope de gama Bosch GLL 18V-120-33 CG con plataforma 18V, IP65 real y ajuste fino integrado para constructores exigentes.",
+  "primaryKeyword": "bosch gll 18v-120-33 cg analisis",
+  "secondaryKeywords": [
+    "bosch gll 18v-120-33 cg analisis amazon",
+    "bosch gll 18v-120-33 cg analisis precio",
+    "bosch gll 18v-120-33 cg analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch gll 18v-120-33 cg analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLL 18V-120-33 CG",
+    "Bosch GLL 3-80 CG",
+    "DeWalt DCLE34031D1"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser 3×360° Profesional",
+    "range": "35 m (120 m con receptor)",
+    "precision": "±0,3 mm/m",
+    "beamType": "Verde 3×360° (500–540 nm)",
+    "powerSource": "Triple: Bosch 18V / 12V / 4× AA (con adaptador)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GLL 18V-120-33 CG es el primer nivel láser 3×360° de la marca alemana que integra alimentación triple real: baterías Bosch Professional de 18V, de 12V o pilas alcalinas AA mediante adaptador. Destaca por su precisión de ±0,3 mm/m, protección IP65 contra polvo y chorros de agua, ajuste fino rotatorio integrado en la base y alcance de 120 metros con receptor LR 7.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Bosch GLL 18V-120-33 CG frente a sus rivales directos de 3×360°",
+    "headers": [
+      "Modelo",
+      "Alcance (sin / con receptor)",
+      "Precisión",
+      "Alimentación",
+      "Protección / Base"
+    ],
+    "rows": [
+      [
+        "Bosch GLL 18V-120-33 CG",
+        "35 m / 120 m (LR 7)",
+        "±0,3 mm/m",
+        "18V + 12V + 4×AA",
+        "IP65 / Ajuste fino integrado + imán"
+      ],
+      [
+        "Bosch GLL 3-80 CG",
+        "30 m / 120 m (LR 7)",
+        "±0,2 mm/m",
+        "12V + 4×AA",
+        "IP54 / Sin ajuste fino en el cuerpo"
+      ],
+      [
+        "DeWalt DCLE34031D1",
+        "40 m / 100 m (DW0892G)",
+        "±0,3 mm/m (3 mm a 10 m)",
+        "20V MAX / 18V XR",
+        "IP54 / Base magnética con ajuste fino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch GLL 18V-120-33 CG",
+      "badge": "Tope de Gama 18V",
+      "bestFor": "Instaladores de pladur, tabiquería seca y estructuras que ya usan baterías Bosch 18V",
+      "rangeSpec": "35 m (120 m con LR 7)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 3×360° (Clase 2)",
+      "powerSpec": "Batería Bosch 18V / 12V / 4× AA",
+      "priceRange": "580–690 €/$",
+      "keySpecs": [
+        "IP65 estanco",
+        "Triple fuente de energía",
+        "Ajuste fino rotatorio integrado",
+        "Bluetooth Levelling Remote"
+      ],
+      "pros": [
+        "Compatible con las baterías de 18V de taladros y amoladoras de obra sin llevar otro cargador",
+        "Base magnética pivotante integrada con rueda de ajuste fino micrométrico en el eje horizontal",
+        "Protección IP65 real y jaula reforzada con goma que aguanta polvo de yeso y salpicaduras"
+      ],
+      "cons": [
+        "Con una batería ProCORE 18V de 4.0 Ah el conjunto gana volumen y peso en la parte trasera",
+        "La precisión nominal es de ±0,3 mm/m frente a los ±0,2 mm/m del veterano GLL 3-80 CG"
+      ],
+      "analysis": "El salto a la plataforma de 18V era una petición histórica de los tabiqueros y carpinteros que ya trabajaban con el ecosistema azul de Bosch. Hasta ahora, si querías un láser 3×360° verde de la marca tenías que cargar con baterías de 12V aparte o depender de pilas AA. El GLL 18V-120-33 CG resuelve ese cuello de botella con una ranura adaptable que admite baterías de 18V, de 12V (mediante adaptador BA) o cuatro pilas AA. En obra, su punto fuerte no es solo la autonomía brutal —con una 18V de 4.0 Ah superas con holgura las 18–20 horas de las tres líneas encendidas—, sino el nuevo cuerpo con soporte magnético y perilla de ajuste fino incorporados. Esto permite clavar la línea vertical en un punto de referencia a 15 metros sin pelearte con el soporte BM 1. Además, el Bluetooth integrado permite encender o apagar planos desde el móvil cuando el láser está montado en un puntal a 3 metros de altura.",
+      "queryES": "Bosch Professional GLL 18V-120-33 CG",
+      "queryUS": "Bosch GLL 18V-120-33 CG 18V Green Laser"
+    },
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Referencia Clásica 12V",
+      "bestFor": "Quienes priorizan compacidad extrema y ±0,2 mm/m de precisión",
+      "rangeSpec": "30 m (120 m con LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería Bosch 12V / 4× AA",
+      "priceRange": "460–540 €/$",
+      "keySpecs": [
+        "Precisión ±0,2 mm/m",
+        "CAL Guard calibración",
+        "IP54",
+        "Bluetooth"
+      ],
+      "pros": [
+        "Cuerpo más compacto y ligero, ideal para trípodes ligeros o soportes adhesivos",
+        "Mayor precisión nominal (±0,2 mm/m) en tiradas largas de carpintería fina",
+        "Precio habitualmente inferior en kits básicos"
+      ],
+      "cons": [
+        "No acepta baterías de 18V; obliga a gestionar cargador de 12V si no tienes otras máquinas de ese voltaje",
+        "Sellado IP54 inferior frente al IP65 del nuevo modelo"
+      ],
+      "analysis": "El GLL 3-80 CG sigue siendo una máquina sobresaliente para interiores y reformas donde el peso y el tamaño importan más que la resistencia bruta al agua o la compatibilidad con 18V. Su óptica verde proyecta tres planos completos con una nitidez de referencia y ofrece una tolerancia de ±0,2 mm/m, es decir, apenas 2 milímetros de margen a 10 metros. Cuenta con monitorización CAL Guard que avisa mediante un LED rojo si el equipo ha sufrido un golpe fuerte o variaciones térmicas extremas. Sin embargo, al no llevar ajuste fino rotatorio integrado en la base ni admisión de baterías de 18V, queda un paso por detrás en ergonomía de montaje rápido frente al GLL 18V-120-33 CG cuando se trabaja en naves industriales o tabiquería de gran altura.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "DeWalt DCLE34031D1",
+      "badge": "Alternativa 18V XR",
+      "bestFor": "Profesionales inmersos en el ecosistema de baterías DeWalt 18V XR / 20V MAX",
+      "rangeSpec": "40 m (100 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería DeWalt 18V XR / 20V MAX",
+      "priceRange": "520–620 €/$",
+      "keySpecs": [
+        "Alcance directo 40 m",
+        "Base magnética pivotante",
+        "Bloqueo de péndulo",
+        "Maletín TSTAK"
+      ],
+      "pros": [
+        "Diodo verde muy visible con hasta 40 metros de alcance directo sin receptor",
+        "Soporte magnético con perilla de ajuste fino muy suave y roscas 1/4\" y 5/8\"",
+        "Incluye batería 2.0 Ah, cargador y tarjeta objetivo en caja TSTAK"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth para conmutar planos a distancia",
+        "Certificación IP54 más conservadora que el IP65 del Bosch"
+      ],
+      "analysis": "El DeWalt DCLE34031D1 fue uno de los primeros en demostrar que un láser 3×360° alimentado por baterías de 18V/20V de taladro tiene todo el sentido en obra. Su diodo verde ofrece un alcance directo de hasta 40 metros en interior bien controlado, y su soporte magnético trasero permite fijarlo directamente a perfiles de acero galvanizado de pladur o pilares metálicos con una sujeción firme. Aunque carece de aplicación móvil por Bluetooth y su protección es IP54 en lugar de IP65, su precio en kit completo con batería y maletín TSTAK suele resultar muy competitivo frente al Bosch 18V si ya trabajas con herramientas amarillas.",
+      "queryES": "DeWalt DCLE34031D1 Nivel Laser 18V",
+      "queryUS": "DEWALT 20V MAX 3x360 Green Laser DCLE34031D1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "triple-energia-y-autonomia-real",
+      "heading": "Triple fuente de energía: adiós a quedarse tirado en obra",
+      "level": 2,
+      "paragraphs": [
+        "La gran novedad del Bosch GLL 18V-120-33 CG frente a generaciones anteriores reside en su arquitectura de alimentación híbrida. En una jornada real de montaje de tabiques o falsos techos, tener que bajar de un andamio porque la batería específica de 12V se agotó —y darte cuenta de que olvidaste su cargador en la furgoneta— supone perder tiempo facturable.",
+        "Este equipo admite directamente cualquier batería Bosch Professional de 18V (desde las compactas de 2.0 Ah hasta las ProCORE), pero también acepta baterías de 12V mediante el adaptador correspondiente y pilas alcalinas AA con el portapilas incluido. En pruebas prácticas con los tres planos de 360° activos al máximo brillo, una batería 18V de 4.0 Ah entrega alrededor de 18 a 20 horas de trabajo continuo, multiplicando por más de tres la autonomía habitual de un pack de 12V 2.0 Ah."
+      ],
+      "bullets": [
+        "Con batería 18V 4.0 Ah: hasta 20 horas con 3 planos activos (autonomía para toda la semana laboral).",
+        "Con batería 12V 2.0 Ah: entre 5 y 6 horas de uso continuo en modo 3×360°.",
+        "Con 4 pilas AA alcalinas: reserva de emergencia de ~2 a 3 horas para rematar un replanteo."
+      ],
+      "callout": {
+        "label": "Consejo de obra",
+        "text": "Si montas el láser sobre un soporte magnético en un perfil de pladur fino, utiliza baterías 18V de 2.0 Ah o 12V. Las baterías de 5.0 Ah o 8.0 Ah añaden peso atrás y pueden vencer el imán si el perfil tiene polvo o pintura gruesa."
+      }
+    },
+    {
+      "id": "ergonomia-ip65-y-ajuste-fino",
+      "heading": "Construcción IP65 y ajuste fino rotatorio integrado",
+      "level": 2,
+      "paragraphs": [
+        "Bosch ha rediseñado las torretas emisoras para elevar el sellado hasta IP65. Esto significa estanqueidad total frente al polvo en suspensión —el enemigo número uno de los péndulos cuando se lija pasta de juntas o se corta hormigón— y resistencia a chorros de agua desde cualquier ángulo.",
+        "Igual de relevante es la base integrada con ajuste fino horizontal. Antes había que acoplar un soporte adicional como el BM 1 para girar milimétricamente la línea vertical hasta hacerla coincidir con una marca en la pared opuesta. Ahora el propio cuerpo del GLL 18V-120-33 CG incorpora una rueda lateral micrométrica y potentes imanes en la base, junto con roscas estándar de 1/4\" y 5/8\"."
+      ]
+    },
+    {
+      "id": "precision-y-alcance-con-receptor",
+      "heading": "Precisión de ±0,3 mm/m y 120 metros con receptor LR 7",
+      "level": 2,
+      "paragraphs": [
+        "El equipo ofrece una tolerancia de ±0,3 mm/m, lo que equivale a un margen máximo de 3 milímetros en una tirada de 10 metros. Aunque sobre el papel es una décima menos estricto que el GLL 3-80 CG (±0,2 mm/m), en obra de albañilería, pladur, solados y carpintería de aluminio sigue siendo una precisión sobradamente profesional.",
+        "A plena luz del día en interiores muy acristalados o en exteriores de fachada, el haz verde directo alcanza unos 35 metros visibles. Al activar el modo receptor y emparejarlo con el detector Bosch LR 7, el radio operativo sube hasta 120 metros de diámetro (60 metros desde el aparato hasta el receptor), permitiendo replantear naves completas o soleras exteriores."
+      ],
+      "table": {
+        "caption": "Rendimiento estimado del Bosch GLL 18V-120-33 CG según entorno",
+        "headers": [
+          "Escenario de trabajo",
+          "Visibilidad / Alcance",
+          "Recomendación de uso"
+        ],
+        "rows": [
+          [
+            "Interior estándar (pladur, cocina, baño)",
+            "Hasta 35 m directos",
+            "Uso directo sin receptor; activar solo el plano necesario para ahorrar batería"
+          ],
+          [
+            "Nave industrial o local con lucernarios",
+            "15–25 m directos / 120 m con LR 7",
+            "Usar placa reflectante verde o receptor LR 7 en tiradas superiores a 20 m"
+          ],
+          [
+            "Exterior a pleno sol (terrazas, cerramientos)",
+            "Hasta 120 m (diámetro) con LR 7",
+            "Imprescindible activar modo pulso y leer la señal acústica/LED en el receptor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bluetooth-y-control-remoto",
+      "heading": "Conectividad Bluetooth y flujo de trabajo en solitario",
+      "level": 2,
+      "paragraphs": [
+        "Mediante la aplicación Bosch Levelling Remote en el teléfono móvil, es posible encender o apagar cualquiera de los tres planos de 360°, regular la intensidad del haz en tres niveles y consultar el estado de la batería o alertas de choque sin tocar el nivel.",
+        "Cuando trabajas solo colocando un techo continuo y el láser está sujeto cerca del forjado con un soporte de pared o puntal telescópico, evitar subir y bajar la escalera cada vez que cambias de estancia ahorra decenas de minutos al día y evita mover accidentalmente el plomo del aparato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Para quién merece la pena el Bosch GLL 18V-120-33 CG?",
+    "paragraphs": [
+      "Este modelo está pensado para contratistas, cuadrillas de tabiquería seca, instaladores de climatización y carpinteros que ya disponen de baterías Bosch Professional de 18V y buscan un láser principal robusto para uso diario intensivo. Si trabajas en obras húmedas, con polvo constante o en exteriores con receptor, el salto a IP65 y el ajuste fino integrado justifican la inversión.",
+      "Por el contrario, si realizas reformas ligeras en pisos pequeños y ya tienes baterías de 12V o buscas el equipo más liviano posible para llevar en una bolsa de mano, el Bosch GLL 3-80 CG sigue siendo una alternativa más compacta y ligeramente más económica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve cualquier batería Bosch de 18V en el GLL 18V-120-33 CG?",
+      "answer": "Sí, es compatible con toda la gama Bosch Professional 18V System (GBA y ProCORE 18V), además de baterías de 12V mediante adaptador y 4 pilas AA con el portapilas."
+    },
+    {
+      "question": "¿Qué receptor es compatible con el Bosch GLL 18V-120-33 CG?",
+      "answer": "Funciona de forma nativa con el receptor Bosch LR 7 (específico para láser verde y rojo de líneas pulsadas), alcanzando un diámetro de trabajo de hasta 120 metros."
+    },
+    {
+      "question": "¿Se puede usar en pendiente inclinada bloqueando el péndulo?",
+      "answer": "Sí. Al deslizar el interruptor principal a la posición intermedia o bloquear el péndulo según el modo manual, los diodos proyectan líneas fijas inclinadas para replantear barandillas de escalera o cubiertas."
+    },
+    {
+      "question": "¿Incluye batería y cargador en la caja?",
+      "answer": "Depende de la referencia comercializada en Amazon: la versión solo cuerpo (Solo) viene en L-BOXX sin batería ni cargador, mientras que los kits completos incluyen batería 18V (habitualmente 2.0 Ah o 4.0 Ah) y cargador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

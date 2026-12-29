@@ -1,0 +1,285 @@
+{
+  "id": 263,
+  "slug": "mejores-medidores-niveles-laser-stanley-fatmax",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "medidores-laser-distancia",
+  "title": "Mejores Medidores y Niveles Láser Stanley y FatMax",
+  "metaDescription": "Repaso técnico a la gama láser de Stanley: distanciómetros TLM65, TLM99, TLM165 y niveles Cubix y FatMax para reformas y obra.",
+  "primaryKeyword": "medidores y niveles laser stanley",
+  "secondaryKeywords": [
+    "medidores y niveles laser stanley amazon",
+    "medidores y niveles laser stanley precio",
+    "medidores y niveles laser stanley comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en medidores y niveles laser stanley con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Stanley TLM99",
+    "Stanley TLM165",
+    "Stanley Cubix",
+    "Stanley FatMax X3G"
+  ],
+  "laserSpecBadge": {
+    "category": "Gama Stanley & FatMax",
+    "range": "12 m – 50 m",
+    "precision": "±1,5 mm a ±6 mm/10 m",
+    "beamType": "Rojo 635 nm / Verde 515 nm",
+    "powerSource": "Pilas AAA/AA o Li-Ion 10.8V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama láser de Stanley se divide en dos líneas claras: la serie estándar amarilla (como el distanciómetro TLM99 o el nivel Cubix) pensada para reformas ligeras y bricolaje exigente, y la línea FatMax (TLM165 y X3G verde 360°), que incorpora carcasas sobremoldeadas, diodos verdes de alta visibilidad y mayor alcance para cuadrillas de pladur, alicatado y carpintería profesional.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de medidores y niveles láser Stanley y FatMax",
+    "headers": [
+      "Modelo",
+      "Tipo / Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Stanley TLM99",
+        "Distanciómetro / 30 m",
+        "±2,0 mm",
+        "Láser rojo 635 nm",
+        "IP40 / 2× AAA"
+      ],
+      [
+        "Stanley FatMax TLM165",
+        "Distanciómetro / 50 m",
+        "±1,5 mm",
+        "Láser rojo 635 nm",
+        "IP54 / 2× AAA"
+      ],
+      [
+        "Stanley Cubix (Verde)",
+        "Nivel cruz 2 líneas / 16 m",
+        "±4,5 mm / 10 m",
+        "Láser verde 515 nm",
+        "IP50 / 2× AA"
+      ],
+      [
+        "Stanley FatMax X3G",
+        "Nivel 3×360° / 30 m (50 m receptor)",
+        "±3,0 mm / 10 m",
+        "Láser verde 515 nm",
+        "IP54 / Batería Li-Ion 10.8V"
+      ],
+      [
+        "Stanley TLM65",
+        "Distanciómetro compacto / 20 m",
+        "±3,0 mm",
+        "Láser rojo 635 nm",
+        "IP40 / 2× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley TLM99",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Reformas domésticas, tasadores y carpintería interior",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm (Clase 2)",
+      "powerSpec": "2× pilas AAA",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Cálculo de área y volumen",
+        "Medición continua (tracking)",
+        "Referencia delantera y trasera"
+      ],
+      "pros": [
+        "Botones grandes de goma fáciles de pulsar con guantes finos",
+        "Pantalla retroiluminada legible en pasillos sin luz",
+        "Precio muy contenido frente a rivales de 30 m"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth ni memoria amplia",
+        "No incluye función de Pitágoras ni inclinómetro"
+      ],
+      "analysis": "El Stanley TLM99 es el distanciómetro de batalla más equilibrado de la marca para interiores. Con 30 metros de alcance y una tolerancia de ±2,0 mm, cubre con solvencia la medición de habitaciones, pasillos, techos y huecos de carpintería sin obligarte a pagar por funciones de inclinación que raramente se usan en vivienda. Su carcasa ergonómica con recubrimiento de goma absorbe pequeños golpes de bolsillo y ofrece dos puntos de referencia (frontal y base trasera) con cambio directo mediante un botón dedicado. La pantalla de dos líneas muestra la lectura parcial y el resultado final de área o volumen de manera inmediata. Frente al TLM65 básico de 20 metros, el TLM99 aporta mayor estabilidad del punto rojo a media distancia y un cuerpo más robusto. No tiene Bluetooth ni pestaña trasera desplegable para esquinas, por lo que no compite con un Bosch GLM 50-27 o un Leica DISTO D2 en obra pesada, pero como equipo de apoyo diario resulta sumamente fiable.",
+      "queryES": "Stanley TLM99 medidor laser 30m",
+      "queryUS": "Stanley TLM99 100ft Laser Distance Measurer"
+    },
+    {
+      "name": "Stanley FatMax TLM165",
+      "badge": "Top Distanciómetro Obra",
+      "bestFor": "Contratistas, instaladores y mediciones en naves de hasta 50 m",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm (Clase 2)",
+      "powerSpec": "2× pilas AAA",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Pieza trasera abatible automática",
+        "Pitágoras 2 y 3 puntos",
+        "Protección IP54 polvo/salpicaduras"
+      ],
+      "pros": [
+        "Precisión de ±1,5 mm homologada para replanteos exigentes",
+        "Pestaña desplegable con detección automática de esquina",
+        "Memoria interna para las últimas 5 mediciones"
+      ],
+      "cons": [
+        "Láser rojo que pierde visibilidad a pleno sol sin tarjeta reflectante",
+        "Sin puerto USB-C ni transferencia a aplicación móvil"
+      ],
+      "analysis": "Cuando saltas a la gama FatMax, el TLM165 cambia las reglas respecto a los modelos básicos de Stanley. Alcanza los 50 metros reales en interior y reduce el margen de error a ±1,5 mm, una cifra idéntica a la de distanciómetros profesionales de gama media. Su mayor baza práctica en obra es la pieza trasera abatible a 90° y 180°, que permite apoyar el equipo desde el vértice de un marco de puerta o una esquina de tabique sin falsear el cero. Además, incorpora cálculo indirecto por Pitágoras de dos y tres puntos, suma y resta de longitudes para acumular metros lineales de rodapié o cableado, y sellado IP54 frente al polvo de yeso y salpicaduras accidentales. En mano se siente denso y protegido por goma gruesa en las esquinas. Su única renuncia clara frente a competidores modernos es la ausencia de Bluetooth y de diodo verde, pero si prefieres rapidez pura sin depender de apps, cumple con nota.",
+      "queryES": "Stanley FatMax TLM165 medidor laser 50m",
+      "queryUS": "Stanley FatMax TLM165 Laser Distance Measurer"
+    },
+    {
+      "name": "Stanley Cubix (Láser Verde)",
+      "badge": "Mejor Nivel Compacto",
+      "bestFor": "Alicatado de baños, muebles de cocina, cuadros y estanterías",
+      "rangeSpec": "16 m",
+      "precisionSpec": "±4,5 mm / 10 m",
+      "beamSpec": "Láser Verde 515 nm (Cruz)",
+      "powerSpec": "2× pilas AA",
+      "priceRange": "70–95 €/$",
+      "keySpecs": [
+        "Autonivelación ±4° en menos de 4 s",
+        "Modo manual con bloqueo de péndulo",
+        "Soporte QuickLink incluido en caja"
+      ],
+      "pros": [
+        "Haz verde mucho más nítido que la versión roja en cocinas iluminadas",
+        "Tamaño cúbico de bolsillo con rosca estándar 1/4\"",
+        "Pinza QuickLink versátil para sujetar en perfiles o estantes"
+      ],
+      "cons": [
+        "Precisión de ±4,5 mm a 10 m, justa para tiradas largas de pladur",
+        "Sin modo pulso para trabajar con receptor en exterior"
+      ],
+      "analysis": "El Stanley Cubix en su variante de diodo verde es un nivel de líneas cruzadas pensado para trabajos rápidos en estancias medianas. Su formato cúbico cabe en cualquier bolsa de herramientas y proyecta una cruz horizontal y vertical con un ángulo de apertura correcto para alicatar un frente de cocina, colgar armarios altos o aplomar un premarco. El diodo verde de 515 nm marca una diferencia notable frente al Cubix rojo clásico cuando entra luz natural por la ventana. Incluye bloqueo del péndulo para proyectar líneas inclinadas en barandillas de escalera y suele venir acompañado de la pinza articulada QuickLink con rosca de 1/4 de pulgada. Conviene tener clara su tolerancia de ±4,5 mm a 10 metros: es más que suficiente para mobiliario, electricidad y revestimientos en estancias de 3 a 5 metros, pero si vas a montar falsos techos continuos de 15 metros o tabiquería seca profesional, conviene subir al FatMax X3G.",
+      "queryES": "Stanley Cubix nivel laser verde",
+      "queryUS": "Stanley Cubix Green Cross Line Laser"
+    },
+    {
+      "name": "Stanley FatMax X3G (FMHT77586)",
+      "badge": "Profesional 3×360°",
+      "bestFor": "Pladuristas, soladores, instaladores de falsos techos y carpintería",
+      "rangeSpec": "30 m (50 m con detector)",
+      "precisionSpec": "±3,0 mm / 10 m",
+      "beamSpec": "3 planos verdes 360° (515 nm)",
+      "powerSpec": "Batería Li-Ion 10.8V FatMax",
+      "priceRange": "340–420 €/$",
+      "keySpecs": [
+        "1 plano horizontal 360° + 2 verticales a 90°",
+        "Modo pulso compatible con receptor",
+        "Base magnética integrada y roscas 1/4\" + 5/8\""
+      ],
+      "pros": [
+        "Cobertura total de suelos, techos y escuadras a 90° sin mover el trípode",
+        "Batería recargable de 10.8V con gran autonomía continua",
+        "Carcasa blindada IP54 apta para polvo intenso de obra"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas asiáticas como Huepar",
+        "Peso superior cuando monta la batería de 10.8V"
+      ],
+      "analysis": "El Stanley FatMax X3G es el buque insignia de nivelación de la marca para profesionales que trabajan en tabiquería seca, suelos técnicos y escuadrías completas. Proyecta tres planos completos de 360 grados: uno horizontal muy próximo a la base y dos verticales cruzados a 90 grados entre sí, lo que permite sacar niveles de techo, replantear canales de pladur en el suelo y verificar el aplome de paredes simultáneamente desde un único punto. Sus diodos verdes de alta potencia alcanzan 30 metros a simple vista en naves iluminadas y llegan a 50 metros si activas el modo pulso junto a un receptor compatible. La alimentación mediante batería de litio de 10.8V evita el gasto constante en pilas alcalinas y aguanta jornadas completas de montaje. A diferencia de los niveles económicos, incorpora ajuste fino rotatorio en la base para clavar la línea vertical sobre una marca distante sin desplazar el trípode.",
+      "queryES": "Stanley FatMax X3G nivel laser 3x360",
+      "queryUS": "Stanley FatMax X3G 360 Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-stanley-y-stanley-fatmax",
+      "heading": "Diferencias reales entre Stanley estándar y Stanley FatMax",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas gamas comparten el color amarillo y negro característico, la ingeniería interna entre un equipo Stanley convencional y un FatMax responde a exigencias de obra muy distintas. La línea estándar (TLM65, TLM99, Cubix) prioriza ligereza, simplicidad de botones y un coste ajustado para uso intermitente o reformas domésticas.",
+        "La serie FatMax eleva el grosor del elastómero exterior, mejora el sellado frente a polvo fino de cemento o yeso (IP54) y utiliza diodos y péndulos con menor deriva térmica. En los niveles multilínea como el X3G, también sustituye las pilas AA por paquetes de litio de 10.8V intercambiables."
+      ],
+      "bullets": [
+        "Precisión: los distanciómetros estándar se mueven entre ±2,0 y ±3,0 mm; FatMax baja a ±1,5 mm.",
+        "Protección: IP40/IP50 en gama base frente a IP54 real en FatMax para soportar polvo en suspensión.",
+        "Accesorios: los kits FatMax suelen incluir maletín rígido TSTAK, tarjeta reflectante y soportes magnéticos reforzados."
+      ],
+      "callout": {
+        "label": "Dato técnico de obra",
+        "text": "Si vas a trabajar en tabiquería seca o alicatado continuo, busca siempre certificación mínima IP54; el polvo de escayola se cuela por las juntas de botones en equipos IP40 y termina bloqueando el disparador."
+      }
+    },
+    {
+      "id": "distanciometros-stanley-guia-rapida",
+      "heading": "Distanciómetros Stanley: del TLM65 al FatMax TLM165",
+      "level": 2,
+      "paragraphs": [
+        "En medición de distancias, Stanley estructura su catálogo de forma escalonada por alcance y funciones matemáticas. El TLM65 (20 m) sirve para tomas rápidas de mobiliario o alquileres, pero su falta de cálculo de área automático o referencia trasera lo deja corto enseguida. El TLM99 (30 m) es el punto dulce para presupuestos de pintura, tarima y carpintería interior.",
+        "Por encima aparece el FatMax TLM165 (50 m), que añade medición de Pitágoras para calcular alturas de fachadas sin subir a una escalera y una pestaña trasera abatible imprescindible cuando mides desde esquinas interiores o marcos estrechos."
+      ],
+      "bullets": [
+        "TLM65: 20 m, ±3 mm, solo medición lineal y continua.",
+        "TLM99: 30 m, ±2 mm, suma áreas, volúmenes y doble punto de referencia.",
+        "TLM165: 50 m, ±1,5 mm, suma Pitágoras, memoria de 5 lecturas y protección IP54."
+      ]
+    },
+    {
+      "id": "niveles-laser-stanley-cruz-y-360",
+      "heading": "Niveles láser Stanley: cuándo basta un Cubix y cuándo pasar al X3G",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar un nivel láser Stanley es elegir un equipo de dos líneas en cruz para replantear habitaciones enteras o tabiques en escuadra. El Cubix y el Cross90 proyectan haces frontales con un ángulo de apertura limitado (unos 100°–120°), lo que obliga a mover el trípode cada vez que giras hacia la pared contigua.",
+        "El FatMax X3G resuelve ese cuello de botella gracias a sus tres torretas de 360°. Puedes dejarlo en el centro de la estancia y marcar simultáneamente el nivel de los enchufes en las cuatro paredes, la escuadra de un tabique divisor y la línea de corte en el techo."
+      ],
+      "callout": {
+        "label": "Consejo de replanteo",
+        "text": "Al usar el FatMax X3G cerca de una pared para aplomar azulejos, aprovecha su plano vertical lateral pegado a la torreta: te permite trabajar a menos de 2 cm del paramento para comprobar la planimetría del cemento cola."
+      }
+    },
+    {
+      "id": "garantia-calibracion-y-servicio-stanley",
+      "heading": "Calibración, repuestos y compatibilidad con sistema TSTAK",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja práctica de Stanley frente a marcas blancas sin soporte técnico es la disponibilidad de servicio posventa en España y Latinoamérica y la integración de sus maletines FatMax con las cajas modulares TSTAK. Si ya utilizas atornilladores o sierras de la misma plataforma, el transporte en furgoneta resulta mucho más ordenado y seguro.",
+        "Antes de iniciar una obra grande con cualquier nivel pendular, dedica tres minutos a comprobar el paralelismo horizontal enfrentando el láser a dos paredes separadas al menos 5 metros. Si detectas una desviación superior a 3 mm cada 10 metros tras una caída, el servicio técnico oficial puede recalibrar el péndulo sin sustituir el equipo completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu equipo Stanley según tu oficio o reforma",
+    "paragraphs": [
+      "Si haces reformas puntuales en casa, tasaciones inmobiliarias o montaje de muebles, la combinación de un distanciómetro Stanley TLM99 y un nivel Cubix verde te dará precisión más que sobrada sin superar un presupuesto moderado.",
+      "Para profesionales de pladur, instalaciones eléctricas, fontanería y alicatado diario, merece la pena invertir directamente en la gama FatMax: el TLM165 por su pestaña de esquina y resistencia IP54, y el X3G por la velocidad que aporta tener tres planos verdes de 360 grados con batería recargable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Stanley TLM99 y el FatMax TLM165?",
+      "answer": "El TLM99 alcanza 30 m con precisión de ±2,0 mm y no tiene Pitágoras ni sellado contra polvo (IP40). El FatMax TLM165 llega a 50 m con ±1,5 mm, añade pestaña abatible trasera, Pitágoras de 2 y 3 puntos, memoria de 5 medidas y protección IP54."
+    },
+    {
+      "question": "¿Merece la pena comprar el Stanley Cubix verde frente al rojo?",
+      "answer": "Sí. Aunque ambos comparten el mismo chasis y alcance de 16 m, el ojo humano percibe el haz verde de 515 nm hasta cuatro veces mejor en interiores con ventanas grandes o iluminación LED intensa."
+    },
+    {
+      "question": "¿El nivel Stanley FatMax X3G funciona en exteriores?",
+      "answer": "A plena luz del sol la línea verde es difícil de ver a más de 5 metros, como ocurre con cualquier láser. Sin embargo, el X3G incluye modo pulso para trabajar hasta a 50 metros utilizando un receptor láser compatible (como el Stanley FMHT1-74267)."
+    },
+    {
+      "question": "¿Qué rosca de trípode usan los niveles láser Stanley?",
+      "answer": "Los modelos compactos como el Cubix utilizan rosca estándar de 1/4 de pulgada (compatible con trípodes fotográficos). Los modelos profesionales como el FatMax X3G incorporan doble rosca de 1/4\" y 5/8\" para trípodes de obra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

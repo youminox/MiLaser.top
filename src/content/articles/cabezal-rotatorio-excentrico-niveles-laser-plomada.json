@@ -1,0 +1,204 @@
+{
+  "id": 280,
+  "slug": "cabezal-rotatorio-excentrico-niveles-laser-plomada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Qué Es el Giro Excéntrico y Por Qué Acelera el Replanteo 360°",
+  "metaDescription": "Cómo girar las líneas verticales de tu láser alrededor de la cruz de plomada inferior sin desplazar el punto de origen en el suelo.",
+  "primaryKeyword": "que es rotacion excentrica nivel laser plomada",
+  "secondaryKeywords": [
+    "que es rotacion excentrica nivel laser plomada guia",
+    "que es rotacion excentrica nivel laser plomada trucos obra",
+    "que es rotacion excentrica nivel laser plomada paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver que es rotacion excentrica nivel laser plomada con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Makita SK700GD",
+    "Leica Lino L6G"
+  ],
+  "laserSpecBadge": {
+    "category": "Técnica de Replanteo y Óptica",
+    "range": "Hasta 35 m (70 m con receptor)",
+    "precision": "±0,2 mm/m (plomada)",
+    "beamType": "3×360° / Giro excéntrico sobre plomada",
+    "powerSource": "Batería Li-Ion 10.8V–12V / AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El giro excéntrico en un nivel láser es un diseño mecánico de la base o del cabezal que hace pivotar el cuerpo del equipo exactamente alrededor del punto de intersección vertical (cruz de plomada inferior) y no sobre la rosca del trípode. Así puedes orientar los planos verticales hacia una pared lejana sin que la marca de referencia en el suelo se mueva ni un milímetro.",
+  "products": [
+    {
+      "name": "Makita SK700GD",
+      "badge": "Giro Excéntrico de Precisión",
+      "bestFor": "Instaladores de pladur, tabiquería seca y carpinteros de obra",
+      "rangeSpec": "35 m (70 m receptor)",
+      "precisionSpec": "±2 mm a 10 m",
+      "beamSpec": "Láser Verde 3×360° (515 nm)",
+      "powerSpec": "Batería Makita CXT 12V max",
+      "priceRange": "460–530 €/$",
+      "keySpecs": [
+        "Base con rotación excéntrica +/-10°",
+        "Plomada integrada en cruce de líneas",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Mantiene la cruz de plomada fija en el suelo mientras ajustas el ángulo fino",
+        "Rueda micrométrica lateral muy suave incluso con guantes de obra",
+        "Compatible con toda la plataforma de baterías Makita CXT 12V"
+      ],
+      "cons": [
+        "Solo gira de forma excéntrica en un rango de ajuste fino (±10°), no 360° continuos",
+        "No incluye batería ni cargador en la versión básica Z/GD"
+      ],
+      "analysis": "El Makita SK700GD resuelve uno de los problemas clásicos al replantear tabiques de yeso laminado: cuando colocas el láser sobre una marca de tiralíneas en el suelo y giras el cuerpo para alinear la línea vertical con el extremo opuesto de la estancia, los niveles convencionales desplazan la cruz inferior en arco. La base integrada del SK700GD desplaza el eje de rotación hasta coincidir con la intersección de las dos líneas verticales, permitiendo un ajuste fino de ±10° sin perder la referencia del origen.",
+      "queryES": "Makita SK700GD nivel laser",
+      "queryUS": "Makita SK700GD 12V Max Green Laser"
+    },
+    {
+      "name": "Leica Lino L6G",
+      "badge": "Referencia Óptica 360°",
+      "bestFor": "Replanteos de alta exigencia en albañilería, fachadas interiores y perfilería",
+      "rangeSpec": "35 m (70 m receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 3×360° (525 nm)",
+      "powerSpec": "Li-Ion recargable / Pilas AA / Red",
+      "priceRange": "550–640 €/$",
+      "keySpecs": [
+        "Base excéntrica integrada ±10°",
+        "Triple alimentación",
+        "Diodos verdes de alta visibilidad"
+      ],
+      "pros": [
+        "El eje de giro coincide exactamente con la cruz de plomada inferior",
+        "Triple fuente de energía para no parar nunca la jornada",
+        "Óptica Leica muy nítida a más de 25 metros en interiores iluminados"
+      ],
+      "cons": [
+        "Inversión elevada frente a niveles 3×360° sin ajuste excéntrico",
+        "El adaptador de trípode magnético ocupa espacio adicional en la maleta"
+      ],
+      "analysis": "El Leica Lino L6G combina tres planos completos de 360 grados con una base giratoria excéntrica diseñada específicamente para cuadrar tabiques y pilares en segundos. Su tornillo de ajuste fino permite barrer la línea vertical lateralmente sin mover la cruz inferior proyectada sobre la marca del suelo, eliminando los reajustes iterativos que hacen perder entre cinco y diez minutos por cada arranque de pared.",
+      "queryES": "Leica Lino L6G nivel laser",
+      "queryUS": "Leica Lino L6G Green 360 Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-giro-centrico-tradicional",
+      "heading": "Por qué el giro tradicional sobre la rosca del trípode te hace perder tiempo",
+      "level": 2,
+      "paragraphs": [
+        "En un nivel láser multilínea convencional, la rosca hembra de 1/4 o 5/8 de pulgada está situada en el centro geométrico de la carcasa inferior. Sin embargo, los diodos verticales y sus conos reflectores se encuentran desplazados hacia los laterales o hacia el frontal del equipo, por lo que la cruz de plomada que proyectan en el suelo queda a varios centímetros del eje de la rosca.",
+        "Cuando colocas el láser sobre un punto marcado con lápiz o tiralíneas y giras el equipo para apuntar la línea vertical hacia una pared situada a 12 metros, la cruz del suelo describe un arco proporcional a esa excentricidad. El resultado es frustrante: alineas el extremo lejano de la habitación, pero al mirar abajo compruebas que la cruz se ha salido 8 o 12 milímetros de la marca de partida. Tienes que desplazar el trípode lateralmente, volver a apuntar al fondo y repetir el ciclo tres o cuatro veces hasta dar con el punto exacto."
+      ],
+      "bullets": [
+        "Desviación típica en niveles convencionales: entre 3 y 6 cm de radio entre la rosca central y la cruz de plomada.",
+        "Error inducido al girar 15°: desplazamiento lateral de la marca de origen de hasta 1,5 cm en el suelo.",
+        "Consecuencia en obra: pérdida de tiempo constante al replantear escuadras de 90° o arrancadas de tabiques."
+      ]
+    },
+    {
+      "id": "como-funciona-mecanismo-excentrico",
+      "heading": "Cómo funciona mecánicamente un cabezal o base de rotación excéntrica",
+      "level": 2,
+      "paragraphs": [
+        "La solución de ingeniería consiste en desplazar el centro de rotación de la base inferior fuera de la vertical del tornillo del trípode, haciéndolo coincidir exactamente con las coordenadas X e Y donde se cruzan los dos haces verticales en el suelo. Algunos fabricantes lo integran directamente en una plataforma giratoria inferior (como Makita o Leica), mientras que otros ofrecen adaptadores magnéticos externos con eje desplazado.",
+        "Al accionar la rueda micrométrica lateral, toda la carcasa del nivel pivota en un arco controlado alrededor de esa intersección óptica. En la práctica, el punto luminoso en el suelo permanece clavado sobre tu marca de tiralíneas mientras la línea vertical barre la pared opuesta con precisión milimétrica."
+      ],
+      "table": {
+        "caption": "Comparativa operativa: giro céntrico estándar vs. giro excéntrico sobre plomada",
+        "headers": [
+          "Parámetro de obra",
+          "Base estándar (rosca central)",
+          "Base con rotación excéntrica"
+        ],
+        "rows": [
+          [
+            "Centro de pivotado",
+            "Centro geométrico de la carcasa",
+            "Intersección vertical (cruz de plomada)"
+          ],
+          [
+            "Desplazamiento del origen al girar",
+            "Sí, describe un arco de varios mm/cm",
+            "Nulo (el punto de plomada queda fijo)"
+          ],
+          [
+            "Intentos para alinear un tabique",
+            "3 a 5 reajustes de trípode y giro",
+            "1 único posicionamiento y ajuste fino"
+          ],
+          [
+            "Rango habitual de ajuste fino",
+            "360° continuos sin fin (o manual)",
+            "±10° mediante rueda micrométrica"
+          ],
+          [
+            "Ideal para",
+            "Niveles horizontales de altura única",
+            "Pladur, tabiquería, carpintería y escuadras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-replanteo-tabique-excentrico",
+      "heading": "Paso a paso para replantear un tabique o escuadra con giro excéntrico",
+      "level": 2,
+      "paragraphs": [
+        "Aprovechar esta mecánica requiere un orden concreto de colocación para no forzar el recorrido del tornillo micrométrico. Si dejas la rueda en un extremo antes de empezar, te quedarás sin margen de corrección hacia ese lado.",
+        "Sigue esta secuencia en obra para clavar la línea en menos de treinta segundos:"
+      ],
+      "bullets": [
+        "Centra el tornillo de ajuste fino en su posición media antes de apoyar el equipo sobre la marca de origen.",
+        "Coloca el nivel láser en el suelo o sobre un soporte bajo haciendo coincidir la cruz inferior exactamente con el vértice marcado.",
+        "Orienta a mano el cuerpo aproximando la línea vertical hacia la diana o marca situada en la pared opuesta (dentro de un margen de ±5°).",
+        "Gira suavemente la rueda micrométrica lateral hasta que el haz vertical muerda el centro exacto de la marca lejana.",
+        "Comprueba visualmente que la cruz inferior sigue inmóvil sobre el punto de partida y procede a fijar los canales al suelo y al techo."
+      ],
+      "callout": {
+        "label": "Consejo de obra",
+        "text": "Si tu nivel no trae base excéntrica de serie, puedes usar un soporte elevador o base giratoria magnética con ajuste fino y desfase de eje. Comprueba antes si la rosca de tu trípode (1/4\" o 5/8\") permite acoplar el adaptador sin añadir holguras."
+      }
+    },
+    {
+      "id": "cuando-compensa-pagar-por-esta-funcion",
+      "heading": "Cuándo compensa invertir en un nivel con rotación excéntrica",
+      "level": 2,
+      "paragraphs": [
+        "No todos los oficios sacan el mismo partido a esta característica. Si utilizas el nivel láser exclusivamente para pasar cotas horizontales —colgar muebles de cocina, nivelar falsos techos continuos o marcar alturas de enchufes—, el giro sobre la plomada inferior apenas aporta ventajas porque solo necesitas el plano horizontal de 360°.",
+        "En cambio, para montadores de tabiquería seca, instaladores de mamparas de oficina, carpinteros de armarios a medida y soladores que tiran líneas maestras a 90 grados en grandes superficies, el ahorro de tiempo diario amortiza la diferencia de precio en pocas semanas de trabajo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El giro excéntrico funciona igual sobre un trípode que directamente en el suelo?",
+      "answer": "Sí, pero para aprovecharlo en el aire sobre un trípode necesitas que la cruz inferior sea visible en el suelo sin que la cabeza o la columna del trípode la tapen. Por eso muchos modelos excéntricos se apoyan directamente en el suelo o sobre plataformas con ventana abierta."
+    },
+    {
+      "question": "¿Por qué la mayoría de bases excéntricas solo giran ±10 grados?",
+      "answer": "Porque el desplazamiento lateral se realiza mediante un tornillo sin fin o leva de alta precisión que mantiene la rigidez del conjunto. Un giro excéntrico de 360° completos requeriría un carril circular de gran diámetro que haría el nivel demasiado voluminoso y frágil ante golpes."
+    },
+    {
+      "question": "¿Puedo añadir giro excéntrico a un nivel láser 3×360° económico?",
+      "answer": "Sí, existen bases giratorias de terceros (por ejemplo, adaptadores de ajuste fino con plomada abierta) que desplazan el punto de giro. Sin embargo, para que funcione sin error, la distancia entre la rosca del nivel y su cruz de plomada debe coincidir con el radio de giro de esa base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

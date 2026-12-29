@@ -1,0 +1,229 @@
+{
+  "id": 245,
+  "slug": "medidores-laser-bilaterales-doble-haz",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "medidores-laser-distancia",
+  "title": "Medidores Láser Bilaterales de Doble Haz: Comparativa",
+  "metaDescription": "Mide hacia ambos lados sin moverte del centro: análisis de Mileseey DP20 Pro, Cigman CD-60G y alternativas bilaterales de hasta 120 m.",
+  "primaryKeyword": "medidores laser bilaterales doble haz",
+  "secondaryKeywords": [
+    "medidores laser bilaterales doble haz amazon",
+    "medidores laser bilaterales doble haz precio",
+    "medidores laser bilaterales doble haz comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en medidores laser bilaterales doble haz con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Mileseey DP20 Pro",
+    "Cigman CD-60G",
+    "Huepar B120"
+  ],
+  "laserSpecBadge": {
+    "category": "Distanciómetros Bilaterales",
+    "range": "Hasta 120 m combinados (60 m + 60 m)",
+    "precision": "±2,0 mm",
+    "beamType": "Doble emisión opuesta (Rojo / Verde)",
+    "powerSource": "Batería Li-Ion USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un medidor láser bilateral de doble haz dispara simultáneamente en dos direcciones opuestas (180°), permitiendo medir el ancho total de una habitación, un pasillo o la altura hasta el techo sin tener que apoyar el aparato contra la pared ni agacharse al suelo. El Mileseey DP20 Pro (120 m totales) y el Cigman CD-60G (haz verde bilateral de 120 m) lideran este formato frente al Huepar B120.",
+  "comparisonTable": {
+    "caption": "Comparativa de medidores láser bilaterales de doble haz",
+    "headers": [
+      "Modelo",
+      "Alcance combinado",
+      "Precisión",
+      "Haz / Óptica",
+      "Energía / Extras"
+    ],
+    "rows": [
+      [
+        "Mileseey DP20 Pro",
+        "120 m (60+60 m)",
+        "±2,0 mm",
+        "Doble haz rojo + Inclinómetro",
+        "Li-Ion 1000 mAh USB-C / BT + App"
+      ],
+      [
+        "Cigman CD-60G",
+        "120 m (60+60 m)",
+        "±2,0 mm",
+        "Doble haz verde + Nivel digital",
+        "Li-Ion 850 mAh USB-C / OLED"
+      ],
+      [
+        "Huepar B120",
+        "120 m (60+60 m)",
+        "±2,0 mm",
+        "Doble haz rojo + Inclinómetro",
+        "Li-Ion USB-C / Pantalla giratoria"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mileseey DP20 Pro",
+      "badge": "Más Completo con Bluetooth y App",
+      "bestFor": "Arquitectos, reformistas y montadores que miden habitaciones amuebladas o con obstáculos",
+      "rangeSpec": "120 m totales (60 m por lado)",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Doble láser rojo 635 nm + Sensor de ángulo",
+      "powerSpec": "Batería Li-Ion 1000 mAh recargable por USB-C",
+      "priceRange": "85–115 €/$",
+      "keySpecs": [
+        "Medición bilateral simultánea o unilateral",
+        "Conectividad Bluetooth con app Smart Life / Mileseey",
+        "Botón físico lateral ergonómico y cuerpo metálico"
+      ],
+      "pros": [
+        "Permite medir de pared a pared desde el centro de una sala llena de muebles",
+        "Muestra en pantalla la distancia izquierda, la derecha y la suma total a la vez",
+        "Incluye Bluetooth para volcar cotas al móvil y batería de 1000 mAh de larga duración"
+      ],
+      "cons": [
+        "Haz rojo menos visible que el verde en zonas con luz solar directa",
+        "La app de Mileseey es más básica para planos complejos que Bosch MeasureOn"
+      ],
+      "analysis": "El Mileseey DP20 Pro fue uno de los pioneros en popularizar la doble óptica opuesta de hasta 120 metros combinados (60 metros hacia cada extremo) y sigue siendo la opción más redonda por acabados y conectividad. Su chasis de aleación ligera con botones laterales resulta comodísimo cuando sostienes el equipo a media altura en medio de un salón con sofás, estanterías o palés de obra que te impiden acercarte al rodapié. En pantalla ves simultáneamente la cota izquierda, la derecha y la suma exacta, con inclinómetro digital para asegurarte de que no estás disparando torcido hacia arriba o hacia abajo. Además, la batería de 1000 mAh por USB-C rinde miles de disparos.",
+      "queryES": "Mileseey DP20 Pro medidor laser bilateral",
+      "queryUS": "Mileseey DP20 Pro Bilateral Laser Measure"
+    },
+    {
+      "name": "Cigman CD-60G",
+      "badge": "Doble Haz Verde de Alta Visibilidad",
+      "bestFor": "Quienes miden en naves, locales muy iluminados o buscan el punto verde al instante",
+      "rangeSpec": "120 m totales (60 m por lado)",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Doble láser verde 510–520 nm + Nivel digital",
+      "powerSpec": "Batería Li-Ion 850 mAh USB-C",
+      "priceRange": "75–105 €/$",
+      "keySpecs": [
+        "Emisión bilateral con diodos verdes a ambos lados",
+        "Nivel de burbuja electrónico integrado en pantalla",
+        "Pantalla OLED legible desde cualquier ángulo"
+      ],
+      "pros": [
+        "Localizas ambos puntos verdes al instante incluso en estancias con mucha luz",
+        "El nivel electrónico integrado evita errores por inclinación al medir a pulso",
+        "Muy buena relación precio-prestaciones frente a modelos con cámara"
+      ],
+      "cons": [
+        "No incluye conectividad Bluetooth para apps de planos",
+        "Los dos diodos verdes consumen algo más de batería que los rojos"
+      ],
+      "analysis": "El gran inconveniente de medir a pulso en modo bilateral es comprobar que ambos haces están golpeando realmente la pared opuesta y no el marco de una puerta o una tubería intermedia. El Cigman CD-60G resuelve ese punto débil equipando dos diodos verdes de alta visibilidad: giras la cabeza un instante y ves los dos puntos verdes con total claridad, incluso en naves industriales o locales con ventanales amplios. Su pantalla OLED con nivel electrónico integrado te avisa cuando el aparato está a 0,0° horizontales o 90,0° verticales, garantizando que la suma de ambos lados corresponda a la perpendicular real entre muros.",
+      "queryES": "Cigman CD-60G medidor laser bilateral verde",
+      "queryUS": "Cigman CD-60G Green Bilateral Laser"
+    },
+    {
+      "name": "Huepar B120",
+      "badge": "Alternativa Compacta y Funcional",
+      "bestFor": "Instaladores de pladur, carpinteros y bricolaje que buscan sencillez USB-C",
+      "rangeSpec": "120 m totales (60 m por lado)",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Doble láser rojo + Sensor de ángulo",
+      "powerSpec": "Batería Li-Ion 850 mAh USB-C",
+      "priceRange": "65–90 €/$",
+      "keySpecs": [
+        "Conmutación rápida entre medición bilateral y unilateral",
+        "Pantalla LCD retroiluminada con rotación automática",
+        "Almacenamiento interno de hasta 30 mediciones"
+      ],
+      "pros": [
+        "Precio muy accesible para un alcance combinado de 120 metros",
+        "Pantalla que gira automáticamente al poner el aparato en vertical u horizontal",
+        "Permite medir el punto medio exacto de una habitación en segundos"
+      ],
+      "cons": [
+        "Sin Bluetooth ni aplicación móvil",
+        "Protección básica frente a polvo y salpicaduras (uso interior)"
+      ],
+      "analysis": "El Huepar B120 traslada el concepto bilateral a un formato sumamente directo y económico. Con un solo botón cambias entre disparo simple (hacia delante) o disparo doble opuesto, y su pantalla gira automáticamente para que leas los números siempre derechos tanto al medir anchuras en horizontal como alturas de techo en vertical. Resulta especialmente práctico para centrar lámparas, proyectores o pilares intermedios: gracias a la lectura simultánea izquierda/derecha, te desplazas lateralmente hasta que ambos lados marcan exactamente la misma cifra.",
+      "queryES": "Huepar B120 medidor laser bilateral",
+      "queryUS": "Huepar B120 Bilateral Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-medidor-bilateral",
+      "heading": "Cuándo te ahorra tiempo real un medidor láser bilateral",
+      "level": 2,
+      "paragraphs": [
+        "Con un distanciómetro convencional de un solo haz, siempre necesitas apoyar la base trasera contra una pared, un marco o el suelo para tomar la referencia cero. En viviendas amuebladas, trasteros abarrotados, oficinas con mamparas o obras llenas de palés de ladrillo, acercarse al rodapié obliga a apartar objetos o arrodillarse continuamente.",
+        "Un medidor bilateral elimina esa servidumbre: te quedas de pie en el centro de la estancia, apuntas hacia las dos paredes opuestas a la vez y obtienes la distancia total al instante. Lo mismo ocurre al medir alturas de techos altos o naves: sostienes el aparato a la altura del pecho, pulsas el botón en vertical y sumas automáticamente la distancia hasta el suelo y hasta el forjado superior sin agacharte."
+      ],
+      "bullets": [
+        "Medición de techos y bajantes sin agacharte ni apoyar el equipo sobre suelos sucios o húmedos.",
+        "Localización inmediata del centro exacto de una habitación (solo mueves la mano hasta igualar lectura izquierda y derecha).",
+        "Replanteo rápido de distancias equidistantes para colgar luminarias, conductos o mobiliario."
+      ]
+    },
+    {
+      "id": "precision-al-medir-a-pulso",
+      "heading": "El truco de la perpendicularidad: cómo no cometer errores de coseno",
+      "level": 2,
+      "paragraphs": [
+        "Al no apoyar la base del medidor contra una pared plana, existe el riesgo de inclinar el aparato unos grados respecto a la horizontal o la vertical. Si disparas en diagonal aunque solo sean 5 grados, ambos haces recorrerán una hipotenusa más larga que la distancia perpendicular real entre las dos paredes.",
+        "Por eso es imprescindible que el medidor bilateral integre un inclinómetro digital (nivel electrónico en pantalla) o que lo apoyes sobre un trípode o una superficie plana de referencia. Observa el indicador de ángulo hasta ver 0,0° antes de congelar la lectura; así te aseguras de que la suma bilateral coincide al milímetro con la cota real."
+      ],
+      "callout": {
+        "label": "Dato técnico de obra",
+        "text": "Un error de inclinación de apenas 4° en una habitación de 8 metros introduce un error de coseno de casi 2 centímetros por exceso. Usa siempre el modo de nivel digital o la medición continua (mínimo/máximo) balanceando suavemente el aparato hasta obtener el valor más corto."
+      }
+    },
+    {
+      "id": "bilateral-vs-tradicional-bluetooth",
+      "heading": "Bilateral vs distanciómetro tradicional de una cara: qué elegir",
+      "level": 2,
+      "paragraphs": [
+        "El formato bilateral no sustituye en todo al medidor tradicional de una sola ventana. Si necesitas hacer levantamientos profesionales completos para exportar planos en AutoCAD o Magicplan, marcas como Leica (DISTO D2) o Bosch (GLM 50-27 CG) ofrecen mejor certificación ISO 16331-1, mayor resistencia a caídas (IP65) y ecosistemas de software mucho más maduros.",
+        "En cambio, si tu prioridad es la velocidad en visitas comerciales, tasaciones rápidas, montaje de cortinas, estanterías o replanteos de obra interior donde hay muebles y obstáculos por medio, el doble haz te ahorra la mitad de desplazamientos por habitación."
+      ]
+    },
+    {
+      "id": "autonomia-y-carga-usbc",
+      "heading": "Batería integrada USB-C frente a pilas AAA",
+      "level": 2,
+      "paragraphs": [
+        "Todos los medidores bilaterales actuales (Mileseey DP20 Pro, Cigman CD-60G, Huepar B120) apuestan por baterías internas de litio recargables por USB-C. Es una solución muy cómoda para recargar en la furgoneta o con el cargador del móvil, aunque conviene vigilar el nivel de carga antes de una jornada larga si el modelo elegido emite doble haz verde, ya que consume más energía que el rojo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué medidor láser bilateral comprar según tu uso",
+    "paragraphs": [
+      "Si buscas el modelo más versátil y quieres registrar las mediciones en el móvil por Bluetooth, el Mileseey DP20 Pro es la referencia más equilibrada por su batería de 1000 mAh, chasis metálico y pantalla muy clara.",
+      "Si trabajas en locales muy iluminados, naves o estancias con luz natural intensa donde cuesta ver un punto rojo a 20 o 30 metros, elige el Cigman CD-60G con doble haz verde y nivel electrónico OLED. Y si simplemente quieres probar la comodidad del doble haz al menor precio posible para reformas o bricolaje, el Huepar B120 cumple perfectamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar un medidor bilateral como un medidor normal de un solo lado?",
+      "answer": "Sí. Todos los modelos analizados permiten desactivar uno de los dos diodos con un botón para medir de forma tradicional hacia un solo lado, eligiendo como punto de referencia la parte trasera, el centro o la parte delantera del equipo."
+    },
+    {
+      "question": "¿Es precisa la medición bilateral si sujeto el láser en el aire con la mano?",
+      "answer": "Sí, siempre que mantengas el aparato nivelado guiándote por el inclinómetro digital en pantalla (0,0°) o uses la función de medición continua mínima, que registra automáticamente la distancia perpendicular más corta entre ambas paredes."
+    },
+    {
+      "question": "¿Puedo poner un medidor bilateral en un trípode?",
+      "answer": "Algunos modelos incluyen rosca estándar de 1/4\" en la base o en el lateral (verifica la ficha exacta según versión), lo cual es muy útil para fijar el eje al nivelar centros de sala o medir tiradas largas de más de 40 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

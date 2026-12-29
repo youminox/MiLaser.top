@@ -1,0 +1,198 @@
+{
+  "id": 11,
+  "slug": "bosch-gll-3-80-cg-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Bosch GLL 3-80 CG: Análisis del Nivel 3×360° Verde Pro",
+  "metaDescription": "Prueba exhaustiva del Bosch Professional GLL 3-80 CG (3 planos verdes 360°, Dual Power 12V, CAL Guard y Bluetooth). El rey de la reforma profesional.",
+  "primaryKeyword": "bosch gll 3-80 cg analisis",
+  "secondaryKeywords": [
+    "bosch gll 3-80 cg analisis amazon",
+    "bosch gll 3-80 cg analisis precio",
+    "bosch gll 3-80 cg analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch gll 3-80 cg analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Bosch GLL 3-80 C",
+    "DeWalt DCE089D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser 3×360° Verde Profesional",
+    "range": "30 m (hasta 120 m con LR 7)",
+    "precision": "±0,2 mm/m",
+    "beamType": "Láser Verde 500–540 nm (3×360°)",
+    "powerSource": "Dual Power: Li-Ion 12V o 4× AA"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": true,
+  "image": "/images/articles/bosch-gll-3-80-cg-analisis-opiniones.webp",
+  "imageAlt": "Nivel láser Bosch Professional GLL 3-80 CG azul cobalto con tres torretas de vidrio proyectando planos verdes de 360 grados en un loft en reforma",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Bosch Professional GLL 3-80 CG es la referencia indiscutible en niveles láser 3×360° verdes para obra profesional. Combina una precisión de ±0,2 mm/m hasta 30 metros (120 m con receptor LR 7), sistema Dual Power compatible con baterías de 12V y pilas AA, supervisión inteligente CAL Guard frente a impactos y control remoto Bluetooth mediante app. Su precio es alto, pero su fiabilidad en pladur y reformas integrales justifica la inversión.",
+  "comparisonTable": {
+    "caption": "Comparativa del Bosch GLL 3-80 CG frente a su versión roja y su rival directo",
+    "headers": ["Modelo", "Alcance", "Precisión", "Haz / Óptica", "Protección / Energía"],
+    "rows": [
+      ["Bosch GLL 3-80 CG", "30 m (120 m LR 7)", "±0,2 mm/m", "3×360° Verde 500–540 nm", "IP54 / 12V Li-Ion o 4× AA"],
+      ["Bosch GLL 3-80 C", "30 m (120 m LR 6/7)", "±0,2 mm/m", "3×360° Rojo 630–650 nm", "IP54 / 12V Li-Ion o 4× AA"],
+      ["DeWalt DCE089D1G", "30 m (50 m DE0892G)", "±0,3 mm/m", "3×360° Verde 510–530 nm", "IP65 / Batería XR 10.8V–12V"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Modelo Analizado",
+      "bestFor": "Instaladores de pladur, empresas de reformas integrales, carpinteros y electricistas",
+      "rangeSpec": "30 m (120 m con receptor LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde (12 líneas)",
+      "powerSpec": "Dual Power: Batería GBA 12V o 4× AA",
+      "priceRange": "460–540 €/$",
+      "keySpecs": ["CAL Guard Bluetooth", "Levelling Remote App", "Autonivelación ±4° (<4 s)", "IP54"],
+      "pros": [
+        "Precisión de ±0,2 mm/m líder en su categoría y alcance masivo de 120 m con receptor LR 7",
+        "Dual Power real: funciona tanto con batería Bosch 12V como con adaptador AA1 para 4 pilas AA",
+        "Control remoto desde el móvil y sistema CAL Guard que alerta si el aparato sufrió golpes"
+      ],
+      "cons": [
+        "Certificación IP54 (resistente a polvo y salpicaduras, pero inferior al IP65 del DeWalt DCE089D1G)",
+        "Precio elevado respecto a niveles 3×360° de marcas económicas como Huepar"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG representa el equilibrio técnico más refinado para quien trabaja todos los días nivelando tabiques, falsos techos, mobiliario y solados. Frente a la generación anterior, sus diodos verdes de 500–540 nm ofrecen una línea fina, uniforme y muy visible incluso en naves con claraboyas. Las tres torretas cónicas de vidrio proyectan un plano horizontal de 360 grados y dos planos verticales perpendiculares que generan escuadras exactas de 90° en techo, paredes y suelo. Donde realmente marca distancia frente a competidores es en el ecosistema de control: la app Bosch Levelling Remote permite encender cada plano por separado o regular su intensidad desde la escalera sin tocar el láser, evitando vibraciones y pérdidas de tiempo. Además, la tecnología CAL Guard monitoriza durante 24 horas si el nivel ha sufrido caídas o temperaturas extremas que puedan comprometer la calibración.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360-Degree Green Laser"
+    },
+    {
+      "name": "Bosch Professional GLL 3-80 C",
+      "badge": "Misma Base con Haz Rojo",
+      "bestFor": "Quienes prefieren ahorrar ~80–100 €/$ trabajando en interiores poco iluminados o con receptor",
+      "rangeSpec": "30 m (120 m con LR 6/7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Rojo 630–650 nm",
+      "powerSpec": "Dual Power: Li-Ion 12V o 4× AA",
+      "priceRange": "360–420 €/$",
+      "keySpecs": ["CAL Guard Bluetooth", "Dual Power 12V/AA", "Mayor autonomía", "IP54"],
+      "pros": [
+        "Exactamente la misma precisión de ±0,2 mm/m, alcance con receptor y funciones CAL Guard que el CG",
+        "Autonomía superior (hasta 8 horas con batería 2.0 Ah frente a 6 horas en el modelo verde)",
+        "Precio notablemente más contenido que la versión verde"
+      ],
+      "cons": [
+        "El haz rojo se vuelve difícil de distinguir a simple vista en estancias con luz solar directa",
+        "No incluye la mejora de contraste visual que aporta el diodo verde"
+      ],
+      "analysis": "El Bosch GLL 3-80 C es idéntico por fuera y por dentro al GLL 3-80 CG, salvo por el color de sus diodos láser (rojo de 630–650 nm en lugar de verde). Mantiene la precisión de ±0,2 mm/m, el alcance de 30 metros (120 m con receptor LR 6 o LR 7), el sistema Dual Power y la conectividad Bluetooth con CAL Guard. Su única ventaja objetiva frente al CG es una mayor duración de batería (alrededor de un 25-30 % más de horas continuas) y un precio inferior. Si trabajas principalmente en obras cerradas sin ventanales soleados o utilizas casi siempre receptor en exteriores, el GLL 3-80 C ofrece el mismo rendimiento mecánico por menos dinero.",
+      "queryES": "Bosch Professional GLL 3-80 C",
+      "queryUS": "Bosch GLL3-330C 360-Degree Red Laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Rival Blindado IP65",
+      "bestFor": "Obra pesada, albañilería exterior/interior y usuarios de baterías DeWalt 12V",
+      "rangeSpec": "30 m (50 m con DE0892G)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Verde 510–530 nm",
+      "powerSpec": "Batería Li-Ion 10.8V / 12V XR",
+      "priceRange": "410–480 €/$",
+      "keySpecs": ["Protección IP65", "Caídas 2 m", "Microajuste lateral", "Maletín TSTAK"],
+      "pros": [
+        "Sellado IP65 contra lluvia y polvo intenso, superior al IP54 del Bosch",
+        "Resistencia certificada a caídas de 2 metros y rueda de ajuste fino en la base magnética",
+        "Incluye batería y cargador DeWalt 12V XR en el kit estándar D1G"
+      ],
+      "cons": [
+        "Precisión nominal de ±0,3 mm/m (frente a ±0,2 mm/m del Bosch) y menor alcance con receptor (50 m vs 120 m)",
+        "Sin aplicación Bluetooth ni sistema de alerta de calibración CAL Guard"
+      ],
+      "analysis": "El DeWalt DCE089D1G es la alternativa directa para quien antepone la resistencia física a la tecnología conectada. Su carcasa gruesa con certificación IP65 soporta chorros de agua y caídas de dos metros, y su base magnética integrada con rueda de microajuste resulta comodísima para alinear tabiques largos sin tocar el trípode. Sin embargo, cede terreno frente al Bosch GLL 3-80 CG en precisión fina (±0,3 mm/m frente a ±0,2 mm/m), alcance máximo con receptor (50 m frente a 120 m) y versatilidad de alimentación (no admite pilas AA de emergencia).",
+      "queryES": "DeWalt DCE089D1G nivel laser",
+      "queryUS": "DeWalt DW089LG 12V 3x360 Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-cal-guard-bluetooth",
+      "heading": "Precisión de ±0,2 mm/m, Bluetooth y sistema CAL Guard",
+      "level": 2,
+      "paragraphs": [
+        "A 15 metros de distancia en una nave o un salón grande, la diferencia entre ±0,3 mm/m y ±0,2 mm/m se traduce en pasar de 4,5 mm a 3 mm de tolerancia máxima. El Bosch GLL 3-80 CG ofrece una de las ópticas más estables del mercado en 360 grados, con autonivelación rápida de ±4° en menos de 4 segundos y una línea verde limpia que no se ensancha en exceso en los extremos.",
+        "El módulo Bluetooth integrado aporta dos ventajas prácticas reales en obra, más allá del marketing. La primera es la app Levelling Remote: estando subido a un andamio puedes apagar el plano horizontal o bajar el brillo al 50 % para ahorrar batería sin bajar a tocar el aparato ni arriesgarte a moverlo. La segunda es CAL Guard: un acelerómetro interno vigila constantemente si el nivel ha sufrido un golpe fuerte o ha estado expuesto a temperaturas fuera de rango, encendiendo un LED rojo de aviso para que verifiques la calibración antes de levantar un tabique."
+      ],
+      "callout": {
+        "label": "Consejo de obra",
+        "text": "Si el LED de CAL Guard se enciende en rojo tras un golpe en la furgoneta, no significa que el nivel esté roto: realiza una prueba rápida de giro de 180° a 5 metros y, si está dentro de ±2 mm, puedes resetear la alerta desde la app."
+      }
+    },
+    {
+      "id": "dual-power-12v-vs-pilas-aa",
+      "heading": "Dual Power: la tranquilidad de combinar litio 12V y pilas AA",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes aciertos de diseño de Bosch en la serie GLL 3-80 C/CG es el compartimento Dual Power. De fábrica admite las baterías deslizantes Bosch Professional 12V (y antiguas 10.8V), proporcionando alrededor de 6 horas de uso continuo con los tres planos verdes encendidos usando una batería GBA 12V 2.0 Ah, y más de 9 horas con una de 3.0 Ah.",
+        "Si un día olvidas cargar la batería de litio o te quedas seco en mitad de un replanteo, basta con insertar el adaptador AA1 con cuatro pilas alcalinas AA estándar para seguir trabajando al instante. Es un seguro de vida en obra que muchos competidores con batería propietaria no ofrecen."
+      ],
+      "bullets": [
+        "Compatible con todas las baterías Bosch Professional 12V (2.0 Ah, 3.0 Ah, 6.0 Ah)",
+        "Adaptador AA1 incluido en la mayoría de kits para usar 4 pilas AA de emergencia",
+        "Indicador LED de carga visible directamente en el panel superior y en la app móvil"
+      ]
+    },
+    {
+      "id": "alcance-receptor-lr7-soporte-bm1",
+      "heading": "Uso con receptor LR 7 hasta 120 m y soportes recomendados",
+      "level": 2,
+      "paragraphs": [
+        "Activando el modo receptor desde el teclado (o desde el móvil), el GLL 3-80 CG modula el haz para que el detector Bosch LR 7 pueda captarlo hasta a 120 metros de diámetro (60 m de radio). Esto lo convierte en una herramienta válida no solo para interiores, sino también para nivelar terrazas, soleras exteriores, cerramientos metálicos o naves logísticas de gran tamaño.",
+        "En interiores, el soporte magnético BM 1 incluido en los kits completos permite fijar el nivel a montantes de pladur o regular su altura mediante cremallera con gran precisión. También dispone de roscas de 1/4\" y 5/8\" en la base para montarlo en trípodes elevadores como el Bosch BT 250 o en puntales telescópicos BT 350."
+      ]
+    },
+    {
+      "id": "puntos-mejora-ip54-precio",
+      "heading": "Qué podría mejorar: protección IP54 y precio del kit",
+      "level": 2,
+      "paragraphs": [
+        "Pese a su excelencia óptica y funcional, el GLL 3-80 CG mantiene una certificación IP54 (resistente a polvo moderado y salpicaduras ligeras) en lugar del sellado IP65 que sí ofrece el DeWalt DCE089D1G. Esto obliga a tener algo más de precaución si trabajas bajo lluvia fina en exteriores o limpiando el equipo.",
+        "El otro factor a valorar es el desembolso: entre el nivel, la batería de 12V, el cargador, el soporte BM 1 y el maletín L-BOXX, el paquete completo supera fácilmente los 480–540 €/$. Si estás empezando o solo haces reformas ocasionales, modelos como el Huepar B03CG cuestan una tercera parte, aunque sin el respaldo de precisión ±0,2 mm/m, CAL Guard ni servicio técnico oficial Bosch."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿qué kit del Bosch GLL 3-80 CG elegir?",
+    "paragraphs": [
+      "En Amazon España y Estados Unidos encontrarás el Bosch GLL 3-80 CG en dos formatos principales: la versión solo cuerpo en L-BOXX con adaptador AA1 (ideal si ya tienes baterías Bosch 12V de taladros o amoladoras) y el kit completo con batería 12V 2.0 Ah o 3.0 Ah, cargador GAL 12V-40 y soporte universal BM 1.",
+      "Si trabajas profesionalmente en pladur, reformas integrales, carpintería o instalaciones eléctricas, comprar el kit con batería 12V y soporte BM 1 en L-BOXX es la opción más rentable a largo plazo: te llevas una herramienta de precisión certificada que amortizarás en pocas obras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre el Bosch GLL 3-80 CG y el GLL 3-80 G (sin la C)?",
+      "answer": "El GLL 3-80 G (sin C) es la versión simplificada con pilas AA únicamente, sin conectividad Bluetooth, sin sistema CAL Guard y con precisión de ±0,3 mm/m (alcance 30 m / 120 m con LR 7). El GLL 3-80 CG añade Dual Power 12V/AA, Bluetooth, CAL Guard y mayor precisión (±0,2 mm/m)."
+    },
+    {
+      "question": "¿El Bosch GLL 3-80 CG sirve para nivelar suelos?",
+      "answer": "Sí, aunque su torreta horizontal está en la parte superior del cuerpo (no rasante al suelo como en un 4D). Para nivelar soleras o platos de ducha se coloca el nivel a 50 cm o 1 metro de altura y se mide con metro o mira láser desde la línea horizontal hasta el suelo."
+    },
+    {
+      "question": "¿Cuánto dura una batería Bosch 12V 2.0 Ah en el GLL 3-80 CG?",
+      "answer": "Con los tres planos verdes encendidos al máximo brillo ofrece alrededor de 6 horas de trabajo continuo. Si apagas los planos que no utilizas o usas el modo de brillo reducido desde la app, supera fácilmente una jornada completa de 8 a 10 horas."
+    },
+    {
+      "question": "¿Qué receptor láser es compatible con el Bosch GLL 3-80 CG?",
+      "answer": "Es compatible con el receptor Bosch Professional LR 7, diseñado específicamente para detectar tanto haces láser verdes como rojos hasta un rango de trabajo de 120 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser",
+    "como-nivelar-falso-techo-pladur-nivel-laser-paso-a-paso"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 287,
+  "slug": "leica-disto-x3-vs-leica-disto-x4",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Leica DISTO X3 vs Leica DISTO X4: ¿Necesitas Cámara?",
+  "metaDescription": "Misma coraza IP65 y 150 m, pero el X4 añade cámara Pointfinder 4x para sol directo. Cuándo ahorrar con el X3 y cuándo invertir en el X4.",
+  "primaryKeyword": "leica disto x3 vs disto x4",
+  "secondaryKeywords": [
+    "leica disto x3 vs disto x4 amazon",
+    "leica disto x3 vs disto x4 precio",
+    "leica disto x3 vs disto x4 comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en leica disto x3 vs disto x4 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DISTO X3",
+    "Leica DISTO X4"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa Cara a Cara",
+    "range": "150 m (ISO 16331-1)",
+    "precision": "±1,0 mm | ±0,2°",
+    "beamType": "Rojo 635 nm (X4 añade Pointfinder 4x)",
+    "powerSource": "2× AA (hasta 4.000 mediciones)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Leica DISTO X3 y el Leica DISTO X4 comparten exactamente el mismo chasis IP65 resistente a caídas de 2 metros, alcance de 150 metros, precisión de ±1,0 mm, inclinómetro 360°, Bluetooth y compatibilidad P2P con el adaptador DST 360. La única diferencia práctica es que el DISTO X4 incorpora una cámara digital Pointfinder con zoom 4x en pantalla para apuntar al láser bajo sol directo en exteriores, mientras que el X3 ahorra en torno a 130–160 euros prescindiendo del visor.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Leica DISTO X3 vs Leica DISTO X4",
+    "headers": [
+      "Especificación",
+      "Leica DISTO X3",
+      "Leica DISTO X4",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Alcance certificado (ISO 16331-1)",
+        "150 m",
+        "150 m",
+        "Empate"
+      ],
+      [
+        "Precisión típica de distancia",
+        "±1,0 mm",
+        "±1,0 mm",
+        "Empate"
+      ],
+      [
+        "Cámara apuntadora Pointfinder",
+        "No",
+        "Sí (Zoom digital 4x)",
+        "DISTO X4"
+      ],
+      [
+        "Inclinómetro digital 360°",
+        "Sí (±0,2°)",
+        "Sí (±0,2°)",
+        "Empate"
+      ],
+      [
+        "Protección obra y caídas",
+        "IP65 / 2 metros",
+        "IP65 / 2 metros",
+        "Empate"
+      ],
+      [
+        "Compatibilidad P2P (DST 360)",
+        "Sí",
+        "Sí (recomendado por cámara)",
+        "Empate / X4 en exterior"
+      ],
+      [
+        "Autonomía (2× AA)",
+        "Hasta 4.000 mediciones",
+        "Hasta 4.000 (menor con cámara)",
+        "DISTO X3"
+      ],
+      [
+        "Precio aproximado",
+        "280–340 €/$",
+        "420–490 €/$",
+        "DISTO X3"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO X3",
+      "badge": "El Ganador en Interiores y Obra Dura",
+      "bestFor": "Constructores, jefes de obra, instaladores de pladur y reformas interiores",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm | ±0,2°",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× pilas AA (hasta 4.000 mediciones)",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "IP65 lavable bajo el grifo",
+        "Pantalla giratoria automática",
+        "Compatible con app DISTO Plan y DST 360"
+      ],
+      "pros": [
+        "Más de 130 euros más barato que el X4 con idéntica electrónica de medición",
+        "Menor consumo de pilas al no alimentar una cámara en tiempo real",
+        "Resistencia idéntica IP65 y caídas de 2 m sobre hormigón"
+      ],
+      "cons": [
+        "Imposible localizar el punto rojo a más de 20-25 metros bajo sol intenso",
+        "No incluye pieza final abatible integrada (usa tapón de esquina opcional)"
+      ],
+      "analysis": "El Leica DISTO X3 es la prueba de que no necesitas pagar por funciones que no vas a usar si tu trabajo transcurre bajo techo. Frente al X4, mantiene intacta la precisión de ±1,0 mm hasta 150 metros, el sensor de inclinación de 360 grados para calcular alturas y distancias horizontales con un disparo, y la coraza reforzada con fibra de vidrio que aguanta caídas de 2 metros y lavados con agua. En naves industriales, pisos en reforma o aparcamientos subterráneos, el ahorro frente al X4 te permite financiar casi la mitad de un buen trípode.",
+      "queryES": "Leica DISTO X3 medidor laser",
+      "queryUS": "Leica DISTO X3 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Imprescindible en Exteriores y Fachadas",
+      "bestFor": "Arquitectos, aparejadores, cerramientos exteriores y cubiertas",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm | ±0,2°",
+      "beamSpec": "Láser Rojo + Pointfinder 4x",
+      "powerSpec": "2× pilas AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Cámara digital Pointfinder con retícula 4x",
+        "Sensor 360° + Smart Horizontal",
+        "Ideal para kits P2P con DST 360"
+      ],
+      "pros": [
+        "Apuntas con total certeza a cornisas o muros a 80-150 metros a pleno sol",
+        "La cámara convierte al X4 en un compañero real para levantamientos P2P en exterior",
+        "Misma robustez extrema IP65 que el X3"
+      ],
+      "cons": [
+        "Sobrecoste significativo si solo mides habitaciones de 5 a 15 metros",
+        "La pantalla consume más batería cuando mantienes el visor encendido"
+      ],
+      "analysis": "El Leica DISTO X4 resuelve la única limitación física de todos los distanciómetros láser rojos: la invisibilidad del punto a plena luz del día. Cuando disparas desde la acera hacia la cornisa de un tercer piso o mides la longitud de una parcela vallada a mediodía, el ojo humano no distingue el punto rojo a partir de 15 o 20 metros. Al activar el botón de cámara del X4, la pantalla a color muestra la imagen ampliada 4x con una cruz central exacta donde impactará el láser, convirtiendo un medidor de 150 m en una herramienta aprovechable al 100%.",
+      "queryES": "Leica DISTO X4 medidor laser",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lo-que-comparten-x3-y-x4",
+      "heading": "En qué son idénticos el Leica DISTO X3 y el DISTO X4",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, ambos modelos parecen gemelos salvo por la lente de la cámara situada junto al emisor láser en el frontal del X4. Comparten exactamente la misma carcasa engomada certificada IP65 (hermética al polvo de obra y resistente a chorros de agua), las mismas teclas de silicona selladas y la resistencia a caídas desde 2 metros de altura.",
+        "También comparten el módulo de medición láser de ±1,0 mm hasta 150 metros, el inclinómetro de 360 grados con función Smart Horizontal, la pantalla con rotación automática en cuatro direcciones y el conector trasero para acoplar el adaptador P2P Leica DST 360."
+      ],
+      "bullets": [
+        "Misma exactitud ISO 16331-1 (±1,0 mm) y mismo alcance máximo (150 m).",
+        "Mismo inclinómetro de dos ejes para medir pendientes y alturas indirectas.",
+        "Misma conectividad Bluetooth Smart con la app Leica DISTO Plan."
+      ]
+    },
+    {
+      "id": "la-gran-diferencia-camara-pointfinder",
+      "heading": "La diferencia decisiva: la cámara digital Pointfinder 4x",
+      "level": 2,
+      "paragraphs": [
+        "Un alcance de 150 metros sin cámara apuntadora es engañoso si trabajas fuera de edificios. A pleno sol, el brillo ambiente supera con creces la potencia segura de un diodo láser Clase 2 (1 mW), haciendo que el punto rojo desaparezca de tu vista a los 15 o 20 metros. Sin cámara, el DISTO X3 te obliga a usar unas gafas rojas especiales, buscar sombras o colocar una placa reflectante en el extremo lejano.",
+        "El DISTO X4 soluciona esto con su cámara digital Pointfinder de 4 aumentos. No importa si el sol da de lleno sobre una fachada blanca a 90 metros: miras la pantalla del X4, centras la cruceta sobre el ladrillo o el marco de la ventana y disparas con absoluta seguridad."
+      ],
+      "callout": {
+        "label": "Impacto en kits P2P (DST 360)",
+        "text": "Aunque el Leica DST 360 encaja físicamente tanto en el X3 como en el X4, si vas a comprar el kit P2P para levantar fachadas o cubiertas desde la calle, el X4 es casi obligatorio: apuntar a vértices lejanos en 3D sin visor de cámara se vuelve extremadamente lento."
+      }
+    },
+    {
+      "id": "autonomia-y-ergonomia-en-obra",
+      "heading": "Autonomía con pilas AA y uso con guantes",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos utilizan dos pilas alcalinas AA estándar (fáciles de comprar en cualquier ferretería o gasolinera si te quedas sin carga a mitad de jornada). El fabricante estima hasta 4.000 mediciones por juego de pilas, aunque en la práctica el X4 gasta más energía si mantienes la cámara Pointfinder encendida durante varios minutos seguidos.",
+        "La botonera en ambos equipos está pensada para manos con guantes de obra, con un botón central de disparo grande y teclas directas para suma, resta, área, inclinómetro y memoria."
+      ]
+    },
+    {
+      "id": "experiencia-real-interior-vs-exterior",
+      "heading": "Rendimiento en obra real: interior luminoso frente a fachada soleada",
+      "level": 2,
+      "paragraphs": [
+        "En interiores —pisos en reforma, oficinas diáfanas o naves con lucernarios— el Leica DISTO X3 resulta incluso más ágil que el X4 porque no tienes que activar la cámara ni esperar a centrar la retícula digital: ves el punto rojo directamente sobre el tabique y disparas al instante. Además, su pantalla en blanco y negro de alto contraste se lee con total claridad sin reflejos.",
+        "La tortilla da la vuelta por completo en cuanto sales al exterior. A mediodía, intentar medir el ancho de una terraza de 25 metros o la altura de un alero con el X3 te obliga a buscar la sombra o usar una diana reflectante. Con el DISTO X4 miras la pantalla a color, haces zoom 4x sobre el canalón y obtienes la lectura en dos segundos sin moverte de la acera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo ahorrar con el X3 y cuándo pagar por el X4",
+    "paragraphs": [
+      "Compra el Leica DISTO X3 si trabajas el 90% del tiempo en interiores (reformas, tabiquería, carpintería interior, instalaciones eléctricas o naves cerradas) y buscas un medidor indestructible IP65 que sobreviva a golpes, polvo y agua sin pagar un euro extra por una cámara que apenas encenderás.",
+      "Compra el Leica DISTO X4 si mides fachadas, tejados, terrazas, cerramientos exteriores o planeas ampliar el equipo con el adaptador P2P DST 360. En exteriores soleados, la cámara Pointfinder 4x no es un lujo: es lo único que te permite usar de verdad los 150 metros del equipo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Leica DISTO X4 tiene mejor precisión o más alcance que el X3?",
+      "answer": "No. Ambos ofrecen exactamente 150 metros de alcance máximo y ±1,0 mm de precisión bajo la norma ISO 16331-1. La ventaja del X4 es poder apuntar con certeza a esas distancias largas en exteriores gracias a su cámara 4x."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables NiMH AA en el X3 y el X4?",
+      "answer": "Sí, ambos funcionan sin problemas con pilas recargables AA de buena calidad (por ejemplo Eneloop), aunque el indicador de batería puede bajar algo más rápido que con alcalinas debido al voltaje nominal de 1,2 V frente a 1,5 V."
+    },
+    {
+      "question": "¿Vale la pena saltar del DISTO X4 al nuevo DISTO X6?",
+      "answer": "Solo si necesitas pantalla táctil, carga por USB-C o alcances de hasta 250 metros. Para la mayoría de obras y fachadas de hasta 150 metros, el X4 sigue ofreciendo una excelente relación prestaciones-precio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

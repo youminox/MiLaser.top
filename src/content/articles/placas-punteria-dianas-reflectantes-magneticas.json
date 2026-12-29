@@ -1,0 +1,264 @@
+{
+  "id": 191,
+  "slug": "placas-punteria-dianas-reflectantes-magneticas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Placas de Puntería y Dianas Reflectantes Magnéticas",
+  "metaDescription": "Aumenta la visibilidad y precisión a más de 30 m con placas magnéticas verdes, rojas y dianas Leica GZM para distanciómetros.",
+  "primaryKeyword": "placas reflectantes para nivel y medidor laser",
+  "secondaryKeywords": [
+    "placas reflectantes para nivel y medidor laser amazon",
+    "placas reflectantes para nivel y medidor laser precio",
+    "placas reflectantes para nivel y medidor laser comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en placas reflectantes para nivel y medidor laser con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Huepar GL01G",
+    "Leica GZM 26",
+    "Bosch Placa Reflectante Verde",
+    "Leica GZM 3"
+  ],
+  "laserSpecBadge": {
+    "category": "Accesorios Ópticos",
+    "range": "+30% a +100% alcance útil",
+    "precision": "Escala mm / pulgadas",
+    "beamType": "Verde 515 nm / Rojo 635 nm",
+    "powerSource": "Pasivo (película reflectante)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las placas de puntería y dianas reflectantes magnéticas son accesorios pasivos que multiplican el retorno de luz hacia el ojo humano o hacia el fotodiodo de un medidor láser. Las tarjetas verdes o rojas con imán (como la Huepar GL01G o la placa Bosch) sirven para localizar líneas de nivel en falsos techos a más de 20 metros, mientras que las dianas profesionales como las Leica GZM permiten medir con distanciómetro hasta 100–200 metros sobre fachadas o bordes donde no hay superficie de apoyo.",
+  "comparisonTable": {
+    "caption": "Comparativa de placas de puntería y dianas reflectantes en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo / Uso",
+      "Color / Material",
+      "Fijación",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Huepar GL01G / TP01G",
+        "Placa magnética para nivel láser",
+        "Verde reflectante + escala mm/in",
+        "2 imanes + pie abatible + ranura",
+        "8–12 €/$"
+      ],
+      [
+        "Bosch Placa Reflectante Verde",
+        "Placa profesional para nivel de líneas",
+        "Verde de alta reflexión + PVC",
+        "Soporte magnético + pie trasero",
+        "12–18 €/$"
+      ],
+      [
+        "Leica GZM 26",
+        "Diana reflectante gran formato (A4)",
+        "Gris/Blanco microprismático",
+        "Plástico rígido / fijación manual",
+        "25–35 €/$"
+      ],
+      [
+        "Leica GZM 3",
+        "Pack de dianas adhesivas para estaca/esquina",
+        "Lámina autoadhesiva gris",
+        "Adhesivo permanente (paquete 20 uds)",
+        "22–30 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar GL01G",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Instaladores de pladur, techos registrables y electricistas que usan láser verde",
+      "rangeSpec": "Mejora visibilidad 15–40 m",
+      "precisionSpec": "Escala grabada en mm",
+      "beamSpec": "Optimizada para láser verde 515 nm",
+      "powerSpec": "Pasiva (sin pilas)",
+      "priceRange": "8–12 €/$",
+      "keySpecs": [
+        "Doble imán en borde superior",
+        "Patilla plegable trasera para suelo",
+        "Muesca superior para perfil de techo",
+        "Escala dual cm y pulgadas"
+      ],
+      "pros": [
+        "Se imanta directamente en la perfilería metálica T24 del falso techo",
+        "Precio muy económico con película reflectante de buen contraste",
+        "Pie trasero estable para comprobar cotas en el suelo"
+      ],
+      "cons": [
+        "Solo potencia el haz verde (para láser rojo hay que comprar la versión roja GL01R)"
+      ],
+      "analysis": "La tarjeta Huepar GL01G (y su equivalente TP01G en kits) es uno de los accesorios más rentables que puedes meter en el maletín del nivel láser. Sus dos imanes superiores permiten colgarla al instante de las maestras de pladur o de los perfiles perimetrales de un techo técnico sin necesidad de una tercera mano. La película microprismática verde refleja la luz del láser hacia tu posición con mucha más intensidad que una pared pintada de blanco mate, permitiéndote leer con exactitud en qué milímetro de la escala cae el centro del haz a 25 metros de distancia.",
+      "queryES": "Huepar GL01G placa reflectante laser verde",
+      "queryUS": "Huepar green laser target plate magnetic"
+    },
+    {
+      "name": "Leica GZM 26",
+      "badge": "Mejor para Larga Distancia",
+      "bestFor": "Medición de fachadas, naves industriales y terrenos con distanciómetro láser",
+      "rangeSpec": "Hasta 100–200 m (según DISTO)",
+      "precisionSpec": "Centro de diana calibrado",
+      "beamSpec": "Espectro rojo y verde (universal)",
+      "powerSpec": "Pasiva (lámina óptica 3M)",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Tamaño grande 210 × 297 mm (A4)",
+        "Superficie microprismática profesional",
+        "Cruz de puntería de alto contraste",
+        "Compatible con cualquier distanciómetro"
+      ],
+      "pros": [
+        "Elimina errores de medición por falta de retorno en exteriores soleados",
+        "Permite medir el borde exacto de un pilar o muro sin que el haz se pierda detrás",
+        "Válida para cualquier marca (Leica, Bosch, Hilti, Mileseey)"
+      ],
+      "cons": [
+        "No lleva imanes ni pie de apoyo incorporado",
+        "Tamaño A4 menos cómodo de llevar en el bolsillo"
+      ],
+      "analysis": "Cuando disparas un distanciómetro láser a más de 40 metros sobre hormigón oscuro, ladrillo rugoso o bajo luz solar intensa, es habitual que aparezca un código de error porque el sensor no recibe suficiente luz reflejada. La placa Leica GZM 26 está fabricada con material retrorreflectante calibrado para devolver el haz directamente hacia la lente del medidor. Su formato A4 ofrece un blanco amplio ideal para apoyar en el aire sobre el borde de una terraza o fachada y asegurar lecturas consistentes más allá de los 100 metros.",
+      "queryES": "Leica GZM 26 placa punteria",
+      "queryUS": "Leica GZM26 target plate"
+    },
+    {
+      "name": "Bosch Placa Reflectante Verde",
+      "badge": "Acabado Profesional",
+      "bestFor": "Usuarios de niveles Bosch GLL verdes que buscan ajuste fino de fábrica",
+      "rangeSpec": "Mejora visibilidad hasta 35 m",
+      "precisionSpec": "Escala milimétrica centrada",
+      "beamSpec": "Láser Verde",
+      "powerSpec": "Pasiva",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Imán integrado de alta sujeción",
+        "Soporte abatible de plástico rígido",
+        "Diseño compacto de bolsillo",
+        "Cero marcado en el centro"
+      ],
+      "pros": [
+        "Plástico más grueso y resistente a torsiones que copias genéricas",
+        "Imán potente que no resbala en perfiles galvanizados",
+        "Lectura limpia con cero central para traslados de cota"
+      ],
+      "cons": [
+        "Cuesta casi el doble que placas compatibles de Huepar",
+        "No es una placa retrorreflectante para distanciómetros de 150 m"
+      ],
+      "analysis": "La placa reflectante verde de Bosch Professional destaca por la calidad de su lámina óptica y la rigidez de su soporte abatible, pensado para apoyarse plano sobre mesas, antepechos o suelos sin combarse. Su escala con cero central facilita enormemente el cálculo rápido de diferencias de altura cuando estás replanteando rodapiés o nivelando muebles de cocina. Aunque funciona perfectamente con cualquier nivel láser verde de 515 nm del mercado, es el complemento natural para los modelos Bosch GLL 2-15 G o GLL 3-80 CG.",
+      "queryES": "Bosch placa reflectante verde laser",
+      "queryUS": "Bosch green laser target card"
+    },
+    {
+      "name": "Leica GZM 3",
+      "badge": "Mejor para Puntos Fijos",
+      "bestFor": "Control de obra, monitorización de pilares y puntos de referencia repetitivos",
+      "rangeSpec": "Hasta 150+ m con distanciómetro",
+      "precisionSpec": "Cruz de puntería fina",
+      "beamSpec": "Universal (distanciómetros)",
+      "powerSpec": "Pasiva (adhesiva)",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Pack de 20 dianas autoadhesivas",
+        "Formato compacto (45 × 45 mm aprox.)",
+        "Adhesivo resistente a intemperie",
+        "Ideal para esquinas y estacas"
+      ],
+      "pros": [
+        "Se pegan en paredes, pilares o estacas para medir siempre exactamente al mismo punto",
+        "Aumentan el alcance efectivo en mediciones con visor digital",
+        "Ocupan cero espacio en el maletín"
+      ],
+      "cons": [
+        "De un solo uso una vez pegadas",
+        "No sirven para ver líneas de nivel láser (son pequeñas y neutras)"
+      ],
+      "analysis": "Las dianas autoadhesivas Leica GZM 3 están pensadas para trabajos de seguimiento topográfico o mediciones repetitivas en obra donde necesitas disparar siempre al mismo punto exacto desde distintas posiciones. Al pegarlas sobre un pilar de hormigón oscuro, una chapa metálica o una estaca de madera, conviertes una superficie difícil en un blanco de alto retorno. Son especialmente útiles cuando trabajas con distanciómetros de largo alcance y cámara digital en exteriores.",
+      "queryES": "Leica GZM 3 dianas adhesivas",
+      "queryUS": "Leica GZM3 stick-on target plates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-placa-de-nivel-y-diana-de-distanciometro",
+      "heading": "No todas sirven para lo mismo: placa de nivel vs. diana de distanciómetro",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas se llaman placas reflectantes, su principio óptico es distinto. Una placa de nivel láser (verde o roja) utiliza un filtro de color selectivo y una superficie semirreflectante para que el ojo humano distinga mejor la línea del nivel frente a la luz ambiente. Si pones una placa roja bajo un láser verde, apenas verás la línea porque el filtro absorbe el color equivocado.",
+        "Por el contrario, una diana para distanciómetro (como las Leica GZM) usa material microprismático neutro (gris o blanco) diseñado para rebotar el pulso láser de vuelta hacia la lente receptora del medidor de distancias. Nunca uses una tarjeta de nivel láser verde brillante como blanco para un distanciómetro a 100 metros: su color puede saturar o dispersar la señal de retorno."
+      ]
+    },
+    {
+      "id": "cuando-sustituye-al-receptor-electronico",
+      "heading": "Cuándo basta una placa magnética y cuándo necesitas receptor electrónico",
+      "level": 2,
+      "paragraphs": [
+        "Una placa magnética cuesta alrededor de 10 euros y funciona de maravilla en interiores grandes (naves industriales, parkings, centros comerciales) donde la luz artificial impide ver el haz sobre el hormigón a 25 o 35 metros. Sin embargo, no hace milagros a pleno sol en exteriores.",
+        "En el jardín o en una cubierta a mediodía, la radiación solar es tan fuerte que ni siquiera la mejor placa verde te permitirá ver la línea a 15 metros. En ese escenario, la única herramienta eficaz es un receptor electrónico activo en modo pulso."
+      ],
+      "bullets": [
+        "Interiores luminosos de 15 a 40 m: placa magnética del mismo color que tu láser.",
+        "Medición con distanciómetro a >30 m o sobre superficies negras/cristal: diana Leica GZM 26 o GZM 3.",
+        "Exteriores con sol directo usando nivel de líneas: receptor electrónico LR6 / LR7 / Huepar LR-6RG."
+      ]
+    },
+    {
+      "id": "trucos-de-obra-con-placas-magneticas",
+      "heading": "Trucos de obra para aprovechar la placa magnética en techos y tabiques",
+      "level": 2,
+      "paragraphs": [
+        "El uso más rápido de la placa magnética es el replanteo de techos registrables o continuos. En lugar de hacer marcas con lápiz por toda la sala, cuelga la placa por su imán directamente de la varilla roscada o del perfil perimetral y desliza la pieza hasta que la línea láser coincida con el número de cota deseado.",
+        "Otro truco habitual en alicatado o tabiquería es apoyar el pie abatible de la placa en el suelo y caminar por la estancia para comprobar en segundos si el forjado tiene panzas de 5 o 10 mm antes de empezar a tirar pasta niveladora."
+      ]
+    },
+    {
+      "id": "cuidado-de-la-lamina-y-errores-al-medir",
+      "heading": "Cuidado de la lámina reflectante y errores habituales al apuntar",
+      "level": 2,
+      "paragraphs": [
+        "La película microprismática de las dianas Leica y las placas magnéticas de Huepar o Bosch pierde eficacia si se raya con polvo de cemento seco o se limpia con disolventes agresivos. Lleva siempre la placa dentro de una funda o separada de llaves y tornillos sueltos, y límpiala únicamente con un paño húmedo suave.",
+        "Al usar una diana con distanciómetro láser, asegúrate de que toda la superficie del punto rojo impacte sobre la placa y no justo en el borde: si parte del haz escapa hacia el fondo detrás de la esquina, el medidor promediará ambas distancias o devolverá un error de lectura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu placa de puntería",
+    "paragraphs": [
+      "Si tu herramienta principal es un nivel láser de líneas verdes, compra una placa verde con imanes y pie abatible (Huepar GL01G o Bosch Verde); si tu nivel es rojo, busca la versión roja equivalente.",
+      "Si tu necesidad es medir distancias largas o superficies difíciles (vidrio, agua, metal pulido, fachadas oscuras) con un distanciómetro láser de mano, invierte en una diana microprismática neutra como la Leica GZM 26."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una placa reflectante verde con un nivel láser rojo?",
+      "answer": "No es recomendable. Las tarjetas verdes están tintadas para reflejar longitudes de onda de ~515 nm y atenúan la luz roja de 635 nm, por lo que verás la línea roja peor que sobre un folio blanco."
+    },
+    {
+      "question": "¿Una placa reflectante aumenta el alcance de mi nivel láser?",
+      "answer": "No aumenta la potencia del diodo, pero sí aumenta la distancia a la que tu ojo puede distinguir la línea en interiores iluminados, pasando habitualmente de unos 15 metros útiles a 30–35 metros."
+    },
+    {
+      "question": "¿Por qué no mide mi distanciómetro sobre un espejo o cristal sin placa?",
+      "answer": "Porque el haz atraviesa el cristal o rebota en ángulo oblicuo como en un espejo, sin regresar al sensor del medidor. Pegando o apoyando una diana GZM sobre el cristal obtendrás la medida exacta al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos"
+  ]
+}

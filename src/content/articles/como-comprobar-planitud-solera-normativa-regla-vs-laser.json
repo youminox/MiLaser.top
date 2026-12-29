@@ -1,0 +1,176 @@
+{
+  "id": 204,
+  "slug": "como-comprobar-planitud-solera-normativa-regla-vs-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Cómo Comprobar la Planitud de una Solera (Regla 2 m vs Láser)",
+  "metaDescription": "Tolerancias admisibles en obra según acabado (cerámica, parqué o resina epoxi) y protocolo de verificación con láser de barrido.",
+  "primaryKeyword": "tolerancia planitud solera hormigon nivel laser",
+  "secondaryKeywords": [
+    "tolerancia planitud solera hormigon nivel laser guia",
+    "tolerancia planitud solera hormigon nivel laser trucos obra",
+    "tolerancia planitud solera hormigon nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver tolerancia planitud solera hormigon nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar FL360G",
+    "Bosch GRL 400 H"
+  ],
+  "laserSpecBadge": {
+    "category": "Control de Calidad de Soleras",
+    "range": "20 m – 400 m",
+    "precision": "±0,08 a ±0,3 mm/m",
+    "beamType": "Láser de Barrido Suelo 360° / Rotativo",
+    "powerSource": "Li-Ion / Baterías D"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar la planitud y horizontalidad de una solera, combina una regla de aluminio de 2 metros con cuñas calibradas (que detecta baches locales) y un nivel láser de barrido 360° o rotativo (que mide la pendiente global de la habitación o nave). En vivienda estándar se admite hasta ±3 mm bajo regla de 2 m para cerámica o tarima, pero para porcelánico de gran formato y resinas epoxi la tolerancia baja a ±2 mm o menos.",
+  "products": [
+    {
+      "name": "Huepar FL360G",
+      "badge": "Láser de Suelo 360°",
+      "bestFor": "Soladores, parquistas y reformistas que comprueban planitud en viviendas",
+      "rangeSpec": "30 m (60 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Horizontal 360° Rasante Verde",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "110–140 €/$",
+      "keySpecs": [
+        "Torreta inferior diseñada para proyectar el plano a ras de suelo (desde ~1,5 cm)",
+        "Base elevadora incluida para salvar resaltos",
+        "Carga por USB-C y protección IP54"
+      ],
+      "pros": [
+        "Al proyectar el haz a ras de pavimento permite detectar crestas y depresiones sin usar trípode",
+        "Muy rápido para comprobar habitaciones enteras antes de extender pasta niveladora"
+      ],
+      "cons": [
+        "Alcance limitado a 30 m en interior sin receptor: insuficiente para naves industriales grandes",
+        "Un solo plano horizontal (no proyecta líneas verticales de plomada)"
+      ],
+      "analysis": "El Huepar FL360G está optimizado para soladores y parquistas: al situar su torreta en la parte baja de la carcasa, proyecta un plano horizontal de 360° pegado al suelo. Basta con apoyar una regla graduada en distintos puntos de la habitación para localizar al instante dónde hay que fresar una cresta o dónde falta recrecido autonivelante.",
+      "queryES": "Huepar FL360G nivel laser suelos 360",
+      "queryUS": "Huepar FL360G Floor Laser Level"
+    },
+    {
+      "name": "Bosch Professional GRL 400 H",
+      "badge": "Naves y Grandes Soleras",
+      "bestFor": "Naves logísticas, garajes, hormigón pulido y soleras de más de 25 metros",
+      "rangeSpec": "400 m (diámetro con receptor)",
+      "precisionSpec": "±0,08 mm/m (±2,4 mm a 30 m)",
+      "beamSpec": "Láser Rotativo Rojo 635 nm",
+      "powerSpec": "2× D / NiMH",
+      "priceRange": "580–650 €/$",
+      "keySpecs": [
+        "Precisión superior de ±0,08 mm/m para grandes superficies",
+        "Alerta de golpe ADS para no dar lecturas falsas tras vibraciones",
+        "Compatible con mira Bosch GR 240 para lectura directa en mm (±)"
+      ],
+      "pros": [
+        "Mantiene la precisión en naves de 40 × 40 metros sin mover la estación base",
+        "Con la mira GR 240 permite mapear una cuadrícula completa de cotas en pocos minutos"
+      ],
+      "cons": [
+        "Requiere trípode y receptor: menos ágil en habitaciones pequeñas que un láser de suelo",
+        "Inversión elevada si solo trabajas en reformas de pisos"
+      ],
+      "analysis": "Cuando se verifica una losa de garaje o una nave industrial antes de aplicar resina epoxi o instalar estanterías de gran altura, un láser de líneas no alcanza ni tiene precisión suficiente. El Bosch GRL 400 H junto con su receptor y una mira de cero central permite levantar una malla topográfica cada 2 o 3 metros y certificar la cota global de toda la solera.",
+      "queryES": "Bosch Professional GRL 400 H nivel laser rotativo",
+      "queryUS": "Bosch GRL400H Rotary Laser Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "planitud-local-vs-horizontalidad-global",
+      "heading": "Planitud local vs horizontalidad global: por qué necesitas ambos controles",
+      "level": 2,
+      "paragraphs": [
+        "En recepción de obras es muy frecuente confundir planitud (que no haya baches ni crestas en tramos cortos) con nivelación u horizontalidad (que toda la solera esté a la misma cota de un extremo a otro). Una solera puede pasar perfectamente la prueba de la regla de 2 metros y, sin embargo, tener 3 centímetros de caída continua hacia un rincón del salón.",
+        "La regla de aluminio de 2 metros detecta irregularidades locales de onda corta, pero es ciega ante pendientes progresivas. El nivel láser de barrido 360° o rotativo mide la cota absoluta respecto al plano horizontal, pero por sí solo no ve un bache de 4 mm entre dos puntos separados por un metro si no haces una malla densa. La combinación de ambas herramientas es el único método fiable."
+      ]
+    },
+    {
+      "id": "tolerancias-admisibles-segun-acabado",
+      "heading": "Tolerancias admisibles en obra según el pavimento final",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aceptar una solera de mortero u hormigón fratasado, consulta qué acabado irá encima. Los pavimentos rígidos de gran formato y los suelos continuos exigen tolerancias mucho más estrictas que una moqueta o un gres pequeño en capa gruesa."
+      ],
+      "table": {
+        "caption": "Tolerancias habituales de planitud bajo regla de 2 m y nivelación global",
+        "headers": [
+          "Tipo de acabado final",
+          "Flecha máx. bajo regla 2 m",
+          "Desnivel global máx. (en 10 m)",
+          "Consecuencia si se incumple"
+        ],
+        "rows": [
+          ["Cerámica convencional (< 45×45 cm)", "±3 a ±4 mm", "±10 mm", "Consumo excesivo de cemento cola"],
+          ["Porcelánico gran formato / rectificado", "±2 mm", "±6 mm", "Cejas entre piezas y riesgo de rotura por hueco"],
+          ["Tarima flotante / parqué multicapa", "±2 a ±3 mm", "±8 mm", "Hundimientos al pisar, crujidos y rotura de clic"],
+          ["Pavimento vinílico (LVT / SPC) o linóleo", "±1,5 a ±2 mm", "±5 mm", "Se calcan todas las imperfecciones en superficie"],
+          ["Resina epoxi / autonivelante visto", "±1 a ±1,5 mm", "±3 mm", "Charcos, cambios de brillo y espesor irregular"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-verificacion-cuadricula-laser",
+      "heading": "Protocolo paso a paso para auditar una solera con nivel láser",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar una vivienda o local antes de iniciar el solado, realiza un barrido en cuadrícula y marca directamente sobre el hormigón con tiza o rotulador grueso los puntos críticos donde habrá que fresar o verter pasta niveladora."
+      ],
+      "bullets": [
+        "1. Limpia la superficie: barre gravilla, restos de yeso o pegotes de mortero que falsearían el apoyo de la regla o de la mira.",
+        "2. Estaciona el láser: en habitaciones, apoya un láser de suelo 360° como el Huepar FL360G en el centro; en naves, monta un rotativo en trípode fuera de la zona de paso.",
+        "3. Toma la cota cero de referencia: mide la distancia desde el suelo al plano láser justo en el umbral de la puerta de entrada o en el punto de encuentro con otro pavimento existente (esa cota manda para evitar escalones).",
+        "4. Mide en malla de 1,5 × 1,5 m (vivienda) o 3 × 3 m (nave): anota sobre el suelo la diferencia en milímetros (+4 mm si el suelo está alto, -5 mm si está hundido).",
+        "5. Remata con regla de 2 m en zonas de paso y perímetros: pasa la regla en ambas direcciones y verifica con galgas o cuñas que ningún hueco supera la tolerancia del pavimento elegido."
+      ],
+      "callout": {
+        "label": "Punto crítico en reformas",
+        "text": "Revisa siempre los 30 cm pegados a las paredes y esquinas: los operarios que fratasaron la solera suelen dejar rebabas o sobre-espesores en los bordes que luego levantan los muebles de cocina o el rodapié."
+      }
+    },
+    {
+      "id": "soluciones-si-supera-tolerancia",
+      "heading": "Cómo actuar si la solera está fuera de tolerancia",
+      "level": 2,
+      "paragraphs": [
+        "Si el mapa de cotas con láser revela zonas puntuales altas (+4 a +10 mm), resulta mucho más económico desbastar esas crestas con una fresadora o amoladora con disco de diamante y aspiración que recrecer toda la planta con mortero autonivelante.",
+        "Por el contrario, si predominan las depresiones generalizadas o una pendiente continua superior a 8 mm, la solución correcta es aplicar una imprimación puente de adherencia y verter mortero autonivelante guiándose por testigos de plástico cortados exactamente a la cota marcada por tu nivel láser."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la normativa de referencia para la planitud de soleras en España?",
+      "answer": "Habitualmente se toman como referencia las normas UNE-EN 13813 para recrecidos, la UNE 138002 para ejecución de revestimientos cerámicos (que exige un máximo de 3 mm bajo regla de 2 m, y 2 mm para gran formato/rectificado) y las recomendaciones técnicas de fabricantes de parqué y resinas."
+    },
+    {
+      "question": "¿Puedo comprobar la planitud de un piso con un nivel láser de líneas normal en lugar de uno de suelo?",
+      "answer": "Sí, montándolo en un trípode bajo y midiendo la altura desde el suelo hasta el haz horizontal con un metro o una regla graduada en cada punto de la cuadrícula. Un láser de torreta inferior (de suelo) simplemente agiliza el trabajo porque el haz pasa a pocos centímetros del pavimento."
+    },
+    {
+      "question": "¿Qué error introduce el propio láser al comprobar una solera?",
+      "answer": "Un nivel láser profesional de ±0,2 mm/m introduce apenas ±1 mm a 5 metros de distancia, un margen perfectamente asumible frente a tolerancias de solera de ±2 a ±3 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

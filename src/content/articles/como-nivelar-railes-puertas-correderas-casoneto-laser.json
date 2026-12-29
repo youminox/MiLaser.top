@@ -1,0 +1,198 @@
+{
+  "id": 230,
+  "slug": "como-nivelar-railes-puertas-correderas-casoneto-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Nivelar Guías de Puertas Correderas y Casonetos con Láser",
+  "metaDescription": "Alineación exacta del riel superior y de la jamba de cierre para que la puerta corredera deslice suave y selle sin rendijas.",
+  "primaryKeyword": "como nivelar guia puerta corredera con nivel laser",
+  "secondaryKeywords": [
+    "como nivelar guia puerta corredera con nivel laser guia",
+    "como nivelar guia puerta corredera con nivel laser trucos obra",
+    "como nivelar guia puerta corredera con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como nivelar guia puerta corredera con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "DeWalt DW088CG-XJ",
+    "Makita SK105GDZ"
+  ],
+  "laserSpecBadge": {
+    "category": "Niveles Láser de Líneas Cruzadas",
+    "range": "15–30 m",
+    "precision": "±0,3 mm/m",
+    "beamType": "Láser Verde 515 nm (Cruz)",
+    "powerSource": "AA / Li-Ion 10,8V–12V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para nivelar una guía de puerta corredera o un casoneto con láser, proyecta primero una línea horizontal continua desde la cota de suelo terminado (normalmente 203–210 cm más la holgura de montaje del fabricante) para fijar el riel superior completamente a nivel. Después, proyecta la vertical en la jamba de recepción y en el canto frontal del armazón metálico para garantizar aplomado y cierre hermético sin cuñas visibles.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "DeWalt DW088CG-XJ",
+      "badge": "Recomendado para Carpintería",
+      "bestFor": "Instaladores de puertas, tabiquería seca y carpinteros de interior",
+      "rangeSpec": "20 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde Cruz",
+      "powerSpec": "3× AA Alcalinas",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Soporte magnético integrado con rosca 1/4\"",
+        "Carcasa sobremoldeada IP54",
+        "Bloqueo de péndulo de transporte"
+      ],
+      "pros": [
+        "Imanes muy potentes para adherirse directamente al perfil metálico del casoneto",
+        "Haz verde nítido bajo iluminación de obra o halógenos",
+        "Autonivelación rápida de ±4° en menos de 3 segundos"
+      ],
+      "cons": [
+        "No incluye batería de litio recargable de serie",
+        "Sin plano horizontal de 360° para habitaciones completas"
+      ],
+      "analysis": "El DeWalt DW088CG-XJ destaca en el montaje de casonetos metálicos porque su base magnética pivota directamente sobre los montantes de acero galvanizado de 0,6 mm sin necesidad de trípode adicional. Su precisión de ±0,3 mm/m evita que una hoja pesada de madera maciza o cristal derive por gravedad hacia uno de los extremos del carril.",
+      "queryES": "DeWalt DW088CG-XJ nivel laser verde",
+      "queryUS": "DeWalt DW088CG Green Cross Line Laser"
+    },
+    {
+      "name": "Makita SK105GDZ",
+      "badge": "Gama Profesional CXT",
+      "bestFor": "Profesionales que ya utilizan plataforma Makita 12V max CXT",
+      "rangeSpec": "35 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde Cruz",
+      "powerSpec": "Batería Makita 12V CXT",
+      "priceRange": "210–250 €/$",
+      "keySpecs": [
+        "Diodo verde de alta visibilidad",
+        "Protección XPT contra polvo y salpicaduras (IP54)",
+        "Selector de brillo en dos niveles"
+      ],
+      "pros": [
+        "Autonomía superior de hasta 20 horas con batería CXT de 4,0 Ah",
+        "Línea fina y definida a 10 metros para marcar tornillería de rieles",
+        "Indicador LED claro cuando el péndulo sale de rango"
+      ],
+      "cons": [
+        "Se vende habitualmente en versión solo cuerpo (sin batería ni cargador)",
+        "Precio más elevado que un láser doméstico equivalente"
+      ],
+      "analysis": "El Makita SK105GDZ ofrece una línea verde especialmente estable en recorridos largos, ideal cuando se instalan puertas correderas dobles enfrentadas o tabiques de pladur de gran longitud. Su modo de ahorro energético reduce el grosor del haz en interiores oscuros, facilitando el trazado exacto con lápiz de carpintero sobre la guía de aluminio.",
+      "queryES": "Makita SK105GDZ nivel laser verde",
+      "queryUS": "Makita SK105GDZ 12V Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-nivel-de-burbuja-en-correderas",
+      "heading": "Por qué el nivel de burbuja tradicional falla en puertas correderas",
+      "level": 2,
+      "paragraphs": [
+        "Una puerta corredera suspendida trabaja exclusivamente por gravedad sobre dos carros con rodamientos. Si el riel superior presenta una desviación de apenas 2 mm por metro, la hoja tenderá a abrirse sola o a golpear contra el tope de cierre cada vez que se suelta. En puertas exteriores vistas con guía vista de acero, ese desnivel también se traduce en una rendija cuneiforme muy evidente entre el canto superior de la hoja y la barra.",
+        "El problema del nivel de burbuja convencional de 60 o 80 cm es que obliga a trasladar referencias por tramos en paredes que rara vez están perfectamente planas. Un abombamiento del yeso o una rebaba en el ladrillo inclina la regla y acumula error. Un nivel láser de líneas cruzadas proyecta un plano óptico continuo sobre todo el hueco, la pared de apoyo y el techo, eliminando cualquier error de arrastre."
+      ],
+      "bullets": [
+        "Permite comprobar la cota del suelo en varios puntos antes de fijar la altura del carril",
+        "Proyecta simultáneamente la horizontal del riel y la vertical de la jamba de cierre",
+        "Ahorra trabajo en solitario al no necesitar una segunda persona sujetando la regla"
+      ]
+    },
+    {
+      "id": "preparacion-y-referencia-del-suelo-terminado",
+      "heading": "Paso 1: Comprobar la cota del suelo y fijar la línea de referencia",
+      "level": 2,
+      "paragraphs": [
+        "Antes de taladrar o atornillar el casoneto, enciende el láser en modo horizontal y mide la distancia desde el haz hasta el suelo en al menos tres puntos: el extremo donde recogerá la hoja, el centro del hueco de paso y la zona de la jamba de cierre. En reformas sobre pavimentos antiguos es habitual encontrar desniveles de 5 a 12 mm entre extremos.",
+        "Si el suelo aún está en bruto (sin tarima ni gres), traslada la cota de suelo terminado (normalmente marcada con una línea de metro a 100 cm en la obra) y calcula la altura total del riel sumando la altura nominal de la hoja, la holgura inferior (8–10 mm para evitar roces) y el espesor del perfil guía según la ficha técnica del fabricante. Toma siempre como referencia el punto más alto del pavimento para que la puerta nunca arrastre."
+      ],
+      "callout": {
+        "label": "Regla de oro en casonetos",
+        "text": "Si el suelo tiene una caída de 6 mm hacia el lado de cierre, nivela el riel superior absolutamente a cero (0,0°). Es preferible disimular esa diferencia cepillando ligeramente el bajo de la hoja o ajustando el rodapié que inclinar el carril y provocar que la puerta se cierre de golpe."
+      }
+    },
+    {
+      "id": "nivelacion-casoneto-empotrable-pladur-ladrillo",
+      "heading": "Paso 2: Nivelación y aplomado del casoneto empotrable",
+      "level": 2,
+      "paragraphs": [
+        "El armazón metálico de un casoneto (tipo Scrigno, Krona Koblenz o Eclisse) suele incluir una marca de nivel a 100 cm del suelo terminado en sus montantes laterales. Coloca el nivel láser en un trípode regulable o en un soporte telescópico de suelo a techo y haz coincidir exactamente el haz horizontal con esa muesca troquelada.",
+        "Una vez ajustada la altura mediante calzos metálicos o plásticos bajo la base del armazón, activa el haz vertical y alinéalo con la cara frontal de la estructura metálica y con la jamba opuesta. Verifica con el metro que la separación entre el haz vertical y el perfil superior e inferior sea idéntica en ambos extremos; cualquier torsión en el plano provocará que la puerta roce dentro del bolsillo oculto."
+      ],
+      "table": {
+        "caption": "Tolerancias recomendadas y puntos de control láser en instalación de correderas",
+        "headers": ["Elemento", "Plano láser", "Tolerancia máxima", "Consecuencia si se excede"],
+        "rows": [
+          ["Riel superior de aluminio", "Horizontal", "≤ 0,5 mm en 2 m", "La hoja desliza sola hacia un lado"],
+          ["Jamba de recepción (cierre)", "Vertical (plomo)", "≤ 1,0 mm en 2 m", "Rendija de luz en parte superior o inferior"],
+          ["Boca del casoneto (bolsillo)", "Vertical + escuadra", "≤ 1,0 mm", "Roce de la madera contra los cepillos guardapolvo"],
+          ["Guía inferior oculta (tetón)", "Vertical desde riel", "≤ 1,5 mm", "Frenado mecánico y desgaste del fresado inferior"]
+        ]
+      }
+    },
+    {
+      "id": "instalacion-rieles-vistos-y-guiador-inferior",
+      "heading": "Paso 3: Marcado de rieles vistos y alineación del guiador inferior",
+      "level": 2,
+      "paragraphs": [
+        "En puertas correderas vistas sobre pared (estilo granero o perfil de aluminio anodizado), el haz horizontal sirve para marcar directamente el eje de los taladros donde irán los tacos químicos o de expansión. Marca el centro de cada orificio con un punzón justo sobre la línea láser verde para que la broca no resbale al iniciar la perforación en cerámica o ladrillo.",
+        "Un error muy frecuente ocurre al instalar la pieza guiadora inferior en el suelo: si queda desplazada lateralmente respecto al eje de suspensión del riel superior, la puerta trabajará forzada al abrirse del todo. Para evitarlo, coloca el láser perpendicular al hueco proyectando el haz vertical exactamente por el centro del canal del riel superior y prolonga esa misma línea hasta el suelo para atornillar o pegar el guiador."
+      ],
+      "bullets": [
+        "Utiliza cinta de carrocero sobre azulejos antes de marcar los taladros sobre el haz láser",
+        "Comprueba el plomo en las dos caras de la pared cuando el tabique sea de ladrillo macizo",
+        "Ajusta los topes amortiguadores (soft-close) únicamente después de verificar que el riel está a cero"
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-ajuste-final",
+      "heading": "Errores habituales al nivelar correderas y cómo corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más costoso en tabiquería seca (pladur) es nivelar el casoneto antes de fijar las placas de yeso laminado y no volver a comprobar el plomo tras atornillar la primera cara. Al apretar los tornillos autorroscantes en el armazón, el metal puede revirarse 2 o 3 mm. Mantén el láser encendido mientras fijas los primeros tornillos perimetrales para detectar cualquier movimiento al instante.",
+        "Por último, nunca fijes la puerta pensando que los excéntricos de los carros compensarán un riel mal montado. Los tornillos reguladores de los carros sirven exclusivamente para dejar paralela la hoja respecto a una jamba vertical o para ajustar la holgura inferior al pavimento, nunca para corregir un carril inclinado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué nivel láser necesitas para montar puertas correderas",
+    "paragraphs": [
+      "Para instalar puertas correderas con solvencia no hace falta un equipo rotativo de exterior, pero sí un nivel láser de líneas cruzadas con precisión igual o inferior a ±0,3 mm/m. Un diodo verde de 515 nm marca la diferencia en habitaciones con ventanales donde el haz rojo se pierde sobre la pared blanca.",
+      "Prioriza un modelo que incluya soporte magnético en L y rosca estándar de 1/4\" para trípode o barra telescópica, ya que las marcas de cota suelen quedar por encima de los 2 metros de altura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué altura se coloca la línea láser para montar un casoneto?",
+      "answer": "La referencia estándar es la línea de metro (100 cm sobre el suelo terminado), ya que casi todos los casonetos traen una muesca troquelada a esa altura exacta en sus montantes. Si no la tiene, proyecta el haz directamente a la cota superior del riel indicada por el fabricante."
+    },
+    {
+      "question": "¿Se puede usar un nivel láser rojo en lugar de verde para puertas?",
+      "answer": "Sí, en interiores con luz moderada el láser rojo ofrece exactamente la misma precisión de nivelación. Sin embargo, en estancias muy luminosas o frente a balcones, el haz verde resulta hasta cuatro veces más visible para el ojo humano."
+    },
+    {
+      "question": "¿Cómo alinear la guía inferior del suelo con el riel superior?",
+      "answer": "Coloca el nivel láser en un extremo del hueco proyectando una línea vertical centrada en la ranura del riel superior. La línea bajará por la jamba o por el aire hasta el pavimento, marcando el eje exacto donde debes fijar el tetón guiador."
+    },
+    {
+      "question": "¿Qué margen de desnivel tolera una puerta corredera antes de moverse sola?",
+      "answer": "En puertas con rodamientos de bolas de baja fricción, una pendiente de apenas 1,5 mm por metro ya provoca que la hoja tienda a deslizarse lentamente por su propio peso. Lo ideal es mantener el riel dentro de ±0,3 mm/m."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

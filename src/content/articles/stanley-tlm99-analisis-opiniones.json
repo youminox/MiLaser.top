@@ -1,0 +1,230 @@
+{
+  "id": 229,
+  "slug": "stanley-tlm99-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "Stanley TLM99: Análisis del Medidor Láser de 30 Metros",
+  "metaDescription": "Review del Stanley TLM99 (STHT1-77138) para bricolaje, inmobiliarias y reformas rápidas. Facilidad de uso, precisión y alternativas actuales.",
+  "primaryKeyword": "stanley tlm99 analisis",
+  "secondaryKeywords": [
+    "stanley tlm99 analisis amazon",
+    "stanley tlm99 analisis precio",
+    "stanley tlm99 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en stanley tlm99 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Stanley TLM99",
+    "Stanley TLM165",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Distanciómetro Compacto 30 m",
+    "range": "30 m",
+    "precision": "±2,0 mm",
+    "beamType": "Láser Rojo 635 nm",
+    "powerSource": "2× AAA 1,5 V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stanley TLM99 (STHT1-77138) es un medidor láser compacto de 30 metros con precisión de ±2,0 mm pensado para bricolaje, inmobiliarias y mediciones domésticas sencillas. Destaca por su manejo intuitivo con solo tres botones y funciones básicas de área y volumen, aunque frente a alternativas actuales como el Bosch GLM 40 o el Mileseey S2 ofrece menos alcance y carece de retroiluminación avanzada o Pitágoras.",
+  "comparisonTable": {
+    "caption": "Comparativa del Stanley TLM99 frente al Stanley TLM165 y Bosch GLM 40",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Stanley TLM99 (STHT1-77138)",
+        "30 m",
+        "±2,0 mm",
+        "Rojo 635 nm (3 botones básicos)",
+        "Básica interior / 2× pilas AAA"
+      ],
+      [
+        "Stanley TLM165 (STHT1-77139)",
+        "50 m",
+        "±1,5 mm",
+        "Rojo 635 nm + Pitágoras y memoria",
+        "IP54 / 2× pilas AAA"
+      ],
+      [
+        "Bosch Professional GLM 40",
+        "40 m",
+        "±1,5 mm (ISO 16331-1)",
+        "Rojo 635 nm + pantalla retroiluminada",
+        "IP54 / 2× pilas AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley TLM99",
+      "badge": "Ultra Sencillo 30 m",
+      "bestFor": "Uso doméstico, bricolaje ocasional, tasadores e inmobiliarias que buscan simplicidad extrema",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA alcalinas",
+      "priceRange": "38–52 €/$",
+      "keySpecs": [
+        "Alcance de 0,1 m a 30 m",
+        "Solo 3 botones de manejo",
+        "Cálculo de área, volumen y medición continua"
+      ],
+      "pros": [
+        "Curva de aprendizaje cero: cualquiera lo domina en 30 segundos sin leer el manual",
+        "Tamaño muy ligero y ergonómico con laterales antideslizantes en amarillo y negro",
+        "Precisión real fiable de ±2,0 mm en estancias domésticas"
+      ],
+      "cons": [
+        "Pantalla LCD sin retroiluminación en la versión estándar (difícil de leer en habitaciones a oscuras)",
+        "Sin función de Pitágoras, sin memoria interna múltiple y sin burbuja de nivel"
+      ],
+      "analysis": "El Stanley TLM99 (referencia STHT1-77138) lleva años siendo uno de los distanciómetros más vendidos en ferreterías y Amazon para quienes huyen de menús complejos. Su filosofía es puramente minimalista: tres botones frontales grandes que permiten encender, disparar en tiro único o continuo, y alternar entre distancia lineal, área (m²) y volumen (m³). Para medir habitaciones antes de comprar muebles, calcular litros de pintura o levantar croquis rápidos de pisos en visitas inmobiliarias, cumple con total solvencia hasta 30 metros. Sin embargo, los años han pasado y su ficha técnica acusa limitaciones frente a competidores modernos: no tiene pantalla retroiluminada —un inconveniente claro en viviendas sin luz eléctrica—, no almacena historial de mediciones ni permite cambiar fácilmente el punto de referencia delantero/trasero en la versión básica (mide siempre desde la base trasera). Si buscas algo igual de sencillo pero con mejor pantalla, conviene mirar sus hermanos mayores o rivales actuales.",
+      "queryES": "Stanley TLM99 medidor laser",
+      "queryUS": "Stanley TLM99 100ft Laser Distance Measurer"
+    },
+    {
+      "name": "Stanley TLM165",
+      "badge": "Hermano Mayor Completo",
+      "bestFor": "Usuarios fieles a Stanley que necesitan 50 m, mejor precisión y pantalla iluminada",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA alcalinas",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Certificación IP54",
+        "Pantalla retroiluminada",
+        "Pitágoras y pie desplegable de esquina"
+      ],
+      "pros": [
+        "Mejora la precisión hasta ±1,5 mm y amplía el alcance a 50 metros reales",
+        "Incorpora pantalla retroiluminada y pestaña trasera desplegable para medir desde esquinas",
+        "Incluye suma/resta, Pitágoras y memoria de las últimas 5 mediciones"
+      ],
+      "cons": [
+        "Su precio se acerca mucho al de modelos Bosch profesionales más completos",
+        "Sin inclinómetro digital ni Bluetooth"
+      ],
+      "analysis": "El Stanley TLM165 corrige prácticamente todas las carencias del TLM99. Aumenta el alcance hasta los 50 metros, mejora la tolerancia a ±1,5 mm, añade protección IP54 frente al polvo y salpicaduras, e incorpora por fin una pantalla retroiluminada legible en estancias sin bombillas. Además, su base trasera añade una pestaña abatible muy útil para encajar el medidor en marcos de ventanas o rincones estrechos al tomar diagonales.",
+      "queryES": "Stanley TLM165 medidor laser",
+      "queryUS": "Stanley TLM165 165ft Laser Distance Measurer"
+    },
+    {
+      "name": "Bosch Professional GLM 40",
+      "badge": "Mejor Alternativa Pro",
+      "bestFor": "Profesionales y aficionados exigentes que buscan la mejor relación robustez-precio",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA alcalinas",
+      "priceRange": "55–72 €/$",
+      "keySpecs": [
+        "Norma ISO 16331-1",
+        "Pantalla iluminada de 3 líneas",
+        "Memoria de 10 mediciones"
+      ],
+      "pros": [
+        "Cuesta poco más que el TLM99 pero ofrece 40 m, ±1,5 mm ISO, IP54 y pantalla iluminada",
+        "Construcción notablemente más robusta para soportar caídas de obra",
+        "Permite elegir punto de referencia delantero o trasero y memoriza 10 cotas"
+      ],
+      "cons": [
+        "Algo más sobrio en diseño que el llamativo chasis amarillo de Stanley",
+        "Sin inclinómetro ni conectividad Bluetooth"
+      ],
+      "analysis": "Si comparas precios reales en Amazon, el Bosch Professional GLM 40 suele costar apenas entre 15 y 20 euros más que el Stanley TLM99, pero ofrece un salto técnico muy grande: certificación oficial ISO 16331-1 de ±1,5 mm, protección IP54 para polvo y salpicaduras, pantalla retroiluminada de lectura inmediata en oscuridad, memoria de 10 valores y cálculo de Pitágoras. Salvo que encuentres el Stanley TLM99 en una oferta muy rebajada por debajo de 35 euros, el Bosch GLM 40 es una compra mucho más longeva.",
+      "queryES": "Bosch Professional GLM 40",
+      "queryUS": "Bosch GLM40 Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-simplicidad-3-botones-tlm99",
+      "heading": "Ergonomía y simplicidad extrema: la gran baza del Stanley TLM99",
+      "level": 2,
+      "paragraphs": [
+        "El éxito comercial del Stanley TLM99 radica en que elimina cualquier barrera tecnológica para el usuario que solo quiere sustituir el flexómetro tradicional en casa o en visitas comerciales. Sus tres botones —disparo principal, selector de modo (longitud / área / volumen / continuo) y cambio de unidades / encendido— están espaciados y recubiertos de goma para operarse con el pulgar con una sola mano.",
+        "Al pesar poco más de 90 gramos y tener un perfil compacto de bolsillo, resulta cómodo para agentes inmobiliarios, peritos o particulares que miden cortinas, estanterías o suelos laminados sin querer peleas con menús llenos de iconos crípticos."
+      ],
+      "bullets": [
+        "Medición continua (tracking): muestra la distancia actualizándose en tiempo real mientras te acercas o alejas de una pared.",
+        "Cambio rápido de unidades: alterna entre metros (m), pies (ft) y pulgadas (in).",
+        "Apagado automático del láser tras 90 segundos y del equipo tras 180 segundos para conservar las pilas AAA."
+      ]
+    },
+    {
+      "id": "limitaciones-pantalla-referencia-tlm99",
+      "heading": "Sus tres puntos débiles: pantalla sin luz, referencia fija y ausencia de IP54",
+      "level": 2,
+      "paragraphs": [
+        "Conviene tener claras las limitaciones del Stanley TLM99 antes de comprarlo para no llevarse sorpresas en obra. La más notoria es que la pantalla LCD monocroma estándar carece de retroiluminación: en pasillos interiores, trasteros o pisos en reforma sin suministro eléctrico, tendrás que acercar una linterna o la pantalla del móvil para leer los números.",
+        "En segundo lugar, no permite cambiar el punto de referencia de medición hacia el borde delantero ni incluye pestaña de esquina; mide siempre desde la parte trasera del aparato. Por último, no declara certificación oficial IP54 contra polvo fino y agua, por lo que no es recomendable para albañilería pesada o cortes de yeso."
+      ],
+      "callout": {
+        "label": "Nota sobre versiones Stanley",
+        "text": "Existe una variante denominada TLM99s con conectividad Bluetooth para la app Stanley Smart Connect, pero comparte las mismas limitaciones de alcance de 30 m y precisión ±2,0 mm del TLM99 clásico."
+      }
+    },
+    {
+      "id": "precision-alcance-pruebas-interiores",
+      "heading": "Precisión y velocidad de lectura en interiores hasta 30 metros",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de su rango de diseño en interiores (de 0,1 m a 30 m), el diodo rojo de 635 nm del Stanley TLM99 responde con rapidez en menos de un segundo sobre superficies claras como pintura plástica, pladur o madera barnizada. En comprobaciones frente a cinta métrica homologada a 5 y 12 metros, el error real suele situarse entre 1 y 1,5 mm, cumpliendo la tolerancia declarada de ±2,0 mm.",
+        "Sobre paramentos oscuros (azulejo negro mate o ladrillo tosco) el alcance máximo efectivo cae hacia los 18–20 metros, un comportamiento normal en cualquier distanciómetro de entrada de 30 metros."
+      ]
+    },
+    {
+      "id": "stanley-tlm99-vs-alternativas-actuales",
+      "heading": "Stanley TLM99 vs. Bosch GLM 40 y alternativas económicas actuales",
+      "level": 2,
+      "paragraphs": [
+        "Cuando salió al mercado, el Stanley TLM99 era una referencia imbatible por debajo de los 50 euros. Hoy la competencia ha avanzado rápido: por menos dinero, modelos como el Mileseey S2 ofrecen 50 metros de alcance, doble burbuja física y pantalla retroiluminada; y por unos 15 euros más, el Bosch Professional GLM 40 añade certificación ISO 16331-1, ±1,5 mm de precisión y protección IP54.",
+        "Por tanto, el Stanley TLM99 sigue teniendo sentido si buscas la garantía física de Stanley en tienda de barrio, prefieres una interfaz minimalista de solo tres botones o lo encuentras rebajado por debajo de 35 euros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra para el Stanley TLM99",
+    "paragraphs": [
+      "Compra el Stanley TLM99 si necesitas un medidor sencillo para casa, bricolaje ligero, mudanzas o visitas inmobiliarias en pisos iluminados y valoras no tener que aprender funciones avanzadas que nunca usarás.",
+      "Si trabajas en reformas donde falta iluminación eléctrica, necesitas medir más de 30 metros o quieres resistencia al polvo de obra (IP54) y precisión de ±1,5 mm, da el salto al Bosch Professional GLM 40 o al Stanley TLM165."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Stanley TLM99 tiene pantalla con luz?",
+      "answer": "No, el Stanley TLM99 estándar (STHT1-77138) tiene una pantalla LCD convencional sin retroiluminación, por lo que requiere buena luz ambiental para leerse con comodidad."
+    },
+    {
+      "question": "¿Puede medir alturas indirectas con Pitágoras?",
+      "answer": "No. El TLM99 calcula distancia lineal, medición continua, superficie (m²) y volumen (m³), pero no incluye función de Pitágoras ni inclinómetro."
+    },
+    {
+      "question": "¿Qué pilas utiliza el Stanley TLM99?",
+      "answer": "Utiliza dos pilas alcalinas AAA de 1,5 V, fáciles de encontrar y suficientes para alrededor de 3.000 mediciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

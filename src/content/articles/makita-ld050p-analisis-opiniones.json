@@ -1,0 +1,235 @@
+{
+  "id": 209,
+  "slug": "makita-ld050p-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "Makita LD050P: Análisis del Medidor Láser de 50 Metros",
+  "metaDescription": "Review del Makita LD050P con protección IP54, ±2,0 mm de precisión y funciones Pitágoras. Durabilidad japonesa y comparativa con Bosch y DeWalt.",
+  "primaryKeyword": "makita ld050p analisis",
+  "secondaryKeywords": [
+    "makita ld050p analisis amazon",
+    "makita ld050p analisis precio",
+    "makita ld050p analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en makita ld050p analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Makita LD050P",
+    "Makita LD080PI",
+    "DeWalt DW03050-XJ"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor Láser Compacto",
+    "range": "0,05 – 50 m",
+    "precision": "±2,0 mm",
+    "beamType": "Láser Rojo 635 nm (Clase 2)",
+    "powerSource": "2× Pilas AAA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Makita LD050P es un distanciómetro láser de bolsillo con alcance de 50 metros, precisión nominal de ±2,0 mm y sellado IP54 contra polvo y salpicaduras. Con un peso de apenas 100 gramos y alimentación mediante dos pilas AAA, ofrece cálculo de áreas, volúmenes, Pitágoras y memoria de 5 mediciones, posicionándose como opción ligera y económica frente a DeWalt DW03050-XJ y Makita LD080PI.",
+  "comparisonTable": {
+    "caption": "Comparativa del Makita LD050P frente a su hermano mayor LD080PI y al DeWalt DW03050-XJ",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Makita LD050P",
+        "0,05 – 50 m",
+        "±2,0 mm",
+        "Rojo 635 nm, LCD monocromo 2 líneas",
+        "IP54 (100 g) / 2× AAA"
+      ],
+      [
+        "Makita LD080PI",
+        "0,05 – 80 m",
+        "±1,5 mm",
+        "Rojo 635 nm + inclinómetro 360° + pie abatible",
+        "IP54 (138 g) / 2× AAA"
+      ],
+      [
+        "DeWalt DW03050-XJ",
+        "0,15 – 50 m",
+        "±1,5 mm",
+        "Rojo 635 nm, carcasa sobremoldeada",
+        "IP65 (caídas 2 m) / 2× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita LD050P",
+      "badge": "Más Ligero de Bolsillo",
+      "bestFor": "Pintores, carpinteros, tasadores y reformistas que buscan ligereza y manejo inmediato",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× Pilas AAA",
+      "priceRange": "80–105 €/$",
+      "keySpecs": [
+        "Peso pluma 100 g",
+        "Protección IP54",
+        "Memoria 5 cotas",
+        "Pitágoras 2 y 3 puntos"
+      ],
+      "pros": [
+        "Tamaño muy compacto (116 × 45 × 29 mm) y solo 100 gramos de peso con pilas",
+        "Mide desde apenas 5 cm (0,05 m), útil en huecos estrechos de muebles",
+        "Teclado intuitivo con respuesta táctil firme y funda de cinturón incluida"
+      ],
+      "cons": [
+        "Precisión de ±2,0 mm, medio milímetro menos fina que DeWalt o Bosch de 50 m",
+        "Sin patilla trasera abatible, sin inclinómetro ni conectividad Bluetooth"
+      ],
+      "analysis": "El Makita LD050P es la definición de medidor láser práctico para llevar encima toda la jornada sin notarlo en el bolsillo. Frente a modelos más voluminosos, sus 100 gramos de peso y sus 29 mm de grosor permiten manejarlo con una sola mano cómodamente incluso subido a una escalera de mano para tomar medidas de cortineros o armarios empotrados. Incorpora las funciones esenciales: distancia simple, medición continua (tracking), área, volumen, suma/resta y Pitágoras de 2 y 3 puntos, además de guardar las 5 últimas cotas. Aunque su tolerancia oficial de ±2,0 mm es medio milímetro superior al ±1,5 mm del DeWalt DW03050-XJ, para carpintería, pintura, presupuestos de reforma y tasaciones inmobiliarias resulta más que suficiente. Donde sí conviene ser realista es en su protección IP54 y ausencia de inclinómetro: soporta polvo moderado y salpicaduras, pero no está blindado para caídas repetidas sobre hormigón armado.",
+      "queryES": "Makita LD050P medidor laser",
+      "queryUS": "Makita LD050P 164ft Laser Distance Measurer"
+    },
+    {
+      "name": "Makita LD080PI",
+      "badge": "Salto Técnico en Makita",
+      "bestFor": "Arquitectos, instaladores de cubiertas y exteriores cortos que necesitan inclinómetro",
+      "rangeSpec": "80 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Rojo 635 nm + Inclinómetro 360°",
+      "powerSpec": "2× Pilas AAA",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Sensor de inclinación 360°",
+        "Patilla terminal plegable",
+        "Memoria 20 mediciones",
+        "Rosca trípode 1/4\""
+      ],
+      "pros": [
+        "Incluye pieza trasera abatible para medir desde esquinas y ranuras con exactitud",
+        "Inclinómetro 360° que calcula distancias horizontales reales salvando obstáculos"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el LD050P",
+        "Tampoco cuenta con Bluetooth para exportar planos"
+      ],
+      "analysis": "Si te atrae la ergonomía de Makita pero el LD050P se te queda corto en funciones, el Makita LD080PI resuelve prácticamente todas sus carencias. Sube el alcance a 80 metros, mejora la precisión a ±1,5 mm, amplía la memoria a 20 registros y añade tres elementos clave en obra técnica: rosca metálica para trípode, patilla trasera desplegable para apoyar en esquinas interiores y un inclinómetro de 360° para medir alturas indirectas sin depender de Pitágoras a pulso. Es una alternativa muy equilibrada frente al Bosch GLM 80 o al Leica Disto D2 cuando se prioriza medir ángulos y cubiertas.",
+      "queryES": "Makita LD080PI medidor laser",
+      "queryUS": "Makita LD080PI 262ft Laser Distance Measurer"
+    },
+    {
+      "name": "DeWalt DW03050-XJ",
+      "badge": "Alternativa Más Robusta",
+      "bestFor": "Obra gruesa, albañilería y fontanería con riesgo frecuente de golpes",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× Pilas AAA",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "IP65 agua y polvo",
+        "Caídas hasta 2 m",
+        "Precisión ±1,5 mm",
+        "Botones grandes"
+      ],
+      "pros": [
+        "Mejor sellado IP65 y resistencia a caídas de 2 m frente al IP54 del Makita",
+        "Precisión oficial de ±1,5 mm ligeramente superior"
+      ],
+      "cons": [
+        "Más grueso y pesado en el bolsillo que el LD050P",
+        "Distancia mínima de medición de 15 cm frente a 5 cm del Makita"
+      ],
+      "analysis": "Al comparar directamente el Makita LD050P con el DeWalt DW03050-XJ en la franja de 50 metros, la elección se resume en ligereza frente a blindaje. El Makita es más barato, pesa menos, mide desde 5 cm (ideal para interiores de muebles y cajones) y resulta comodísimo para comerciales o carpinteros. El DeWalt, por unos 15–25 euros adicionales, ofrece ±1,5 mm de precisión, estanqueidad IP65 lavable y un chasis preparado para caer desde un andamio bajo sin perder calibración.",
+      "queryES": "DeWalt DW03050-XJ medidor laser",
+      "queryUS": "DEWALT DW03050 165ft Laser Distance Measurer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-ergonomia-bolsillo",
+      "heading": "Diseño de bolsillo, peso de 100 g y ergonomía de uso",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que sorprende del Makita LD050P al sacarlo de su funda de nailon es su ligereza. Con apenas 100 gramos con pilas incluidas y un perfil estrecho de 45 mm de ancho, cabe en el bolsillo delantero de un vaquero o en el portametro sin estorbar al agacharse. La carcasa combina el clásico plástico azul petróleo de Makita con inserciones laterales de goma negra que mejoran el agarre.",
+        "La disposición de los seis botones frontales está bien pensada para manejarla con el pulgar: el botón rojo central realiza el disparo y enciende el equipo, mientras que los botones periféricos gestionan suma/resta, áreas/volúmenes, cambio de referencia (base trasera o borde frontal) y acceso al historial."
+      ],
+      "bullets": [
+        "Distancia mínima de 0,05 metros (5 cm), perfecta para huecos de electrodomésticos o armarios.",
+        "Base trasera plana y estable para apoyar contra tabiques y marcos de puerta.",
+        "Pantalla LCD monocromo de dos líneas con retroiluminación automática activable."
+      ]
+    },
+    {
+      "id": "precision-real-y-alcance-50m",
+      "heading": "Precisión de ±2,0 mm y rendimiento real hasta 50 metros",
+      "level": 2,
+      "paragraphs": [
+        "El Makita LD050P declara una precisión típica de ±2,0 mm en condiciones estándar (buena reflectividad del objetivo y temperatura ambiente estable). En habitaciones de 4 a 15 metros sobre paredes pintadas o pladur, las mediciones repetidas muestran una consistencia muy sólida, dentro de ±1 mm respecto a un flexómetro metálico certificado.",
+        "Al acercarse a los 40–50 metros en naves o pasillos largos, la velocidad de respuesta tarda unas décimas de segundo más y exige que el pulso sea firme. Al igual que cualquier medidor rojo de 635 nm sin cámara, en exteriores soleados su alcance visual útil se reduce a unos 15–20 metros salvo que utilices una tarjeta reflectante."
+      ],
+      "callout": {
+        "label": "Nota técnica",
+        "text": "En mediciones de carpintería fina (como encimeras o cristales templados a medida), la tolerancia de ±2,0 mm obliga a verificar dos veces la cota en diagonal y no confiar en un único disparo a pulso."
+      }
+    },
+    {
+      "id": "funciones-calculo-y-memoria",
+      "heading": "Funciones de cálculo: áreas, volúmenes, Pitágoras y replanteo",
+      "level": 2,
+      "paragraphs": [
+        "Pese a su tamaño reducido, el LD050P cubre todas las operaciones matemáticas habituales en reformas y presupuestos. Permite calcular superficies rectangulares y cúbicas al instante, sumar o restar tramos (muy útil para descontar puertas y ventanas al presupuestar pintura o tarima) y realizar replanteos mediante medición continua con registro mínimo/máximo.",
+        "También incluye modos Pitágoras de 2 y 3 puntos para estimar alturas de fachadas o techos inaccesibles, aunque sin inclinómetro electrónico conviene apoyar el medidor sobre una superficie horizontal estable para no falsear la perpendicular."
+      ]
+    },
+    {
+      "id": "proteccion-ip54-y-autonomia",
+      "heading": "Protección IP54, autonomía con pilas AAA y durabilidad",
+      "level": 2,
+      "paragraphs": [
+        "La certificación IP54 protege la electrónica interna frente a polvo en suspensión moderado y salpicaduras accidentales, suficiente para trabajos de interior, pintura, montaje de muebles y mediciones comerciales. No incluye goma gruesa de absorción de grandes impactos como los modelos IP65, por lo que conviene guardarlo en su funda de cinturón cuando no se usa.",
+        "Funciona con dos pilas AAA que rinden en torno a 3.000 mediciones. El láser se apaga automáticamente tras 90 segundos de inactividad y el medidor completo a los 180 segundos para conservar batería."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Makita LD050P y cuándo elegir otro modelo",
+    "paragraphs": [
+      "El Makita LD050P es la compra ideal si buscas un distanciómetro ligero, fiable, de marca contrastada y a precio ajustado para tomar medidas rápidas en viviendas, locales comerciales, carpintería o presupuestos de pintura. Su capacidad para medir desde apenas 5 cm y su tamaño de bolsillo lo hacen imbatible en comodidad.",
+      "Si trabajas en albañilería pesada con riesgo de caídas sobre escombros, el DeWalt DW03050-XJ ofrece mejor blindaje IP65 y ±1,5 mm de precisión. Y si necesitas medir alturas con inclinómetro o desde esquinas estrechas, merece la pena dar el salto al Makita LD080PI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Makita LD050P mide en metros, pies y pulgadas?",
+      "answer": "Sí. Aunque por defecto viene configurado en metros en la versión europea, puedes cambiar fácilmente las unidades a pies, pulgadas o pies+pulgadas fraccionarias desde el botón de configuración."
+    },
+    {
+      "question": "¿Tiene función de medición continua para marcar distancias exactas?",
+      "answer": "Sí. Manteniendo pulsado el botón principal de medición se activa el modo de seguimiento continuo (tracking), actualizando la distancia en tiempo real junto con los valores mínimo y máximo registrados."
+    },
+    {
+      "question": "¿Incluye batería recargable o pilas?",
+      "answer": "Utiliza 2 pilas alcalinas AAA estándar (incluidas normalmente en el embalaje original), lo que facilita reemplazarlas al instante en cualquier tienda sin esperar cargas."
+    },
+    {
+      "question": "¿Es compatible con la aplicación móvil de Makita?",
+      "answer": "No. El Makita LD050P no dispone de chip Bluetooth, por lo que las mediciones deben anotarse manualmente o consultarse en su memoria interna de 5 registros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

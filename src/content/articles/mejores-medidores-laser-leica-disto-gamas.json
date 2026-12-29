@@ -1,0 +1,301 @@
+{
+  "id": 285,
+  "slug": "mejores-medidores-laser-leica-disto-gamas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Mejores Medidores Láser Leica DISTO: Guía de Toda la Gama",
+  "metaDescription": "Comparativa oficial de modelos Leica DISTO en Amazon (D1, D2, X3, X4, D5, X6 y S910): alcance, Pointfinder, P2P y cuál compensa comprar.",
+  "primaryKeyword": "medidores laser leica disto modelos",
+  "secondaryKeywords": [
+    "medidores laser leica disto modelos amazon",
+    "medidores laser leica disto modelos precio",
+    "medidores laser leica disto modelos comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en medidores laser leica disto modelos con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Leica DISTO X4",
+    "Leica DISTO D5",
+    "Leica DISTO X3",
+    "Leica DISTO S910"
+  ],
+  "laserSpecBadge": {
+    "category": "Gama Completa Leica DISTO",
+    "range": "40 m a 300 m (ISO 16331-1)",
+    "precision": "±1,0 mm a ±2,0 mm",
+    "beamType": "Rojo 635 nm / Cámara Pointfinder 4x",
+    "powerSource": "AAA / AA / Li-Ion USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama Leica DISTO se divide en tres niveles claros: la serie D básica (D1 y D2) para mediciones rápidas de interior hasta 100 metros; la serie X todoterreno (X3, X4 y X6) con carcasa IP65 resistente a caídas de 2 metros, inclinómetro 360° y compatibilidad P2P; y los modelos avanzados con cámara Pointfinder 4x para exteriores (X4, D5, X6 y S910), que permiten apuntar con precisión bajo sol intenso hasta 200-300 metros.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama Leica DISTO disponible en Amazon",
+    "headers": [
+      "Modelo Leica",
+      "Alcance máx.",
+      "Precisión ISO",
+      "Cámara / Inclinómetro",
+      "Protección / P2P"
+    ],
+    "rows": [
+      [
+        "Leica DISTO D2",
+        "100 m",
+        "±1,5 mm",
+        "No / No",
+        "IP54 / No"
+      ],
+      [
+        "Leica DISTO X3",
+        "150 m",
+        "±1,0 mm",
+        "No / 360°",
+        "IP65 / Sí (con DST 360)"
+      ],
+      [
+        "Leica DISTO X4",
+        "150 m",
+        "±1,0 mm",
+        "Pointfinder 4x / 360°",
+        "IP65 / Sí (con DST 360)"
+      ],
+      [
+        "Leica DISTO D5",
+        "200 m",
+        "±1,0 mm",
+        "Pointfinder 4x / 360°",
+        "IP54 / No (sin pines P2P)"
+      ],
+      [
+        "Leica DISTO S910",
+        "300 m",
+        "±1,0 mm",
+        "Pointfinder 4x / 360°",
+        "IP54 / Sí (integrado DXF)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "El Clásico de Interior",
+      "bestFor": "Inmobiliarias, tasadores, pintores y reformistas de interior",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× pilas AAA (hasta 10.000 mediciones)",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Pieza final inteligente automática",
+        "Bluetooth Smart (app DISTO Plan)",
+        "100 g de peso ultracompacto"
+      ],
+      "pros": [
+        "Cabe en cualquier bolsillo y alcanza 100 metros reales en interiores",
+        "La patilla abatible trasera detecta automáticamente mediciones desde esquinas",
+        "Autonomía sobresaliente con dos simples pilas AAA"
+      ],
+      "cons": [
+        "No tiene sensor de inclinación digital (usa Pitágoras básico de 2 o 3 puntos)",
+        "Sin cámara apuntadora; en exterior soleado cuesta ver el punto pasado los 15 m"
+      ],
+      "analysis": "El Leica DISTO D2 es el distanciómetro de bolsillo más vendido de la marca por una razón sencilla: cumple con la norma ISO 16331-1 garantizando ±1,5 mm hasta 100 metros en un cuerpo de apenas 100 gramos. Su pieza final desplegable detecta de forma automática si estás midiendo desde una esquina interior o apoyado en el borde de una mesa, evitando errores de suma o resta de longitud del aparato. Para interiores es prácticamente imbatible en fiabilidad.",
+      "queryES": "Leica DISTO D2 medidor laser",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Mejor Todo-Uso Interior/Exterior",
+      "bestFor": "Arquitectos técnicos, instaladores de fachadas y carpinteros metálicos",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm | ±0,2°",
+      "beamSpec": "Láser Rojo + Cámara Pointfinder 4x",
+      "powerSpec": "2× pilas AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Cámara digital con retícula 4x",
+        "Inclinómetro 360° y Smart Horizontal",
+        "IP65 y caídas de 2 metros"
+      ],
+      "pros": [
+        "Localiza el punto láser a pleno sol gracias al visor Pointfinder 4x",
+        "Resistencia extrema IP65: lavable bajo el grifo y resistente a golpes en obra",
+        "Ampliable a medición P2P 3D con el adaptador DST 360"
+      ],
+      "cons": [
+        "Precio notablemente más alto que el X3 por añadir la cámara",
+        "La pantalla no es táctil (a diferencia del nuevo X6)"
+      ],
+      "analysis": "El Leica DISTO X4 es probablemente el modelo más equilibrado de toda la gama profesional de Leica. Combina la coraza indestructible IP65 de la serie X con la cámara apuntadora Pointfinder de cuatro aumentos, eliminando el límite de trabajar bajo luz solar directa. Además, su inclinómetro de 360° permite medir alturas de fachadas y distancias horizontales sobre obstáculos con un único disparo, y puede acoplarse al DST 360 para exportar planos 3D.",
+      "queryES": "Leica DISTO X4 medidor laser",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO D5",
+      "badge": "Nuevo Rey de Largo Alcance Exterior",
+      "bestFor": "Mediciones de cubiertas, naves industriales y fachadas hasta 200 m",
+      "rangeSpec": "200 m",
+      "precisionSpec": "±1,0 mm | ±0,2°",
+      "beamSpec": "Láser Rojo + Pointfinder 4x IPS",
+      "powerSpec": "Batería Li-Ion USB-C integrada",
+      "priceRange": "480–560 €/$",
+      "keySpecs": [
+        "Pantalla IPS 2,4\" de alto contraste",
+        "Disparo por gesto sin tocar botones",
+        "Alcance de 200 m certificado"
+      ],
+      "pros": [
+        "Disparador sin contacto (gesto de mano) ideal sobre trípode a larga distancia",
+        "Pantalla IPS muy nítida a pleno sol y carga rápida mediante puerto USB-C",
+        "200 metros de alcance con ±1,0 mm de precisión"
+      ],
+      "cons": [
+        "Protección IP54 (inferior al IP65 de los modelos X3, X4 y X6)",
+        "No es compatible con el adaptador P2P DST 360"
+      ],
+      "analysis": "El renovado Leica DISTO D5 sustituye al clásico D510 aportando una pantalla IPS mucho más brillante, batería de litio recargable por USB-C y una función brillante para exteriores: el disparo por gesto. Cuando mides a 150 metros sobre un trípode, pulsar el botón físico puede mover ligeramente la puntería; con el D5 basta pasar la mano frente al sensor para activar la medición sin vibraciones. Es la mejor opción de largo alcance si no necesitas P2P.",
+      "queryES": "Leica DISTO D5 medidor laser",
+      "queryUS": "Leica DISTO D5 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X3",
+      "badge": "Todoterreno Sin Cámara",
+      "bestFor": "Jefes de obra, albañiles y constructores en interiores duros",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm | ±0,2°",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× pilas AA",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "IP65 resistente a polvo, lluvia y barro",
+        "Sensor de inclinación 360°",
+        "Bluetooth Smart + DISTO Plan"
+      ],
+      "pros": [
+        "Misma precisión (±1,0 mm), inclinómetro y robustez IP65 que el X4 a menor precio",
+        "Pantalla giratoria automática muy cómoda al medir techos o rincones",
+        "Compatible con adaptador DST 360 para medición Punto a Punto"
+      ],
+      "cons": [
+        "Sin visor con cámara: sufre en exteriores soleados a más de 20-25 metros",
+        "Sin pieza final abatible automática integrada en la base (usa tope de goma)"
+      ],
+      "analysis": "El Leica DISTO X3 comparte chasis, electrónica de medición e inclinómetro 360° con el X4, pero prescinde de la cámara digital para reducir el precio en más de 120 euros. Si trabajas el 90% del tiempo dentro de naves, reformas o edificios en construcción donde el punto rojo se ve sin cámara pero el equipo cae al suelo y se llena de yeso cada semana, el X3 es la compra más inteligente de la familia.",
+      "queryES": "Leica DISTO X3 medidor laser",
+      "queryUS": "Leica DISTO X3 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO S910",
+      "badge": "Estación P2P Autónoma",
+      "bestFor": "Topografía de edificación, tejados complejos y levantamientos BIM/CAD",
+      "rangeSpec": "300 m",
+      "precisionSpec": "±1,0 mm | P2P integrado",
+      "beamSpec": "Láser Rojo + Pointfinder 4x",
+      "powerSpec": "Batería Li-Ion integrada",
+      "priceRange": "1.350–1.600 €/$",
+      "keySpecs": [
+        "Smart Base P2P integrada",
+        "Exportación directa a DXF en memoria",
+        "Alcance líder de 300 metros"
+      ],
+      "pros": [
+        "Mide distancias entre dos puntos remotos (P2P) sin adaptadores externos",
+        "Genera archivos DXF 3D listos para AutoCAD directamente en el aparato",
+        "300 metros de alcance real con cámara de 4 aumentos"
+      ],
+      "cons": [
+        "Inversión muy elevada frente a un X4 + DST 360 o un D5",
+        "Tamaño más grande y pesado, menos cómodo para mediciones rápidas de bolsillo"
+      ],
+      "analysis": "El Leica DISTO S910 ocupa la cúspide de alcance (300 m) y autonomía de datos dentro de la marca. Su Smart Base plegable permite realizar levantamientos 3D Punto a Punto y guardar hasta 30 puntos por archivo DXF directamente en su memoria interna para transferirlos por USB o Wi-Fi al ordenador, sin depender siquiera de una tablet en obra.",
+      "queryES": "Leica DISTO S910 medidor laser",
+      "queryUS": "Leica DISTO S910 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "entender-nomenclatura-leica-disto",
+      "heading": "Cómo descifrar las letras de Leica: D1, D2, X3, X4, D5, X6 y S910",
+      "level": 2,
+      "paragraphs": [
+        "Leica Geosystems organiza su catálogo en tres familias diferenciadas por robustez y capacidades geométricas. La serie D (de Distance) agrupa los equipos ligeros con protección básica IP54: desde el sencillo D1 (40 m, solo distancia y Bluetooth) y el superventas D2 (100 m), hasta el nuevo D5 (200 m con cámara Pointfinder 4x, heredero del D510).",
+        "La serie X (X3, X4 y el reciente X6 de 250 m con pantalla táctil) está diseñada para soportar las peores condiciones de obra: carcasa sellada IP65, prueba de caída desde 2 metros sobre hormigón y pines traseros para acoplarse a los adaptadores P2P DST 360. Por último, la serie S (S910) integra la tecnología P2P y exportación DXF directamente en el chasis."
+      ],
+      "bullets": [
+        "¿Solo interiores y presupuestos rápidos? Serie D (D1 o D2).",
+        "¿Obra dura, polvo, lluvia y caídas frecuentes? Serie X (X3, X4 o X6).",
+        "¿Exteriores a pleno sol sin P2P? El nuevo Leica DISTO D5 (200 m + USB-C).",
+        "¿Levantamiento de planos DXF 3D? X4/X6 + DST 360 o el S910 autónomo."
+      ]
+    },
+    {
+      "id": "que-aporta-iso-16331-1",
+      "heading": "Por qué los metros de Leica DISTO no mienten: la norma ISO 16331-1",
+      "level": 2,
+      "paragraphs": [
+        "Muchos distanciómetros económicos anuncian alcances de 100 o 120 metros en la caja, pero esa cifra se mide en laboratorio disparando contra una tarjeta reflectante especial a oscuras. En cuanto sales a medir una pared de ladrillo o revoco gris con luz ambiente, el alcance real cae a la mitad.",
+        "Toda la gama Leica DISTO está certificada bajo el estándar internacional ISO 16331-1, que obliga a publicar el alcance y la precisión garantizados tanto en condiciones favorables como en condiciones desfavorables (superficies oscuras poco reflectantes y luz diurna intensa). Cuando un DISTO D2 declara 100 metros o un X4 declara 150 metros, sabes exactamente hasta dónde llega en obra real."
+      ],
+      "callout": {
+        "label": "Dato clave de compra",
+        "text": "Si dudas entre el DISTO X4 y el nuevo DISTO D5, fíjate en dos detalles: el D5 alcanza 200 m y carga por USB-C, pero es IP54 y no admite adaptador P2P. El X4 llega a 150 m con pilas AA, pero es IP65 lavable bajo el grifo y sí crece a 3D con el DST 360."
+      }
+    },
+    {
+      "id": "app-disto-plan-y-flujo-digital",
+      "heading": "Flujo digital con la app Leica DISTO Plan y exportación a CAD",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja del ecosistema Leica no termina en el hardware. Casi todos los modelos actuales (desde el D1 hasta el X6) se conectan por Bluetooth Smart a la aplicación gratuita Leica DISTO Plan, disponible para iOS y Android.",
+        "Con ella puedes fotografiar una pared con el móvil y arrastrar las cotas medidas directamente sobre la imagen, dibujar plantas de habitaciones en modo Sketch Plan con ajuste automático de escuadras o generar planos de fachadas con los modelos compatibles con P2P, exportando todo en PDF, JPG o DXF."
+      ]
+    },
+    {
+      "id": "accesorios-que-multiplican-precision",
+      "heading": "Accesorios clave: placas de puntería, trípodes y adaptadores P2P",
+      "level": 2,
+      "paragraphs": [
+        "Para exprimir alcances superiores a 40 metros en exteriores con modelos sin cámara (como el D2 o el X3), conviene llevar siempre una placa de puntería reflectante GZM 26 o GZM 30 en la funda. Aumenta el retorno de señal sobre ladrillo oscuro, hormigón húmedo o cristal.",
+        "Si trabajas con las series X3, X4 o X6, un trípode compacto con rosca de 1/4\" (como el Leica TRI 70 o TRI 120) estabiliza los disparos largos y evita errores de pulso en mediciones con inclinómetro o Pitágoras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué Leica DISTO elegir según tu perfil",
+    "paragraphs": [
+      "Para agentes inmobiliarios, reformistas de interior y carpinteros que trabajan dentro de viviendas, el Leica DISTO D2 sigue siendo la compra más racional: ligero, preciso y con una autonomía enorme.",
+      "Si pisas obra nueva, reformas integrales o necesitas medir exteriores bajo sol directo, el Leica DISTO X4 es el equilibrio perfecto entre resistencia IP65 y cámara Pointfinder 4x; y si buscas el máximo alcance de 200 metros con batería USB-C sin necesidad de P2P, elige el nuevo Leica DISTO D5."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre el Leica DISTO D510 antiguo y el nuevo DISTO D5?",
+      "answer": "El nuevo DISTO D5 mantiene los 200 m y la cámara 4x, pero sustituye las pilas AA por una batería de litio recargable por USB-C, mejora la pantalla con un panel IPS mucho más luminoso y añade disparo por gesto sin tocar el equipo."
+    },
+    {
+      "question": "¿Todos los Leica DISTO tienen Bluetooth para pasar medidas al móvil?",
+      "answer": "Sí, desde el modelo de entrada D1 hasta el S910 incluyen Bluetooth Smart compatible con la app gratuita Leica DISTO Plan (iOS y Android) para dibujar croquis acotados y exportar PDF o DXF."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el DISTO X4 y el DISTO X6?",
+      "answer": "El X6 es la evolución superior del X4: amplía el alcance de 150 m a 250 m, incorpora pantalla táctil IPS, carga por USB-C, disparo por gesto y botón lateral de medición. El X4 funciona con pilas AA y botones físicos tradicionales a un precio más contenido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": 302,
+  "slug": "como-exportar-mediciones-laser-autocad-revit-excel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Exportar Mediciones Láser a AutoCAD, Revit y Excel",
+  "metaDescription": "Usa el modo teclado Bluetooth HID y exportación DXF/CSV de Leica y Bosch para volcar cotas de campo directo a tu software CAD o BIM.",
+  "primaryKeyword": "exportar mediciones laser a autocad excel",
+  "secondaryKeywords": [
+    "exportar mediciones laser a autocad excel guia",
+    "exportar mediciones laser a autocad excel trucos obra",
+    "exportar mediciones laser a autocad excel paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver exportar mediciones laser a autocad excel con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Leica DISTO S910"
+  ],
+  "laserSpecBadge": {
+    "category": "Flujo CAD / BIM / Excel",
+    "range": "100 m – 300 m (D2 / S910)",
+    "precision": "±1,0 a ±1,5 mm",
+    "beamType": "Bluetooth HID / DXF 3D / CSV",
+    "powerSource": "Exportación directa sin errores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para exportar mediciones láser a AutoCAD, Revit o Excel existen dos métodos principales: usar el modo teclado Bluetooth HID (disponible en equipos como Leica DISTO D2 o S910) para que cada disparo escriba la cifra directamente en una celda de Excel o en la barra de comandos de AutoCAD, o bien capturar la geometría completa mediante una app o estación como DISTO S910 y exportarla en formato DXF, DWG o CSV.",
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Modo Teclado a Excel/CAD",
+      "bestFor": "Arquitectos y aparejadores que levantan plantas 2D y tablas de medición en portátil o tablet",
+      "rangeSpec": "0,05 – 100 m",
+      "precisionSpec": "±1,5 mm (ISO 16333-1)",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "165–205 €/$",
+      "keySpecs": ["Bluetooth Smart + Modo Teclado (según software/app)", "Compatible con DISTO Plan DXF", "100 m de alcance"],
+      "pros": ["Flujo rápido hacia DXF mediante DISTO Plan", "Ligero y fiable para levantamientos en interiores"],
+      "cons": ["No captura coordenadas 3D por sí solo", "La exportación DXF directa en DISTO Plan requiere suscripción"],
+      "analysis": "El Leica DISTO D2 permite pasar del papel a un flujo digital limpio de dos maneras: emparejado con Leica DISTO Plan para dibujar el perímetro en tablet y exportar un archivo DXF compatible con AutoCAD y Revit, o mediante herramientas de volcado directo a hojas de cálculo Excel para presupuestos de mediciones.",
+      "queryES": "Leica DISTO D2",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO S910",
+      "badge": "Topografía BIM / CAD 3D",
+      "bestFor": "Levantamiento de fachadas, cubiertas complejas y modelado as-built en Revit y AutoCAD",
+      "rangeSpec": "0,05 – 300 m (X-Range)",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo + Visor Cámara 4× + Base P2P",
+      "powerSpec": "Batería Li-Ion integrada",
+      "priceRange": "1.550–1.850 €/$",
+      "keySpecs": ["Tecnología P2P (Punto a Punto) en 3D", "Exportación nativa DXF 2D/3D y CSV", "WLAN + Bluetooth Smart"],
+      "pros": ["Genera archivos DXF 3D directamente en la memoria interna sin apps intermedias", "Permite medir entre dos puntos cualesquiera desde una sola estación"],
+      "cons": ["Inversión elevada orientada a estudios técnicos", "Exige trípode estable y adaptador FTA360-S para precisión BIM"],
+      "analysis": "El Leica DISTO S910 es el puente directo entre un distanciómetro de mano y una estación total ligera. Su tecnología P2P registra coordenadas X, Y, Z de cada disparo y guarda directamente en su memoria interna archivos DXF listos para insertar en AutoCAD o vincular en Revit como referencia as-built, además de tablas CSV para Excel.",
+      "queryES": "Leica DISTO S910",
+      "queryUS": "Leica DISTO S910 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-1-modo-teclado-bluetooth-hid-excel-autocad",
+      "heading": "Método 1: Modo teclado Bluetooth (HID) directo a Excel y AutoCAD",
+      "level": 2,
+      "paragraphs": [
+        "El modo teclado Bluetooth (HID, Human Interface Device) hace que tu ordenador Windows o Mac reconozca el medidor láser exactamente igual que un teclado inalámbrico. Cuando pulsas el botón de disparo o transferencia en el medidor, el aparato envía la cifra numérica seguida de un salto de línea (Enter) o tabulación (Tab) directamente donde tengas el cursor.",
+        "En Microsoft Excel, esto significa que puedes colocar el cursor en la celda B2 (Ancho), disparar el láser y ver cómo se escribe '4.352' y salta automáticamente a la celda C2 (Largo) o B3. En AutoCAD, puedes iniciar el comando LÍNEA (LINE), indicar la dirección con el ratón sobre la pantalla del portátil y disparar el láser: la cota entra en la línea de comandos de AutoCAD y dibuja el tramo exacto al instante."
+      ],
+      "bullets": [
+        "1. Activa el modo HID o teclado en tu medidor compatible (o mediante la utilidad Leica DISTO Transfer para Windows).",
+        "2. Configura los decimales y el separador (punto o coma) según la configuración regional de tu Excel y AutoCAD (AutoCAD siempre exige punto decimal).",
+        "3. Sitúa el cursor en la celda de Excel o en la barra de comandos de AutoCAD y pulsa el botón de envío Bluetooth del medidor."
+      ],
+      "callout": {
+        "label": "Truco crucial para AutoCAD y Excel en español",
+        "text": "En España y buena parte de Latinoamérica, Windows usa la coma (,) como separador decimal en Excel, mientras que AutoCAD utiliza la coma para separar coordenadas X,Y y el punto (.) para decimales. Configura el software de transferencia (como DISTO Transfer) con el perfil adecuado antes de empezar a disparar."
+      }
+    },
+    {
+      "id": "metodo-2-exportacion-dxf-dwg-desde-apps-moviles",
+      "heading": "Método 2: Dibujar en tablet y exportar archivos DXF/DWG para AutoCAD y Revit",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres cargar con un portátil por la obra, la alternativa más productiva es levantar el croquis en una tablet o móvil con Leica DISTO Plan, Magicplan o Bosch MeasureOn y exportar el resultado al estudio.",
+        "En el caso de AutoCAD, el formato estándar de intercambio es DXF (Drawing Exchange Format) o DWG. Aplicaciones como DISTO Plan y Magicplan generan un archivo DXF vectorizado a escala real donde cada muro, puerta y ventana aparece en capas separadas.",
+        "Para Autodesk Revit (entorno BIM), el flujo más limpio consiste en importar ese archivo DXF en una vista de planta mediante 'Insertar > Vincular CAD' (seleccionando metros o milímetros como unidad de importación) y calcar encima los muros estructurales y particiones con los tipos de familia de tu proyecto."
+      ],
+      "table": {
+        "caption": "Comparativa de formatos de exportación y compatibilidad con software técnico",
+        "headers": ["Formato de salida", "Software destino ideal", "Qué contiene", "Cómo generarlo"],
+        "rows": [
+          ["Entrada directa HID", "Excel / AutoCAD (comando Línea)", "Valor numérico puro + Enter/Tab", "DISTO Transfer / Modo teclado BLE"],
+          ["CSV / XLSX", "Excel / Presto / Arquímedes", "Tabla de cotas, áreas, perímetros y notas", "Bosch MeasureOn / Leica DISTO Plan / S910"],
+          ["DXF 2D", "AutoCAD / Revit (Vincular CAD)", "Polilíneas vectoriales a escala en capas", "Leica DISTO Plan / Magicplan"],
+          ["DXF 3D", "AutoCAD 3D / Revit / Rhino", "Puntos y aristas con coordenadas X, Y, Z", "Leica DISTO S910 (nativo en memoria)"]
+        ]
+      }
+    },
+    {
+      "id": "metodo-3-medicion-3d-p2p-para-revit",
+      "heading": "Método 3: Captura 3D punto a punto (P2P) para modelos as-built en Revit",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas en naves industriales, fachadas históricas o cubiertas con vigas inclinadas, un plano 2D se queda corto. En esos casos, un equipo con base giratoria y sensor de ángulo horizontal/vertical como el Leica DISTO S910 permite registrar puntos en coordenadas tridimensionales (X, Y, Z).",
+        "Al finalizar la toma de datos en obra, conectas el S910 por cable USB o Wi-Fi al ordenador y copias directamente los archivos DXF 3D generados. Al insertarlos en Revit como vínculo CAD 3D o en AutoCAD en vista isométrica, dispones de la geometría espacial exacta de cumbreras, pilares y huecos de fachada sin haber transcrito un solo número a mano."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-importar-cotas",
+      "heading": "Tres errores habituales al importar mediciones en CAD y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una exportación digital perfecta, es fácil perder minutos valiosos en el estudio si descuidas la configuración previa:"
+      ],
+      "bullets": [
+        "Desfase de unidades (mm vs m): verifica siempre en qué unidades exporta la app (muchos DXF salen en milímetros o metros) antes de vincularlo en AutoCAD (`UNITS`) o Revit.",
+        "Olvidar la referencia de medición del medidor: si apoyas la base del láser contra la pared pero el equipo está configurado para medir desde el frontal o desde la rosca del trípode, todas tus cotas llevarán un error sistemático de 10-14 cm.",
+        "No cerrar polilíneas en campo: si usas apps de levantamiento automático, comprueba siempre la cota de cierre diagonal de la habitación para validar que las paredes no estén ligeramente fuera de escuadra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo exportar planos en DXF directamente desde la app gratuita Bosch MeasureOn?",
+      "answer": "Bosch MeasureOn permite exportar informes completos en PDF, imágenes acotadas y hojas de cálculo CSV/XLS de forma sencilla, pero no está orientada a generar archivos vectoriales DXF/DWG complejos como sí hacen Leica DISTO Plan o Magicplan."
+    },
+    {
+      "question": "¿Necesito el software Leica DISTO Transfer para enviar medidas a Excel?",
+      "answer": "En ordenadores Windows, instalar la utilidad gratuita Leica DISTO Transfer facilita enormemente el enlace Bluetooth Smart con el DISTO D2 y permite configurar si quieres enviar salto de línea (Enter) o tabulación (Tab) tras cada cota."
+    },
+    {
+      "question": "¿Sirve un archivo DXF exportado del láser para empezar a modelar en Revit?",
+      "answer": "Sí. Aunque el DXF no crea muros paramétricos de Revit automáticamente, es la base más rápida y fiable para vincularla en una vista de planta y levantar encima los muros, ventanas y cubiertas del modelo BIM."
+    },
+    {
+      "question": "¿Qué medidor necesito si solo quiero pasar medidas rápidas a una hoja de cálculo en obra?",
+      "answer": "Cualquier distanciómetro con Bluetooth fiable como el Leica DISTO D2 (con DISTO Transfer en tablet/portátil Windows) o el Bosch GLM 50-27 CG (exportando tablas desde MeasureOn) cubre perfectamente ese flujo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

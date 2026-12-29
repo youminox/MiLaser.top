@@ -1,0 +1,235 @@
+{
+  "id": 225,
+  "slug": "cigman-cd-60g-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "Cigman CD-60G: Análisis del Medidor Láser Bilateral Verde",
+  "metaDescription": "Análisis del Cigman CD-60G de doble haz verde hasta 120 m con batería USB-C y base magnética. Comparativa directa frente al Mileseey DP20 Pro.",
+  "primaryKeyword": "cigman cd-60g analisis",
+  "secondaryKeywords": [
+    "cigman cd-60g analisis amazon",
+    "cigman cd-60g analisis precio",
+    "cigman cd-60g analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en cigman cd-60g analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Cigman CD-60G",
+    "Mileseey DP20 Pro",
+    "Huepar S120"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor Láser Bilateral",
+    "range": "120 m (60 m + 60 m)",
+    "precision": "±2,0 mm",
+    "beamType": "Doble Haz Verde 515 nm",
+    "powerSource": "Li-Ion 850 mAh USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cigman CD-60G es un medidor láser bilateral con doble haz verde de hasta 120 metros totales (60 m por cada extremo), batería recargable USB-C e imán trasero integrado. Es ideal para medir anchos de estancias desde el centro sin agacharse ni apoyar el equipo en la pared, aunque bajo sol exterior directo su alcance útil se reduce sin visor de cámara.",
+  "comparisonTable": {
+    "caption": "Comparativa del Cigman CD-60G frente a otros medidores bilaterales y de largo alcance",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Cigman CD-60G",
+        "120 m bilateral (60+60 m)",
+        "±2,0 mm",
+        "Doble haz verde 515 nm + ángulo digital",
+        "IP54 / Li-Ion 850 mAh USB-C"
+      ],
+      [
+        "Mileseey DP20 Pro",
+        "120 m bilateral (60+60 m)",
+        "±2,0 mm",
+        "Doble haz rojo + pantalla OLED rotatoria",
+        "IP54 / Li-Ion 1000 mAh USB-C"
+      ],
+      [
+        "Huepar S120",
+        "120 m unidireccional",
+        "±2,0 mm",
+        "Haz rojo 635 nm + inclinómetro digital",
+        "IP54 / 2× NiMH AA recargables USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cigman CD-60G",
+      "badge": "Doble Haz Verde + Imán",
+      "bestFor": "Arquitectos, decoradores, carpinteros e instaladores que miden interiores sin moverse del centro",
+      "rangeSpec": "120 m (60 m + 60 m)",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Doble Láser Verde 515 nm",
+      "powerSpec": "Batería Li-Ion 850 mAh USB-C",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Medición bilateral simultánea",
+        "Base trasera magnética",
+        "Sensor angular digital en tiempo real",
+        "Memoria de 100 mediciones"
+      ],
+      "pros": [
+        "Doble haz verde mucho más visible que el rojo en locales iluminados y naves",
+        "Imán trasero muy práctico para fijarlo a estanterías, vigas o pilares metálicos",
+        "Permite medir de pared a pared desde el centro de la habitación evitando muebles y radiadores"
+      ],
+      "cons": [
+        "Mayor consumo de batería al alimentar dos diodos verdes simultáneos",
+        "Sin visor óptico ni cámara para mediciones exteriores a larga distancia bajo sol"
+      ],
+      "analysis": "El Cigman CD-60G resuelve una de las mayores molestias de los distanciómetros tradicionales: tener que despejar muebles, cortinas o zócalos para apoyar la trasera del medidor contra una pared. Al disparar simultáneamente hacia ambos lados (hasta 60 metros por extremo, sumando 120 m totales), basta con situarte en el pasillo o en mitad del salón, nivelar a 0,0° gracias a su inclinómetro digital en pantalla y pulsar un botón para obtener la distancia total de pared a pared al instante. Además, el uso de diodos verdes de 515 nm marca una diferencia notable frente a bilaterales rojos en oficinas acristaladas o locales comerciales con iluminación LED potente. Su trasera incorpora un imán útil para adherirlo a perfiles de acero o marcos metálicos, y la pantalla LCD retroiluminada gira automáticamente para facilitar la lectura tanto en vertical como en horizontal. Si necesitas cambiar a modo unidireccional clásico, puedes desactivar uno de los haces desde el botón lateral.",
+      "queryES": "Cigman CD-60G medidor laser bilateral",
+      "queryUS": "Cigman CD-60G Bilateral Green Laser Measure"
+    },
+    {
+      "name": "Mileseey DP20 Pro",
+      "badge": "Rival Directo OLED",
+      "bestFor": "Quienes priorizan pantalla OLED de ultra alto contraste y menor consumo con haz rojo",
+      "rangeSpec": "120 m (60 m + 60 m)",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Doble Láser Rojo 635 nm",
+      "powerSpec": "Batería Li-Ion 1000 mAh USB-C",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Cuerpo metálico CNC",
+        "Pantalla OLED auto-rotatoria",
+        "Memoria 100 registros"
+      ],
+      "pros": [
+        "Chasis de aluminio anodizado con tacto premium y excelente resistencia a roces",
+        "Autonomía superior gracias a los diodos rojos y batería de 1.000 mAh",
+        "Función de replanteo por intervalos integrada"
+      ],
+      "cons": [
+        "El haz rojo se pierde antes en estancias muy soleadas que el verde del Cigman CD-60G",
+        "No incluye base magnética trasera"
+      ],
+      "analysis": "El Mileseey DP20 Pro es el competidor más cercano al Cigman CD-60G en el segmento bilateral de 120 metros. Su punto fuerte frente al Cigman está en el acabado de aluminio CNC y en la nitidez de su pantalla OLED de fondo negro, que se lee sin reflejos desde cualquier ángulo. Sin embargo, apuesta por diodos rojos tradicionales en lugar de verdes y prescinde de imán trasero. En interiores domésticos de iluminación media la experiencia es muy similar, pero en naves industriales o escaparates luminosos el doble punto verde del CD-60G resulta bastante más fácil de localizar a 20 o 30 metros.",
+      "queryES": "Mileseey DP20 Pro medidor laser",
+      "queryUS": "Mileseey DP20 Pro Bilateral Laser Measure"
+    },
+    {
+      "name": "Huepar S120",
+      "badge": "Alternativa Clásica 120 m",
+      "bestFor": "Usuarios que prefieren un medidor unidireccional robusto con opción de pilas AA",
+      "rangeSpec": "120 m (unidireccional)",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× NiMH AA recargables (USB-C)",
+      "priceRange": "48–62 €/$",
+      "keySpecs": [
+        "Admite pilas AA alcalinas o NiMH",
+        "Inclinómetro digital ±90°",
+        "Rosca de trípode 1/4\""
+      ],
+      "pros": [
+        "Sistema de alimentación híbrido: recarga por USB-C o sustituye por pilas AA convencionales",
+        "Rosca metálica de 1/4\" para montarlo en trípode cuando mides más de 50 metros",
+        "Alcance de 120 metros en una sola dirección desde un punto fijo"
+      ],
+      "cons": [
+        "No mide de forma bilateral; obliga a apoyar la base en un extremo",
+        "Diodo rojo de visibilidad estándar"
+      ],
+      "analysis": "El Huepar S120 no es un medidor bilateral, pero aparece como alternativa frecuente para quienes buscan 120 metros de alcance en torno a los 50–60 euros. Su principal ventaja frente al Cigman CD-60G es la flexibilidad energética: incluye dos pilas NiMH recargables por puerto USB-C, pero si se agotan en obra puedes meter dos pilas AA alcalinas en diez segundos. Además, al disparar los 120 metros en un solo sentido y contar con rosca para trípode, es más cómodo para medir largos pasillos de almacén o fachadas en sombra desde una esquina.",
+      "queryES": "Huepar S120 medidor laser 120m",
+      "queryUS": "Huepar S120 Laser Distance Meter 393ft"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-medicion-bilateral-cd60g",
+      "heading": "Cómo funciona la medición bilateral del Cigman CD-60G en obra real",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un distanciómetro convencional que solo emite por la parte superior, el Cigman CD-60G integra dos emisores láser verdes independientes en extremos opuestos del chasis. Cuando pulsas el botón principal de disparo en modo bilateral, ambos módulos miden simultáneamente hacia izquierda y derecha (o arriba y abajo) y el procesador suma ambas lecturas junto con la longitud exacta del propio cuerpo del dispositivo.",
+        "En la práctica diaria esto cambia por completo el ritmo de trabajo en pisos amueblados, locales comerciales o naves con maquinaria. Si necesitas medir el ancho entre dos pilares separados por 14 metros y hay palets pegados a uno de ellos, no tienes que apartar carga ni agacharte: te colocas en un hueco libre del medio, nivelas a 0,0° en pantalla y obtienes la cota total más las dos distancias parciales en una sola lectura."
+      ],
+      "bullets": [
+        "Desglose en pantalla: muestra simultáneamente la distancia izquierda, la distancia derecha y la suma total.",
+        "Modo unidireccional seleccionable: con un toque desactivas el haz trasero para usarlo como un medidor tradicional apoyado en pared.",
+        "Ideal para alturas de techo: apoyándolo sobre una mesa o escalera mides suelo-techo o entre dos puntos sin agacharte al suelo."
+      ]
+    },
+    {
+      "id": "ventaja-doble-haz-verde-bateria-usbc",
+      "heading": "Visibilidad del doble haz verde, imán trasero y autonomía USB-C",
+      "level": 2,
+      "paragraphs": [
+        "La longitud de onda verde de 515 nm del Cigman CD-60G ofrece un contraste muy superior al clásico punto rojo de 635 nm en habitaciones con ventanales amplios o iluminación blanca de obra. Localizar dónde está impactando el haz trasero sin darte la vuelta constantemente resulta mucho más rápido cuando el punto verde resalta sobre ladrillo, pladur gris o madera.",
+        "En el apartado energético, la batería interna de litio de 850 mAh recargable por USB-C rinde alrededor de 2.500 a 3.000 disparos bilaterales por carga completa. Es menos que un medidor rojo de un solo haz, pero suficiente para varias semanas de mediciones intermitentes o una semana completa de levantamientos intensivos. El puerto USB-C permite recargarlo con el mismo cable del móvil o una powerbank en la furgoneta."
+      ],
+      "callout": {
+        "label": "Consejo de precisión bilateral",
+        "text": "Al medir en modo bilateral a mano alzada, vigila el indicador angular en pantalla para mantenerlo entre -0,5° y +0,5°. Una pequeña inclinación afecta a ambos haces por igual y puede sumar unos milímetros extra en tiros de más de 20 metros."
+      }
+    },
+    {
+      "id": "inclinometro-funciones-calculo-cd60g",
+      "heading": "Inclinómetro digital, memoria de 100 datos y funciones de cálculo",
+      "level": 2,
+      "paragraphs": [
+        "El sensor angular electrónico integrado no solo sirve de nivel visual para garantizar disparos horizontales; también habilita el cálculo directo de ángulos en grados para comprobar caídas de cubiertas interiores, rampas o escaleras. Además, incluye cálculo automático de área, volumen, suma/resta y medición indirecta por Pitágoras.",
+        "La memoria interna almacena hasta 100 mediciones recientes, una capacidad generosa para recorrer una vivienda entera tomando cotas de todas las estancias antes de pasarlas al presupuesto o al plano CAD. La pantalla LCD con giro automático adapta la orientación de los números cuando colocas el medidor en vertical para medir alturas."
+      ]
+    },
+    {
+      "id": "cigman-cd60g-vs-mileseey-dp20-pro",
+      "heading": "Cigman CD-60G vs. Mileseey DP20 Pro: diferencias clave",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos comparten el mismo concepto de 60 + 60 metros bilaterales, precisión de ±2,0 mm y recarga por USB-C, pero se dirigen a preferencias distintas. El Cigman CD-60G gana en visibilidad pura gracias a sus dos diodos verdes y añade la comodidad del imán trasero para fijarlo en estructuras metálicas o estanterías.",
+        "Por su parte, el Mileseey DP20 Pro apuesta por una construcción metálica más sofisticada y una pantalla OLED de mayor contraste en penumbra, sacrificando el haz verde y el imán. Si trabajas en locales iluminados, naves o instalaciones metálicas, el Cigman CD-60G resulta más práctico y suele encontrarse a un precio ligeramente inferior en Amazon."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena comprar el Cigman CD-60G",
+    "paragraphs": [
+      "El Cigman CD-60G es una compra excelente si realizas levantamientos de interiores, mediciones inmobiliarias, presupuestos de pintura, carpintería o instalaciones en naves donde hay mobiliario o estanterías que estorban al apoyar un medidor convencional. También brilla para medir largos de pasillos y anchuras entre pilares desde un punto cómodo.",
+      "Por el contrario, si tu trabajo principal es medir fachadas y cubiertas al aire libre bajo sol directo a más de 25 metros, un medidor bilateral sin visor de cámara no es la herramienta adecuada; en ese caso necesitarás un distanciómetro exterior con cámara digital Pointfinder."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Cigman CD-60G mide 120 metros en una sola dirección?",
+      "answer": "No. Su alcance máximo es de 60 metros por cada extremo (60 m hacia delante + 60 m hacia atrás), sumando 120 metros totales en modo bilateral."
+    },
+    {
+      "question": "¿Se puede usar como un medidor láser normal de un solo haz?",
+      "answer": "Sí. Puedes desactivar el láser trasero con un botón para trabajar en modo unidireccional clásico hasta 60 metros, eligiendo referencia delantera o trasera."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse y qué puerto utiliza?",
+      "answer": "Utiliza un puerto USB-C estándar y carga su batería de 850 mAh en aproximadamente 2 horas."
+    },
+    {
+      "question": "¿Incluye rosca para trípode?",
+      "answer": "No incorpora rosca metálica inferior de 1/4\" para trípode fotográfico, ya que está pensado para uso a mano alzada o fijado por su imán trasero integrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

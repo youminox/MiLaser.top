@@ -1,0 +1,192 @@
+{
+  "id": 286,
+  "slug": "que-es-cal-guard-alerta-calibracion-bosch-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Qué Es CAL Guard en Bosch Professional y Cómo Te Protege",
+  "metaDescription": "Cómo monitoriza impactos, temperaturas extremas y tiempo de uso un nivel Bosch GLL 3-80 CG avisándote en LED y móvil antes de medir mal.",
+  "primaryKeyword": "que es cal guard niveles laser bosch",
+  "secondaryKeywords": [
+    "que es cal guard niveles laser bosch guia",
+    "que es cal guard niveles laser bosch trucos obra",
+    "que es cal guard niveles laser bosch paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver que es cal guard niveles laser bosch con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Bosch GLL 3-80 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Control de Calibración Bosch",
+    "range": "Hasta 30 m (120 m con receptor LR 7)",
+    "precision": "±0,2 mm/m",
+    "beamType": "3×360° Verde o Rojo + Sensor CAL Guard",
+    "powerSource": "Batería Bosch 12V / 4× AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "CAL Guard es el sistema de monitorización de calibración integrado en niveles láser conectados de Bosch Professional (como el GLL 3-80 CG y GLL 3-80 C). Mediante sensores internos de aceleración, temperatura y reloj de funcionamiento, detecta caídas fuertes, exposición térmica fuera de rango o el vencimiento del intervalo de 12 meses, encendiendo un LED rojo de advertencia y enviando una alerta detallada a la app Bosch Levelling Remote.",
+  "products": [
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Haz Verde con CAL Guard",
+      "bestFor": "Contratistas de pladur, soladores y jefes de obra que exigen trazabilidad",
+      "rangeSpec": "30 m (120 m receptor LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 3×360° (500–540 nm)",
+      "powerSpec": "Batería Bosch 12V GBA o 4× AA",
+      "priceRange": "460–550 €/$",
+      "keySpecs": [
+        "Sistema CAL Guard integrado",
+        "Bluetooth para app Levelling Remote",
+        "Doble alimentación 12V / AA"
+      ],
+      "pros": [
+        "Avisa de inmediato si un operario dejó caer el nivel aunque la carcasa parezca intacta",
+        "Permite encender líneas y comprobar el estado de calibración desde el móvil",
+        "Alta visibilidad del haz verde en interiores amplios"
+      ],
+      "cons": [
+        "Si salta la alerta, el equipo no se recalibra solo; requiere verificación manual o servicio técnico",
+        "Precio superior frente a niveles 3×360° sin conectividad"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es el buque insignia de la gama de líneas 3×360° de Bosch precisamente por combinar diodos verdes de alta visibilidad con el sistema CAL Guard y conectividad Bluetooth. En obras donde varios operarios comparten herramienta, saber con certeza que el nivel sufrió un impacto de más de 100 G o estuvo al sol dentro de la furgoneta a 60 °C evita entregar un falso techo o un tabique entero fuera de plomo.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "Bosch GLL 3-80 C",
+      "badge": "Versión Roja con CAL Guard",
+      "bestFor": "Interiores estándar y uso habitual con receptor láser LR 6 / LR 7",
+      "rangeSpec": "30 m (120 m receptor LR 6/LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Rojo 3×360° (630–650 nm)",
+      "powerSpec": "Batería Bosch 12V GBA o 4× AA",
+      "priceRange": "370–440 €/$",
+      "keySpecs": [
+        "Mismo sensor CAL Guard que el CG",
+        "Mayor autonomía de batería por diodo rojo",
+        "Compatible con receptores LR 6 y LR 7"
+      ],
+      "pros": [
+        "Más económico que el modelo verde manteniendo idéntica precisión y CAL Guard",
+        "La batería de 12V dura sensiblemente más horas continuas que en la versión verde",
+        "Totalmente integrable con el receptor LR 6 y LR 7 para exteriores"
+      ],
+      "cons": [
+        "El haz rojo se distingue peor en naves con mucha luz natural sin receptor",
+        "Al igual que el CG, requiere verificación de 20 metros para resetear ciertas alertas"
+      ],
+      "analysis": "El Bosch GLL 3-80 C ofrece exactamente la misma arquitectura de péndulo, precisión de ±0,2 mm/m y protección CAL Guard que su hermano verde, pero empleando diodos rojos. Es la compra más inteligente si trabajas habitualmente en interiores con luz controlada o si casi siempre apoyas el replanteo exterior en un receptor electrónico LR 7.",
+      "queryES": "Bosch Professional GLL 3-80 C",
+      "queryUS": "Bosch GLL3-330C 360 Red Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-riesgo-oculto-de-las-caidas-en-obra",
+      "heading": "El peligro invisible en obra: un nivel láser golpeado que sigue proyectando",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel láser autonivelante tiene en su interior un péndulo suspendido por rodamientos de alta precisión y tres conos ópticos de vidrio. Cuando el aparato cae desde un trípode o rueda por la parte trasera de la furgoneta, la carcasa engomada suele absorber el golpe externo sin mostrar ni una grieta.",
+        "El problema es que el péndulo puede haber sufrido una microdesviación de apenas medio milímetro por metro. Sigues encendiendo el láser cada mañana viendo una línea brillante y nítida, pero estás arrastrando un desnivel de 5 mm cada 10 metros en solados, muebles de cocina o tabiques. CAL Guard nace para eliminar esa falsa sensación de seguridad."
+      ],
+      "bullets": [
+        "Acelerómetro interno: registra impactos secos o caídas que superan el umbral seguro del péndulo.",
+        "Sensor térmico: detecta si el equipo ha estado almacenado fuera del rango seguro (por debajo de -20 °C o por encima de +70 °C).",
+        "Contador temporal: avisa automáticamente cuando se cumplen 12 meses desde la última comprobación."
+      ]
+    },
+    {
+      "id": "como-interpretar-el-led-y-la-app",
+      "heading": "Qué significan los avisos del LED CAL Guard y la app Levelling Remote",
+      "level": 2,
+      "paragraphs": [
+        "En la parte superior de los Bosch GLL 3-80 C y CG verás un indicador dedicado junto al icono de Bluetooth. Mientras el sistema de calibración esté dentro de parámetros normales, ese LED permanece apagado para no distraerte. En cuanto se registra un evento anómalo, el LED se ilumina en rojo fijo o intermitente.",
+        "Al abrir la aplicación Bosch Levelling Remote en tu teléfono y vincular el nivel por Bluetooth, la app te muestra el historial exacto del motivo de la alerta (fecha y hora del impacto, temperatura máxima alcanzada o revisión anual vencida) y te guía paso a paso para realizar la comprobación de exactitud."
+      ],
+      "table": {
+        "caption": "Interpretación de alertas CAL Guard en niveles Bosch Professional",
+        "headers": [
+          "Evento detectado",
+          "Señal en el láser",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Impacto o caída fuerte",
+            "LED CAL Guard rojo encendido",
+            "Realizar prueba de inversión en pared de 20 m"
+          ],
+          [
+            "Temperatura extrema (ej. salpicadero al sol)",
+            "LED CAL Guard rojo + aviso en app",
+            "Dejar estabilizar a 20 °C y comprobar nivelación"
+          ],
+          [
+            "Intervalo de 12 meses cumplido",
+            "LED rojo / recordatorio en app",
+            "Verificar exactitud o enviar a servicio Bosch"
+          ],
+          [
+            "Todo correcto tras revisión",
+            "LED apagado",
+            "Reiniciar contador desde la app (si aplica)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-comprobar-y-resetear-alerta",
+      "heading": "Cómo verificar el nivel si salta la alerta de CAL Guard",
+      "level": 2,
+      "paragraphs": [
+        "Que se encienda el LED de CAL Guard no significa automáticamente que el láser esté averiado, sino que debes verificar su precisión antes de seguir replanteando. Tampoco bloquea el funcionamiento del haz: puedes seguir trabajando si compruebas que la desviación sigue dentro de la tolerancia de ±0,2 mm/m.",
+        "Para comprobarlo en obra en cinco minutos, coloca el láser a 5 metros de una pared A frente a otra pared B situada a 20 metros (o usa el método clásico de inversión en un pasillo largo). Marca el centro de la línea horizontal, gira el nivel 180 grados sin cambiar su altura y comprueba si la nueva marca coincide con la anterior dentro de ±4 mm a 20 metros. Si la desviación es mayor, envíalo al servicio técnico oficial de Bosch; si es correcta, puedes confirmar la verificación desde la app."
+      ],
+      "callout": {
+        "label": "Dato importante de mantenimiento",
+        "text": "Si dejas el nivel dentro de una furgoneta cerrada al sol en verano, la temperatura interior supera fácilmente los 65–70 °C. Aunque no haya sufrido ningún golpe, la dilatación térmica puede alterar los adhesivos ópticos y disparar la alerta CAL Guard."
+      }
+    },
+    {
+      "id": "servicio-tecnico-y-certificado-calibracion",
+      "heading": "Cuándo conviene enviar el nivel al servicio técnico oficial",
+      "level": 2,
+      "paragraphs": [
+        "Si tras realizar la prueba de inversión de 20 metros detectas una desviación superior a ±4 mm en el eje horizontal o un desplome fuera de tolerancia en las líneas verticales, no intentes abrir la carcasa por tu cuenta. Los niveles Bosch GLL 3-80 C y CG requieren bancos ópticos colimadores para reajustar los tres conos de 360° sin perder la estanqueidad IP54.",
+        "Además, en obras de licitación pública o auditorías de calidad donde te exigen un certificado de calibración vigente, el registro de CAL Guard junto con la revisión anual oficial aporta una trazabilidad documental muy valorada por las direcciones facultativas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El sistema CAL Guard recalibra el láser automáticamente?",
+      "answer": "No. CAL Guard es un sistema de vigilancia y alerta pasiva; no tiene motores internos para corregir el péndulo. Su función es avisarte de que ha ocurrido un golpe, calor extremo o caducidad anual para que verifiques la exactitud o lo lleves a calibrar."
+    },
+    {
+      "question": "¿Puedo desactivar o ignorar la luz roja de CAL Guard si tengo prisa?",
+      "answer": "El nivel sigue proyectando las líneas láser aunque la luz roja de CAL Guard esté encendida, pero no es recomendable ignorarla en trabajos de precisión. Si la prueba rápida de comprobación sale correcta, podrás restablecer el aviso desde la app."
+    },
+    {
+      "question": "¿Qué otros modelos de Bosch además del GLL 3-80 C/CG llevan CAL Guard?",
+      "answer": "Principalmente los niveles conectados de la serie profesional GLL 3-80 C, GLL 3-80 CG y algunos modelos rotativos conectados como el GRL 600 CHV o GRL 650 CHVG."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

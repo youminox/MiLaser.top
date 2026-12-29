@@ -1,0 +1,203 @@
+{
+  "id": 248,
+  "slug": "que-significa-grado-proteccion-ip54-ip65-ip67-herramientas-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Protección IP54, IP65, IP67 e IP68 en Equipos Láser Explicada",
+  "metaDescription": "Qué significa cada dígito contra polvo de obra y lluvia torrencial y qué grado mínimo exigir según trabajes en interiores o exteriores.",
+  "primaryKeyword": "significado ip54 ip65 ip67 herramientas laser",
+  "secondaryKeywords": [
+    "significado ip54 ip65 ip67 herramientas laser guia",
+    "significado ip54 ip65 ip67 herramientas laser trucos obra",
+    "significado ip54 ip65 ip67 herramientas laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver significado ip54 ip65 ip67 herramientas laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GRL 600 CHV",
+    "Leica Rugby 610"
+  ],
+  "laserSpecBadge": {
+    "category": "Normativa IEC 60529 / Estanqueidad",
+    "range": "IP54 (Interior) a IP68 (Obra pesada)",
+    "precision": "Protección de péndulo y óptica",
+    "beamType": "Líneas y Rotativos",
+    "powerSource": "Juntas tóricas y sellado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código IP (Ingress Protection, norma IEC 60529) clasifica mediante dos dígitos la resistencia de un nivel o medidor láser frente al polvo y al agua. El primer dígito (5 o 6) mide la protección contra partículas sólidas, siendo 6 estanqueidad total al polvo de cemento y yeso. El segundo dígito (4, 5, 7 u 8) indica la resistencia al agua: desde salpicaduras (4) y chorros de manguera (5) hasta inmersión temporal (7) o continua (8).",
+  "products": [
+    {
+      "name": "Bosch Professional GRL 600 CHV",
+      "badge": "Grado IP68 Extremo",
+      "bestFor": "Movimiento de tierras, cimentaciones y obra civil bajo lluvia o barro",
+      "rangeSpec": "600 m (diámetro con receptor LR 60)",
+      "precisionSpec": "±0,05 mm/m (±1,5 mm a 30 m)",
+      "beamSpec": "Rotativo Rojo Horizontal/Vertical",
+      "powerSpec": "Batería 18V ProCORE o 4× D",
+      "priceRange": "1.250–1.450 €/$",
+      "keySpecs": [
+        "Certificación IP68 completa (cuerpo y compartimento de batería)",
+        "Resiste caídas de 2 m sobre hormigón en trípode",
+        "Doble pendiente ±8,5% con mando por app"
+      ],
+      "pros": [
+        "Sellado hermético incluso si cae en una zanja inundada",
+        "Receptor LR 60 con protección IP67 para trabajar bajo aguaceros",
+        "Jaula metálica superior que protege la cabeza giratoria"
+      ],
+      "cons": [
+        "Peso y volumen pensados exclusivamente para trípode de 5/8\"",
+        "Inversión elevada si solo haces reformas interiores"
+      ],
+      "analysis": "El Bosch GRL 600 CHV es uno de los pocos rotativos de obra con certificación IP68 real en toda su carcasa, incluido el alojamiento de batería. Mientras un nivel IP54 sufriría filtraciones en minutos bajo lluvia continua o al limpiarse con agua tras una jornada de hormigón, el GRL 600 CHV tolera lavado directo y caídas accidentales en charcos profundos sin comprometer los servomotores internos.",
+      "queryES": "Bosch Professional GRL 600 CHV",
+      "queryUS": "Bosch GRL2000-40HV Rotary Laser"
+    },
+    {
+      "name": "Leica Rugby 610",
+      "badge": "Referencia IP67 de Obra",
+      "bestFor": "Replanteo de soleras, excavaciones y encofrados en exterior",
+      "rangeSpec": "600 m (con receptor Rod Eye)",
+      "precisionSpec": "±0,07 mm/m (±2,2 mm a 30 m)",
+      "beamSpec": "Rotativo Rojo Horizontal",
+      "powerSpec": "Batería Li-Ion (hasta 40 h) o Alcalinas",
+      "priceRange": "850–980 €/$",
+      "keySpecs": [
+        "Protección IP67 sumergible hasta 1 m",
+        "Operación con un solo botón",
+        "Garantía Leica Protect"
+      ],
+      "pros": [
+        "Estanqueidad total contra polvo fino de sílice y lluvia intensa",
+        "Autonomía sobresaliente de hasta 40–60 horas",
+        "Diseño robusto sin pantallas frágiles en el cuerpo"
+      ],
+      "cons": [
+        "Solo proyección horizontal (no hace vertical ni pendientes)",
+        "El cargador y receptor suben el precio del kit completo"
+      ],
+      "analysis": "El Leica Rugby 610 demuestra por qué el estándar IP67 se ha convertido en el mínimo exigible en obra civil. Su carcasa sellada impide que el polvo abrasivo de radial o cemento alcance los rodamientos del cabezal giratorio y soporta inmersiones accidentales de hasta 1 metro durante 30 minutos. Es la alternativa más fiable cuando no necesitas inclinación electrónica ni haces verticales.",
+      "queryES": "Leica Rugby 610",
+      "queryUS": "Leica Rugby 610 Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-primer-y-segundo-digito-ip",
+      "heading": "Cómo leer los dos dígitos del código IP en herramientas láser",
+      "level": 2,
+      "paragraphs": [
+        "La norma internacional IEC 60529 define el grado de estanqueidad de cualquier envolvente eléctrica mediante las letras IP seguidas de dos cifras. En un nivel láser, esta certificación es mucho más que marketing: los cristales protectores, los rodamientos del péndulo y la placa base del diodo fallan prematuramente si entra polvo de yeso o humedad.",
+        "El primer dígito abarca del 0 al 6 y evalúa el bloqueo de sólidos y polvo. En construcción solo interesan dos valores: el 5 (protegido contra polvo, aunque puede entrar una cantidad mínima que no dañe el mecanismo) y el 6 (hermético al polvo, sin ingreso alguno bajo vacío). El segundo dígito va del 0 al 9 y mide la resistencia al agua dulce."
+      ],
+      "bullets": [
+        "Primer dígito 5: Suficiente para pintura, carpintería y montaje de muebles en viviendas terminadas.",
+        "Primer dígito 6: Imprescindible si trabajas junto a rozadoras, lijadoras de pladur o corte de cerámica en seco.",
+        "Segundo dígito 4: Aguanta salpicaduras desde cualquier ángulo, pero no lluvia sostenida.",
+        "Segundo dígito 5: Soporta chorros de agua a baja presión desde boquilla de 6,3 mm.",
+        "Segundo dígito 7 y 8: Resiste inmersión temporal (1 m durante 30 min en IP67) o inmersión continua según especificaciones del fabricante (IP68)."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-ip54-ip65-ip67-ip68",
+      "heading": "Tabla comparativa: IP54 vs IP65 vs IP67 vs IP68 en obra real",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un nivel de líneas estándar y un equipo preparado para obra dura se percibe en sus juntas de goma, tapas de batería y recubrimiento TPE. Esta tabla resume qué aguanta exactamente cada certificación."
+      ],
+      "table": {
+        "caption": "Equivalencia práctica de grados IP en niveles y medidores láser",
+        "headers": [
+          "Grado IP",
+          "Protección contra polvo",
+          "Protección contra agua",
+          "Escenario recomendado"
+        ],
+        "rows": [
+          [
+            "IP54",
+            "Parcial (limita entrada de polvo)",
+            "Salpicaduras ligeras en cualquier dirección",
+            "Interiores, reformas limpias, carpintería y bricolaje"
+          ],
+          [
+            "IP65",
+            "Total (estanco al polvo fino)",
+            "Chorros de agua / lluvia moderada",
+            "Pladur, alicatado húmedo, obra interior polvorienta y fachadas"
+          ],
+          [
+            "IP67",
+            "Total (estanco al polvo fino)",
+            "Inmersión hasta 1 m durante 30 min",
+            "Niveles rotativos, zanjas, cimentación y lluvia intensa"
+          ],
+          [
+            "IP68",
+            "Total (estanco al polvo fino)",
+            "Inmersión prolongada > 1 m",
+            "Obra civil pesada, túneles, barro y limpieza directa con agua"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-estanqueidad-obra",
+      "heading": "Por qué falla un láser IP65 o IP67 si no cuidas sus juntas",
+      "level": 2,
+      "paragraphs": [
+        "Tener una pegatina IP65 o IP67 no hace indestructible al equipo si se descuida el mantenimiento básico. El punto más vulnerable de casi todos los niveles láser es la tapa del compartimento de baterías y el puerto de carga USB-C.",
+        "Si cambias las pilas con las manos manchadas de mortero o arena, los granos atrapados en la junta tórica impiden el cierre hermético y abren un canal directo para la humedad. Del mismo modo, dejar abierta la solapa de goma del puerto USB-C mientras trabajas bajo llovizna anula por completo la certificación IP declarada por el fabricante."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Nunca seques un láser mojado con aire comprimido de taller directamente sobre las ventanas de salida del haz o la junta del péndulo: la presión puede empujar agua hacia el interior de las ópticas y empañar los prismas."
+      }
+    },
+    {
+      "id": "que-ip-necesitas-segun-herramienta",
+      "heading": "Qué grado IP mínimo elegir según tu herramienta y entorno",
+      "level": 2,
+      "paragraphs": [
+        "Para un medidor láser de distancia de bolsillo que usas en tasaciones inmobiliarias o mediciones de interiores, IP54 es más que suficiente y mantiene el precio contenido. Si eres jefe de obra o fontanero en reformas integrales donde hay polvo en suspensión constante, busca un distanciómetro IP65 con carcasa engomada.",
+        "En niveles de líneas 360° para tabiquería seca (pladur) y falsos techos, el mínimo recomendable es IP54 si trabajas en viviendas ya cerradas, aunque IP65 alarga mucho la vida útil del botón de encendido y del bloque de carga cuando hay lijado de juntas cerca. Para niveles rotativos exteriores en parcela abierta, no bajes de IP66 o IP67."
+      ],
+      "bullets": [
+        "Bricolaje y carpintería en interiores: IP54 es equilibrado y económico.",
+        "Pladur, electricidad en rozas y alicatado: IP65 evita que el polvo fino gripe el interruptor o el péndulo.",
+        "Excavación, hormigón y exteriores sin cubierta: IP67 o IP68 obligatorio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un nivel láser IP54 se estropea si le cae polvo de yeso o pladur?",
+      "answer": "No inmediatamente, pero el polvo ultrafino de yeso puede acabar colándose por holguras de botones o juntas con el paso de los meses. Si lijas juntas con el láser encendido en la misma sala, es muy recomendable optar por un modelo IP65 o taparlo cuando no esté proyectando."
+    },
+    {
+      "question": "¿Puedo lavar con manguera un nivel rotativo IP67?",
+      "answer": "Aunque un equipo IP67 soporta inmersión en agua estática, los chorros de agua a alta presión (como hidrolimpiadoras) superan las pruebas de presión de IP67. Para limpiarlo, usa agua corriente suave sin presión o un paño húmedo una vez asegurada la tapa de la batería."
+    },
+    {
+      "question": "¿El receptor láser tiene el mismo grado IP que el nivel emisor?",
+      "answer": "No siempre. Algunos kits incluyen un nivel IP67 con un receptor básico IP54, lo que limita su uso bajo lluvia intensa. Verifica que tanto el emisor como el receptor digital cuenten con al menos IP65 o IP67 si trabajas al aire libre todo el año."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

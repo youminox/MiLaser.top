@@ -1,0 +1,253 @@
+{
+  "id": 259,
+  "slug": "mejores-medidores-laser-bosch-gamas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "medidores-laser-distancia",
+  "title": "Mejores Medidores Láser Bosch: Gama Verde vs Azul GLM",
+  "metaDescription": "Guía completa del catálogo de medidores láser Bosch (Zamo IV, UniversalDistance 50C, GLM 40, GLM 50-27 CG y GLM 150-27 C): cuál elegir.",
+  "primaryKeyword": "medidores laser bosch comparativa modelos",
+  "secondaryKeywords": [
+    "medidores laser bosch comparativa modelos amazon",
+    "medidores laser bosch comparativa modelos precio",
+    "medidores laser bosch comparativa modelos comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en medidores laser bosch comparativa modelos con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Bosch GLM 40",
+    "Bosch UniversalDistance 50C",
+    "Bosch GLM 150-27 C",
+    "Bosch Zamo IV"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidores Láser Bosch",
+    "range": "25 m a 150 m",
+    "precision": "±1,5 a ±2,0 mm",
+    "beamType": "Láser Rojo 635 nm / Verde 515 nm",
+    "powerSource": "Pilas AAA/AA o Li-Ion 3.6V/3.7V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de distanciómetros Bosch separa la gama verde doméstica (Zamo IV para bricolaje rápido y UniversalDistance 50C con Bluetooth) de la gama azul Bosch Professional (GLM 40 para presupuesto ajustado, GLM 50-27 CG como todoterreno IP65 de haz verde y GLM 150-27 C con visor de cámara para exteriores de hasta 150 metros).",
+  "comparisonTable": {
+    "caption": "Comparativa de gamas de medidores láser Bosch (Home & Garden vs Professional GLM)",
+    "headers": ["Modelo", "Alcance", "Precisión", "Haz / Visor", "Protección / Energía"],
+    "rows": [
+      ["Bosch GLM 150-27 C", "150 m", "±1,5 mm", "Rojo 635 nm + Cámara 8x", "IP54 / Li-Ion 3.6V USB-C"],
+      ["Bosch GLM 50-27 CG", "50 m", "±1,5 mm", "Láser Verde 515 nm", "IP65 / 2×AA o BA 3.7V"],
+      ["Bosch GLM 40", "40 m", "±1,5 mm", "Láser Rojo 635 nm", "IP54 / 2×AAA"],
+      ["Bosch UniversalDistance 50C", "50 m", "±2,0 mm", "Láser Rojo 635 nm", "Sin IP / 2×AAA"],
+      ["Bosch Zamo IV", "25 m", "±2,0 mm", "Láser Rojo 635 nm", "Sin IP / 2×AAA NiMH USB-C"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Más Equilibrado Obra",
+      "bestFor": "Instaladores, reformistas y técnicos que miden en interiores luminosos",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm (ISO 16331-1)",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2×AA o batería BA 3.7V",
+      "priceRange": "145–175 €/$",
+      "keySpecs": ["Sellado IP65", "Diodo verde visible", "Bluetooth MeasureOn"],
+      "pros": [
+        "Láser verde hasta cuatro veces más visible en estancias con mucha luz natural",
+        "Carcasa engomada IP65 resistente a caídas de 1,5 m, polvo de obra y lluvia",
+        "Inclinómetro de 360 grados y transferencia directa de cotas a la app MeasureOn"
+      ],
+      "cons": [
+        "Precio superior al doble que un GLM 40 básico",
+        "La batería recargable BA 3.7V no siempre viene incluida en el paquete estándar"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG ocupa el punto dulce de la gama profesional de Bosch. Frente a los modelos rojos tradicionales, su diodo verde de 515 nm permite localizar el punto de disparo sobre ladrillo, tabiquería gris o madera oscura sin forzar la vista. Además de medir hasta 50 metros con ±1,5 mm certificados bajo ISO 16331-1, suma sensor de inclinación de 360 grados —útil tanto como nivel digital como para mediciones indirectas de altura— y confirmación por vibración en la mano. Su chasis IP65 soporta el polvo en suspensión de una reforma activa y se conecta por Bluetooth con Bosch MeasureOn para volcar medidas directamente sobre fotografías o croquis de planta.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Bosch Professional GLM 150-27 C",
+      "badge": "Largo Alcance Exterior",
+      "bestFor": "Arquitectos, topógrafos de edificación, fachadistas y peritos",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm (ISO 16331-1)",
+      "beamSpec": "Láser Rojo 635 nm + Visor cámara zoom 8x",
+      "powerSpec": "Batería Li-Ion integrada 3,6V (USB-C)",
+      "priceRange": "280–340 €/$",
+      "keySpecs": ["Visor digital con retícula", "Alcance 150 m", "Memoria 50 mediciones + app"],
+      "pros": [
+        "Cámara digital con zoom hasta 8x para apuntar en exteriores a pleno sol",
+        "Pantalla IPS grande de 2,8 pulgadas protegida por cristal resistente a arañazos",
+        "Batería interna recargable por USB-C con gran autonomía en jornada completa"
+      ],
+      "cons": [
+        "Tamaño y peso superiores; no es tan cómodo para llevar en un bolsillo ajustado",
+        "Certificación IP54 en lugar del IP65 de la serie GLM 50-27"
+      ],
+      "analysis": "Cuando intentas medir una fachada a 60 metros bajo luz solar directa, ningún ojo humano distingue el punto rojo ni el verde sobre el ladrillo. El Bosch GLM 150-27 C soluciona este problema integrando una cámara apuntadora con zoom digital de hasta 8 aumentos y una cruz en pantalla que señala exactamente dónde impactará el láser. Con un alcance máximo de 150 metros y precisión de ±1,5 mm, es la herramienta de cabecera para arquitectos, ingenieros y tasadores que levantan edificios completos o naves industriales. Incluye sensor de inclinación 360°, funciones completas de replanteo y batería Li-Ion integrada recargable mediante USB-C para olvidarse de las pilas desechables.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM400CL Blaze Outdoor Connected Laser"
+    },
+    {
+      "name": "Bosch Professional GLM 40",
+      "badge": "Mejor Precio Profesional",
+      "bestFor": "Pintores, carpinteros y comerciales que buscan sencillez y precisión",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±1,5 mm (ISO 16331-1)",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2×AAA (1,5V)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": ["Compacto 105 mm", "IP54", "Pitágoras simple y volumen"],
+      "pros": [
+        "Precisión profesional certificada de ±1,5 mm en un cuerpo ultraligero de 90 gramos",
+        "Interfaz de botones físicos directos: área, volumen, suma, resta y Pitágoras",
+        "Memoria automática de las últimas 10 mediciones y pantalla retroiluminada"
+      ],
+      "cons": [
+        "Sin inclinómetro integrado ni conectividad Bluetooth",
+        "No incluye pin o lengüeta trasera abatible para medir desde esquinas estrechas"
+      ],
+      "analysis": "El Bosch GLM 40 es el distanciómetro profesional más vendido para presupuestos diarios de pintura, carpintería de aluminio o tasaciones de interiores. Aunque renuncia al Bluetooth, al láser verde y al inclinómetro, conserva lo más importante de la gama azul: precisión certificada ISO 16331-1 de ±1,5 mm y sellado IP54 contra salpicaduras y polvo ligero. Cabe en el bolsillo superior de cualquier camisa y se maneja con una sola mano gracias a sus botones de goma bien separados. Para calcular metros cuadrados de paredes o metros cúbicos de climatización sin complicaciones tecnológicas, sigue siendo difícil de superar por debajo de los 90 euros.",
+      "queryES": "Bosch Professional GLM 40",
+      "queryUS": "Bosch GLM40 135ft Laser Measure"
+    },
+    {
+      "name": "Bosch UniversalDistance 50C",
+      "badge": "Bricolaje Conectado",
+      "bestFor": "Particulares en reformas domésticas que documentan planos en el móvil",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2×AAA (1,5V)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": ["50 m de alcance", "Bluetooth MeasureOn", "Carcasa sostenible reciclada"],
+      "pros": [
+        "Alcance de 50 metros y Bluetooth a un precio similar al de un GLM 40 básico",
+        "Pantalla a color de lectura muy clara con menú guiado para principiantes",
+        "Permite elegir entre medir desde el borde delantero o trasero"
+      ],
+      "cons": [
+        "Sin protección IP frente a polvo de obra ni refuerzo antichoque para caídas",
+        "Precisión de ±2,0 mm ligeramente menos estricta que la gama azul"
+      ],
+      "analysis": "El Bosch UniversalDistance 50C ocupa el escalón superior de la gama verde Home & Garden. Ofrece 50 metros de alcance, cálculo de áreas, volúmenes y mediciones continuas junto a conectividad Bluetooth con la app MeasureOn para dibujar croquis de habitaciones en casa. Su ventaja frente al GLM 40 está en esa conectividad y en una pantalla a color muy intuitiva; su desventaja es la ausencia de sellado IP54/IP65 y una tolerancia de ±2,0 mm en lugar de ±1,5 mm. Si vas a medir tu vivienda para comprar muebles, tarima o encimeras de cocina, cumple con creces; si pisas obras con yeso y cemento, conviene ir a la gama azul.",
+      "queryES": "Bosch UniversalDistance 50C",
+      "queryUS": "Bosch UniversalDistance 50C Laser Measure"
+    },
+    {
+      "name": "Bosch Zamo IV",
+      "badge": "Compacto Doméstico",
+      "bestFor": "Decoración, colgar cuadros, medir muebles y textiles en casa",
+      "rangeSpec": "25 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2×AAA NiMH recargables por USB-C",
+      "priceRange": "55–70 €/$",
+      "keySpecs": ["Un solo botón principal", "Carga USB-C", "Admite cabezales cinta/rueda/línea"],
+      "pros": [
+        "Extremadamente fácil de usar con un botón único y carga directa por USB-C",
+        "Compatible con accesorios acoplables de rueda, cinta métrica y nivel de línea",
+        "Incluye baterías recargables AAA NiMH de serie"
+      ],
+      "cons": [
+        "Alcance limitado a 25 metros y sin funciones de Pitágoras ni volumen",
+        "Sin protección contra polvo o golpes de obra"
+      ],
+      "analysis": "La cuarta generación del Bosch Zamo (Zamo IV) moderniza el clásico medidor de bolsillo doméstico incorporando carga por USB-C sobre dos pilas AAA recargables incluidas y una pantalla invertida de gran contraste. Su filosofía es minimalista: un botón para encender, medir y fijar lectura, más el cálculo automático de superficie con doble pulsación. Donde realmente brilla el Zamo IV es en su sistema de adaptadores intercambiables (vendidos por separado o en set): puedes acoplarle una rueda para medir curvas de sofás o molduras, una minicinta para perímetros cortos de muñeca o un cabezal de nivelación lineal para alinear dos cuadros.",
+      "queryES": "Bosch Zamo IV",
+      "queryUS": "Bosch Zamo 4th Generation Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-gama-verde-vs-azul-medidores",
+      "heading": "Qué cambia realmente entre un medidor Bosch verde y un GLM azul",
+      "level": 2,
+      "paragraphs": [
+        "Al igual que ocurre en los niveles láser, la distinción entre verde (Home & Garden) y azul (Bosch Professional) responde a exigencias mecánicas y de certificación muy concretas. Todos los modelos GLM profesionales pasan ensayos bajo la norma internacional ISO 16331-1, que garantiza que el ±1,5 mm de error máximo se mantiene incluso midiendo contra paredes oscuras o con iluminación ambiental elevada.",
+        "La gama verde (Zamo IV y UniversalDistance) declara ±2,0 mm en condiciones estándar y prescinde de juntas de goma perimetrales (sin clasificación IP). En un salón limpio esa diferencia es irrelevante, pero en una reforma con polvo en suspensión o riesgo de caída desde una escalera, la carcasa sellada IP54 o IP65 de un GLM marca la diferencia entre seguir trabajando o perder el equipo."
+      ],
+      "table": {
+        "caption": "Resumen técnico: Gama Verde Home & Garden vs Gama Azul Professional",
+        "headers": ["Criterio", "Gama Verde (Zamo / UniversalDistance)", "Gama Azul (GLM 40 / 50-27 / 150-27)"],
+        "rows": [
+          ["Certificación ISO 16331-1", "No especificada en toda la gama", "Sí (±1,5 mm garantizados)"],
+          ["Protección polvo/agua", "Sin grado IP oficial", "IP54 (GLM 40/150) o IP65 (GLM 50-27)"],
+          ["Lengüeta trasera esquina", "No", "Sí (en GLM 50-27 CG y 150-27 C)"],
+          ["Garantía profesional", "Uso doméstico estándar", "Ampliable a 3 años en Bosch PRO360"]
+        ]
+      }
+    },
+    {
+      "id": "como-entender-referencias-glm",
+      "heading": "Cómo leer los números de los modelos GLM (40, 50-27 CG, 150-27 C)",
+      "level": 2,
+      "paragraphs": [
+        "Bosch utiliza una codificación muy lógica en sus distanciómetros profesionales. El primer número tras las siglas GLM indica el alcance máximo en metros: 40 metros en el GLM 40, 50 metros en la familia GLM 50 y 150 metros en el GLM 150. Si aparece un guion seguido de un número (como -22 o -27), señala la generación de diseño y nivel de acabado.",
+        "Las letras finales revelan las funciones añadidas: la C significa conectividad Bluetooth (Connected) con la aplicación MeasureOn, mientras que la G identifica el diodo de color verde (Green). Así, el GLM 50-27 CG es un medidor de 50 metros, generación 27 blindada IP65, con Bluetooth y láser verde."
+      ]
+    },
+    {
+      "id": "visor-de-camara-vs-laser-verde",
+      "heading": "Visor con cámara digital vs láser verde: cuál sirve mejor en exterior",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia habitual de que un láser verde permite medir a plena luz del sol en la calle a 40 o 50 metros. En interiores muy iluminados, el haz verde del GLM 50-27 CG supone una mejora enorme frente al rojo; sin embargo, bajo sol directo de mediodía en exteriores, ningún punto láser de Clase 2 (<1 mW) resulta visible a más de 10 o 15 metros sobre una fachada clara.",
+        "Para medir cubiertas, naves o parcelas al aire libre, la única solución fiable es un visor óptico o cámara digital con retícula como la del GLM 150-27 C. Al mirar la pantalla con zoom 8x ves exactamente dónde apunta la cruz aunque no distingas el punto rojo a simple vista."
+      ],
+      "callout": {
+        "label": "Consejo práctico en exteriores",
+        "text": "Si ya tienes un medidor sin cámara (como el GLM 40 o 50-27 CG) y necesitas medir puntualmente en terraza o jardín, usa una placa reflectante roja o verde en el extremo opuesto y activa el modo de medición continua."
+      }
+    },
+    {
+      "id": "app-bosch-measureon-en-obra",
+      "heading": "Flujo de trabajo con Bluetooth y Bosch MeasureOn",
+      "level": 2,
+      "paragraphs": [
+        "En los modelos con sigla C (UniversalDistance 50C, GLM 50-27 CG y GLM 150-27 C), el Bluetooth evita errores de transcripción al dictar o anotar decenas de cotas en un bloc húmedo. Basta sacar una fotografía de la pared con el móvil dentro de la app MeasureOn, trazar la línea sobre la foto y disparar el medidor: la cifra aparece automáticamente sobre la cota.",
+        "También puedes dibujar plantas rápidas que se ajustan a escala al recibir las medidas reales y exportar todo el proyecto en PDF o imagen para enviárselo al cliente, al instalador de ventanas o a oficina técnica desde la propia obra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué medidor láser Bosch elegir según tu perfil",
+    "paragraphs": [
+      "Para bricolaje doméstico, muebles y decoración ocasional, el Bosch Zamo IV es el más sencillo y cómodo gracias a su carga USB-C; si prefieres mayor alcance y guardar planos en el móvil sin gastar de más, el UniversalDistance 50C cubre cualquier vivienda.",
+      "En entorno profesional, el Bosch GLM 40 es el punto de partida más rentable para mediciones interiores rápidas. Si trabajas en obra con polvo, necesitas ver el punto con claridad o pasas cotas al móvil, el Bosch GLM 50-27 CG es el estándar más versátil. Finalmente, para arquitectos, fachadas y mediciones exteriores a larga distancia, el Bosch GLM 150-27 C con cámara 8x no tiene rival en el catálogo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La batería BA 3.7V de Bosch sirve para el GLM 50-27 CG y el GLM 40?",
+      "answer": "La batería recargable BA 3.7V 1.0Ah USB-C es compatible con la serie GLM 50-22, GLM 50-27 C y GLM 50-27 CG (que admiten 2×AA o esta batería). No es compatible con el GLM 40, que usa exclusivamente dos pilas AAA."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Bosch GLM 50-27 C y el GLM 50-27 CG?",
+      "answer": "Ambos comparten exactamente la misma carcasa IP65, 50 metros de alcance, inclinómetro y Bluetooth, pero el GLM 50-27 C proyecta láser rojo (635 nm) y el GLM 50-27 CG proyecta láser verde (515 nm) de mayor visibilidad."
+    },
+    {
+      "question": "¿Puedo usar un medidor Bosch GLM en Estados Unidos o Latinoamérica sin problemas?",
+      "answer": "Sí, todos los medidores láser Bosch permiten alternar al instante las unidades de lectura entre metros, centímetros, pies y pulgadas (incluyendo fracciones de pulgada en modelos GLM)."
+    },
+    {
+      "question": "¿El Bosch Zamo IV sirve para hacer presupuestos de pladur o pintura profesional?",
+      "answer": "Aunque mide hasta 25 metros con ±2,0 mm, no es recomendable para uso profesional diario porque carece de sellado contra polvo IP54, no tiene lengüeta de esquina y no cumple la norma ISO 16331-1. Para eso conviene partir del GLM 40."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

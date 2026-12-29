@@ -1,0 +1,203 @@
+{
+  "id": 3,
+  "slug": "leica-disto-d2-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "Leica DISTO D2: Análisis, Precisión ISO y Opiniones",
+  "metaDescription": "Review técnica del Leica DISTO D2 de 100 m con Bluetooth, pieza final abatible inteligente y precisión ±1,5 mm. ¿Sigue siendo el referente de bolsillo?",
+  "primaryKeyword": "leica disto d2 analisis",
+  "secondaryKeywords": [
+    "leica disto d2 analisis amazon",
+    "leica disto d2 analisis precio",
+    "leica disto d2 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en leica disto d2 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Bosch GLM 50-27 CG",
+    "Leica DISTO D1"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor Láser de Bolsillo",
+    "range": "0,05 – 100 m",
+    "precision": "±1,5 mm (ISO 16331-1)",
+    "beamType": "Láser Rojo 635 nm (X-Range)",
+    "powerSource": "2× AAA (10.000 mediciones)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": true,
+  "image": "/images/articles/leica-disto-d2-analisis-opiniones.webp",
+  "imageAlt": "Medidor láser compacto Leica DISTO D2 rojo y negro mate con pieza final abatible apoyada en la esquina de un marco de puerta de madera",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Leica DISTO D2 mantiene su estatus como el medidor láser de bolsillo más fiable para arquitectos, tasadores, interioristas y técnicos de certificaciones energéticas. Con apenas 100 gramos de peso, alcanza 100 metros reales bajo norma ISO 16331-1 con precisión de ±1,5 mm, integra Bluetooth Smart y destaca por su pieza final abatible con sensor automático de esquina.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Leica DISTO D2 frente a su hermano pequeño D1 y el Bosch GLM 50-27 CG",
+    "headers": ["Modelo", "Alcance", "Precisión", "Haz / Óptica", "Protección / Energía"],
+    "rows": [
+      ["Leica DISTO D2", "100 m", "±1,5 mm", "Láser rojo 635 nm + X-Range", "IP54 / 2× AAA"],
+      ["Bosch GLM 50-27 CG", "50 m", "±1,5 mm", "Láser verde 515 nm", "IP65 / 2× AA o Li-Ion"],
+      ["Leica DISTO D1", "40 m", "±2,0 mm", "Láser rojo 635 nm", "IP54 / 2× AAA"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Modelo Analizado",
+      "bestFor": "Arquitectos, tasadores inmobiliarios, cocinistas e interioristas que buscan ligereza y 100 m de alcance",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm (X-Range Power)",
+      "powerSpec": "2× AAA (hasta 10.000 disparos)",
+      "priceRange": "165–195 €/$",
+      "keySpecs": ["ISO 16331-1", "Pieza final automática", "Bluetooth Leica DISTO Plan"],
+      "pros": [
+        "Alcance de 100 metros reales en un cuerpo diminuto de solo 100 gramos",
+        "Pieza final abatible con microinterruptor que ajusta el punto cero sin errores humanos",
+        "Óptica suiza extremadamente rápida incluso sobre superficies oscuras o rugosas"
+      ],
+      "cons": [
+        "No incluye sensor de inclinación ni rosca para trípode de 1/4\"",
+        "Protección IP54 pensada para visitas e interiores, no para barro ni caídas fuertes"
+      ],
+      "analysis": "Quien ha utilizado varios distanciómetros en levantamientos de viviendas sabe que el valor del Leica DISTO D2 no está en llenar la pantalla de gráficos, sino en la rapidez y consistencia de cada disparo. Gracias a la tecnología X-Range Power, el D2 lee distancias de hasta 100 metros sobre ladrillo, madera o yeso sin quedarse pensando ni arrojar errores de lectura cuando el objetivo es poco reflectante. Su elemento diferencial sigue siendo la pieza final desplegable: al abrirla a 90 grados para enganchar el canto de una encimera o a 180 grados para meter la punta en una esquina interior, el equipo detecta mecánicamente la posición y suma la longitud de la pestaña de forma automática. Pesa 100 gramos y cabe en el bolsillo de una camisa o americana sin abultar. Frente al Bosch GLM 50-27 CG pierde en resistencia a golpes (IP54 frente a IP65), carece de inclinómetro de 360° y su haz rojo se ve menos bajo focos intensos, pero dobla el alcance máximo y resulta mucho más ágil en mediciones de arquitectura.",
+      "queryES": "Leica DISTO D2 medidor laser",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Más Resistente en Obra",
+      "bestFor": "Instaladores de pladur, reformas pesadas y entornos con mucha luz artificial",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA / Li-Ion BA 3.7V",
+      "priceRange": "155–185 €/$",
+      "keySpecs": ["ISO 16331-1", "IP65 + caídas 1,5 m", "Inclinómetro 360°"],
+      "pros": [
+        "Láser verde de 515 nm mucho más visible en naves y locales luminosos",
+        "Carcasa IP65 anticaídas con inclinómetro digital de 360° integrado",
+        "Pantalla a color giratoria y confirmación por vibración"
+      ],
+      "cons": [
+        "Alcance limitado a la mitad (50 m frente a los 100 m del Leica)",
+        "El doble de pesado y más voluminoso en el bolsillo"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG representa la alternativa opuesta dentro del mismo rango de precio. Sacrifica la portabilidad extrema y los 100 metros del Leica DISTO D2 a cambio de un chasis blindado IP65, un diodo láser verde mucho más fácil de localizar bajo focos de obra y un inclinómetro de 360°. Si tu trabajo implica subir a andamios, apoyar el medidor sobre hormigón húmedo o nivelar pendientes, el Bosch te dará mayor tranquilidad física. Si realizas visitas técnicas, tasaciones o mediciones de mobiliario a medida, la ligereza y el alcance del D2 siguen siendo más cómodos.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D1",
+      "badge": "Opción Básica",
+      "bestFor": "Mediciones rápidas de estancias de hasta 40 m sin funciones avanzadas",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "95–115 €/$",
+      "keySpecs": ["Bluetooth DISTO Plan", "Solo 2 botones", "87 g de peso"],
+      "pros": [
+        "Manejo inmediato con apenas dos botones físicos",
+        "Mantiene la conectividad Bluetooth Smart con la app Leica DISTO Plan",
+        "Precio notablemente inferior manteniendo la óptica Leica"
+      ],
+      "cons": [
+        "Sin pieza final abatible ni cálculo automático de áreas/volúmenes en pantalla",
+        "Precisión de ±2,0 mm y alcance máximo de 40 m"
+      ],
+      "analysis": "El Leica DISTO D1 es la puerta de entrada al ecosistema Leica y está pensado para quien solo necesita distancia lineal y transferencia Bluetooth al móvil. No calcula áreas ni volúmenes directamente en el equipo (delega esa tarea en la app DISTO Plan) y prescinde de la pieza final desplegable. Para un profesional que mide cocinas, armarios o fachadas largas, el salto al DISTO D2 se amortiza rápido por el alcance de 100 metros, la precisión de ±1,5 mm y la pestaña inteligente de esquinas.",
+      "queryES": "Leica DISTO D1 medidor laser",
+      "queryUS": "Leica DISTO D1 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pieza-final-inteligente-precision",
+      "heading": "Pieza final abatible y precisión certificada ISO 16331-1",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo más valorado del Leica DISTO D2 es su pieza final desplegable en la base. Cuando mides desde el borde de una mesa o el marco de una ventana, basta abrirla a 90 grados para hacer tope físico exacto. Si necesitas medir desde la arista interior de una esquina o un rodapié, la despliegas completamente a 180 grados.",
+        "Un sensor magnético interno detecta automáticamente la apertura de la pestaña y ajusta el punto cero de la medición sin que tengas que tocar ningún menú. Esto evita el error clásico de olvidar cambiar el plano de referencia tras una medición en esquina, un fallo muy habitual en levantamientos con decenas de cotas seguidas."
+      ],
+      "bullets": [
+        "Certificación ISO 16331-1 real: ±1,5 mm garantizados tanto en laboratorio como en condiciones de obra estándar",
+        "Tecnología X-Range Power capaz de medir hasta 100 m sobre superficies poco reflectantes",
+        "Alarma sonora configurable al confirmar la lectura sin necesidad de mirar la pantalla"
+      ],
+      "callout": {
+        "label": "Consejo de levantamiento",
+        "text": "Al medir diagonales de una habitación cuadrada o irregular para comprobar escuadras, despliega la pieza final a 180° y activa el modo mínimo/máximo: desliza el láser por la esquina opuesta para capturar la cota exacta al milímetro."
+      }
+    },
+    {
+      "id": "pantalla-teclado-funciones",
+      "heading": "Ergonomía de bolsillo, teclado y funciones integradas",
+      "level": 2,
+      "paragraphs": [
+        "Con 116 × 44 × 26 mm y 100 gramos de peso con pilas, el DISTO D2 cabe en cualquier bolsillo sin resultar molesto al agacharse o subir escaleras. La pantalla LCD monocroma retroiluminada de 3 líneas muestra la última medición en dígitos grandes y las dos anteriores encima, con una legibilidad excelente tanto a oscuras como bajo luz de oficina.",
+        "El teclado de siete botones es directo y no esconde menús complejos: medición única/continua, suma y resta, cálculo de áreas y volúmenes, función Pitágoras (2 y 3 puntos), cambio de unidad/plano de referencia y acceso a los últimos 10 registros en memoria."
+      ],
+      "bullets": [
+        "Función de replanteo (Stake-out) para marcar distancias iguales a lo largo de una pared o viga",
+        "Cálculo de área de pintor (suma automática de longitudes de pared multiplicadas por una altura fija)",
+        "Cierre automático de láser tras 90 s y apagado del equipo tras 180 s para ahorrar pilas"
+      ]
+    },
+    {
+      "id": "bluetooth-smart-disto-plan",
+      "heading": "Conectividad Bluetooth Smart y flujo de trabajo con DISTO Plan",
+      "level": 2,
+      "paragraphs": [
+        "El módulo Bluetooth 4.0 integrado enlaza con teléfonos iOS, Android o tabletas Windows en segundos. A través de la aplicación oficial Leica DISTO Plan, puedes dibujar un croquis a mano alzada en la pantalla del móvil y enviar cada cota desde el medidor con un solo clic para que el plano se escale automáticamente.",
+        "También permite superponer cotas directamente sobre fotografías de obra y exportar el resultado en formato PDF, DXF o DWG (según funciones de la app), ahorrando horas de paso a limpio en estudio al volver de una visita."
+      ]
+    },
+    {
+      "id": "limitaciones-honestas-ip54",
+      "heading": "Limitaciones reales: qué no hace el Leica DISTO D2",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su óptica suiza es sobresaliente en alcance, el DISTO D2 tiene tres ausencias claras que conviene conocer antes de comprarlo. En primer lugar, no lleva inclinómetro digital, por lo que sus funciones de Pitágoras dependen de mantener el pulso recto o apoyar el equipo en un plano horizontal.",
+        "En segundo lugar, carece de rosca de 1/4\" para trípode y su carcasa tiene protección IP54 (resistente a polvo limitado y salpicaduras, no sumergible ni pensada para caídas desde andamios). Por último, su láser rojo de 635 nm resulta difícil de ver en exteriores soleados a partir de 15–20 metros, donde se vuelve obligatorio usar gafas rojas y tarjeta reflectante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Conviene comprar el Leica DISTO D2 en 2026?",
+    "paragraphs": [
+      "El Leica DISTO D2 sigue siendo una de las compras más inteligentes si eres arquitecto, aparejador, tasador, agente inmobiliario o instalador de cocinas y armarios. Su combinación de 100 metros de alcance, precisión ISO real, tamaño diminuto y pieza final automática lo hacen imbatible en velocidad de levantamiento de interiores.",
+      "Solo deberías descartarlo en dos escenarios: si trabajas en obra pesada con mucho polvo, agua o riesgo de caídas (donde un Bosch GLM 50-27 CG con IP65 resiste mejor el trato duro) o si necesitas medir fachadas a pleno sol a larga distancia, caso en el que conviene dar el salto a un modelo con visor de cámara como el Leica DISTO X4 o el Bosch GLM 150-27 C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Leica DISTO D2 tiene sensor de inclinación o nivel digital?",
+      "answer": "No. El Leica DISTO D2 no incorpora inclinómetro. Si necesitas medir ángulos, pendientes o alturas indirectas con un solo disparo asistido por inclinación, debes optar por modelos como el Bosch GLM 50-27 CG o el Leica DISTO X3/X4."
+    },
+    {
+      "question": "¿Cuántas mediciones duran las pilas AAA del Leica DISTO D2?",
+      "answer": "Con un juego de dos pilas alcalinas AAA de calidad puede alcanzar hasta 10.000 mediciones sin Bluetooth activo, o alrededor de 6.000–7.000 utilizando la conexión Bluetooth y la retroiluminación con frecuencia."
+    },
+    {
+      "question": "¿Se puede montar en un trípode estándar?",
+      "answer": "No directamente, porque su base no dispone de rosca metálica de 1/4\". Para fijarlo a un trípode tendrías que utilizar un adaptador universal de pinza o abrazadera."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre la versión métrica europea y la de Amazon US?",
+      "answer": "El hardware es idéntico y permite cambiar libremente entre metros, centímetros, milímetros, pies y pulgadas desde el botón de unidades."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": 201,
+  "slug": "stabila-ld-520-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Stabila LD 520: Análisis del Distanciómetro 200 m con Cámara",
+  "metaDescription": "Evaluación técnica del Stabila LD 520 con visor digital 4x, sensor 360° y Bluetooth 4.0 frente a Leica DISTO D5 y Bosch GLM 150-27 C.",
+  "primaryKeyword": "stabila ld 520 analisis",
+  "secondaryKeywords": [
+    "stabila ld 520 analisis amazon",
+    "stabila ld 520 analisis precio",
+    "stabila ld 520 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en stabila ld 520 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Stabila LD 520",
+    "Leica DISTO D5",
+    "Bosch GLM 150-27 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Distanciómetro Exterior con Cámara",
+    "range": "0,05 – 200 m (ISO 16331-1)",
+    "precision": "±1,0 mm",
+    "beamType": "Láser Rojo 635 nm + Visor Digital 4×",
+    "powerSource": "2× AA (1,5 V)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stabila LD 520 es un distanciómetro láser profesional de 200 metros certificado ISO 16331-1 con precisión de ±1,0 mm, visor digital con zoom 4x para apuntar a pleno sol, inclinómetro de 360° y Bluetooth 4.0. Frente al Leica DISTO D5 y al Bosch GLM 150-27 C, destaca por su excelente precisión milimétrica, su manejo con teclado físico robusto y su alimentación mediante pilas AA estándar sin depender de baterías propietarias.",
+  "comparisonTable": {
+    "caption": "Stabila LD 520 frente a sus rivales directos con visor digital exterior",
+    "headers": [
+      "Modelo",
+      "Alcance máx.",
+      "Precisión ISO",
+      "Visor / Cámara",
+      "Energía y Protección"
+    ],
+    "rows": [
+      ["Stabila LD 520", "200 m", "±1,0 mm", "Cámara digital zoom 4×", "2× AA · IP54"],
+      ["Leica DISTO D5", "200 m", "±1,0 mm", "Visor digital zoom 4× IPS", "Batería Li-Ion USB-C · IP65"],
+      ["Bosch GLM 150-27 C", "150 m", "±1,5 mm", "Cámara digital zoom hasta 8×", "Li-Ion 3,6 V USB · IP54"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stabila LD 520",
+      "badge": "Análisis Principal",
+      "bestFor": "Arquitectos, fachadistas, ingenieros de obra y tasadores de exteriores",
+      "rangeSpec": "0,05 – 200 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm + Cámara 4×",
+      "powerSpec": "2× AA (hasta 5.000 mediciones)",
+      "priceRange": "460–540 €/$",
+      "keySpecs": [
+        "Certificación ISO 16331-1 de alcance (200 m) y precisión (±1,0 mm)",
+        "Visor digital integrado con retícula y zoom 4× para exteriores",
+        "Sensor de inclinación 360° + calculadora integrada + Bluetooth Smart 4.0"
+      ],
+      "pros": [
+        "Precisión de ±1,0 mm a larga distancia y visor 4× muy nítido para cazar cornisas y remates a 80–150 m",
+        "Funciona con 2 pilas AA convencionales: nunca te quedas tirado en obra sin cargador",
+        "Incluye 18 funciones avanzadas (Pitágoras, perfil de altura, trapecios, replanteo y mediciones indirectas)"
+      ],
+      "cons": [
+        "Protección IP54 frente al IP65 del Leica DISTO D5 actual",
+        "Interfaz de menús más clásica y sin pantalla IPS de alto contraste como la generación Leica más reciente"
+      ],
+      "analysis": "El Stabila LD 520 sigue siendo uno de los distanciómetros más sólidos para medición exterior seria cuando necesitas certificar cotas hasta 200 metros sin llevar un teodolito. Su visor digital de 4 aumentos proyecta una retícula en pantalla que permite apuntar con exactitud milimétrica a la arista de un alero o a una placa de anclaje a 100 metros de distancia bajo sol de mediodía, donde el ojo humano es incapaz de ver el punto rojo. El inclinómetro de 360° integrado desbloquea mediciones indirectas de altura y distancias horizontales salvando obstáculos intermedios como setos o vallas de obra. Aunque su estética y pantalla TFT resultan algo más veteranas frente al nuevo Leica DISTO D5 con USB-C, su teclado físico bien espaciado para guantes, la pieza final desplegable con detección automática y el uso de pilas AA intercambiables lo mantienen como una herramienta sumamente fiable en obra.",
+      "queryES": "Stabila LD 520 medidor laser",
+      "queryUS": "Stabila LD 520 Laser Distance Measurer"
+    },
+    {
+      "name": "Leica DISTO D5",
+      "badge": "Alternativa Premium",
+      "bestFor": "Usuarios intensivos que priorizan pantalla IPS, disparador por gestos y IP65",
+      "rangeSpec": "0,05 – 200 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo + Pointfinder 4× IPS",
+      "powerSpec": "Batería Li-Ion recargable USB-C",
+      "priceRange": "540–630 €/$",
+      "keySpecs": [
+        "Pantalla IPS de 2,4\" de gran brillo y disparo sin contacto por sensor de gestos",
+        "Protección IP65 contra chorros de agua y polvo fino",
+        "Pieza final inteligente y Bluetooth 5.0 con DISTO Plan"
+      ],
+      "pros": [
+        "Pantalla más luminosa bajo sol directo y disparo por gesto para no mover el láser en trípode",
+        "Mayor sellado IP65 y carga universal por USB-C"
+      ],
+      "cons": [
+        "Precio notablemente superior al del Stabila LD 520",
+        "Batería interna integrada no intercambiable en medio de una jornada"
+      ],
+      "analysis": "El Leica DISTO D5 comparte los mismos 200 m de alcance y ±1,0 mm de precisión bajo norma ISO 16331-1 que el Stabila LD 520, pero da un paso adelante en electrónica de pantalla y sellado IP65. Su disparador por gestos resulta muy práctico sobre trípode a más de 100 metros, ya que evita la microvibración al pulsar el botón físico. Es la opción superior si el presupuesto no es un freno.",
+      "queryES": "Leica DISTO D5 medidor laser",
+      "queryUS": "Leica DISTO D5 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLM 150-27 C",
+      "badge": "Mejor en Conectividad",
+      "bestFor": "Arquitectos e instaladores dentro del ecosistema Bosch MeasureOn",
+      "rangeSpec": "0,08 – 150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo + Cámara 5 MP (zoom 8×)",
+      "powerSpec": "Batería Li-Ion 3,6 V integrada (USB)",
+      "priceRange": "320–380 €/$",
+      "keySpecs": [
+        "Cámara de 5 MP con zoom digital hasta 8×",
+        "Memoria interna para 50 mediciones y transferencia MeasureOn",
+        "Pantalla IPS de 2,8\" con cristal resistente a arañazos"
+      ],
+      "pros": [
+        "Precio sensiblemente más bajo que Stabila LD 520 y Leica D5",
+        "Zoom digital 8× y pantalla grande muy cómoda para revisar planos en obra"
+      ],
+      "cons": [
+        "Alcance máximo inferior (150 m frente a 200 m) y precisión de ±1,5 mm frente a ±1,0 mm",
+        "La carcasa IP54 y la batería integrada exigen recarga previa en oficina"
+      ],
+      "analysis": "El Bosch GLM 150-27 C recorta 50 metros de alcance máximo y medio milímetro de precisión nominal respecto al Stabila LD 520, pero a cambio cuesta alrededor de 140 euros menos y ofrece una pantalla IPS de 2,8 pulgadas con zoom 8×. Si rara vez mides fachadas por encima de 120 metros y valoras la integración directa con MeasureOn, es el rival más racional.",
+      "queryES": "Bosch Professional GLM 150-27 C medidor laser",
+      "queryUS": "Bosch GLM165-27C Blaze 165 ft / GLM 150-27 C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ergonomia-visor-4x",
+      "heading": "Construcción, ergonomía y funcionamiento del visor digital 4×",
+      "level": 2,
+      "paragraphs": [
+        "El Stabila LD 520 hereda la filosofía de durabilidad de la marca alemana: cuerpo compacto con laterales engomados antideslizantes, teclas grandes de goma fáciles de pulsar con guantes finos y una pieza final metálica abatible en la base que permite medir desde esquinas estrechas o ranuras de carpintería con detección automática del punto cero.",
+        "Su elemento diferencial frente a cualquier distanciómetro de bolsillo es la cámara digital con zoom 4×. Al pulsar el botón de visor en exteriores, la pantalla a color de 2,4 pulgadas muestra la imagen en vivo de la fachada con una cruz central. Puedes acercar la imagen en dos o cuatro aumentos para clavar el punto láser sobre la arista exacta de un voladizo o un canalón a 90 metros sin depender de la visibilidad del haz rojo."
+      ]
+    },
+    {
+      "id": "precision-iso-y-sensor-360",
+      "heading": "Precisión certificada ISO 16331-1 e inclinómetro de 360°",
+      "level": 2,
+      "paragraphs": [
+        "Stabila certifica el LD 520 bajo la norma ISO 16331-1, lo que garantiza que tanto los 200 metros de alcance como la precisión de ±1,0 mm son reales en condiciones de obra normalizadas y no cifras de laboratorio sobre espejo. En tiradas de hasta 30–40 metros, el error habitual en pruebas de campo se mantiene por debajo de 1 mm.",
+        "El sensor de inclinación de 360° abre un abanico completo de mediciones indirectas: distancia horizontal real salvando vehículos o vallas, altura de fachadas inaccesibles mediante seguimiento de altura (sin ni siquiera recibir rebote láser en el punto más alto del edificio) y cálculo de pendientes de cubiertas o rampas en grados y porcentaje."
+      ],
+      "callout": {
+        "label": "Uso obligado de trípode a más de 60 metros",
+        "text": "A 100 metros de distancia, un temblor de apenas 0,5° en la mano desplaza el punto láser casi un metro sobre la fachada. Para aprovechar el alcance real de 200 m del LD 520, monta el equipo sobre un trípode con rosca de 1/4\" y activa el temporizador de disparo."
+      }
+    },
+    {
+      "id": "funciones-calculadora-y-bluetooth",
+      "heading": "Funciones de cálculo integradas y conectividad Bluetooth 4.0",
+      "level": 2,
+      "paragraphs": [
+        "Además de áreas, volúmenes y los modos de Pitágoras simples y dobles, el LD 520 incluye medición de trapecios para calcular rápidamente la superficie de faldones de tejado inclinados o buhardillas, función de replanteo para marcar distancias repetitivas en pilares y una calculadora integrada que opera directamente con los valores recién medidos.",
+        "Mediante Bluetooth Smart 4.0 envía las cotas directamente a la aplicación gratuita Stabila Measures (iOS y Android), permitiendo incrustar las medidas sobre fotografías de la obra o croquis de planta. No es tan visual como el ecosistema MeasureOn de Bosch en planos complejos, pero cumple con solvencia para documentar visitas de obra y presupuestos."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí es el Stabila LD 520 y cuándo elegir alternativa",
+      "level": 2,
+      "paragraphs": [
+        "El Stabila LD 520 tiene todo el sentido del mundo para técnicos que miden en exteriores de forma habitual (rehabilitación de fachadas, estructuras metálicas, cubiertas, peritajes y tasaciones de naves industriales) y prefieren un equipo robusto alimentado por pilas AA estándar frente a baterías internas selladas.",
+        "Por el contrario, si el 90 % de tus mediciones son interiores de viviendas por debajo de 40 metros, pagar por una cámara 4× y 200 metros de alcance es innecesario: un modelo de interior con haz verde como el Bosch GLM 50-27 CG será más rápido, más barato y más cómodo en el bolsillo."
+      ],
+      "bullets": [
+        "Cómpralo si: necesitas ±1,0 mm real hasta 200 m, mides cubiertas o fachadas a pleno sol y valoras usar pilas AA intercambiables.",
+        "Elige el Leica DISTO D5 si: trabajas bajo lluvia intensa (IP65) y quieres disparo por gestos y pantalla IPS de última generación.",
+        "Elige el Bosch GLM 150-27 C si: te bastan 150 m, quieres ahorrar más de 130 € y ya trabajas con MeasureOn."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un distanciómetro de 200 m con cámara",
+    "paragraphs": [
+      "Un distanciómetro con visor digital solo despliega todo su potencial si se acompaña de una placa reflectante (tarjeta diana) para disparos por encima de 80 metros sobre superficies oscuras o rugosas, y de un trípode ligero con cabezal fluido que permita ajustar la retícula milímetro a milímetro.",
+      "Verifica también si el kit que vas a adquirir incluye la funda de cinturón, la correa de muñeca y las pilas, y comprueba la compatibilidad de la app Stabila Measures con tu flujo de exportación habitual (PDF, CSV o imagen acotada)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Stabila LD 520 alcanza los 200 metros sin placa reflectante?",
+      "answer": "Sobre superficies claras y con luz moderada puede superar los 100–130 metros sin placa. Para alcanzar el límite certificado de 200 metros bajo sol intenso o sobre ladrillo oscuro, es necesario utilizar la placa de puntería reflectante."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables NiMH AA en el Stabila LD 520?",
+      "answer": "Sí, admite tanto pilas alcalinas AA de 1,5 V como acumuladores recargables NiMH de 1,2 V de buena capacidad, ofreciendo varios miles de mediciones por juego."
+    },
+    {
+      "question": "¿Tiene rosca para trípode el Stabila LD 520?",
+      "answer": "Sí, incorpora rosca metálica estándar de 1/4\" en la parte trasera/inferior del cuerpo para montarlo en cualquier trípode fotográfico o topográfico ligero, además de temporizador de retardo."
+    },
+    {
+      "question": "¿Cuál es la principal diferencia entre el Stabila LD 520 y el Bosch GLM 150-27 C?",
+      "answer": "El Stabila LD 520 ofrece mayor alcance certificado (200 m frente a 150 m), mayor precisión (±1,0 mm frente a ±1,5 mm) y pilas AA intercambiables; el Bosch GLM 150-27 C ofrece una pantalla algo mayor con zoom 8× y un precio inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

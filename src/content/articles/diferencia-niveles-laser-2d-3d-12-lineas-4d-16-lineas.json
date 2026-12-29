@@ -1,0 +1,192 @@
+{
+  "id": 50,
+  "slug": "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Diferencia entre Nivel Láser 2D, 3D (12 Líneas) y 4D (16 Líneas)",
+  "metaDescription": "Qué planos proyecta exactamente cada formato y por qué el 4D añade una línea inferior a ras de suelo decisiva para soladores.",
+  "primaryKeyword": "diferencia nivel laser 2d 3d y 4d 16 lineas",
+  "secondaryKeywords": [
+    "diferencia nivel laser 2d 3d y 4d 16 lineas guia",
+    "diferencia nivel laser 2d 3d y 4d 16 lineas trucos obra",
+    "diferencia nivel laser 2d 3d y 4d 16 lineas paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver diferencia nivel laser 2d 3d y 4d 16 lineas con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar B03CG",
+    "Huepar S04CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa de Formatos",
+    "range": "25–45 m (60 m receptor)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "Planos 360° (2D / 3D / 4D)",
+    "powerSource": "Li-Ion recargable / AA"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre un nivel láser 2D, 3D y 4D está en el número de planos completos de 360° que proyectan: el 2D (8 líneas) emite un plano horizontal y uno vertical; el 3D (12 líneas) añade un segundo plano vertical a 90° para escuadrar estancias; y el 4D (16 líneas) incorpora un segundo plano horizontal inferior a 1–2 cm del suelo para solado y tarimas.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Huepar B03CG",
+      "badge": "Estándar 3D (12 Líneas)",
+      "bestFor": "Pladur, electricidad, alicatado y reformas integrales",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Verde Osram (12 líneas)",
+      "powerSpec": "Batería Li-Ion 5200 mAh USB-C",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "1 plano horizontal + 2 verticales 360°",
+        "Puerto de carga directa USB-C",
+        "Grado de protección IP54"
+      ],
+      "pros": [
+        "Cubre las seis caras de una habitación con una sola colocación",
+        "Escuadra tabiques a 90° en suelo y techo simultáneamente",
+        "Autonomía real de jornada completa con batería de 5200 mAh"
+      ],
+      "cons": [
+        "La línea horizontal inferior queda a unos 10–12 cm si va en torreta alta",
+        "No incluye plataforma elevadora para solado"
+      ],
+      "analysis": "El Huepar B03CG representa el formato 3D clásico de 12 líneas (cuatro caras por cada uno de sus tres conos emisores). Para tabiquería de pladur, paso de cotas de 1 metro y alicatado desde la segunda fila resulta más equilibrado y robusto que muchos 4D económicos, ya que lleva un diodo menos y consume menos batería.",
+      "queryES": "Huepar B03CG Nivel Laser 3D",
+      "queryUS": "Huepar B03CG 3D Green Laser Level"
+    },
+    {
+      "name": "Huepar S04CG",
+      "badge": "Referencia 4D (16 Líneas)",
+      "bestFor": "Soladores, colocadores de tarima y zócalos a ras de suelo",
+      "rangeSpec": "20 m (40 m con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "4×360° Verde Osram (16 líneas)",
+      "powerSpec": "Batería Li-Ion 2600 mAh + 4× AA",
+      "priceRange": "195–240 €/$",
+      "keySpecs": [
+        "2 planos horizontales + 2 verticales 360°",
+        "Pantalla LCD con nivel de batería e inclinación",
+        "Base elevadora metálica y mando Bluetooth"
+      ],
+      "pros": [
+        "Torreta inferior capaz de proyectar a apenas 1,5 cm del pavimento",
+        "Permite controlar niveles de mortero autonivelante y primera hilada de azulejo",
+        "Incluye plataforma elevadora de tijera en el maletín"
+      ],
+      "cons": [
+        "Mayor consumo eléctrico cuando trabajan los cuatro diodos a la vez",
+        "Más volumen y peso en la base que un 3D convencional"
+      ],
+      "analysis": "El Huepar S04CG añade un cuarto cono emisor en la parte baja del chasis para proyectar un plano horizontal a ras de suelo. Esta característica marca la diferencia cuando necesitas nivelar rastreles de tarima, comprobar planimetría de recrecidos o arrancar un alicatado desde la primera pieza sin listón de apoyo.",
+      "queryES": "Huepar S04CG Nivel Laser 4D",
+      "queryUS": "Huepar S04CG 4D Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-llaman-8-12-y-16-lineas",
+      "heading": "Por qué se habla de 8, 12 y 16 líneas si solo ves 2, 3 o 4 planos",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura comercial de 8, 12 y 16 líneas suele generar confusión entre quienes pasan de un nivel de líneas cruzadas convencional a un equipo 360°. Cada torreta con espejo cónico proyecta un plano continuo alrededor de toda la habitación; los fabricantes cuentan ese anillo cerrado como cuatro líneas, una por cada pared o superficie que corta (suelo, pared izquierda, techo y pared derecha).",
+        "Por tanto, un láser 2D tiene 2 torretas de 360° (8 líneas), un láser 3D cuenta con 3 torretas de 360° (12 líneas) y un láser 4D monta 4 torretas de 360° (16 líneas). Todos ellos funcionan con péndulo autonivelante o sistema electrónico, pero cada plano extra multiplica las posibilidades de replanteo simultáneo sin mover el aparato."
+      ],
+      "bullets": [
+        "1 torreta horizontal 360° = 4 líneas (una por cada muro de la estancia).",
+        "1 torreta vertical 360° = 4 líneas (suelo, muro frontal, techo, muro trasero).",
+        "2 torretas verticales a 90° = forman una cruz exacta en el techo y otra en el suelo."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-2d-3d-4d",
+      "heading": "Comparativa técnica entre niveles láser 2D, 3D y 4D",
+      "level": 2,
+      "paragraphs": [
+        "Elegir más líneas no siempre significa trabajar mejor: cada diodo adicional incrementa el consumo de batería, el tamaño de la carcasa y el precio de calibración. En la siguiente tabla tienes el desglose real de planos y aplicaciones de cada formato."
+      ],
+      "table": {
+        "caption": "Diferencias reales de proyección y uso entre 2D, 3D y 4D",
+        "headers": ["Formato", "Torretas 360°", "Planos proyectados", "Escuadra 90°", "Uso principal en obra"],
+        "rows": [
+          ["2D (8 líneas)", "2 conos", "1 horizontal + 1 vertical", "No (solo 1 vertical)", "Pintura, mobiliario, zócalos y una alineación"],
+          ["3D (12 líneas)", "3 conos", "1 horizontal + 2 verticales", "Sí (suelo, techo y muros)", "Pladur, tabiquería, falsos techos y electricidad"],
+          ["4D (16 líneas)", "4 conos", "2 horizontales + 2 verticales", "Sí (suelo, techo y muros)", "Solado, tarimas, recrecidos y alicatado integral"]
+        ]
+      }
+    },
+    {
+      "id": "que-aporta-el-3d-frente-al-2d",
+      "heading": "Qué resuelve un 3D de 12 líneas que no puede hacer un 2D",
+      "level": 2,
+      "paragraphs": [
+        "Un láser 2D de 8 líneas resulta muy práctico para trazar un nivel horizontal alrededor de toda una habitación o para aplomar una única pared. Sin embargo, en cuanto necesitas levantar un tabique de pladur en ángulo recto respecto a un muro maestro o replantear las esquinas de una cocina, un 2D te obliga a usar escuadra manual o girar el aparato perdiendo la referencia.",
+        "El láser 3D incorpora dos planos verticales perpendiculares entre sí que se cruzan formando exactamente 90 grados tanto en el techo como en el suelo (plomada). Esa cruz inferior permite trasladar instantáneamente un punto del suelo al techo sin plomada de cordel, algo imprescindible al fijar canales superiores e inferiores en tabiquería seca."
+      ],
+      "callout": {
+        "label": "Dato práctico de pladur",
+        "text": "Con un 3D de 12 líneas puedes colocar la torreta vertical pegada a la pared existente a 1,5 cm de distancia y proyectar el plano paralelo para comprobar en segundos si el muro antiguo está desplomado antes de atornillar los montantes."
+      }
+    },
+    {
+      "id": "la-ventaja-decisiva-del-4d-ras-de-suelo",
+      "heading": "Por qué el 4D (16 líneas) cambia el trabajo de soladores y alicatadores",
+      "level": 2,
+      "paragraphs": [
+        "En los niveles 3D convencionales, el plano horizontal suele salir de una torreta situada en la parte superior del cuerpo del láser, a unos 10 o 14 centímetros de altura respecto a la base. Si apoyas el equipo directamente en el suelo para comprobar desniveles de un forjado o nivelar rastreles, el haz pasa demasiado alto como para leer con comodidad pequeñas variaciones milimétricas.",
+        "Los niveles 4D solucionan ese problema ubicando una de sus dos torretas horizontales en la parte más baja de la carcasa, proyectando una línea continua a apenas 1,2–2 centímetros del pavimento. Si además lo montas sobre la base elevadora de tijera que suelen incluir, puedes subir o bajar milímetro a milímetro ese plano rasante para nivelar pasta autonivelante, gres porcelánico de gran formato o platos de ducha de obra."
+      ],
+      "bullets": [
+        "Comprobación directa de planimetría del forjado sin agacharse con flexómetros largos.",
+        "Arranque de alicatado desde la primera hilada inferior sin necesidad de clavar reglas de madera.",
+        "Uso simultáneo del plano inferior para suelo y el superior para falso techo o cota de mecanismos."
+      ]
+    },
+    {
+      "id": "cuando-no-compensa-comprar-un-4d",
+      "heading": "Cuándo conviene elegir un 3D frente a un 4D",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el 4D parezca superior sobre el papel por tener cuatro líneas más, no siempre es la compra más inteligente. Si tu trabajo diario consiste en montar falsos techos, instalar muebles de cocina, tirar rozas eléctricas o levantar tabiques de cartón-yeso, rara vez aprovecharás la torreta inferior a ras de suelo.",
+        "Además, los equipos 3D profesionales de marcas como Bosch (GLL 3-80 CG) o Dewalt priorizan la protección frente a caídas y polvo IP54/IP65 con carcasas engomadas muy compactas. Una torreta inferior muy expuesta en la base es más vulnerable a golpes accidentales con escombros o polvo fino de obra si trabajas habitualmente en rehabilitación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para acertar entre 2D, 3D y 4D",
+    "paragraphs": [
+      "Elige un 2D (8 líneas) únicamente si buscas presupuesto ajustado para decoración, pintura o colocación de muebles sin necesidad de escuadrar tabiques a 90°.",
+      "Apuesta por un 3D (12 líneas) como herramienta todo terreno de obra y reforma: es el estándar en pladur, fontanería, electricidad y carpintería. Reserva el 4D (16 líneas) para trabajos intensivos de solado, morteros autonivelantes y colocación de tarima."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un láser 4D es más preciso que un 3D?",
+      "answer": "No necesariamente. La precisión depende de la calidad del péndulo y la óptica de cada fabricante, no del número de líneas. Tanto un buen 3D como un 4D suelen ofrecer ±0,2 a ±0,3 mm por metro."
+    },
+    {
+      "question": "¿Se pueden apagar las líneas que no necesito para ahorrar batería?",
+      "answer": "Sí. Todos los niveles 2D, 3D y 4D permiten encender y apagar de forma independiente los planos horizontales y verticales mediante botones dedicados o mando a distancia."
+    },
+    {
+      "question": "¿Para qué sirve el segundo plano horizontal superior en un 4D?",
+      "answer": "Te permite trabajar en dos cotas a la vez sin mover el trípode: por ejemplo, el haz inferior controla la nivelación del suelo o rodapié mientras el haz superior marca la altura de los interruptores o el replanteo de un techo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

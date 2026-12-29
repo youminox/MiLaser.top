@@ -1,0 +1,191 @@
+{
+  "id": 59,
+  "slug": "diferencia-roscas-1-4-y-5-8-niveles-tripodes-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Roscas de 1/4\"-20 vs 5/8\"-11 en Niveles y Trípodes Láser",
+  "metaDescription": "Guía definitiva de compatibilidad mecánica para saber si tu trípode fotográfico sirve para tu nivel láser o necesitas adaptador.",
+  "primaryKeyword": "diferencia rosca 1/4 y 5/8 nivel laser tripode",
+  "secondaryKeywords": [
+    "diferencia rosca 1/4 y 5/8 nivel laser tripode guia",
+    "diferencia rosca 1/4 y 5/8 nivel laser tripode trucos obra",
+    "diferencia rosca 1/4 y 5/8 nivel laser tripode paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver diferencia rosca 1/4 y 5/8 nivel laser tripode con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch BT 150",
+    "Huepar LP36"
+  ],
+  "laserSpecBadge": {
+    "category": "Fijación y Roscas UNC",
+    "range": "1/4\"-20 y 5/8\"-11",
+    "precision": "Estándar UNC ANSI B1.1",
+    "beamType": "Compatibilidad Universal",
+    "powerSource": "Mecánico / Adaptador"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La rosca de 1/4\"-20 (6,35 mm de diámetro y 20 hilos por pulgada) es el estándar fotográfico que usan los niveles láser de líneas ligeros y trípodes compactos. La rosca de 5/8\"-11 (15,87 mm y 11 hilos por pulgada) es el estándar topográfico y de obra pesada para niveles rotativos, receptores de obra y puntales telescópicos robustos. Si no coinciden, un adaptador metálico macho-hembra resuelve la unión.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch BT 150",
+      "badge": "Trípode Ligero 1/4\"",
+      "bestFor": "Niveles láser de líneas y medidores en interiores con rosca 1/4\"-20",
+      "rangeSpec": "55 cm – 157 cm",
+      "precisionSpec": "Nivel esférico integrado",
+      "beamSpec": "Rosca macho 1/4\"-20",
+      "powerSpec": "Aluminio 1,3 kg",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Rosca estándar 1/4\"-20",
+        "Columna de cremallera",
+        "Patas de goma antideslizantes"
+      ],
+      "pros": [
+        "Muy ligero para subir y bajar escaleras en reformas",
+        "Ajuste fino de altura mediante manivela sin desplazar las patas"
+      ],
+      "cons": [
+        "No admite directamente niveles rotativos con rosca 5/8\"-11 sin adaptador",
+        "Poco peso propio para exteriores con viento fuerte"
+      ],
+      "analysis": "El Bosch BT 150 es la referencia clásica cuando trabajas con niveles de líneas cruzadas o láseres 360° compactos equipados con rosca de 1/4\"-20. Su peso de 1,3 kg y su columna central con cremallera permiten clavar la cota exacta en tabiquería de pladur o mobiliario de cocina sin cargar con un trípode topográfico pesado. Si necesitas montar un equipo con base 5/8\"-11, conviene saber que su cabezal está pensado para cargas ligeras.",
+      "queryES": "Bosch Professional BT 150 Tripode",
+      "queryUS": "Bosch BT150 Compact Tripod"
+    },
+    {
+      "name": "Huepar LP36",
+      "badge": "Puntal Doble Rosca",
+      "bestFor": "Trabajos de techo y suelo con soporte deslizante compatible con 1/4\" y 5/8\"",
+      "rangeSpec": "Hasta 3,7 m",
+      "precisionSpec": "Muelle de compresión",
+      "beamSpec": "1/4\"-20 + Adaptador 5/8\"-11",
+      "powerSpec": "Aluminio revestido",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Incluye rosca 1/4\"-20 y adaptador 5/8\"-11",
+        "Ajuste fino de altura en el carro",
+        "Base con pedal de apriete"
+      ],
+      "pros": [
+        "Viene listo para ambos estándares de rosca sin compras extra",
+        "Ocupa mínima superficie en pasillos estrechos"
+      ],
+      "cons": [
+        "Requiere techo firme para anclarse por presión",
+        "Más lento de reubicar que un trípode si cambias de estancia cada cinco minutos"
+      ],
+      "analysis": "El puntal Huepar LP36 resuelve de fábrica el dilema entre 1/4\"-20 y 5/8\"-11 al incorporar en su plataforma deslizante el perno de 1/4\" junto con un casquillo adaptador roscado a 5/8\"-11. Esto permite alternar entre un láser de líneas ligero y un equipo 3D pesado con base magnética o receptor sin holguras mecánicas.",
+      "queryES": "Huepar LP36 Puntal Telescopico Nivel Laser",
+      "queryUS": "Huepar LP36 Telescoping Pole Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nomenclatura-unc-que-significan-los-numeros",
+      "heading": "Qué significan exactamente 1/4\"-20 y 5/8\"-11",
+      "level": 2,
+      "paragraphs": [
+        "En la industria de la medición láser, las roscas no siguen el sistema métrico decimal (como M6 o M10), sino la norma estadounidense UNC (Unified National Coarse). La primera cifra expresa el diámetro exterior del perno en pulgadas y la segunda indica el número de hilos o filetes de rosca que caben en una pulgada lineal.",
+        "Así, un tornillo de 1/4\"-20 mide un cuarto de pulgada de diámetro (6,35 mm) y tiene un paso de 20 hilos por pulgada. Es exactamente la misma rosca que llevan las cámaras réflex, los trípodes de fotografía y la mayoría de niveles láser de líneas cruzadas. Por el contrario, una rosca de 5/8\"-11 tiene un diámetro de 15,87 mm y solo 11 hilos por pulgada: un filete mucho más grueso, profundo y resistente al cizallamiento en obra."
+      ],
+      "bullets": [
+        "1/4\"-20 UNC: diámetro nominal 6,35 mm, paso de 1,27 mm entre crestas.",
+        "5/8\"-11 UNC: diámetro nominal 15,87 mm, paso de 2,31 mm entre crestas.",
+        "No intentes forzar nunca una rosca métrica (M6 o M16) en un nivel láser: los pasos son incompatibles y destruirás el inserto de latón."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-roscas-laser",
+      "heading": "Comparativa técnica de ambas roscas en obra",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un trípode o un soporte magnético nuevo, conviene comprobar qué tipo de hembra trae la base de tu nivel láser y qué carga máxima soporta cada estándar."
+      ],
+      "table": {
+        "caption": "Diferencias mecánicas y de aplicación entre roscas de 1/4\"-20 y 5/8\"-11",
+        "headers": ["Parámetro", "Rosca 1/4\"-20 UNC", "Rosca 5/8\"-11 UNC"],
+        "rows": [
+          ["Diámetro exterior", "6,35 mm (1/4\")", "15,87 mm (5/8\")"],
+          ["Hilos por pulgada (TPI)", "20 hilos (paso fino)", "11 hilos (paso grueso)"],
+          ["Equipos habituales", "Láseres de líneas, puntos, medidores", "Niveles rotativos, 3D pesados, teodolitos"],
+          ["Soportes nativos", "Trípodes fotográficos, pinzas, bases ligeras", "Trípodes topográficos de aluminio/madera"],
+          ["Carga segura en obra", "Hasta ~2,5 kg en estático", "Más de 10 kg con vibración o viento"],
+          ["Resistencia al polvo y arena", "Media (hilo fino se atasca con yeso)", "Alta (hilo grueso fácil de limpiar)"]
+        ]
+      }
+    },
+    {
+      "id": "cuando-sirve-un-tripode-fotografico",
+      "heading": "Cuándo sirve un trípode fotográfico para tu nivel láser",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un nivel láser compacto de líneas cruzadas (como un Bosch GLL 2-15, un Huepar 901CG o un DeWalt DW088K) que pesa entre 400 y 900 gramos, tu trípode de fotografía con rosca de 1/4\"-20 es mecánicamente compatible. Puedes enroscarlo directamente en la zapata rápida y trabajar en interiores sin gastar dinero extra.",
+        "Sin embargo, los trípodes fotográficos económicos presentan dos limitaciones claras en obra. La primera es la zapata de plástico con corcho o goma blanda: si el nivel láser tiene un péndulo sensible o un motor 360° pesado, el cabezal de bola puede ceder ligeramente tras unos minutos y desnivelar la referencia respecto al suelo. La segunda es la altura y el ajuste fino: en alicatado o colocación de enchufes, una columna central con cremallera y manivela (como la de los trípodes específicos de construcción) resulta mucho más precisa que deslizar un tubo a mano."
+      ],
+      "callout": {
+        "label": "Truco de obra",
+        "text": "Si usas un trípode fotográfico con zapata rápida, aprieta bien el tornillo de 1/4\" con una moneda para que la goma de la zapata no haga efecto muelle y desplace el haz cuando toques el interruptor del láser."
+      }
+    },
+    {
+      "id": "por-que-equipos-360-y-rotativos-usan-5-8",
+      "heading": "Por qué los láseres 360° avanzados y rotativos exigen 5/8\"-11",
+      "level": 2,
+      "paragraphs": [
+        "Muchos niveles láser 3x360° modernos incorporan doble rosca en su base (una de 1/4\"-20 y otra de 5/8\"-11) o bien vienen directamente con 5/8\"-11 en el soporte magnético incluido. El motivo no es capricho del fabricante: en exterior, un nivel rotativo trabaja sobre un trípode topográfico de patas anchas sometido a ráfagas de viento y vibraciones de maquinaria.",
+        "Un perno de 1/4\" sometido a brazo de palanca con un equipo de 2 kg puede doblarse o partirse si alguien tropieza con una pata del trípode. Además, el hilo grueso de 5/8\"-11 permite enroscar y desenroscar el instrumento con guantes de trabajo puestos, incluso cuando el perno está manchado de polvo de cemento o barro."
+      ]
+    },
+    {
+      "id": "como-usar-adaptadores-sin-perder-estabilidad",
+      "heading": "Adaptadores de 1/4\" a 5/8\" y viceversa: cómo elegirlos bien",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tu trípode tiene perno de 5/8\"-11 (por ejemplo, un trípode topográfico robusto que ya tienes en la furgoneta) y tu nivel láser solo tiene hembra de 1/4\"-20, necesitas un adaptador reductor de 5/8\"-11 hembra a 1/4\"-20 macho. Si ocurre al revés —tienes un trípode ligero de 1/4\"-20 y un soporte con rosca de 5/8\"-11—, necesitas un casquillo ampliador de 1/4\"-20 hembra a 5/8\"-11 macho.",
+        "Evita los adaptadores baratos de aluminio anodizado muy fino o plástico: con el apriete repetido se pasan de rosca o quedan con holgura axial. Busca siempre adaptadores mecanizados en latón macizo o acero inoxidable con moleteado exterior para poder sujetarlos con unos alicates si se quedan bloqueados en la base del láser."
+      ],
+      "bullets": [
+        "Adaptador 5/8\" hembra a 1/4\" macho: ideal para montar láseres ligeros sobre trípodes topográficos pesados.",
+        "Adaptador 1/4\" hembra a 5/8\" macho: útil solo para acoplar soportes ligeros o receptores, nunca para colgar un rotativo pesado de un trípode fotográfico endeble.",
+        "Comprueba la longitud del perno macho: si es demasiado largo, hará tope en el fondo de la rosca del láser antes de apoyar la base, dejando el equipo bailando."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo poner un nivel láser rotativo en un trípode fotográfico usando un adaptador?",
+      "answer": "Mecánicamente es posible con un adaptador de 1/4\"-20 hembra a 5/8\"-11 macho, pero no es recomendable. Un nivel rotativo pesa entre 1,8 y 3 kg y genera vibraciones por el giro del cabezal; la mayoría de trípodes fotográficos flexan y pierden la horizontalidad o pueden volcar con una ráfaga de viento."
+    },
+    {
+      "question": "¿Cómo sé qué rosca tiene mi nivel láser si no tengo calibre?",
+      "answer": "Usa una prueba rápida con una moneda o tornillo común: un agujero de 1/4\"-20 tiene aproximadamente el grosor de un lápiz estándar (6,35 mm), mientras que en una rosca de 5/8\"-11 cabe holgadamente el dedo meñique (casi 16 mm de diámetro)."
+    },
+    {
+      "question": "¿Los adaptadores de rosca afectan a la precisión del nivel láser?",
+      "answer": "No afectan al sistema autonivelante interno siempre que el adaptador quede firme y sin cabeceo. El único riesgo de pérdida de precisión ocurre si la base del adaptador no asienta plana contra el trípode o si el nivel queda inclinado más allá de su rango de autonivelación (normalmente ±4°)."
+    },
+    {
+      "question": "¿Qué rosca llevan los soportes magnéticos en L?",
+      "answer": "Casi todos los soportes magnéticos de calidad incorporan ambos tamaños: el perno principal que sujeta el láser suele ser de 1/4\"-20 (o intercambiable), y en la parte inferior del soporte incluyen las dos roscas hembra (1/4\"-20 y 5/8\"-11) para montarlo sobre cualquier trípode o puntal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

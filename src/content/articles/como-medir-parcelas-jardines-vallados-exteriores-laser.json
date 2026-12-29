@@ -1,0 +1,198 @@
+{
+  "id": 106,
+  "slug": "como-medir-parcelas-jardines-vallados-exteriores-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Medir Jardines, Parcelas y Vallados con Distanciómetro",
+  "metaDescription": "Trucos de campo (estacas con cartulina blanca, medición al atardecer y triangulación de áreas) para medir fincas sin estación total.",
+  "primaryKeyword": "como medir un terreno o jardin con medidor laser",
+  "secondaryKeywords": [
+    "como medir un terreno o jardin con medidor laser guia",
+    "como medir un terreno o jardin con medidor laser trucos obra",
+    "como medir un terreno o jardin con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir un terreno o jardin con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar S120",
+    "Bosch GLM 100-25 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía Técnica de Medición en Exteriores",
+    "range": "15 – 120 m",
+    "precision": "±1,5 – 3,0 mm",
+    "beamType": "Rojo / Verde + Visor Digital",
+    "powerSource": "Li-Ion / Pilas AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir una parcela, jardín o vallado con medidor láser necesitas crear un punto de rebote físico en cada vértice (estaca con cartulina blanca o placa reflectante), apoyar el distanciómetro en trípode y disparar al atardecer o mediante visor digital con cámara. Dividiendo los linderos irregulares en triángulos obtienes la superficie exacta sin necesidad de estación total.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch GLM 100-25 C",
+      "badge": "Mejor con Visor Cámara",
+      "bestFor": "Medir linderos de hasta 100 metros a pleno sol sin buscar el punto rojo",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 650 nm + Cámara 5 MP",
+      "powerSpec": "3× AA (o batería Li-Ion BA 3.7V)",
+      "priceRange": "240–280 €/$",
+      "keySpecs": [
+        "Visor digital con retícula y zoom",
+        "Protección IP54",
+        "Bluetooth MeasureOn"
+      ],
+      "pros": [
+        "Permite apuntar a una estaca a 60 m viendo la cruz en pantalla aunque no veas el punto",
+        "Carcasa robusta y pantalla IPS legible bajo luz intensa"
+      ],
+      "cons": [
+        "Precio muy superior al de un medidor doméstico estándar"
+      ],
+      "analysis": "El Bosch GLM 100-25 C resuelve el principal problema de medir jardines: a más de 15 metros al sol el ojo humano deja de ver el punto láser. Su cámara con zoom digital muestra en pantalla exactamente dónde apunta el haz sobre la estaca o el poste del vallado.",
+      "queryES": "Bosch GLM 100-25 C",
+      "queryUS": "Bosch GLM100-25C laser measure with camera"
+    },
+    {
+      "name": "Huepar S120",
+      "badge": "Largo Alcance Económico",
+      "bestFor": "Fincas grandes medidas al atardecer o con placa reflectante",
+      "rangeSpec": "120 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AA NiMH recargables USB-C",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Alcance nominal de 120 m",
+        "Inclinómetro digital integrado",
+        "Rosca de trípode 1/4"
+      ],
+      "pros": [
+        "Incluye sensor de ángulo para corregir mediciones en terrenos con pendiente",
+        "Precio accesible para uso puntual en cerramientos y césped"
+      ],
+      "cons": [
+        "Sin cámara visor: requiere trabajar con poca luz solar o gafas/placa reflectante"
+      ],
+      "analysis": "Si no quieres invertir en un modelo con cámara, el Huepar S120 ofrece 120 metros de alcance nominal y sensor de inclinación por una fracción del precio. Usado sobre trípode a última hora de la tarde contra una cartulina blanca clavada en el lindero, ofrece lecturas estables para presupuestar vallas o riego.",
+      "queryES": "Huepar S120 medidor laser",
+      "queryUS": "Huepar S120 393ft laser distance meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-medidor-laser-en-jardin",
+      "heading": "Por qué falla un medidor láser común en exteriores y cómo solucionarlo",
+      "level": 2,
+      "paragraphs": [
+        "Un distanciómetro está diseñado para que el fotodiodo receptor lea el haz reflejado sobre una pared. En un jardín abierto no hay paredes: si apuntas hacia un seto oscuro, malla metálica o el horizonte vacío, el láser se dispersa y la pantalla devuelve un error de señal. Además, la radiación solar satura el sensor óptico e impide ver el punto rojo más allá de 8 o 10 metros.",
+        "Para superar ambas limitaciones sin alquilar equipo topográfico hay que aplicar tres reglas de campo: fabricar un blanco de alto contraste en cada esquina, estabilizar el medidor sobre un trípode o poste fijo, y elegir la franja horaria adecuada."
+      ],
+      "bullets": [
+        "Usa placas reflectantes específicas o una simple cartulina blanca mate tamaño A4 sujeta con pinzas a una estaca.",
+        "Evita apuntar a través de ramas, hojas o alambres de espino que intercepten parcialmente el haz.",
+        "Si el terreno supera los 20 metros y tu medidor no tiene cámara, trabaja al amanecer o durante los 30 minutos previos al anochecer."
+      ]
+    },
+    {
+      "id": "preparacion-estacas-y-material-campo",
+      "heading": "Material necesario y preparación de los vértices del terreno",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar a disparar cotas, recorre el perímetro de la parcela e identifica todos los quiebros del lindero o del futuro vallado. Clava una estaca de madera, varilla de ferralla o piqueta de camping exactamente en cada vértice.",
+        "Coloca en la parte superior de cada estaca una tabla pequeña o cartulina rígida blanca orientada perpendicularmente hacia el punto desde donde vas a medir. Mantener todos los blancos a una altura similar (por ejemplo, a 1,10 metros del suelo, la altura cómoda de un trípode fotográfico) evita tener que agacharse o medir en diagonal."
+      ],
+      "table": {
+        "caption": "Condiciones reales de alcance en exteriores según equipamiento",
+        "headers": [
+          "Escenario de medición",
+          "Alcance fiable (Láser sin cámara)",
+          "Alcance fiable (Con visor cámara)",
+          "Accesorio recomendado"
+        ],
+        "rows": [
+          [
+            "Sol intenso de mediodía sobre madera oscura",
+            "5 – 10 m",
+            "40 – 70 m",
+            "Placa reflectante roja/verde + trípode"
+          ],
+          [
+            "Día nublado sobre cartulina blanca A4",
+            "18 – 35 m",
+            "80 – 100 m",
+            "Trípode ligero + cartulina mate"
+          ],
+          [
+            "Atardecer o sombra completa sobre placa reflectante",
+            "50 – 80 m",
+            "100 – 120 m",
+            "Trípode + nivel de burbuja"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "triangulacion-parcelas-irregulares",
+      "heading": "Paso a paso: cómo calcular la superficie de parcelas irregulares por triangulación",
+      "level": 2,
+      "paragraphs": [
+        "Muy pocas fincas o jardines son rectángulos perfectos; casi siempre tienen esquinas en chaflán, linderos curvos o ángulos distintos de 90°. Multiplicar largo por ancho en un terreno trapezoidal genera errores de decenas de metros cuadrados al pedir césped en tepes, grava o solera de hormigón.",
+        "La técnica más exacta con un distanciómetro es la triangulación mediante la fórmula de Herón. Dibuja un croquis rápido en papel numerando los vértices (A, B, C, D...) y mide no solo los lados del perímetro, sino también las diagonales internas que dividen el polígono en triángulos."
+      ],
+      "bullets": [
+        "1. Mide los cuatro lados exteriores del tramo (por ejemplo, A-B, B-C, C-D y D-A) disparando siempre desde la base del trípode centrada sobre la estaca.",
+        "2. Mide una diagonal (por ejemplo, A-C) para dividir el cuadrilátero en dos triángulos independientes: ABC y ACD.",
+        "3. Introduce los tres lados de cada triángulo en una calculadora online de fórmula de Herón (o app CAD gratuita) y suma ambas áreas para obtener los metros cuadrados reales.",
+        "4. Si hay un tramo curvo en un jardín, coloca estacas cada 2 o 3 metros siguiendo la curva y traza triángulos consecutivos desde un punto fijo central."
+      ],
+      "callout": {
+        "label": "Corrección de pendientes en terrenos inclinados",
+        "text": "En planos catastrales y presupuestos de vallado horizontal manda la distancia proyectada en horizontal, no la distancia inclinada siguiendo la cuesta. Si tu parcela tiene desnivel apreciable, activa el modo de medición horizontal indirecta (inclinómetro integrado) para que el láser reste automáticamente el ángulo de la pendiente."
+      }
+    },
+    {
+      "id": "medicion-vallados-y-desniveles",
+      "heading": "Cómo replantear postes de vallado y calcular metros lineales de malla",
+      "level": 2,
+      "paragraphs": [
+        "Para pedir rollos de malla de simple torsión o paneles rígidos electrosoldados, el procedimiento es más directo que el cálculo de áreas. Basta con medir tramo recto a tramo recto entre vértices utilizando la función de suma continua (+) que incorporan la mayoría de distanciómetros.",
+        "Si además quieres marcar dónde irá cada poste intermedio cada 2,50 metros sin arrastrar una cinta métrica que se engancha en la maleza, activa la función de replanteo (Stake-out) si tu equipo la incluye, o bien usa la medición continua apoyado en un extremo mientras un ayudante desplaza una tabla blanca por la línea marcada con cuerda de albañil hasta que la pantalla indique 2,50 m, 5,00 m y 7,50 m."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un medidor láser verde barato para medir una finca de 50 metros a plena luz?",
+      "answer": "El láser verde se ve algo mejor que el rojo entre 5 y 12 metros, pero a 50 metros bajo sol directo tampoco verás el punto a simple vista. Para medir 50 metros a mediodía necesitas obligatoriamente un distanciómetro con cámara visor digital (como el Bosch GLM 100-25 C o Leica Disto X4), o bien esperar al anochecer."
+    },
+    {
+      "question": "¿Es más preciso el láser o la rueda de medir (odómetro) en un jardín?",
+      "answer": "En terrenos con hierba alta, piedras, tocones o pendiente irregular, la rueda odómetro rebota y acumula errores de varios metros en cada tramo. El láser mide en línea recta por el aire sin verse afectado por baches ni maleza, siempre que haya línea visual despejada entre estacas."
+    },
+    {
+      "question": "¿Cómo mido si hay árboles o setos en medio de la diagonal?",
+      "answer": "Si un árbol bloquea la diagonal principal, coloca una estaca auxiliar intermedia en un punto despejado visible desde ambos extremos y divide el polígono en tres triángulos más pequeños en lugar de dos."
+    },
+    {
+      "question": "¿Qué tolerancia de error es aceptable al medir un terreno con distanciómetro?",
+      "answer": "Para presupuestos de jardinería, riego, soleras o vallados, un error acumulado de ±1 a 3 centímetros en un tramo de 40 metros es despreciable frente al margen de seguridad del material (5-10%). Para segregaciones legales o disputas de lindes catastrales siempre se requiere levantamiento topográfico visado con GPS RTK o estación total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 274,
+  "slug": "es-recomendable-calibrar-tornillos-pendulo-nivel-laser-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "¿Se Puede Calibrar un Nivel Láser en Casa Ajustando el Péndulo?",
+  "metaDescription": "Riesgos reales de abrir la carcasa, pérdida de sellado IP54/IP65 y cuándo merece la pena el ajuste manual frente al servicio técnico.",
+  "primaryKeyword": "como calibrar un nivel laser en casa tornillos",
+  "secondaryKeywords": [
+    "como calibrar un nivel laser en casa tornillos guia",
+    "como calibrar un nivel laser en casa tornillos trucos obra",
+    "como calibrar un nivel laser en casa tornillos paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como calibrar un nivel laser en casa tornillos con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar B03CG",
+    "Cigman CM-701"
+  ],
+  "laserSpecBadge": {
+    "category": "Mantenimiento y Calibración",
+    "range": "Banco de 10 m",
+    "precision": "Tolerancia ±0,3 mm/m",
+    "beamType": "Péndulo con contrapesos",
+    "powerSource": "Ajuste mecánico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Técnicamente es posible recalibrar un nivel láser en casa girando los tornillos de contrapeso del péndulo interno, pero no es recomendable si el equipo está en garantía o cuenta con certificación IP54/IP65. Abrir la carcasa rompe las juntas de estanqueidad frente al polvo de obra y, sin un colimador óptico, un cuarto de vuelta excesivo puede corregir un eje pero desviar el plano perpendicular.",
+  "comparisonTable": {
+    "caption": "Calibración casera mediante tornillos vs. Servicio técnico oficial",
+    "headers": [
+      "Criterio",
+      "Ajuste casero de tornillos",
+      "Servicio técnico oficial (SAT)"
+    ],
+    "rows": [
+      [
+        "Coste económico",
+        "0 € (solo herramienta Torx / Allen)",
+        "60–140 € según marca y modelo"
+      ],
+      [
+        "Garantía y sellado IP",
+        "Anula garantía y compromete juntas IP54/IP65",
+        "Mantiene garantía y reemplaza juntas estancas"
+      ],
+      [
+        "Precisión resultante",
+        "±0,5 a ±1,0 mm/m (prueba y error en pasillo)",
+        "±0,2 a ±0,3 mm/m en banco óptico certificado"
+      ],
+      [
+        "Riesgo de dañar el equipo",
+        "Alto (cables ultrafinos del diodo y roscas con fijador)",
+        "Nulo (repuestos originales disponibles)"
+      ],
+      [
+        "Cuándo compensa",
+        "Niveles económicos (<100 €) fuera de garantía",
+        "Equipos profesionales (>250 €) como Bosch, Leica o DeWalt"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar B03CG",
+      "badge": "Calibración Sencilla Fuera de Garantía",
+      "bestFor": "Usuarios de bricolaje y reformas que buscan un nivel 3×360° económico con buena base mecánica",
+      "rangeSpec": "25 m (50 m receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Láser Verde",
+      "powerSpec": "Batería Li-Ion 5200 mAh",
+      "priceRange": "130–160 €/$",
+      "keySpecs": [
+        "3 planos completos 360°",
+        "Puerto USB-C",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Excelente relación prestaciones-precio para tabiquería y alicatados",
+        "Batería de gran capacidad extraíble con carga directa USB-C"
+      ],
+      "cons": [
+        "Sin servicio de recalibración local en muchas ciudades (toca envío o sustitución)",
+        "Las juntas de goma requieren cuidado si se abre la carcasa"
+      ],
+      "analysis": "En niveles 3D de gama accesible como el Huepar B03CG, el coste de un servicio técnico externo puede acercarse al 70% del valor del aparato nuevo. Por eso muchos usuarios que sufren un golpe fuera de garantía optan por abrir la carcasa siguiendo el test de inversión de 180° como último recurso antes de desecharlo.",
+      "queryES": "Huepar B03CG nivel laser",
+      "queryUS": "Huepar B03CG Pro 3x360 Laser Level"
+    },
+    {
+      "name": "Cigman CM-701",
+      "badge": "Alternativa Económica 3D",
+      "bestFor": "Proyectos domésticos y reformas puntuales con presupuesto ajustado",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Láser Verde",
+      "powerSpec": "Batería Li-Ion 4000 mAh",
+      "priceRange": "110–140 €/$",
+      "keySpecs": [
+        "Mando a distancia incluido",
+        "4 niveles de brillo",
+        "Base magnética pivotante"
+      ],
+      "pros": [
+        "Incluye control remoto para encender planos sin tocar el nivel",
+        "Carcasa compacta con soporte magnético y maletín semirrígido"
+      ],
+      "cons": [
+        "Tolerancia algo más sensible a golpes fuertes que marcas de gama alta",
+        "No incluye alerta de impacto ni calibración electrónica"
+      ],
+      "analysis": "El Cigman CM-701 es otro ejemplo de nivel 3×360° muy popular en Amazon para reformas de viviendas. Si tras años de uso y fuera de garantía pierde el nivel horizontal por un golpe, un ajuste cuidadoso de sus tornillos de contrapeso puede devolverlo a la vida para trabajos de bricolaje no críticos.",
+      "queryES": "Cigman CM-701 nivel laser",
+      "queryUS": "Cigman CM-701 3x360 Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-sistema-de-tornillos-del-pendulo",
+      "heading": "Cómo funcionan los tornillos de calibración dentro del péndulo",
+      "level": 2,
+      "paragraphs": [
+        "En la gran mayoría de niveles láser autónomos de péndulo (a diferencia de los rotativos electrónicos con servomotores), la nivelación se consigue por pura gravedad. El bloque de diodos láser cuelga de un cardán con rodamientos en dos ejes (X e Y) y lleva unos pequeños tornillos de latón o acero en la base inferior del péndulo.",
+        "Esos tornillos actúan como contrapesos micrométricos. Al atornillar o desatornillar uno de ellos, desplazas el centro de gravedad del péndulo unos milímetros, inclinando el bloque óptico completo hasta que el haz proyectado vuelve a quedar paralelo al horizonte real."
+      ],
+      "bullets": [
+        "Eje frontal-trasero (cabeceo): corrige la caída de la línea hacia adelante o atrás.",
+        "Eje lateral (alabeo): corrige la inclinación de izquierda a derecha de la línea horizontal.",
+        "Tornillos de soporte de diodo: en algunos modelos, los diodos verticales tienen tornillos independientes que requieren llave Allen de 1,5 mm."
+      ]
+    },
+    {
+      "id": "riesgos-reales-de-abrir-la-carcasa-en-casa",
+      "heading": "Los 4 riesgos reales de abrir tu nivel láser en el taller doméstico",
+      "level": 2,
+      "paragraphs": [
+        "Antes de coger el destornillador Torx de seguridad, conviene saber qué puedes estropear en cuestión de segundos. Los fabricantes sellan los tornillos de la carcasa externa bajo pegatinas de garantía y aplican goma líquida o juntas tóricas en el perímetro para lograr el grado de protección IP54 o IP65.",
+        "Al separar las dos mitades de la carcasa, la junta de goma suele estirarse o pellizcarse al volver a cerrar, dejando una rendija invisible por donde entrará polvo de yeso y humedad en la siguiente obra. Además, los hilos de cobre que alimentan los diodos móviles del péndulo tienen el grosor de un cabello: un tirón mínimo al abrir la tapa los arranca de la placa base."
+      ],
+      "callout": {
+        "label": "Peligro de fijador de roscas",
+        "text": "Muchos fabricantes aplican laca selladora (tipo Loctite) sobre los tornillos de calibración en fábrica. Si fuerzas un tornillo bloqueado con una llave barata, pasarás la cabeza hexagonal y dejarás el péndulo inutilizable."
+      }
+    },
+    {
+      "id": "cuando-si-y-cuando-no-merece-la-pena",
+      "heading": "Cuándo merece la pena intentarlo y cuándo debes ir al servicio técnico",
+      "level": 2,
+      "paragraphs": [
+        "La regla económica es muy sencilla. Si tienes un nivel profesional de 300 a 600 euros (Bosch GLL, DeWalt, Leica Lino, Makita o Hilti), abrirlo en casa es un error: perderás el sellado IP, arruinarás la garantía si sigue vigente y difícilmente lograrás dejar ambos ejes (horizontal y vertical) dentro de ±0,2 mm/m. En estos equipos, un servicio técnico oficial lo ajusta en banco colimador y emite certificado.",
+        "Por el contrario, si posees un nivel chino de 80 a 130 euros comprado hace años, ya fuera de garantía, y el presupuesto de reparación externa iguala el precio de uno nuevo, intentar la calibración casera no tiene nada que perder y puede salvarte el equipo para bricolaje."
+      ]
+    },
+    {
+      "id": "precauciones-si-decides-ajustarlo-tu-mismo",
+      "heading": "Protocolo mínimo si decides ajustarlo por tu cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Si el equipo está fuera de garantía y asumes el riesgo, trabaja en un pasillo largo de al menos 6 a 8 metros con poca luz y usando gafas de protección o evitando mirar directamente al prisma abierto. Nunca ajustes los tornillos con el aparato en la mano: colócalo sobre un trípode firme con la carcasa semiabierta y usa el test de inversión de 180° entre dos paredes.",
+        "Realiza giros mínimos de un octavo o un cuarto de vuelta en el tornillo correspondiente al eje desviado, cierra temporalmente el bloque para que no haya corrientes de aire que muevan el péndulo y repite la medición de 180° hasta reducir el error por debajo de 2 mm en 5 metros. Al terminar, aplica una gota diminuta de esmalte de uñas en la cabeza del tornillo para que no se afloje con las vibraciones de la furgoneta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los niveles láser tienen un botón o modo de calibración electrónica sin abrirlos?",
+      "answer": "Algunos niveles rotativos de gama alta (para exterior y topografía) y ciertos modelos electrónicos con servomotores sí permiten calibrar el cero electrónico mediante combinaciones de botones. Sin embargo, los niveles de líneas cruzadas y 3D con péndulo gravitatorio no se pueden calibrar por software; solo admiten ajuste mecánico interno."
+    },
+    {
+      "question": "¿Por qué al corregir la línea horizontal se me desajusta el haz vertical?",
+      "answer": "Porque en la mayoría de niveles 3D los tres diodos comparten el mismo chasis de péndulo. Si inclinas el contrapeso para nivelar el eje horizontal, el conjunto entero bascula y altera también el ángulo de los planos verticales."
+    },
+    {
+      "question": "¿Cuánto cuesta calibrar un nivel láser en un servicio técnico oficial?",
+      "answer": "En España y Latinoamérica, una revisión y calibración básica en banco óptico suele costar entre 60 y 120 € (o su equivalente en dólares), siempre que no haya que sustituir cristales rotos, rodamientos dañados o diodos quemados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

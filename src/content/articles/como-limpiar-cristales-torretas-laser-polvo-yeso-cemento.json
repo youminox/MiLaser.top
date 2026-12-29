@@ -1,0 +1,208 @@
+{
+  "id": 96,
+  "slug": "como-limpiar-cristales-torretas-laser-polvo-yeso-cemento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Cómo Limpiar Torretas y Lentes Láser Manchas de Yeso y Pintura",
+  "metaDescription": "Qué productos disuelven salpicaduras de obra sin levantar el tratamiento antirreflejo del cristal óptico ni filtrar humedad dentro.",
+  "primaryKeyword": "como limpiar cristal torreta nivel laser",
+  "secondaryKeywords": [
+    "como limpiar cristal torreta nivel laser guia",
+    "como limpiar cristal torreta nivel laser trucos obra",
+    "como limpiar cristal torreta nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como limpiar cristal torreta nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Leica DISTO D2"
+  ],
+  "laserSpecBadge": {
+    "category": "Mantenimiento Óptico",
+    "range": "Torretas 360° y Lentes",
+    "precision": "Sin rayar recubrimiento AR",
+    "beamType": "Diodos 515 nm y 635 nm",
+    "powerSource": "Limpieza en seco / isopropílico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar los cristales de las torretas 360° y las lentes de un medidor láser sin dañar el tratamiento antirreflejo, primero retira el polvo abrasivo con una pera de aire (nunca soplando con la boca ni frotando en seco). Después, ablanda las gotas de yeso o pintura plástica con un bastoncillo ligeramente humedecido en alcohol isopropílico al 70-99% o agua destilada, y remata con un paño de microfibra óptica limpia.",
+  "products": [
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Torretas 360° IP54",
+      "bestFor": "Replanteo continuo en obra húmeda con protección frente a polvo y salpicaduras",
+      "rangeSpec": "30 m (120 m con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3× 360° Láser Verde",
+      "powerSpec": "Batería 12V Li-Ion / 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Protección IP54 en carcasa",
+        "Tres torretas cónicas protegidas",
+        "Calibración CAL Guard"
+      ],
+      "pros": [
+        "Sellado IP54 que impide que entre polvo fino de yeso en el péndulo",
+        "Torretas con marco elevado que reduce golpes directos sobre el vidrio"
+      ],
+      "cons": [
+        "Si se acumula cemento seco en la junta de la torreta hay que limpiarlo sin raspar",
+        "Precio elevado frente a modelos de dos líneas"
+      ],
+      "analysis": "En niveles 360° con tres torretas expuestas como el Bosch GLL 3-80 CG, mantener limpios los cristales cónicos es vital para conservar los 30 metros de alcance nominal sin halos ni pérdida de intensidad en el haz verde.",
+      "queryES": "Bosch GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG"
+    },
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Óptica Sellada IP54",
+      "bestFor": "Mediciones de interior con lentes emisor-receptor protegidas en cavidad profunda",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "ISO 16331-1 certificada",
+        "Lente receptora empotrada",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Las lentes quedan hundidas respecto al frontal de goma, evitando roces",
+        "Fácil limpieza con bastoncillo de microfibra y pera de aire"
+      ],
+      "cons": [
+        "El hueco de la lente receptora acumula pelusa de bolsillo si no se usa funda",
+        "No admite inmersión ni lavado bajo grifo"
+      ],
+      "analysis": "En distanciómetros como el Leica DISTO D2, una sola mota de yeso sobre la lente receptora puede provocar errores de lectura o mensajes de señal débil a partir de 20 metros.",
+      "queryES": "Leica DISTO D2",
+      "queryUS": "Leica DISTO D2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-estropea-el-cristal-en-obra",
+      "heading": "Por qué una mala limpieza arruina la precisión del haz láser",
+      "level": 2,
+      "paragraphs": [
+        "Las ventanas de las torretas 360° y las lentes frontales de los distanciómetros no son simples trozos de vidrio corriente. Llevan un recubrimiento antirreflejo (AR) micrométrico ajustado a la longitud de onda del diodo —515 nm para láser verde o 635 nm para rojo— cuya función es maximizar la transmisión de luz y evitar dobles reflejos fantasma.",
+        "Cuando pasas el dedo o la manga de la camisa sobre polvo de sílice, cemento o yeso lijado, los granos minerales actúan como una lija fina. En pocas pasadas crean microrrayaduras que dispersan el haz: la línea pasa de medir 2 mm de grosor a proyectar un halo borroso de 5 mm a 10 metros, reduciendo drásticamente el alcance útil en exteriores."
+      ],
+      "callout": {
+        "label": "Regla de oro óptica",
+        "text": "Nunca frotes en seco un cristal con polvo de obra encima. La sílice del cemento y del mortero tiene mayor dureza que el recubrimiento antirreflejo del vidrio."
+      }
+    },
+    {
+      "id": "productos-seguros-vs-prohibidos",
+      "heading": "Qué productos disuelven suciedad de obra y cuáles están prohibidos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en obra es usar disolvente universal, acetona o limpiacristales domésticos con amoniaco para quitar una gota de pintura o masa de rejuntado. Estos compuestos atacan tanto las juntas de estanqueidad IP54/IP65 que sellan la torreta como la capa antirreflejo del cristal, dejando una veladura blanquecina irreversible."
+      ],
+      "table": {
+        "caption": "Guía de compatibilidad de productos según el tipo de mancha en torretas y lentes",
+        "headers": [
+          "Tipo de mancha",
+          "Producto recomendado",
+          "Producto PROHIBIDO",
+          "Método seguro"
+        ],
+        "rows": [
+          [
+            "Polvo fino de yeso o pladur",
+            "Pera de aire + brocha óptica suave",
+            "Aire comprimido de taller (aceite/humedad)",
+            "Soplar sin contacto y barrer suavemente"
+          ],
+          [
+            "Pintura plástica al agua",
+            "Agua destilada tibia + bastoncillo",
+            "Amoniaco o estropajo verde",
+            "Humedecer 60 s y retirar sin raspar"
+          ],
+          [
+            "Grasa de dedos / silicona fresca",
+            "Alcohol isopropílico (70-99%)",
+            "Acetona o aguarrás",
+            "Microfibra apenas humedecida en espiral"
+          ],
+          [
+            "Salpicadura de cemento o mortero",
+            "Agua destilada + palillo de madera blanda",
+            "Cúter metálico o espátula",
+            "Ablandar con compresa húmeda y levantar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-limpieza",
+      "heading": "Protocolo paso a paso para limpiar torretas 360° y lentes empotradas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la óptica, apaga el equipo y bloquea el péndulo si se trata de un nivel autonivelante. Trabaja con buena luz lateral para distinguir las motas secas de las manchas grasas y evita hacerlo bajo una nube de polvo en movimiento."
+      ],
+      "bullets": [
+        "Paso 1 — Retirada de partículas sueltas: utiliza una pera de aire de goma (como las de fotografía) manteniendo el nivel inclinado hacia abajo para que el polvo caiga fuera de la junta de la torreta.",
+        "Paso 2 — Ablandamiento de costras de yeso o pintura: empapa un bastoncillo de algodón o espuma sin pelusa en agua destilada (para yeso y pintura plástica) o alcohol isopropílico (para grasa). Apóyalo sobre la gota seca durante 30 a 60 segundos sin presionar hasta que reblandezca.",
+        "Paso 3 — Extracción sin arrastre abrasivo: retira la gota reblandecida con un movimiento de levantamiento o giro suave del bastoncillo limpio, nunca arrastrándola a lo largo del cristal.",
+        "Paso 4 — Acabado óptico: humedece ligeramente una esquina de un paño de microfibra óptica con alcohol isopropílico y repasa en círculos suaves desde el centro hacia los bordes, secando de inmediato con la parte seca del paño."
+      ]
+    },
+    {
+      "id": "errores-que-filtran-humedad-al-interior",
+      "heading": "Errores críticos que filtran humedad al péndulo o al diodo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en niveles con certificación IP54 o IP65, las juntas perimetrales de las torretas están diseñadas para resistir salpicaduras ocasionales, no chorros directos ni líquidos pulverizados a presión. Rociar limpiacristales directamente sobre el cabezal provoca que el líquido penetre por capilaridad entre el marco plástico y el cristal.",
+        "Si entra humedad en la cámara óptica, se condensará en la cara interna del vidrio en cuanto cambie la temperatura de la obra, obligando a abrir el equipo en servicio técnico. Aplica siempre el líquido sobre el paño o el bastoncillo, nunca directamente sobre el nivel láser."
+      ],
+      "bullets": [
+        "No uses aire comprimido de compresor de obra: suele arrastrar microgotas de aceite y agua de condensación.",
+        "Evita el papel de cocina o los pañuelos de celulosa: sus fibras de madera rayan los recubrimientos ópticos blandos.",
+        "No rasques cemento seco con la uña ni con la punta de un cúter."
+      ]
+    },
+    {
+      "id": "mantenimiento-preventivo-en-obra",
+      "heading": "Mantenimiento preventivo para alargar la vida de la óptica",
+      "level": 2,
+      "paragraphs": [
+        "La forma más eficaz de no tener que limpiar cemento seco es prevenir el contacto durante la jornada. Si trabajas proyectando nivel mientras otro compañero lija pladur o aplica monocapa, coloca el nivel fuera de la línea de caída de material o protégelo momentáneamente cuando no estés tomando referencias.",
+        "Al terminar el día, guarda siempre el equipo en su maletín rígido o bolsa acolchada tras darle dos toques con la pera de aire y el pincel óptico. Un kit básico de pera de aire, cinco bastoncillos de espuma y dos toallitas de microfibra ocupa menos que un paquete de tornillos y evita reparaciones ópticas costosas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar alcohol etílico de farmacia (96°) en lugar de isopropílico?",
+      "answer": "En una emergencia puntual funciona, pero el alcohol de farmacia suele llevar aditivos desnaturalizantes o un pequeño porcentaje de agua no purificada que deja cercos azulados sobre el tratamiento antirreflejo. El alcohol isopropílico puro se evapora sin dejar residuo."
+    },
+    {
+      "question": "¿Qué hago si ya se ha rayado el cristal de la torreta y la línea sale borrosa?",
+      "answer": "No intentes pulirlo con pasta de dientes ni pulimento de faros, porque eliminarás por completo la capa antirreflejo y deformarás el plano óptico. En marcas como Bosch, DeWalt o Leica se sustituye la cubierta completa de la torreta como recambio oficial sin cambiar el diodo."
+    },
+    {
+      "question": "¿Sirven las toallitas húmedas para gafas?",
+      "answer": "Las toallitas prehumedecidas específicas para lentes ópticas con recubrimiento AR sí sirven para mantenimiento ligero de huellas o polvo fino, siempre que hayas soplado antes la arenilla suelta con una pera de aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

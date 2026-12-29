@@ -1,0 +1,160 @@
+{
+  "id": 170,
+  "slug": "como-alinear-focos-downlights-led-techo-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Alinear Focos Empotrables (Downlights LED) en el Techo",
+  "metaDescription": "Usa líneas cruzadas y puntos de plomada vertical para transferir el eje de pasillos y mesas directamente al falso techo sin descuadres.",
+  "primaryKeyword": "como alinear focos empotrables techo con nivel laser",
+  "secondaryKeywords": [
+    "como alinear focos empotrables techo con nivel laser guia",
+    "como alinear focos empotrables techo con nivel laser trucos obra",
+    "como alinear focos empotrables techo con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como alinear focos empotrables techo con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GCL 2-15 G",
+    "Huepar 9211G"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Electricidad y Techo",
+    "range": "15 – 25 m (Interior)",
+    "precision": "±0,3 mm/m",
+    "beamType": "Líneas Cruzadas + Plomada Vertical",
+    "powerSource": "AA / Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alinear focos empotrables (downlights LED) en un falso techo usa un nivel láser con línea vertical amplia o puntos de plomada arriba/abajo: sitúa el equipo en el suelo sobre el eje exacto del pasillo, encimera o mesa de comedor (trasladando el centro con el punto de plomada inferior), proyecta la línea vertical por el techo y marca los centros equidistantes antes de perforar con la corona.",
+  "products": [
+    {
+      "name": "Bosch GCL 2-15 G",
+      "badge": "Cruz + Plomada Verde",
+      "bestFor": "Electricistas e instaladores que necesitan línea vertical verde y dos puntos de plomada arriba y abajo",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde + 2 Puntos Plomada",
+      "powerSpec": "3× AA",
+      "priceRange": "150–185 €/$",
+      "keySpecs": ["Puntos de plomada arriba/abajo", "Soporte giratorio RM 1 magnético", "Láser verde 515 nm"],
+      "pros": [
+        "Su punto de plomada inferior permite centrar el láser exactamente sobre una marca en el suelo o una mesa",
+        "El soporte RM 1 gira el haz vertical sin mover el punto de plomada de su centro"
+      ],
+      "cons": [
+        "La línea vertical frontal no cierra los 360°, por lo que en pasillos muy largos hay que recolocarlo una vez"
+      ],
+      "analysis": "El Bosch Professional GCL 2-15 G es una de las herramientas preferidas de los electricistas para replanteo de luminarias. Al combinar líneas cruzadas verdes con puntos de plomada vertical hacia techo y suelo sobre una base giratoria centrada (RM 1), puedes clavar el eje sobre el suelo y girar la línea por todo el techo sin perder el centro.",
+      "queryES": "Bosch GCL 2-15 G",
+      "queryUS": "Bosch GCL 2-15 G Green Laser"
+    },
+    {
+      "name": "Huepar 9211G",
+      "badge": "Compacto Económico",
+      "bestFor": "Reformas domésticas y electricistas que buscan plomada arriba/abajo y línea verde a bajo coste",
+      "rangeSpec": "20 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde + 2 Puntos Plomada",
+      "powerSpec": "2× AA",
+      "priceRange": "65–85 €/$",
+      "keySpecs": ["Diodo verde Osram", "Puntos de plomada integrados", "Base magnética incluida"],
+      "pros": [
+        "Precio muy contenido con puntos de plomada superior e inferior reales",
+        "Tamaño de bolsillo muy cómodo para subir a la escalera"
+      ],
+      "cons": [
+        "Sin base giratoria micrométrica centrada sobre el punto de plomada como el soporte RM 1 de Bosch"
+      ],
+      "analysis": "El Huepar 9211G ofrece exactamente la misma geometría de haces (cruz frontal verde + dos puntos de plomada) por menos de la mitad de precio que los modelos profesionales. Resulta ideal para alinear focos en cocinas, baños y pasillos residenciales.",
+      "queryES": "Huepar 9211G",
+      "queryUS": "Huepar 9211G Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-medir-desde-la-pared",
+      "heading": "1. Por qué medir desde la pared suele dejar los focos torcidos",
+      "level": 2,
+      "paragraphs": [
+        "El método tradicional de medir 60 cm desde la pared izquierda con un metro en cada extremo del pasillo falla en más viviendas de las que parece. Las paredes rara vez son perfectamente paralelas entre sí: un tabique puede abrirse 2 o 3 centímetros en 5 metros, y si copias ese error al techo verás una fila de downlights serpenteante cada vez que entras por la puerta.",
+        "Con un nivel láser de líneas verticales o de 360° proyectas una recta óptica absolutamente recta de punta a punta de la estancia. Aunque la pared tenga un ligero descuadre, la línea de luminarias quedará visualmente impecable respecto al eje principal de paso o al mobiliario."
+      ]
+    },
+    {
+      "id": "transferir-ejes-con-plomada",
+      "heading": "2. Cómo transferir ejes desde el suelo o la mesa con el punto de plomada",
+      "level": 2,
+      "paragraphs": [
+        "En cocinas, comedores o zonas de tocador, los focos no deben alinearse con una pared cualquiera, sino con el centro de la isla, la mesa del comedor o el borde de la encimera. Aquí es donde brilla un nivel láser con puntos de plomada (arriba y abajo) o un láser 3D con plano vertical de 360°.",
+        "Coloca el nivel láser en el suelo o sobre un soporte bajo en el punto exacto donde quieres que caiga la luz (por ejemplo, el centro de la mesa o el eje central entre dos muebles altos). Si usas un equipo con punto de plomada inferior, haz coincidir ese punto verde en el suelo o sobre la marca de lápiz de la encimera; automáticamente, el punto superior y la línea vertical que sube por el techo quedarán alineados en la vertical perfecta."
+      ],
+      "bullets": [
+        "Gira suavemente el láser sobre su eje vertical hasta que la línea en el techo quede paralela a la pared principal de referencia.",
+        "Evita apoyar el láser sobre alfombras gruesas o cables sueltos que superen su rango de autonivelación de ±4°.",
+        "Si trabajas con un láser 3D de 360° vertical, apoya el equipo en el suelo cerca de una esquina y proyectarás suelo, pared y techo de una sola vez."
+      ]
+    },
+    {
+      "id": "distribucion-y-distancia-entre-downlights",
+      "heading": "3. Reglas prácticas de separación para no chocar con perfiles de pladur",
+      "level": 2,
+      "paragraphs": [
+        "Antes de taladrar con la sierra de corona, recuerda comprobar dónde pasan los perfiles primarios o secundarios de acero galvanizado del falso techo. Si proyectas la línea láser pero el centro de un foco cae justo encima de una omega o maestra de pladur, tendrás que desplazar toda la fila unos centímetros o ajustar la modulación.",
+        "Para marcar la distancia longitudinal entre cada foco a lo largo de la línea láser proyectada en el techo, puedes usar un medidor láser con función de replanteo (Stake-Out) apoyado en la pared de arranque o un flexómetro convencional siguiendo el haz verde como guía recta."
+      ],
+      "table": {
+        "caption": "Separación orientativa y altura de montaje para downlights LED residenciales",
+        "headers": ["Estancia", "Separación entre ejes", "Distancia mínima a pared", "Referencia de alineación"],
+        "rows": [
+          ["Pasillo estándar (90–110 cm)", "1,20 – 1,50 m", "45 – 55 cm (eje central)", "Eje de puertas o centro de pasillo"],
+          ["Cocina (zona encimera)", "0,80 – 1,00 m", "65 – 75 cm desde pared", "Alineados con borde frontal de encimera"],
+          ["Salón / Comedor", "1,40 – 1,80 m", "60 – 80 cm", "Simétricos respecto a mesa o sofá"],
+          ["Baño (zona espejo)", "0,70 – 0,90 m", "40 – 50 cm", "Centrados sobre eje del lavabo"]
+        ]
+      },
+      "callout": {
+        "label": "Truco antes de coronar",
+        "text": "Haz siempre un pequeño agujero piloto de 4 mm en el centro de cada marca y mete un trozo de alambre doblado en L para girar 360° dentro de la cámara del techo. Si el alambre choca con un perfil metálico o un tubo corrugado, todavía estás a tiempo de corregir la línea sin haber hecho un boquete de 75 mm."
+      }
+    },
+    {
+      "id": "cuadricula-de-varias-filas",
+      "heading": "4. Cómo hacer una cuadrícula perfecta en salones con dos o más filas",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas instalar dos o tres filas paralelas de downlights en un salón amplio, marca primero la primera línea longitudinal con el láser vertical. A continuación, sin apagar el equipo, usa un nivel 3D con dos líneas verticales a 90° (o gira un soporte graduado exactamente 90°) para trazar las líneas transversales donde se cruzarán los focos.",
+        "En cada intersección real de las dos líneas láser tendrás el centro exacto del foco. Este método garantiza que, mires desde la esquina que mires, las filas se vean alineadas tanto a lo largo como a lo ancho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un nivel láser de cruz básico sin punto de plomada para alinear focos?",
+      "answer": "Sí, siempre que su línea vertical tenga suficiente apertura (120° o más) para llegar al techo cuando lo colocas en el suelo o sobre una escalera. Si solo tiene línea frontal corta, tendrás que inclinarlo o usar un modelo con torreta 360° vertical."
+    },
+    {
+      "question": "¿A qué distancia de la pared debo poner los focos en un pasillo?",
+      "answer": "Lo ideal es centrarlos exactamente en la mitad de la anchura del pasillo (por ejemplo, a 50 cm en un pasillo de 100 cm). Si hay armarios empotrados en un lado, alinéalos respecto al espacio libre de paso o a unos 50 cm del frente de las puertas del armario."
+    },
+    {
+      "question": "¿Cómo evito que la corona de pladur borre la marca del láser al cortar?",
+      "answer": "Marca una cruz larga de lápiz de 10 cm en lugar de un punto diminuto, y pincha un pequeño punzón en el centro exacto donde apoyará la broca centradora de la corona antes de empezar a taladrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

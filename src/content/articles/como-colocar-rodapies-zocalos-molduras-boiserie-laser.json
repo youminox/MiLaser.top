@@ -1,0 +1,180 @@
+{
+  "id": 202,
+  "slug": "como-colocar-rodapies-zocalos-molduras-boiserie-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Colocar Molduras Decorativas (Boiserie) y Rodapiés con Láser",
+  "metaDescription": "Alinea paneles decorativos y frisos a media pared sin heredar las ondas del pavimento antiguo usando referencia horizontal láser.",
+  "primaryKeyword": "como poner molduras boiserie y rodapies con nivel laser",
+  "secondaryKeywords": [
+    "como poner molduras boiserie y rodapies con nivel laser guia",
+    "como poner molduras boiserie y rodapies con nivel laser trucos obra",
+    "como poner molduras boiserie y rodapies con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como poner molduras boiserie y rodapies con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch UniversalLevel 3",
+    "Huepar BOX-1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Carpintería Decorativa e Interiores",
+    "range": "10 m – 25 m",
+    "precision": "±0,2 – ±0,5 mm/m",
+    "beamType": "Líneas Cruzadas + Plomada / Verde",
+    "powerSource": "Pilas AA / Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar molduras de boiserie, frisos y rodapiés sin heredar los desniveles de un suelo antiguo, proyecta primero una línea láser horizontal continua a la altura exacta del remate superior del rodapié o del guardasillas (por ejemplo, a 90 o 100 cm). Usa esa línea gravitatoria —y nunca el metro apoyado en el pavimento— como referencia para los cuarterones superiores y recorta por debajo los rodapiés cuando el suelo presente baches o crestas.",
+  "products": [
+    {
+      "name": "Bosch UniversalLevel 3",
+      "badge": "Ideal Decoración y Hogar",
+      "bestFor": "Instalación de boiserie, cuadros en cuadrícula y frisos en viviendas",
+      "rangeSpec": "10 m",
+      "precisionSpec": "±0,5 mm/m",
+      "beamSpec": "Láser Rojo 635–650 nm + Plomada",
+      "powerSpec": "3× AA (1,5 V)",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Cruz láser con segunda línea vertical a 90° y punto de plomada inferior",
+        "Ángulo de apertura de 120° para proyectar líneas largas en habitaciones pequeñas",
+        "Modo inclinación para pasamanos de escalera y buhardillas"
+      ],
+      "pros": [
+        "Su gran ángulo de proyección (120°) cubre una pared entera de salón sin alejar demasiado el trípode",
+        "Muy intuitivo para alinear cuarterones simétricos gracias a la cruz vertical y horizontal simultánea"
+      ],
+      "cons": [
+        "El haz rojo de 10 m requiere bajar persianas si entra sol directo por ventanales",
+        "Precisión de ±0,5 mm/m: suficiente para decoración interior, justa para obra gruesa"
+      ],
+      "analysis": "El Bosch UniversalLevel 3 está pensado para trabajos de interiorismo doméstico donde necesitas cubrir mucha pared desde corta distancia. Al tener un ángulo de apertura de 120°, permite replantear varios marcos de boiserie seguidos sin mover el trípode en cada paso. Además, su función de bloqueo de péndulo facilita seguir la inclinación exacta de una escalera al colocar molduras rampantes.",
+      "queryES": "Bosch UniversalLevel 3 nivel laser",
+      "queryUS": "Bosch UniversalLevel 3 Cross Line Laser"
+    },
+    {
+      "name": "Huepar BOX-1G",
+      "badge": "Mejor Haz Verde Económico",
+      "bestFor": "Carpinteros, pintores y bricolaje exigente en estancias luminosas",
+      "rangeSpec": "25 m (45 m con receptor)",
+      "precisionSpec": "±0,2 mm/m (±2 mm / 10 m)",
+      "beamSpec": "Láser Verde Osram 510–530 nm",
+      "powerSpec": "4× AA (1,5 V)",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Diodo verde Osram de alta visibilidad y línea muy fina",
+        "Ángulo de cobertura 130° horizontal y 150° vertical",
+        "Soporte magnético en L incluido y protección IP54"
+      ],
+      "pros": [
+        "Excelente relación entre precisión (±0,2 mm/m), visibilidad verde y precio",
+        "El soporte magnético incluido permite fijarlo rápidamente a esquineros metálicos o radiadores"
+      ],
+      "cons": [
+        "No proyecta línea 360° completa alrededor de toda la sala de una sola vez",
+        "Sin batería recargable de serie (usa 4 pilas AA)"
+      ],
+      "analysis": "Si vas a revestir un salón completo con molduras de poliuretano o listones de madera, el Huepar BOX-1G aporta una precisión superior (±0,2 mm/m) y un haz verde que se distingue perfectamente incluso con luz natural diurna. Su ángulo vertical de 150° permite llevar la línea de aplomado desde el rodapié hasta el techo en un solo disparo.",
+      "queryES": "Huepar BOX-1G nivel laser verde",
+      "queryUS": "Huepar BOX-1G Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-medir-desde-suelo",
+      "heading": "El error clásico: medir las molduras con el metro desde el suelo",
+      "level": 2,
+      "paragraphs": [
+        "En pisos reformados con tarima sobre pavimento antiguo —y prácticamente en cualquier vivienda con más de 15 años— el suelo raramente es plano. Es habitual encontrar diferencias de 8 a 15 mm entre las esquinas de un salón de cinco metros y el centro de la estancia.",
+        "Si colocas una moldura guardasillas o unos cuarterones de boiserie midiendo 100 cm desde el suelo en cada tramo, los marcos copiarán fielmente la ondulación del pavimento. Al mirar la pared en perspectiva, las líneas horizontales parecerán torcidas respecto a los marcos de las puertas y a los muebles altos."
+      ],
+      "bullets": [
+        "Las molduras a media pared (guardasillas y cuarterones superiores) deben ir estrictamente a nivel gravitatorio real.",
+        "Los rodapiés apoyan abajo, pero su borde superior puede absorber pequeñas holguras con masilla acrílica pintable o rebajando la parte inferior con cepillo/sierra.",
+        "La línea vertical de cada cuarterón debe seguir el plomo del láser y no la esquina de yeso de la pared, que suele tener desplomes."
+      ]
+    },
+    {
+      "id": "alturas-estandares-boiserie-tabla",
+      "heading": "Proporciones habituales para boiserie, frisos y zócalos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encender el nivel láser, conviene definir las cotas exactas según la altura libre del techo. Una proporción equilibrada evita que la pared quede visualmente achatada o que los enchufes queden partidos por la mitad de una moldura."
+      ],
+      "table": {
+        "caption": "Cotas recomendadas según altura de techo para molduras decorativas",
+        "headers": [
+          "Elemento decorativo",
+          "Techo estándar (2,50 m)",
+          "Techo alto (2,80–3,00 m)",
+          "Referencia láser recomendada"
+        ],
+        "rows": [
+          ["Rodapié / zócalo clásico", "10 – 15 cm", "15 – 20 cm", "Línea horizontal al borde superior"],
+          ["Guardasillas (friso medio)", "90 – 95 cm", "100 – 110 cm", "Línea horizontal continua en toda la sala"],
+          ["Separación entre cuarterones", "10 – 12 cm", "12 – 15 cm", "Línea vertical láser + plantilla rígida"],
+          ["Distancia mínima a mecanismos eléctricos", "5 cm libre", "6 – 8 cm libre", "Verificar altura de cajas antes de pegar"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-replanteo-molduras",
+      "heading": "Paso a paso: cómo replantear rodapiés y cuarterones con láser",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar con un nivel láser de líneas cruzadas convierte la instalación de molduras en un proceso rápido y repetible, especialmente si preparas dos plantillas de cartón duro o DM con el ancho de separación elegido entre marcos.",
+        "Coloca el nivel láser sobre un trípode o soporte regulable en el centro de la pared principal y realiza el replanteo completo con lápiz fino antes de abrir el primer cartucho de adhesivo de montaje."
+      ],
+      "bullets": [
+        "1. Encuentra el punto más bajo o más alto del suelo: proyecta la línea horizontal a unos 15 cm del pavimento y mide en las cuatro esquinas. Si la diferencia es menor de 4 mm, el rodapié estándar asienta bien; si supera los 6 mm, fija la línea de coronación del rodapié y recorta la base en la zona alta.",
+        "2. Fija el guardasillas horizontal: sube el trípode a la cota del friso (por ejemplo, 95 cm desde el punto medio del suelo) y marca pequeños trazos de lápiz cada 60 cm por toda la habitación.",
+        "3. Replantea los cuarterones inferiores y superiores: activa la línea vertical del láser en el eje de cada panel. Alinea el borde izquierdo de la primera moldura con el haz vertical y la base superior con el haz horizontal.",
+        "4. Encola y clava con brads: aplica polímero híbrido MS en zigzag en el reverso de la moldura de poliuretano o MDF, presiónala guiándote directamente por la luz del láser sobre la pared y asegúrala si hace falta con puntas sin cabeza."
+      ],
+      "callout": {
+        "label": "Truco con el grosor de la moldura",
+        "text": "En lugar de tapar el haz láser con la propia moldura al pegarla, proyecta la línea 2 mm por encima o por un lateral, o apoya una tira de cinta de carrocero justo bajo el láser: así ves la referencia limpia hasta que la moldura queda presionada en su sitio."
+      }
+    },
+    {
+      "id": "molduras-en-escaleras-modo-inclinado",
+      "heading": "Cómo alinear molduras en rampas de escalera bloqueando el péndulo",
+      "level": 2,
+      "paragraphs": [
+        "En huecos de escalera, el zócalo y los paneles decorativos siguen la pendiente de los peldaños, no la horizontal absoluta. Aquí es donde resulta muy útil el modo manual o bloqueo de péndulo de niveles como el Bosch UniversalLevel 3 o el Huepar BOX-1G.",
+        "Mide 90 cm en vertical desde el borde delantero del primer peldaño y otros 90 cm desde el borde del último peldaño del tramo. Activa el modo bloqueado del láser, inclina el cabezal sobre el trípode hasta que el haz una ambas marcas y proyecta esa diagonal perfecta a lo largo de toda la pared de la escalera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un nivel láser 360° para poner molduras en una habitación?",
+      "answer": "No es imprescindible. Un nivel de líneas cruzadas con buena apertura (120° o más) basta para replantear una o dos paredes seguidas; simplemente giras el cabezal sobre el trípode sin cambiar la altura para pasar la misma cota horizontal al resto de paredes."
+    },
+    {
+      "question": "¿Qué hago si el suelo tiene 1 cm de caída y se nota hueco bajo el rodapié?",
+      "answer": "Si el hueco es pequeño (2–3 mm) se sella con masilla acrílica pintable antes de dar la mano final. Si supera los 5 mm, la solución profesional es colocar el rodapié siguiendo la línea horizontal del láser en su borde superior y rebajar la parte inferior donde el suelo sube, usando un cepillo eléctrico o sierra circular."
+    },
+    {
+      "question": "¿Es mejor láser verde o rojo para instalar boiserie en un salón?",
+      "answer": "Si trabajas de día con ventanas grandes sin cortinas, el láser verde se ve hasta cuatro veces mejor. En habitaciones con luz controlada o persianas bajadas, un láser rojo económico cumple exactamente la misma función con total precisión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 200,
+  "slug": "como-levantar-plano-piso-15-minutos-medidor-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Levantar el Plano Completo de un Piso en 15 Minutos",
+  "metaDescription": "Flujo profesional paso a paso para arquitectos, tasadores e inmobiliarias combinando distanciómetro Bluetooth y tablet.",
+  "primaryKeyword": "como levantar plano de un piso con medidor laser",
+  "secondaryKeywords": [
+    "como levantar plano de un piso con medidor laser guia",
+    "como levantar plano de un piso con medidor laser trucos obra",
+    "como levantar plano de un piso con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como levantar plano de un piso con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Leica DISTO D2"
+  ],
+  "laserSpecBadge": {
+    "category": "Levantamiento Arquitectónico",
+    "range": "50 m – 100 m",
+    "precision": "±1,5 mm",
+    "beamType": "Láser Rojo / Verde + Bluetooth",
+    "powerSource": "Li-Ion / 2× AAA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para levantar el plano completo de un piso en 15 minutos, dibuja primero un croquis rápido en tablet o papel siguiendo el sentido horario desde la entrada y mide cada estancia con un distanciómetro láser con Bluetooth enviando las cotas directamente a una app como Bosch MeasureOn, Leica DISTO Plan o MagicPlan. Remata siempre con diagonales en habitaciones irregulares y mide espesores de tabiques en los huecos de puerta para cerrar el perímetro sin errores.",
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Máxima Visibilidad",
+      "bestFor": "Arquitectos, interioristas y reformistas en viviendas luminosas",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA o batería Li-Ion BA 3.7V",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Bluetooth integrado compatible con app MeasureOn",
+        "Carcasa IP65 resistente a golpes de 1,5 m sobre hormigón",
+        "Inclinómetro 360° para medir pendientes y ángulos"
+      ],
+      "pros": [
+        "El punto verde se localiza al instante en habitaciones muy soleadas o sobre fachadas claras",
+        "La app MeasureOn permite acotar directamente sobre fotos o planos rápidos en tablet"
+      ],
+      "cons": [
+        "Las pilas AA alcalinas se agotan rápido si usas el haz verde y el Bluetooth de forma continua (conviene la batería BA 3.7V)",
+        "Algo más voluminoso en el bolsillo que el Leica DISTO D2"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG destaca en levantamientos rápidos porque combina un punto verde muy fácil de seguir visualmente con vibración de confirmación al capturar la medida y envío inmediato por Bluetooth a MeasureOn. En pisos vacíos con grandes ventanales donde un punto rojo exige buscar la mancha en la pared, el haz verde ahorra segundos valiosos en cada disparo.",
+      "queryES": "Bosch Professional GLM 50-27 CG medidor laser",
+      "queryUS": "Bosch GLM165-27CG Blaze Green Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Compacto de Precisión",
+      "bestFor": "Tasadores, arquitectos e inmobiliarias que buscan ligereza y fiabilidad",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm (ISO 16331-1)",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "170–200 €/$",
+      "keySpecs": [
+        "Pieza final abatible inteligente con detección automática de esquina",
+        "Bluetooth Smart compatible con DISTO Plan, AutoCAD y apps de planos",
+        "Alcance certificado de 100 metros en un cuerpo de solo 100 gramos"
+      ],
+      "pros": [
+        "La pestaña trasera desplegable detecta automáticamente si mides desde una esquina interior y corrige el cero sin pulsar botones",
+        "Memoria de las últimas 10 mediciones y autonomía sobresaliente con dos pilas AAA"
+      ],
+      "cons": [
+        "No incluye inclinómetro digital ni cálculo de inclinaciones",
+        "El punto rojo requiere más atención en terrazas o galerías con sol directo"
+      ],
+      "analysis": "El Leica DISTO D2 sigue siendo el favorito de miles de tasadores y arquitectos por su pieza final inteligente: al desplegarla 180° para apoyar la punta en una jamba o rincón estrecho, un sensor interno cambia automáticamente el punto de referencia de medición. Junto con la app Leica DISTO Plan, puedes generar un plano exportable a DXF o PDF antes de bajar en el ascensor.",
+      "queryES": "Leica DISTO D2 medidor laser bluetooth",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-orden-recorrido",
+      "heading": "La regla de oro para no olvidar cotas: recorrido horario y croquis previo",
+      "level": 2,
+      "paragraphs": [
+        "El principal motivo por el que un levantamiento de 90 m² se alarga a 45 minutos —u obliga a volver al piso al día siguiente— no es la lentitud del medidor láser, sino la desorganización al saltar de una habitación a otra. Antes de encender el distanciómetro, dedica 90 segundos a caminar por toda la vivienda abriendo puertas y persianas.",
+        "Establece un recorrido estricto en el sentido de las agujas del reloj partiendo siempre desde el vestíbulo de entrada. En cada estancia, mide siempre en el mismo orden: largo, ancho, altura libre de techo, carpinterías y diagonales si las paredes no están a escuadra."
+      ],
+      "bullets": [
+        "Dibuja la silueta aproximada de cada habitación antes de disparar el primer láser (en papel cuadriculado o en la pantalla de tu tablet).",
+        "Empareja el medidor por Bluetooth con la app antes de empezar para no perder la conexión a mitad del pasillo.",
+        "Configura el punto de referencia del medidor desde la parte trasera (base del aparato) para el 95 % de las tiradas entre paredes."
+      ]
+    },
+    {
+      "id": "cronograma-levantamiento-15-minutos",
+      "heading": "Cronograma real de levantamiento por fases (piso de 85–100 m²)",
+      "level": 2,
+      "paragraphs": [
+        "Siguiendo un flujo estandarizado con transferencia Bluetooth directa a tablet o móvil, un técnico experimentado completa una vivienda de tres dormitorios, salón, cocina y dos baños en un cuarto de hora con error inferior a ±3 mm."
+      ],
+      "table": {
+        "caption": "Distribución de tiempos en un levantamiento profesional de 15 minutos",
+        "headers": [
+          "Fase",
+          "Tiempo estimado",
+          "Acción clave",
+          "Detalle crítico a no olvidar"
+        ],
+        "rows": [
+          ["1. Reconocimiento y croquis", "2 min", "Abrir puertas y dibujar esquema en planta", "Identificar pilares salientes y patinillos"],
+          ["2. Zona de día (salón, cocina, hall)", "4 min", "Medir perímetros, alturas y terrazas", "Tomar al menos 1 diagonal en el salón"],
+          ["3. Zona de noche (dormitorios y baños)", "5 min", "Recorrido horario habitación por habitación", "Medir anchura de armarios empotrados y platos de ducha"],
+          ["4. Huecos, puertas y espesores", "2 min", "Medir espesor de tabiques en jambas y ventanas", "Anotar altura de antepecho en ventanas"],
+          ["5. Revisión y cierre general", "2 min", "Tirada larga de extremo a extremo del pasillo", "Comprobar que la suma de estancias cierra con la cota total"]
+        ]
+      }
+    },
+    {
+      "id": "trucos-medicion-esquinas-y-diagonales",
+      "heading": "Diagonales, espesores de tabique y obstáculos: cómo evitar planos descuadrados",
+      "level": 2,
+      "paragraphs": [
+        "En edificios construidos antes de 1980 —y en muchas reformas recientes—, asumir que todas las esquinas miden 90° exactos es el camino más rápido hacia un plano que no cuadra en AutoCAD. Si una habitación parece ligeramente trapezoidal, mide sus cuatro lados y añade una diagonal de esquina a esquina; con cinco cotas triangulas el polígono con exactitud matemática.",
+        "Para conectar una estancia con la contigua sin adivinar el grosor de los muros, mide siempre el espesor del tabique aprovechando el marco de la puerta (apoyando la base del láser en la cara interior de una habitación y apuntando a un cartón o libro colocado a ras de la cara opuesta). Así sabrás al instante si un tabique mide 9 cm, 12 cm o si oculta un muro de carga de 28 cm."
+      ],
+      "callout": {
+        "label": "Truco para medir ventanas con cortinas o muebles",
+        "text": "Si un sofá o un radiador impide apoyar el medidor contra la pared del fondo, mide desde la pared opuesta hasta una hoja de papel rígida apoyada en el zócalo o utiliza la función de suma/resta del distanciómetro desde un punto intermedio visible."
+      }
+    },
+    {
+      "id": "apps-recomendadas-flujo-bluetooth",
+      "heading": "Qué app elegir para pasar del láser al plano limpio",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas en arquitectura o reforma integral y vas a redibujar en CAD o BIM, Bosch MeasureOn y Leica DISTO Plan permiten dibujar el croquis a mano alzada en la tablet y tocar cada línea para que la siguiente medición Bluetooth rellene esa cota automáticamente, exportando luego a PDF, DXF o imagen acotada.",
+        "Si tu objetivo es comercial inmobiliario o tasación rápida, apps como MagicPlan o RoomScan combinan los disparos Bluetooth del distanciómetro con la cámara del teléfono para generar planos comerciales listos para publicar en portales sin pasar por el ordenador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta llevar trípode para levantar el plano de un piso?",
+      "answer": "No, en interiores de vivienda el trípode solo estorba y ralentiza el trabajo. Basta con apoyar firmemente la base trasera del distanciómetro contra la pared o en una esquina usando la pestaña abatible para mantener el haz horizontal."
+    },
+    {
+      "question": "¿A qué altura del suelo conviene tomar las medidas horizontales?",
+      "answer": "Lo ideal es medir entre 1,00 m y 1,20 m del suelo (aproximadamente a la altura de la cintura o el pecho), por encima de rodapiés, radiadores, camas y mesas, y evitando las zonas donde la pared pueda tener desplomes."
+    },
+    {
+      "question": "¿Qué hago si el láser rebota en un espejo o cristal de armario?",
+      "answer": "Los espejos y cristales limpios desvían el haz o devuelven la distancia del objeto reflejado. Coloca una hoja de papel mate o una nota adhesiva sobre el cristal en el punto de impacto para obtener la lectura real de esa superficie."
+    },
+    {
+      "question": "¿Es obligatorio un medidor con Bluetooth para hacerlo en 15 minutos?",
+      "answer": "No es obligatorio, pero el Bluetooth ahorra entre 5 y 8 minutos en un piso mediano y elimina los errores de transcripción al dictar o escribir números a mano en un papel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

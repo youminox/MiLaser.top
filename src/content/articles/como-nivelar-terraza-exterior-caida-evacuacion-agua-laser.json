@@ -1,0 +1,196 @@
+{
+  "id": 172,
+  "slug": "como-nivelar-terraza-exterior-caida-evacuacion-agua-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Cómo Nivelar una Terraza Exterior con Caída de Agua de Lluvia",
+  "metaDescription": "Calcula la pendiente óptima (1% a 2%) hacia sumideros y canaletas evitando encharcamientos con nivel rotativo o receptor exterior.",
+  "primaryKeyword": "como dar pendiente a una terraza exterior con laser",
+  "secondaryKeywords": [
+    "como dar pendiente a una terraza exterior con laser guia",
+    "como dar pendiente a una terraza exterior con laser trucos obra",
+    "como dar pendiente a una terraza exterior con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como dar pendiente a una terraza exterior con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar RL300HVG",
+    "Bosch LR 7"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía Técnica de Obra Exterior",
+    "range": "Hasta 300 m (con receptor)",
+    "precision": "Pendiente 1% – 2% (1–2 cm/m)",
+    "beamType": "Rotativo o Líneas + Receptor",
+    "powerSource": "Trípode aluminio + Mira graduada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dar pendiente a una terraza exterior con nivel láser, sitúa el aparato en un trípode estable, proyecta un plano horizontal de referencia (cota 0) y utiliza una mira graduada con receptor exterior. Calcula un descenso de 1 a 2 centímetros por cada metro lineal (pendiente del 1% al 2%) desde la fachada hasta el sumidero o canaleta, marcando maestras antes de extender el mortero.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Huepar RL300HVG",
+      "badge": "Rotativo con Pendiente Dual",
+      "bestFor": "Terrazas amplias, patios y soleras donde necesitas inclinar el plano láser directamente",
+      "rangeSpec": "300 m diámetro (con receptor)",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Rotativo Verde + Receptor",
+      "powerSpec": "Batería recargable + Pilas",
+      "priceRange": "360–440 €/$",
+      "keySpecs": [
+        "Pendiente manual en ejes X/Y hasta ±5°",
+        "IP66 exterior",
+        "Incluye receptor y mira/mando según kit"
+      ],
+      "pros": [
+        "Permite inclinar el propio plano láser en grados/porcentaje para leer siempre '0' en el receptor",
+        "Resiste lluvia ligera y polvo de mortero gracias a su sellado IP66"
+      ],
+      "cons": [
+        "Requiere trípode de rosca 5/8\" y regla graduada para aprovechar su alcance exterior"
+      ],
+      "analysis": "Un nivel rotativo con función de pendiente manual en X e Y simplifica enormemente el replanteo de terrazas grandes porque inclina el haz exactamente al 1,5% o 2% deseado, permitiendo que el albañil marque todas las maestras leyendo siempre la línea central del receptor sin hacer restas en cada punto.",
+      "queryES": "Huepar RL300HVG Nivel Laser Rotativo",
+      "queryUS": "Huepar RL300HVG Rotary Laser Level"
+    },
+    {
+      "name": "Bosch LR 7",
+      "badge": "Receptor para Láser de Líneas",
+      "bestFor": "Quienes ya tienen un nivel de líneas con modo pulso y quieren trabajar a pleno sol",
+      "rangeSpec": "5 – 50 m (según láser)",
+      "precisionSpec": "±1 mm / ±3 mm seleccionable",
+      "beamSpec": "Compatible haz Rojo y Verde",
+      "powerSpec": "2× AA",
+      "priceRange": "85–115 €/$",
+      "keySpecs": [
+        "Pantalla LCD doble cara",
+        "Señal acústica regulable",
+        "Abrazadera para mira incluida"
+      ],
+      "pros": [
+        "Convierte un nivel de líneas de interior en una herramienta fiable bajo sol directo",
+        "Detecta tanto haces rojos como verdes pulsados"
+      ],
+      "cons": [
+        "No incluye el nivel láser; requiere un modelo con modo receptor/pulso compatible"
+      ],
+      "analysis": "Si la terraza mide menos de 15 metros de largo y ya posees un nivel láser de líneas Bosch GLL o equivalente con modo pulso, no necesitas comprar un rotativo. Acoplando el receptor Bosch LR 7 a una regla de aluminio o listón recto podrás localizar la cota exacta al aire libre con total precisión.",
+      "queryES": "Bosch Professional LR 7 Receptor Laser",
+      "queryUS": "Bosch LR7 Laser Receiver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pendiente-optima-terraza",
+      "heading": "¿Qué porcentaje de caída necesita una terraza exterior?",
+      "level": 2,
+      "paragraphs": [
+        "Una terraza completamente plana es garantía de charcos, filtraciones en juntas y deterioro prematuro del adhesivo cementoso por heladas. Sin embargo, dar demasiada inclinación resulta incómodo al caminar y hace que las patas de mesas y sillas bailen.",
+        "En arquitectura y albañilería se trabaja habitualmente con pendientes comprendidas entre el 1% y el 2%. Una caída del 1% equivale a bajar 1 centímetro por cada metro de longitud; una del 2% desciende 2 centímetros por metro. Para acabados cerámicos rústicos o con junta ancha se prefiere el 1,5% al 2% para vencer la rugosidad de la baldosa."
+      ],
+      "table": {
+        "caption": "Cálculo rápido de descenso en milímetros según distancia al sumidero",
+        "headers": [
+          "Distancia desde fachada",
+          "Caída al 1% (1 cm/m)",
+          "Caída al 1,5% (1,5 cm/m)",
+          "Caída al 2% (2 cm/m)"
+        ],
+        "rows": [
+          [
+            "2 metros",
+            "20 mm (2,0 cm)",
+            "30 mm (3,0 cm)",
+            "40 mm (4,0 cm)"
+          ],
+          [
+            "4 metros",
+            "40 mm (4,0 cm)",
+            "60 mm (6,0 cm)",
+            "80 mm (8,0 cm)"
+          ],
+          [
+            "6 metros",
+            "60 mm (6,0 cm)",
+            "90 mm (9,0 cm)",
+            "120 mm (12,0 cm)"
+          ],
+          [
+            "8 metros",
+            "80 mm (8,0 cm)",
+            "120 mm (12,0 cm)",
+            "160 mm (16,0 cm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-falla-sin-receptor",
+      "heading": "Por qué necesitas receptor exterior o trabajar al atardecer",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al intentar nivelar un patio es sacar un nivel láser verde estándar al mediodía y frustrarse porque la línea desaparece a los dos metros. La luz solar directa supera con creces la potencia óptica de cualquier diodo de clase 2.",
+        "Para medir con garantías tienes dos caminos: utilizar un nivel láser rotativo con su receptor, o activar el modo pulso de tu nivel de líneas y deslizar un receptor electrónico sobre una mira graduada. El receptor capta los destellos infrarrojos/pulsados del láser y te indica mediante flechas y pitidos cuándo estás exactamente en el plano."
+      ]
+    },
+    {
+      "id": "paso-a-paso-maestras-con-laser",
+      "heading": "Paso a paso: cómo replantear las maestras con nivel láser horizontal",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si tu láser no tiene función de pendiente inclinada (solo plano horizontal perfectamente a nivel), puedes ejecutar cualquier caída mediante restas sencillas sobre la mira o un listón marcado.",
+        "Coloca el trípode en una zona firme fuera del área donde vas a verter el mortero, de modo que nada lo golpee durante la jornada. Enciende el láser autonivelante y toma como referencia el punto más alto de la terraza, normalmente junto al umbral de la puerta de salida."
+      ],
+      "bullets": [
+        "Paso 1: Marca la cota de partida. Apoya la mira en el punto más alto (junto a la puerta) y desliza el receptor hasta que pite continuo. Anota esa lectura (ejemplo: 120 cm desde el suelo terminado deseado).",
+        "Paso 2: Define la altura en el sumidero o borde exterior. Mide la distancia en metros desde la puerta hasta la canaleta (ejemplo: 5 metros). Para un 1,5% de caída, multiplica 5 × 1,5 = 7,5 cm.",
+        "Paso 3: Suma esos 7,5 cm a la lectura de la mira (120 + 7,5 = 127,5 cm). Si bajas el receptor a 127,5 cm en la mira, cuando pite el láser sabrás que la base de la mira está exactamente 7,5 cm más baja.",
+        "Paso 4: Clava tacos de madera o coloca pegotes de mortero (maestras) en las esquinas y puntos intermedios siguiendo esa proporción por cada metro lineal.",
+        "Paso 5: Reglea el mortero apoyando una regla de aluminio larga sobre las maestras antes de impermeabilizar con lámina o mortero flexible."
+      ],
+      "callout": {
+        "label": "Truco de obra para sumideros puntuales",
+        "text": "Si el desagüe está en el centro y no en un borde continuo, divide la terraza en cuatro paños triangulares (en forma de sobre). Baja la cota desde las cuatro esquinas hacia el sumidero central manteniendo siempre la misma cota perimetral junto a muros y petos."
+      }
+    },
+    {
+      "id": "errores-habituales-y-verificacion",
+      "heading": "Errores habituales que provocan bolsas de agua",
+      "level": 2,
+      "paragraphs": [
+        "Comprueba la cota de las maestras una segunda vez antes de que fragüe el mortero. Un ligero movimiento del trípode por viento fuerte o vibración de una hormigonera cercana altera todas las lecturas posteriores; por eso conviene dejar una marca fija de testigo en una pared cercana con la lectura inicial del láser.",
+        "Por último, recuerda que la pendiente debe darse ya en la capa de formación de pendientes (antes de la lámina impermeabilizante), nunca intentando corregir desniveles de varios centímetros únicamente con el cemento cola al colocar las baldosas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un nivel láser de líneas normal para nivelar una terraza?",
+      "answer": "Sí, siempre que la terraza sea de tamaño moderado (hasta 15–20 m) y el láser disponga de modo pulso compatible con un receptor exterior, o trabajes al amanecer/atardecer cuando la línea es visible."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una pendiente del 1% y del 2%?",
+      "answer": "Al 1% la superficie baja 1 cm por cada metro lineal; al 2% baja 2 cm por metro. El 1% es más cómodo para caminar y colocar mobiliario, mientras que el 2% evacua más rápido en zonas muy lluviosas o con baldosas rugosas."
+    },
+    {
+      "question": "¿Se puede inclinar directamente el nivel láser en lugar de calcular con la mira?",
+      "answer": "Sí, los niveles rotativos con función de pendiente manual (dual slope) y algunos láseres de líneas con modo manual permiten inclinar el plano al porcentaje deseado para leer siempre el mismo punto en el receptor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

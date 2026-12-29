@@ -1,0 +1,162 @@
+{
+  "id": 300,
+  "slug": "como-conectar-medidor-laser-bluetooth-measureon-disto-plan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Conectar un Medidor Láser a MeasureOn, DISTO Plan y Magicplan",
+  "metaDescription": "Configuración BLE paso a paso en Android e iOS para transferir cotas automáticas a planos digitales y exportar a PDF o DXF.",
+  "primaryKeyword": "conectar medidor laser bluetooth app planos",
+  "secondaryKeywords": [
+    "conectar medidor laser bluetooth app planos guia",
+    "conectar medidor laser bluetooth app planos trucos obra",
+    "conectar medidor laser bluetooth app planos paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver conectar medidor laser bluetooth app planos con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Leica DISTO D2"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Conectividad BLE",
+    "range": "Hasta 10 m de enlace Bluetooth",
+    "precision": "Cero errores de transcripción manual",
+    "beamType": "Bosch MeasureOn / Leica DISTO Plan",
+    "powerSource": "Bluetooth Low Energy (BLE 4.0+)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un medidor láser Bluetooth a MeasureOn, Leica DISTO Plan o Magicplan no debes emparejarlo primero desde los ajustes generales del teléfono, sino encender el Bluetooth del medidor y realizar la vinculación directamente dentro de la aplicación mediante Bluetooth Low Energy (BLE). Una vez enlazado, cada disparo que realices rellena automáticamente la cota seleccionada en el plano digital.",
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Mejor con MeasureOn",
+      "bestFor": "Reformas, arquitectura técnica y levantamientos rápidos con haz verde",
+      "rangeSpec": "0,05 – 50 m",
+      "precisionSpec": "±1,5 mm (ISO 16333-1)",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA / Batería Li-Ion BA 3.7V",
+      "priceRange": "140–170 €/$",
+      "keySpecs": ["Bluetooth BLE integrado", "Compatible con Bosch MeasureOn", "Certificación IP65"],
+      "pros": ["Emparejamiento instantáneo con la app MeasureOn", "Diodo verde muy visible para fotografiar y acotar en obra"],
+      "cons": ["Algunas funciones de exportación avanzada en MeasureOn requieren suscripción", "No tiene modo teclado HID nativo en todos los sistemas"],
+      "analysis": "El Bosch GLM 50-27 CG está optimizado para trabajar codo con codo con Bosch MeasureOn. Permite sacar una foto de una fachada o dibujar un croquis a mano alzada en la tablet, tocar la línea que quieres acotar y disparar el láser para que la medida exacta quede registrada al instante sin teclear ni cometer errores de libreta.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Mejor con DISTO Plan y Magicplan",
+      "bestFor": "Arquitectos, interioristas y peritos que exportan planos en DXF/DWG",
+      "rangeSpec": "0,05 – 100 m",
+      "precisionSpec": "±1,5 mm (ISO 16333-1)",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "165–205 €/$",
+      "keySpecs": ["Bluetooth Smart 4.0", "Compatible con DISTO Plan y Magicplan", "Pieza final automática"],
+      "pros": ["Compatibilidad universal con apps de terceros (Magicplan, Floorplanner, RoomScan)", "100 metros de alcance con gran estabilidad BLE"],
+      "cons": ["El haz rojo cuesta más verlo en exteriores luminosos", "Sin pantalla a color ni inclinómetro"],
+      "analysis": "El Leica DISTO D2 es el estándar de facto para aplicaciones de levantamiento de planos como Leica DISTO Plan y Magicplan. Su protocolo Bluetooth Smart se reconoce de inmediato en iOS y Android, permitiendo levantar habitaciones completas pared a pared y exportar el resultado en PDF, CSV o DXF listo para abrir en AutoCAD.",
+      "queryES": "Leica DISTO D2",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-comun-ajustes-bluetooth",
+      "heading": "El error número 1: intentar emparejar desde los ajustes del móvil",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al estrenar un medidor láser con Bluetooth es abrir el menú de Bluetooth de Android o iPhone, buscar el dispositivo y tratar de vincularlo como si fuera un altavoz o unos auriculares. En la mayoría de distanciómetros modernos (Bosch GLM, Leica DISTO, Hilti PD), esto provoca errores de conexión o mensajes de 'PIN incorrecto'.",
+        "Los medidores láser actuales utilizan Bluetooth Low Energy (BLE / Bluetooth Smart). Este protocolo está diseñado para que la conexión se gestione directamente desde dentro de la aplicación (MeasureOn, DISTO Plan o Magicplan), que detecta el sensor automáticamente sin necesidad de emparejamiento previo en el sistema operativo."
+      ],
+      "bullets": [
+        "En Android: activa tanto el Bluetooth como el permiso de Ubicación (GPS) del teléfono; sin ubicación activa, Android bloquea el escaneo BLE de las apps.",
+        "En iOS (iPhone/iPad): concede permiso de Bluetooth a la aplicación la primera vez que la abras.",
+        "Si ya lo emparejaste por error en los ajustes del sistema, pulsa 'Olvidar este dispositivo' antes de abrir la app."
+      ],
+      "callout": {
+        "label": "Dato clave en Android",
+        "text": "Si MeasureOn o DISTO Plan no encuentran tu medidor aunque esté encendido con el icono Bluetooth parpadeando, revisa la barra superior del móvil: el icono de Ubicación (GPS) debe estar activado para que Android permita detectar dispositivos BLE."
+      }
+    },
+    {
+      "id": "paso-a-paso-bosch-measureon",
+      "heading": "Cómo conectar un medidor Bosch GLM a MeasureOn paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La aplicación Bosch MeasureOn sustituyó a la antigua Measuring Master y permite crear proyectos con croquis, fotografías acotadas y notas de obra. El flujo de conexión tarda menos de 15 segundos:"
+      ],
+      "bullets": [
+        "1. Enciende tu Bosch GLM (por ejemplo, GLM 50-27 CG o GLM 100-25 C) y pulsa el botón Bluetooth del lateral o del teclado hasta que el icono parpadee en la pantalla del medidor.",
+        "2. Abre MeasureOn en tu móvil o tablet, entra en un proyecto y pulsa el icono de Bluetooth en la esquina superior derecha.",
+        "3. Selecciona tu modelo en la lista de dispositivos cercanos; el icono del medidor dejará de parpadear y quedará fijo.",
+        "4. Toca cualquier pared de tu croquis o línea dibujada sobre una foto y realiza una medición con el botón rojo del láser: el valor saltará automáticamente a la cota seleccionada."
+      ]
+    },
+    {
+      "id": "paso-a-paso-disto-plan-y-magicplan",
+      "heading": "Conexión con Leica DISTO Plan y Magicplan para planos exportables",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Leica DISTO Plan como Magicplan están pensadas para agilizar el levantamiento de habitaciones enteras y exportar archivos listos para oficina técnica. En ambas aplicaciones, la conexión sigue la misma lógica BLE:"
+      ],
+      "bullets": [
+        "1. En el Leica DISTO (D2, X3, X4, D510), mantén pulsado el botón Bluetooth durante 2 segundos hasta que aparezca el símbolo azul en pantalla.",
+        "2. En DISTO Plan, selecciona 'Conectar DISTO' desde el menú superior o dentro de la herramienta 'Dibujo Inteligente'. En Magicplan, abre una habitación y pulsa en el icono de medidor láser en la barra inferior.",
+        "3. Una vez vinculado, selecciona la pared a medir en la pantalla y dispara el láser: la app ajustará la longitud del muro a escala en tiempo real."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-apps-medidores",
+      "heading": "Tabla de compatibilidad entre medidores láser y aplicaciones de planos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en un distanciómetro pensando en una aplicación concreta, comprueba la compatibilidad real entre protocolos:"
+      ],
+      "table": {
+        "caption": "Compatibilidad oficial entre medidores láser Bluetooth y principales apps de planos",
+        "headers": ["Aplicación", "Medidores compatibles", "Formatos de exportación", "Coste de la app"],
+        "rows": [
+          ["Bosch MeasureOn", "Bosch GLM 50-27 C/CG, GLM 50 C, GLM 100-25 C, GLM 120 C", "PDF, JPG, CSV, XLS", "Gratuita (Cloud/PRO de pago)"],
+          ["Leica DISTO Plan", "Leica DISTO D1, D2, X3, X4, D510, D810, S910", "PDF, JPG, DXF, DWG (según plan)", "Gratuita funciones base / Suscripción CAD"],
+          ["Magicplan", "Leica DISTO (D1/D2/X3/X4), Bosch GLM, DeWalt, Hilti", "PDF, DXF, OBJ, CSV", "Pago por proyecto o suscripción"],
+          ["Floorplanner / RoomScan", "Leica DISTO BLE, Bosch GLM compatibles", "DXF, PNG, SVG", "Freemium / Suscripción"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un medidor láser Bosch a la app Leica DISTO Plan?",
+      "answer": "No. Las aplicaciones oficiales de cada fabricante (MeasureOn para Bosch, DISTO Plan para Leica) utilizan protocolos propietarios cerrados a sus propios equipos. Si quieres usar un Bosch o un Leica con una app universal, debes recurrir a apps de terceros como Magicplan."
+    },
+    {
+      "question": "¿Por qué se desconecta el medidor láser cada pocos minutos?",
+      "answer": "Para ahorrar batería, la mayoría de medidores láser se apagan automáticamente tras 3 o 5 minutos de inactividad. Al volver a encender el medidor, normalmente se reconecta en un par de segundos si la app sigue abierta."
+    },
+    {
+      "question": "¿Necesito conexión a internet en la obra para transferir las medidas por Bluetooth?",
+      "answer": "No. La transferencia entre el medidor láser y el teléfono o tablet funciona por Bluetooth directo de forma 100 % local, incluso en sótanos sin cobertura. Solo necesitarás datos o Wi-Fi si quieres sincronizar el proyecto en la nube más tarde."
+    },
+    {
+      "question": "¿Qué distancia máxima soporta el enlace Bluetooth en obra?",
+      "answer": "El protocolo Bluetooth Low Energy de los medidores trabaja con estabilidad hasta unos 8-10 metros en la misma estancia, más que suficiente considerando que el operario suele llevar el móvil o la tablet en la mano mientras dispara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

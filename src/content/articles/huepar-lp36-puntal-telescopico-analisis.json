@@ -1,0 +1,248 @@
+{
+  "id": 71,
+  "slug": "huepar-lp36-puntal-telescopico-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Huepar LP36: Análisis del Puntal Telescópico 3,7 m con Trípode",
+  "metaDescription": "Review del Huepar LP36 (hasta 3,7 metros, roscas 1/4\" y 5/8\", pedal de tensión y base auxiliar) para niveles láser 3D y 4D.",
+  "primaryKeyword": "huepar lp36 puntal telescopico",
+  "secondaryKeywords": [
+    "huepar lp36 puntal telescopico amazon",
+    "huepar lp36 puntal telescopico precio",
+    "huepar lp36 puntal telescopico comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en huepar lp36 puntal telescopico con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Huepar LP36",
+    "Bosch TP 320",
+    "Firecore FLP370C"
+  ],
+  "laserSpecBadge": {
+    "category": "Puntal Telescópico",
+    "range": "Hasta 3,70 m",
+    "precision": "Ajuste fino de altura",
+    "beamType": "Roscas 1/4\" y 5/8\"",
+    "powerSource": "Resorte + Pedal de pie"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Huepar LP36 es un puntal telescópico de suelo a techo que alcanza los 3,7 metros de altura con cuatro barras extensibles, base de resorte accionable por pedal y plataforma deslizante con rosca doble de 1/4\" y 5/8\". Incluye además un pequeño trípode auxiliar para usarlo en espacios abiertos sin techo, ofreciendo mayor versatilidad y mejor ajuste fino que el Bosch TP 320 a un precio sensiblemente inferior.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Huepar LP36 frente a sus rivales directos de obra",
+    "headers": [
+      "Modelo",
+      "Altura máxima",
+      "Sistema de tensión",
+      "Roscas compatibles",
+      "Extras incluidos"
+    ],
+    "rows": [
+      [
+        "Huepar LP36",
+        "3,70 m (4 tramos + cola)",
+        "Resorte interno + pedal de pie",
+        "1/4\"-20 y 5/8\"-11 (soporte móvil)",
+        "Trípode auxiliar + bolsa de transporte"
+      ],
+      [
+        "Bosch TP 320",
+        "3,20 m (3 tramos)",
+        "Resorte superior + bloqueo rápido",
+        "1/4\"-20 (adaptador 5/8\" aparte)",
+        "Soporte láser + bolsa textil"
+      ],
+      [
+        "Firecore FLP370C",
+        "3,70 m (4 tramos)",
+        "Resorte + pedal con bloqueo",
+        "1/4\"-20 y 5/8\"-11",
+        "Trípode compacto + bolsa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar LP36",
+      "badge": "Modelo Analizado · Mejor Kit Completo",
+      "bestFor": "Instaladores de pladur, falsos techos y niveles láser 3D/4D pesados",
+      "rangeSpec": "0,82 m a 3,70 m",
+      "precisionSpec": "Escala en cm y pulgadas",
+      "beamSpec": "Soporte 1/4\" + adaptador 5/8\"",
+      "powerSpec": "Tensión mecánica por resorte (5 cm recorrido)",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "4 varillas de aluminio con revestimiento PU",
+        "Trípode auxiliar de aluminio de 48 a 84 cm",
+        "Rótula deslizante con ajuste fino vertical"
+      ],
+      "pros": [
+        "Alcanza 3,70 m reales, cubriendo naves y locales comerciales altos",
+        "Incluye trípode auxiliar para trabajar en exteriores o donde no hay techo",
+        "El pedal de pie facilita comprimir el muelle con las manos libres"
+      ],
+      "cons": [
+        "Las uniones roscadas entre tramos pueden coger polvo si no se limpian",
+        "El trípode auxiliar es compacto y no sustituye a un trípode topográfico alto"
+      ],
+      "analysis": "El Huepar LP36 resuelve el mayor punto débil de los puntales clásicos: la imposibilidad de usarlos cuando todavía no hay forjado superior o en pasillos demasiado anchos. Al incorporar un trípode de apoyo plegable que se rosca en la base, permite levantar el mástil en medio de una estancia diáfana sin techo, aunque su uso principal sigue siendo el acuñado entre suelo y techo gracias a su muelle superior de 5 cm de recorrido. En montaje de tabiquería seca y techos registrables, el soporte deslizante soporta sin cabeceos niveles láser 3D y 4D de hasta 1 kg como los Huepar 903CG, Bosch GLL 3-80 CG o DeWalt DCE089D1G. Su dial de ajuste fino vertical resulta muy práctico para clavar la línea horizontal a la altura exacta de una maestra o una caja eléctrica sin tener que soltar el bloqueo principal del mástil.",
+      "queryES": "Huepar LP36 puntal telescopico",
+      "queryUS": "Huepar LP36 Telescoping Laser Pole"
+    },
+    {
+      "name": "Bosch TP 320",
+      "badge": "Alternativa Compacta de Marca",
+      "bestFor": "Viviendas estándar con techos de hasta 3,20 m y niveles ligeros",
+      "rangeSpec": "0,10 m a 3,20 m",
+      "precisionSpec": "Escala grabada en aluminio",
+      "beamSpec": "Rosca 1/4\"",
+      "powerSpec": "Muelle superior + mordaza",
+      "priceRange": "95–120 €/$",
+      "keySpecs": [
+        "3 secciones telescópicas rápidas",
+        "Placa de techo y suelo antideslizantes",
+        "Peso ligero de 1,1 kg"
+      ],
+      "pros": [
+        "Muy rápido de desplegar gracias al cierre por botón",
+        "Ocupa poco espacio en la furgoneta",
+        "Acabado robusto en aluminio anodizado azul"
+      ],
+      "cons": [
+        "Se queda corto en locales comerciales de más de 3,20 m",
+        "No incluye trípode auxiliar ni rosca nativa de 5/8\" en el soporte"
+      ],
+      "analysis": "El Bosch TP 320 es el rival histórico en almacenes de construcción europeos, pero frente al Huepar LP36 acusa el paso del tiempo en versatilidad y precio. Su altura máxima de 3,20 metros basta para pisos residenciales de 2,50 a 2,80 metros, aunque en reformas de locales o naves bajas se queda justo. Tampoco incorpora pedal de compresión inferior ni trípode estabilizador para trabajar sin techo. Su gran baza es la rapidez de montaje con tres tubos y un peso muy contenido para niveles compactos de rosca 1/4\".",
+      "queryES": "Bosch TP 320 barra telescopica",
+      "queryUS": "Bosch TP 320 Telescoping Pole"
+    },
+    {
+      "name": "Firecore FLP370C",
+      "badge": "Rival Directo 3,7 m",
+      "bestFor": "Quienes buscan un diseño casi idéntico si el Huepar está sin stock",
+      "rangeSpec": "0,80 m a 3,70 m",
+      "precisionSpec": "Escala métrica e imperial",
+      "beamSpec": "1/4\" y 5/8\" incluidos",
+      "powerSpec": "Resorte + pedal metálico",
+      "priceRange": "60–80 €/$",
+      "keySpecs": [
+        "4 barras extensibles con rosca metálica",
+        "Soporte regulable en profundidad y altura",
+        "Incluye bolsa acolchada"
+      ],
+      "pros": [
+        "Altura de 3,70 m y trípode pequeño incluidos como en el LP36",
+        "Buena rigidez lateral con niveles láser de 360 grados",
+        "Precio muy competitivo en Amazon"
+      ],
+      "cons": [
+        "El plástico de la palomilla de apriete requiere tacto suave para no pasarlo",
+        "El trípode base tiene patas algo más cortas que otros kits"
+      ],
+      "analysis": "El Firecore FLP370C comparte arquitectura casi gemela con el Huepar LP36: cuatro tramos roscados entre sí más una barra telescópica de ajuste final con muelle superior y pedal de pie. En pruebas de rigidez ofrece una estabilidad muy similar hasta los 3,40 metros, momento en que cualquier puntal de aluminio fino empieza a transmitir vibraciones si alguien camina fuerte sobre un suelo flotante. Es una alternativa directa si encuentras mejor oferta puntual o necesitas una segunda unidad para obra.",
+      "queryES": "Firecore FLP370C puntal telescopico",
+      "queryUS": "Firecore FLP370C Laser Mounting Pole"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-tramos-sistema-tension-lp36",
+      "heading": "Construcción por tramos, roscas y sistema de tensión por pedal",
+      "level": 2,
+      "paragraphs": [
+        "El Huepar LP36 está fabricado en aluminio con recubrimiento amarillo de poliuretano, lo que mejora el agarre con guantes de trabajo y protege los tubos frente a golpes contra perfilería galvanizada. En lugar de un único mástil telescópico frágil, utiliza cuatro barras independientes de 60 cm con roscas macho-hembra de paso grueso más una barra telescópica principal de 115 cm que aloja el muelle de presión.",
+        "Este diseño modular te obliga a roscar solo los tramos necesarios para la altura de la habitación. En un baño de 2,40 metros no necesitas montar los cuatro tubos; basta con unir dos o tres secciones, apoyar la placa de goma superior contra el techo y pisar el pedal inferior para comprimir el resorte de 5 cm hasta enclavar el conjunto con firmeza."
+      ],
+      "bullets": [
+        "Altura mínima sin barras extra: unos 82 cm con la sección principal.",
+        "Altura máxima acuñada: 3,70 m montando los 4 tramos + barra telescópica.",
+        "Capacidad de carga recomendada del soporte móvil: hasta 10 kg en el mástil, suficiente para cualquier láser de líneas o rotativo ligero."
+      ]
+    },
+    {
+      "id": "soporte-deslizante-roscas-ajuste-fino",
+      "heading": "Soporte deslizante, roscas 1/4\" y 5/8\" y ajuste fino de altura",
+      "level": 2,
+      "paragraphs": [
+        "El cabezal donde se atornilla el nivel láser abraza el tubo mediante una abrazadera de bloqueo rápido y permite ajustar la distancia respecto al mástil en unos 5 cm. Esto resulta clave cuando usas un nivel láser 3D con torretas sobresalientes y quieres acercar o alejar el haz vertical respecto a una pared o guía de pladur.",
+        "De serie incorpora un espárrago de 1/4\"-20 compatible con el 90 % de los niveles láser de líneas (Bosch, Huepar, DeWalt, Stanley) junto con un adaptador roscado a 5/8\"-11 para equipos profesionales o láseres rotativos compactos. Además, dispone de una pequeña rueda de ajuste fino vertical que sube o baja la plataforma unos centímetros sin tener que aflojar la mordaza principal."
+      ],
+      "callout": {
+        "label": "Consejo de obra con techos de escayola o pladur",
+        "text": "Aunque la zapata superior lleva goma antideslizante, en techos recién pintados o placas de yeso laminado finas conviene interponer una tablilla de madera o un trozo de cartón grueso entre la zapata y el techo para repartir la presión del muelle y evitar marcas."
+      }
+    },
+    {
+      "id": "tripode-auxiliar-incluido-cuando-usarlo",
+      "heading": "El trípode auxiliar incluido: cuándo salva la jornada y cuáles son sus límites",
+      "level": 2,
+      "paragraphs": [
+        "Junto al puntal, el paquete del Huepar LP36 incluye un trípode de aluminio compacto con patas extensibles de dos secciones (altura propia de 48 a 84 cm) y un nivel de burbuja integrado en la base. Al roscar el puntal sobre este trípode puedes trabajar en patios, cimentaciones, terrazas o naves con techos de 6 metros donde el acuñado superior es imposible.",
+        "Conviene ser realistas sobre su estabilidad: al tener una huella de patas reducida en comparación con un trípode topográfico pesado, no es recomendable elevar el mástil por encima de 2,20–2,40 metros cuando lo usas en modo autónomo sin techo, especialmente si hay corriente de aire. En interiores sin viento o a alturas de 1 a 1,80 metros funciona con total solvencia."
+      ],
+      "bullets": [
+        "Modo acuñado suelo-techo: rigidez máxima hasta 3,70 m sin vibraciones.",
+        "Modo trípode autónomo: ideal entre 0,80 m y 2,00 m en zonas sin techo.",
+        "Incluye bolsa de transporte compartimentada para guardar tramos, soporte y trípode."
+      ]
+    },
+    {
+      "id": "rendimiento-real-pladur-techos-alicatado",
+      "heading": "Rendimiento real en pladur, falsos techos y alicatado",
+      "level": 2,
+      "paragraphs": [
+        "En trabajos de falso techo continuo o registrable, la gran ventaja del puntal frente a un trípode convencional es que ocupa apenas 12 centímetros de superficie en el suelo y te permite colocar el nivel láser a 3,20 metros de altura, justo por debajo de la cota del techo acabado. Así proyectas el plano horizontal directamente sobre los perfiles perimetrales sin que escaleras, caballetes o operarios corten el haz.",
+        "Para alicatado de baños y cocinas, la posibilidad de bajar el soporte hasta unos 15–20 cm del suelo convierte al LP36 en una guía perfecta para la primera hilada de azulejo o para comprobar caídas en platos de ducha de obra. El soporte se desliza de arriba abajo en segundos sin mover la posición vertical de referencia."
+      ]
+    },
+    {
+      "id": "veredicto-para-quien-si-y-no",
+      "heading": "Veredicto: ¿para quién merece la pena el Huepar LP36?",
+      "level": 2,
+      "paragraphs": [
+        "Si instalas pladur, techos suspendidos, estanterías industriales o realizas reformas integrales, el Huepar LP36 ofrece la mejor relación prestaciones-precio de su categoría. Supera en altura máxima al Bosch TP 320, añade ajuste fino de altura, trae roscas de 1/4\" y 5/8\" y suma el trípode auxiliar en el mismo precio.",
+        "Solo deberías descartarlo si trabajas exclusivamente en exteriores con viento fuerte —donde un trípode topográfico de patas anchas con cierre de tornillo es insustituible— o si tu nivel láser pesa más de 2,5 kg (como un rotativo de gran formato), caso en el que es preferible un mástil de sección más gruesa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el Huepar LP36 o un puntal equivalente",
+    "paragraphs": [
+      "Mide siempre la altura máxima habitual de tus obras. En pisos estándar de 2,50 m cualquier puntal de 3,20 m cumple, pero en locales comerciales, portales o buhardillas ese medio metro extra del LP36 hasta 3,70 m marca la diferencia entre poder acuñar o tener que improvisar andamios.",
+      "Comprueba también el tipo de rosca de tu nivel láser o de su base magnética. La mayoría de niveles de líneas usan 1/4\", pero los láseres rotativos y muchos niveles 4D profesionales llevan rosca 5/8\" en su base giratoria; contar con ambos pasos incluidos en el Huepar LP36 evita comprar adaptadores sueltos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Huepar LP36 sirve para niveles láser 3D y 4D pesados como DeWalt o Bosch GLL 3-80?",
+      "answer": "Sí. Su soporte deslizante aguanta sin inclinarse niveles 3D y 4D de hasta 1 kg e incluye tanto rosca de 1/4\" como adaptador metálico a 5/8\". Para mayor firmeza en modelos grandes, aprieta bien la palomilla trasera del soporte y mantén el mástil bien acuñado con el muelle comprimido."
+    },
+    {
+      "question": "¿Puede dañar un techo de pladur o escayola al hacer presión?",
+      "answer": "La zapata superior cuenta con goma antideslizante que reparte la carga, pero si aprietas en exceso sobre un techo falso suspendido sin montante detrás puedes abombar la placa. Coloca la zapata preferiblemente bajo una vigueta o perfil primario, o interpone una tablilla plana de 20×20 cm."
+    },
+    {
+      "question": "¿Se puede usar el Huepar LP36 sin techo usando solo el trípode que trae?",
+      "answer": "Sí, pero con límite práctico de altura. El trípode auxiliar está pensado para mantener el puntal en pie entre 0,80 m y unos 2,00 m en interiores sin corrientes de aire. Si extiendes los 3,70 m completos sin apoyarlo en el techo, el centro de gravedad queda muy alto y puede volcar."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Huepar LP36 y el Bosch TP 320?",
+      "answer": "El Huepar LP36 llega a 3,70 m (50 cm más), incluye pedal de pie para tensar el muelle, ajuste fino vertical en el soporte, roscas 1/4\" y 5/8\" y un trípode auxiliar. El Bosch TP 320 llega a 3,20 m, es ligeramente más rápido de desplegar en viviendas estándar y solo trae rosca 1/4\"."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "diferencia-roscas-1-4-y-5-8-niveles-tripodes-laser",
+    "como-fijar-puntal-telescopico-sin-danar-techo-pladur"
+  ]
+}

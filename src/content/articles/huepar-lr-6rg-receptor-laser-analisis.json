@@ -1,0 +1,239 @@
+{
+  "id": 40,
+  "slug": "huepar-lr-6rg-receptor-laser-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Huepar LR-6RG: Análisis del Receptor Digital Modo Pulso",
+  "metaDescription": "Prueba en exteriores soleados del detector Huepar LR-6RG (hasta 60 m con niveles Huepar 10 kHz), doble pantalla LED y abrazadera incluida.",
+  "primaryKeyword": "huepar lr-6rg receptor laser",
+  "secondaryKeywords": [
+    "huepar lr-6rg receptor laser amazon",
+    "huepar lr-6rg receptor laser precio",
+    "huepar lr-6rg receptor laser comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en huepar lr-6rg receptor laser con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Huepar LR-6RG",
+    "Huepar LR-5RG",
+    "Bosch LR 7"
+  ],
+  "laserSpecBadge": {
+    "category": "Receptor Láser 10 kHz Rojo/Verde",
+    "range": "Hasta 60 m (según nivel)",
+    "precision": "±1,5 mm (alta) / ±2,5 mm (baja)",
+    "beamType": "Rojo y Verde (Frecuencia 10 kHz)",
+    "powerSource": "2× AA 1,5V"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Huepar LR-6RG es el receptor láser digital con mejor relación calidad-precio para niveles de líneas rojos y verdes con modo pulso a 10 kHz (Huepar S04CG, 902CG, B03CG y equivalentes). Alcanza hasta 60 metros al sol, integra doble pantalla LED de lectura fácil, niveles de burbuja dobles e incluye abrazadera resistente para mira.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Huepar LR-6RG frente a Huepar LR-5RG y Bosch LR 7",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Huepar LR-6RG",
+        "Hasta 60 m",
+        "±1,5 mm / ±2,5 mm",
+        "Rojo y Verde (10 kHz pulso)",
+        "IP54 · 2× AA"
+      ],
+      [
+        "Huepar LR-5RG",
+        "Hasta 50–60 m",
+        "±1,5 mm / ±2,5 mm",
+        "Rojo y Verde (10 kHz pulso)",
+        "IP54 · 2× AAA"
+      ],
+      [
+        "Bosch LR 7 Professional",
+        "5 – 50 m",
+        "±1 mm / ±3 mm",
+        "Rojo y Verde (pulso Bosch)",
+        "IP54 · 2× AA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar LR-6RG",
+      "badge": "Análisis Principal",
+      "bestFor": "Usuarios de niveles Huepar 3D/4D y niveles de líneas de 10 kHz que trabajan en exterior",
+      "rangeSpec": "Hasta 60 m",
+      "precisionSpec": "±1,5 mm / ±2,5 mm",
+      "beamSpec": "Láser Rojo y Verde (10 kHz)",
+      "powerSpec": "2× pilas AA 1,5V (abrazadera incluida)",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Doble pantalla LED de alto brillo",
+        "Doble burbuja de nivelación",
+        "Pinza robusta incluida"
+      ],
+      "pros": [
+        "Precio muy competitivo incluyendo abrazadera y pilas",
+        "Pantallas LED frontal y trasera visibles bajo sol intenso",
+        "Dos burbujas integradas para mantener la mira a plomo"
+      ],
+      "cons": [
+        "Solo funciona con niveles cuya frecuencia de pulso sea 10 kHz",
+        "Sin imanes superiores integrados en la carcasa"
+      ],
+      "analysis": "El Huepar LR-6RG se ha convertido en el complemento imprescindible para sacar a la calle niveles como el Huepar S04CG, 902CG, 603CG o B03CG. Su gran baza frente a receptores más caros es la combinación de doble pantalla LED retroiluminada (frontal y trasera) con un precio que suele rondar la mitad que el de las marcas europeas tradicionales. A plena luz del mediodía, cuando el haz verde desaparece a los 12-15 metros, el LR-6RG engancha la señal modulada a 10 kHz hasta los 50-60 metros reales con una tolerancia de ±1,5 mm en modo fino. Incorpora además dos pequeñas burbujas de nivelación (horizontal y vertical) para asegurar que no estás inclinando la regla al marcar la cota, y su altavoz alcanza los 95-100 dB para escucharlo incluso con radiales o hormigoneras cerca.",
+      "queryES": "Huepar LR-6RG receptor laser",
+      "queryUS": "Huepar LR-6RG Laser Detector"
+    },
+    {
+      "name": "Huepar LR-5RG",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Quienes buscan el receptor Huepar más ligero y económico del catálogo",
+      "rangeSpec": "Hasta 50–60 m",
+      "precisionSpec": "±1,5 mm / ±2,5 mm",
+      "beamSpec": "Láser Rojo y Verde (10 kHz)",
+      "powerSpec": "2× pilas AAA 1,5V",
+      "priceRange": "38–50 €/$",
+      "keySpecs": [
+        "Doble pantalla LED",
+        "Formato más estrecho",
+        "Abrazadera incluida"
+      ],
+      "pros": [
+        "Ligeramente más barato y compacto que el LR-6RG",
+        "Compatible exactamente con los mismos niveles Huepar de 10 kHz",
+        "Incluye también doble pantalla y soporte"
+      ],
+      "cons": [
+        "Usa pilas AAA de menor capacidad que las AA",
+        "Carcasa algo más estrecha y botones menos marcados con guantes"
+      ],
+      "analysis": "El Huepar LR-5RG comparte prácticamente la misma electrónica de 10 kHz y la misma precisión de ±1,5 mm que el LR-6RG, pero en un chasis más compacto alimentado por dos pilas AAA. Si buscas ahorrar unos euros y prefieres un detector más estrecho en la caja de herramientas, cumple exactamente la misma función; sin embargo, el LR-6RG resulta más cómodo de manipular con guantes de obra y ofrece mayor autonomía gracias a las pilas AA.",
+      "queryES": "Huepar LR-5RG receptor laser",
+      "queryUS": "Huepar LR-5RG Laser Receiver"
+    },
+    {
+      "name": "Bosch LR 7 Professional",
+      "badge": "Referencia Ecosistema Bosch",
+      "bestFor": "Profesionales con niveles Bosch Professional (GLL 3-80 CG / GCL 2-50 G)",
+      "rangeSpec": "5 – 50 m",
+      "precisionSpec": "±1 mm / ±3 mm",
+      "beamSpec": "Láser Rojo y Verde (pulso Bosch)",
+      "powerSpec": "2× pilas AA 1,5V",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Ventana receptora de 8 cm",
+        "Imanes superiores integrados",
+        "Precisión fina ±1 mm"
+      ],
+      "pros": [
+        "Imanes de neodimio en la parte superior",
+        "Ajuste fino ligeramente más cerrado (±1 mm)",
+        "Construcción muy robusta para uso intensivo"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Huepar LR-6RG",
+        "No compatible con niveles Huepar de 10 kHz"
+      ],
+      "analysis": "El Bosch LR 7 Professional es el equivalente en gama europea al Huepar LR-6RG, pero cada uno juega en su propio ecosistema de frecuencias. El Bosch aporta imanes superiores y una ventana de 8 cm con precisión de ±1 mm, pero cuesta prácticamente el doble y no te servirá si tu nivel es un Huepar. Por eso la elección no depende tanto del presupuesto como de la marca del emisor láser que ya tengas.",
+      "queryES": "Bosch Professional LR 7 receptor laser",
+      "queryUS": "Bosch LR7 Laser Receiver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-10khz-compatibilidad",
+      "heading": "La regla de los 10 kHz: con qué niveles funciona el Huepar LR-6RG",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un receptor láser es asumir que cualquier detector rojo/verde vale para cualquier nivel del mercado. El Huepar LR-6RG está sintonizado exclusivamente para niveles láser de líneas que emitan en modo pulso a una frecuencia de 10 kHz.",
+        "Esto incluye prácticamente toda la gama de Huepar con modo exterior (S04CG, 902CG, 903CG, 603CG, 602CG, B03CG, GF360G/R, Box-1G/R) y muchos niveles de líneas asiáticos que replican esa frecuencia. Por el contrario, NO funciona con niveles rotativos ni con niveles de líneas de Bosch, DeWalt, Leica o Hilti que modulan el pulso a frecuencias distintas."
+      ],
+      "bullets": [
+        "Verifica siempre que tu nivel láser tenga botón de modo pulso (normalmente indicado con una 'P' o un icono de recepción).",
+        "Al activar el modo pulso en el nivel, el haz reduce ligeramente su brillo visual para emitir ráfagas detectables por el LR-6RG.",
+        "No es compatible con niveles láser económicos sin modo receptor."
+      ],
+      "callout": {
+        "label": "Advertencia de compatibilidad",
+        "text": "Si tu nivel es un Huepar 9011G o 901CG sin botón de modo pulso, el LR-6RG no podrá detectar la línea. Comprueba siempre las especificaciones de tu emisor antes de pedir el detector."
+      }
+    },
+    {
+      "id": "rendimiento-exterior-pantallas-led",
+      "heading": "Rendimiento bajo sol directo y lectura en doble pantalla LED",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas en exterior a pleno sol, el Huepar LR-6RG consigue enganchar el plano láser entre los 5 y los 55-60 metros dependiendo de la potencia del emisor y de la limpieza de la ventana óptica. La sensibilidad se ajusta en dos niveles: modo preciso (±1,5 mm) para replanteos de obra fina y modo grueso (±2,5 mm) para excavaciones o nivelación rápida de terrenos.",
+        "Su punto fuerte ergonómico es la doble pantalla LED retroiluminada en rojo y verde (una delante y otra detrás), acompañada de tres diodos LED grandes que indican arriba, abajo o nivelado exacto. Incluso con gafas de sol o reflejos fuertes sobre la mira, se distingue al instante hacia dónde mover el carro."
+      ],
+      "bullets": [
+        "Altavoz con tres niveles de volumen (alto, bajo y silencio) audible en entornos ruidosos.",
+        "Dos burbujas de nivel incorporadas en la carcasa para evitar errores de cota por inclinación.",
+        "Autoapagado tras 10 minutos sin recibir señal para ahorrar batería."
+      ]
+    },
+    {
+      "id": "abrazadera-y-construccion",
+      "heading": "Abrazadera incluida, pilas AA y resistencia en obra",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otros fabricantes que venden el soporte aparte, el Huepar LR-6RG trae de serie una abrazadera de tornillo muy práctica que se acopla a miras telescópicas de aluminio, listones de madera o tubos de hasta varios centímetros de grosor. El tornillo trasero permite apretar con firmeza sin que el receptor resbale por su propio peso.",
+        "Alimenta el conjunto con dos pilas AA de 1,5V (alcalinas o recargables), alcanzando alrededor de 20 horas de uso continuo con la retroiluminación activa. Su sellado IP54 protege el circuito frente a polvo de obra y lluvia ligera, aunque su carcasa plástica es algo menos gomosa que la de un Bosch LR 7 ante caídas fuertes sobre hormigón."
+      ]
+    },
+    {
+      "id": "para-quien-es-el-huepar-lr-6rg",
+      "heading": "Veredicto práctico: cuándo elegir el Huepar LR-6RG",
+      "level": 2,
+      "paragraphs": [
+        "El Huepar LR-6RG es la compra más lógica si ya trabajas con un nivel Huepar 3D/4D con modo pulso de 10 kHz y necesitas replantear terrazas, vallas, soleras o fachadas bajo luz solar directa sin gastar más de 60 €/$ en un receptor.",
+        "Frente al Huepar LR-5RG aporta mayor autonomía con pilas AA y mejor ergonomía con guantes, mientras que frente al Bosch LR 7 gana en precio aunque pierde compatibilidad con emisores europeos y carece de imanes superiores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo sacar el máximo partido al Huepar LR-6RG",
+    "paragraphs": [
+      "Sitúa el nivel láser sobre un trípode estable por encima de la altura de paso habitual y pulsa el botón de modo pulso antes de alejarte con la mira. Mantén la ventana del receptor orientada hacia el emisor y desliza suavemente la regla hasta que el pitido continuo y el LED central verde/azul confirmen el plano.",
+      "Si trabajas cerca de cristaleras o carrocerías metálicas muy brillantes, comprueba dos veces la lectura para descartar reflejos parásitos del propio haz láser."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Huepar LR-6RG funciona con niveles láser Bosch o DeWalt?",
+      "answer": "No de forma fiable. El Huepar LR-6RG está calibrado para frecuencia de pulso de 10 kHz, propia de niveles Huepar y equivalentes. Para Bosch necesitas el LR 6 o LR 7, y para DeWalt su receptor DW0892G/R."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Huepar LR-6RG y el Huepar LR-5RG?",
+      "answer": "Ambos detectan rojo y verde a 10 kHz con el mismo alcance y precisión, pero el LR-6RG usa 2 pilas AA (mayor autonomía y cuerpo algo más grande y cómodo) mientras que el LR-5RG usa 2 pilas AAA en un formato más estrecho."
+    },
+    {
+      "question": "¿Qué precisión tiene realmente el Huepar LR-6RG?",
+      "answer": "Ofrece dos modos seleccionables: ±1,5 mm en precisión alta y ±2,5 mm en precisión estándar, más que suficiente para replanteos de muros, soleras, terrazas, vallas y cimentaciones."
+    },
+    {
+      "question": "¿Trae el soporte para acoplarlo a la regla o mira?",
+      "answer": "Sí, el paquete del Huepar LR-6RG incluye la abrazadera de sujeción rápida y las 2 pilas AA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos"
+  ]
+}

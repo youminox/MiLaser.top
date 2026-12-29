@@ -1,0 +1,198 @@
+{
+  "id": 282,
+  "slug": "como-proteger-rosca-tripode-mantenimiento-patas-obra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Mantenimiento de Trípodes y Puntales de Obra: Polvo de Yeso y Cierres",
+  "metaDescription": "Cómo limpiar guías telescópicas agarrotadas por cemento o escayola y ajustar los cierres rápidos sin usar lubricantes que atraigan polvo.",
+  "primaryKeyword": "mantenimiento tripode aluminio obra limpieza",
+  "secondaryKeywords": [
+    "mantenimiento tripode aluminio obra limpieza guia",
+    "mantenimiento tripode aluminio obra limpieza trucos obra",
+    "mantenimiento tripode aluminio obra limpieza paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver mantenimiento tripode aluminio obra limpieza con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch BT 150",
+    "Huepar LP36"
+  ],
+  "laserSpecBadge": {
+    "category": "Mantenimiento de Soportes",
+    "range": "Trípodes 1,5 m – Puntales 3,6 m",
+    "precision": "Rosca 1/4\" y 5/8\" protegida",
+    "beamType": "Universal para niveles láser",
+    "powerSource": "Aluminio anodizado / Acero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener un trípode o puntal de obra libre de agarrotamientos, limpia los tramos telescópicos de aluminio en seco con un paño de microfibra tras cada jornada, retira los restos endurecidos de yeso o cemento con una espátula de plástico y usa únicamente lubricante seco de PTFE (teflón) o silicona seca en las cremalleras, evitando por completo aceites líquidos tipo WD-40 que atrapan polvo abrasivo.",
+  "products": [
+    {
+      "name": "Bosch BT 150",
+      "badge": "Trípode Compacto de Obra",
+      "bestFor": "Replanteos interiores frecuentes en reforma, pladur y carpintería",
+      "rangeSpec": "55 a 157 cm",
+      "precisionSpec": "Rosca estándar 1/4\" + nivel burbuja",
+      "beamSpec": "Compatible con niveles de líneas y puntos",
+      "powerSpec": "Aluminio ligero (1,3 kg)",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Columna central con cremallera",
+        "Cierres rápidos de leva plástica",
+        "Topes de goma antideslizantes"
+      ],
+      "pros": [
+        "Muy ligero para subir y bajar andamios o escaleras todo el día",
+        "Cierres de pestaña fáciles de tensar con un destornillador cuando cogen holgura",
+        "Incluye burbuja circular para pre-nivelar antes de encender el láser"
+      ],
+      "cons": [
+        "La cremallera plástica sufre si se fuerza cuando está llena de polvo de escayola",
+        "Altura máxima de 1,57 m insuficiente para techos altos sin puntal"
+      ],
+      "analysis": "El Bosch BT 150 es uno de los trípodes más habituales en reformas de interior gracias a su equilibrio entre peso y estabilidad. Su punto más sensible al desgaste en obra es la cremallera de la columna central y las pestañas de bloqueo de las patas: si acumulan polvo de lijado de pladur, el deslizamiento se vuelve áspero. Aplicando una limpieza en seco semanal y ajustando la tuerca de tensión de sus levas, supera años de uso intensivo sin holguras.",
+      "queryES": "Bosch Professional BT 150 tripode",
+      "queryUS": "Bosch BT 150 Compact Tripod"
+    },
+    {
+      "name": "Huepar LP36",
+      "badge": "Puntal Telescópico 3,6 m",
+      "bestFor": "Falsos techos, tabiquería alta y paredes de hasta 3,6 metros",
+      "rangeSpec": "Hasta 3,6 m (con extensiones)",
+      "precisionSpec": "Plataforma con rosca 1/4\" y adaptador 5/8\"",
+      "beamSpec": "Para niveles pesados 3×360°",
+      "powerSpec": "Aluminio + pedal de resorte inferior",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Muelle de compresión en base con pedal",
+        "Cabezal giratorio antideslizante",
+        "Bolsa de transporte acolchada"
+      ],
+      "pros": [
+        "Tramos roscados desmontables muy fáciles de limpiar uno a uno",
+        "Resorte inferior sellado que mantiene la presión techo-suelo sin aflojarse",
+        "Soporte deslizante con ajuste fino de altura mediante palanca"
+      ],
+      "cons": [
+        "Las roscas metálicas entre tramos requieren limpieza si entra arena o mortero",
+        "Más aparatoso de transportar que un trípode plegable compacto"
+      ],
+      "analysis": "El Huepar LP36 combina varios tubos de aluminio roscados con un tramo telescópico superior y un pedal de resorte en el suelo. Ese diseño modular facilita muchísimo el mantenimiento frente a trípodes cerrados: puedes desenroscar cada sección para limpiar el interior con aire comprimido y aplicar una gota mínima de PTFE seco en las roscas para evitar que el aluminio se gripe por humedad o polvo alcalino de cemento.",
+      "queryES": "Huepar LP36 puntal telescopico laser",
+      "queryUS": "Huepar LP36 Telescoping Laser Pole"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-fatal-aceites-y-grasas",
+      "heading": "El error que destruye tu trípode: usar aceites multiusos o grasa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pata telescópica empieza a chirriar o cuesta extender el último tramo, el instinto más común es rociar aceite multiusos (tipo WD-40 clásico o 3-en-Uno) directamente sobre el tubo de aluminio. Al principio parece funcionar, pero en menos de una semana habrás multiplicado el problema.",
+        "En una obra siempre hay polvo mineral en suspensión: yeso, escayola, polvo de ladrillo y cemento. Cualquier lubricante húmedo actúa como un imán que atrapa esas partículas abrasivas y las convierte en una pasta de esmeril. Cada vez que subes y bajas la pata o la cremallera, esa pasta lija el anodizado del aluminio, desgasta los casquillos plásticos internos y termina bloqueando el cierre."
+      ],
+      "bullets": [
+        "Prohibido: aceites penetrantes húmedos, grasa de litio o vaselina en tubos telescópicos.",
+        "Permitido: spray seco de PTFE (teflón) o silicona seca que no deja película pegajosa.",
+        "Alternativa limpia: limpieza en seco con brocha de cerdas duras y paño de microfibra."
+      ]
+    },
+    {
+      "id": "limpieza-patas-y-roscas-paso-a-paso",
+      "heading": "Protocolo de limpieza tras jornadas con yeso, cemento o humedad",
+      "level": 2,
+      "paragraphs": [
+        "El polvo de cemento y la cal son alcalinos y corroen el aluminio si se humedecen y quedan atrapados dentro de las juntas. Dedicar cinco minutos al terminar una obra evita tener que tirar el trípode a la basura por una pata soldada.",
+        "Realiza este mantenimiento preventivo por orden:"
+      ],
+      "bullets": [
+        "Extiende todas las patas al máximo y cepilla las juntas de plástico y las ranuras de la cremallera con una brocha seca.",
+        "Si hay salpicaduras secas de yeso o mortero, ráscalas suavemente con una espátula de plástico o una tarjeta vieja; nunca uses cúter ni espátula metálica porque rayarás el aluminio.",
+        "Pasa un paño húmedo (solo agua, bien escurrido) por los tubos y sécalos completamente antes de plegar el trípode.",
+        "Sopla con aire comprimido el interior de la rosca de 1/4\" o 5/8\" y el orificio del zapato rápido."
+      ],
+      "table": {
+        "caption": "Guía rápida de diagnóstico y solución de averías en trípodes y puntales",
+        "headers": [
+          "Síntoma en obra",
+          "Causa habitual",
+          "Solución correcta"
+        ],
+        "rows": [
+          [
+            "La pata resbala y se baja sola",
+            "Leva de cierre floja o desgaste plástico",
+            "Apretar 1/4 de vuelta la tuerca del cierre rápido"
+          ],
+          [
+            "Tubo telescópico agarrotado",
+            "Yeso seco o arena entre el tubo y el casquillo",
+            "Desmontar tapón, limpiar en seco y aplicar PTFE seco"
+          ],
+          [
+            "Cremallera central salta dientes",
+            "Polvo acumulado o exceso de peso del láser",
+            "Cepillar dientes y ajustar tornillo de fricción lateral"
+          ],
+          [
+            "La rosca del láser entra dura",
+            "Grano de arena o aluminio mellado en el hilo",
+            "Limpiar con cepillo de latón suave y poner tapón protector"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteger-rosca-1-4-y-5-8",
+      "heading": "Cómo proteger las roscas de 1/4\" y 5/8\" y ajustar los cierres",
+      "level": 2,
+      "paragraphs": [
+        "La rosca de montaje es el punto más crítico: si se mella el primer hilo al golpear el trípode en la furgoneta, no podrás enroscar el nivel láser o quedará inclinado. Si tu trípode no tiene zapata rápida desmontable, enrosca siempre un adaptador económico o un capuchón de goma sobre el tornillo macho antes de guardarlo en la bolsa.",
+        "Por otro lado, los cierres rápidos de pestaña (flip-locks) pierden presión con los ciclos de apertura. Casi todos los modelos de marcas como Bosch, Leica o Huepar llevan una pequeña tuerca hexagonal o tornillo Allen en el lado opuesto a la palanca. Con la pestaña abierta, aprieta la tuerca apenas un cuarto de vuelta hasta notar una resistencia firme al cerrarla sin necesidad de forzar el plástico con el pulgar."
+      ],
+      "callout": {
+        "label": "Truco de furgoneta",
+        "text": "Si trabajas en zonas de lluvia o suelos mojados con un puntal telescópico, guárdalo siempre extendido o con los tramos abiertos un par de horas en el taller. Dejar agua atrapada dentro de los tubos de aluminio acelera la oxidación blanca que bloquea los muelles internos."
+      }
+    },
+    {
+      "id": "almacenamiento-y-transporte-en-furgoneta",
+      "heading": "Cómo transportar el trípode sin doblar patas ni desajustar la columna",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de holguras prematuras no se producen midiendo, sino en el trayecto dentro de la furgoneta cuando una caja de herramientas pesada o unos puntales de acero aplastan las patas de aluminio del trípode. Un tubo ligeramente abollado impide que el tramo interior deslice y obliga a forzar los cierres hasta partirlos.",
+        "Guarda siempre el trípode dentro de su funda acolchada con la columna central totalmente bajada y el mango del cabezal plegado. Si lo llevas en estanterías laterales, sujétalo con cinchas de velcro o gomas elásticas en la zona superior de la cruceta, nunca apretando por el centro de las patas extendidas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo lavar el trípode entero con agua a presión si se llena de barro?",
+      "answer": "No es recomendable usar agua a presión porque introduce humedad y arena dentro de los casquillos internos y los muelles de la columna. Es preferible desmontar los tapones inferiores de las patas, limpiar con un paño húmedo y secar todo al aire antes de volver a montar."
+    },
+    {
+      "question": "¿Qué hago si la rosca de mi nivel láser (1/4\") no coincide con la del trípode de obra (5/8\")?",
+      "answer": "Usa un adaptador reductor de latón o acero inoxidable de 5/8\" hembra a 1/4\" macho. Evita los adaptadores de plástico baratos porque ceden con el peso de los niveles 3×360° y provocan vibraciones en la línea."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene revisar los tornillos de las patas?",
+      "answer": "Con un uso diario en obra, basta una revisión rápida cada mes: comprueba la tensión de las pestañas de bloqueo, limpia la cremallera y verifica que las gomas de los pies sigan en buen estado para evitar deslizamientos en suelos pulidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

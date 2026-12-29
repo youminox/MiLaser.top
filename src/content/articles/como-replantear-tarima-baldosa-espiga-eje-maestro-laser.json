@@ -1,0 +1,190 @@
+{
+  "id": 216,
+  "slug": "como-replantear-tarima-baldosa-espiga-eje-maestro-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Trazar el Eje Maestro para Tarima o Baldosa en Espiga",
+  "metaDescription": "Proyecta la línea de simetría longitudinal a ras de suelo para que las puntas del patrón herringbone no deriven al final del salón.",
+  "primaryKeyword": "como poner tarima en espiga eje central nivel laser",
+  "secondaryKeywords": [
+    "como poner tarima en espiga eje central nivel laser guia",
+    "como poner tarima en espiga eje central nivel laser trucos obra",
+    "como poner tarima en espiga eje central nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como poner tarima en espiga eje central nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar S04CG",
+    "Bosch GTL 3"
+  ],
+  "laserSpecBadge": {
+    "category": "Replanteo de Suelos",
+    "range": "20 – 40 m",
+    "precision": "±0,2 – 0,3 mm/m",
+    "beamType": "Línea Vertical / 4D Ras de Suelo",
+    "powerSource": "Li-Ion / 4× AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para replantear tarima o baldosa en espiga (herringbone), marca primero el centro real del salón en ambos extremos de la estancia, sitúa un nivel láser vertical o 4D en un extremo apuntando al punto opuesto para proyectar un eje maestro continuo sin pandeo y alinea todos los vértices centrales de las lamas exactamente sobre ese haz luminoso.",
+  "products": [
+    {
+      "name": "Huepar S04CG (4D)",
+      "badge": "Ideal Espiga y Suelos",
+      "bestFor": "Soladores y parquetistas que necesitan líneas a ras de suelo y control de escuadras 90°",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 4×360°",
+      "powerSpec": "Batería Li-Ion + Pilas AA",
+      "priceRange": "240–280 €/$",
+      "keySpecs": [
+        "Torre inferior a 8 mm del suelo",
+        "2 planos verticales 90°",
+        "Base elevadora incluida"
+      ],
+      "pros": [
+        "Su plano horizontal inferior rasante permite comprobar planitud de la solera antes de colocar",
+        "Los dos planos verticales cruzados a 90° facilitan sacar la bisectriz a 45° de la espiga"
+      ],
+      "cons": [
+        "Mayor volumen y precio que un nivel sencillo de escuadra de suelo"
+      ],
+      "analysis": "El Huepar S04CG es una herramienta sobresaliente para colocación en espiga porque combina un diodo horizontal inferior a ras de suelo con dos planos verticales a 360° perpendiculares entre sí. Esto permite verificar primero la planeidad de la pasta niveladora y proyectar después un eje maestro longitudinal y una línea transversal a 90° de pared a pared sin mover el equipo.",
+      "queryES": "Huepar S04CG",
+      "queryUS": "Huepar S04CG 4D Laser Level"
+    },
+    {
+      "name": "Bosch Professional GTL 3",
+      "badge": "Escuadra de Solador",
+      "bestFor": "Alicatadores que replantean cerámica en espiga o cartabón directamente sobre el suelo",
+      "rangeSpec": "20 m",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3 Líneas Rojas (0°, 45°, 90°)",
+      "powerSpec": "4× AA",
+      "priceRange": "135–160 €/$",
+      "keySpecs": [
+        "Línea integrada a 45°",
+        "Base metálica magnética",
+        "IP54"
+      ],
+      "pros": [
+        "Proyecta directamente la bisectriz a 45° entre dos líneas a 90° sin hacer cálculos",
+        "Líneas rasantes muy pegadas al pavimento para alinear cada fila de baldosas"
+      ],
+      "cons": [
+        "No se autonivela sobre desniveles: funciona por burbuja manual al apoyar en el suelo"
+      ],
+      "analysis": "El Bosch GTL 3 está diseñado específicamente para soladores y destaca por proyectar una línea adicional a 45° justo en medio de su escuadra de 90°. Al colocar el aparato sobre el eje central del salón, las dos líneas laterales coinciden directamente con los cantos de las primeras piezas en espiga, acelerando el arranque del patrón.",
+      "queryES": "Bosch GTL 3",
+      "queryUS": "Bosch GTL 3 Tile Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-deriva-patron-espiga",
+      "heading": "Por qué el patrón en espiga se tuerce si usas las paredes como referencia",
+      "level": 2,
+      "paragraphs": [
+        "Las paredes de casi cualquier vivienda rara vez son perfectamente paralelas o están a 90 grados exactos. Si arrancas una tarima flotante o un porcelánico en espiga apoyándote en el tabique izquierdo, un error angular de apenas medio grado se traduce en una deriva lateral de más de 5 centímetros al llegar al fondo de un salón de 6 metros.",
+        "Además, en el patrón herringbone cada lama apoya en ángulo contra la anterior, de modo que un mínimo cabeceo inicial se multiplica fila tras fila. Por eso los colocadores profesionales nunca siguen las paredes: trazan un eje maestro central longitudinal que gobierna toda la estancia y absorben los descuadres perimetrales con los cortes finales contra el rodapié."
+      ]
+    },
+    {
+      "id": "paso-a-paso-eje-maestro-laser",
+      "heading": "Pasos para proyectar el eje maestro con nivel láser sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir las cajas de material, barre bien la solera y comprueba el sentido visual principal de la estancia (normalmente paralelo a la entrada de luz natural o al pasillo distribuidor). A continuación ejecuta este replanteo:",
+        "1. Mide el ancho total de la habitación en el extremo A y marca el punto medio exacto. Repite la medición en el extremo opuesto B (si hay huecos de paso hacia un pasillo, decide si centras el eje respecto al salón o respecto al eje visual de la puerta)."
+      ],
+      "bullets": [
+        "2. Coloca el nivel láser en el extremo A, justo detrás de la marca central, activando un plano vertical de 360° o una línea vertical que baje hasta el suelo.",
+        "3. Orienta el haz vertical hasta que corte exactamente la marca del extremo A y la marca del extremo B al mismo tiempo; ese rayo continuo es tu eje maestro definitivo.",
+        "4. Si colocas lamas en espiga a 45° respecto al eje, calcula el desplazamiento lateral de los vértices (en espiga estándar las puntas superiores de cada 'V' quedan alineadas sobre el eje, o bien desplazadas medio ancho de lama según el diseño elegido para que los cortes en ambas paredes queden simétricos).",
+        "5. Marca un par de líneas transversales de control a 90° con la segunda torre vertical del láser para verificar cada 5 o 6 filas que las puntas mantienen la escuadra perfecta."
+      ],
+      "callout": {
+        "label": "Evita cortes ridículos en las paredes",
+        "text": "Antes de pegar o encajar la primera fila, presenta en seco 4 o 5 lamas sobre el suelo siguiendo el láser hasta la pared lateral. Si el recorte final resulta menor de 4-5 cm, desplaza el eje maestro medio paso lateralmente para equilibrar ambos lados."
+      }
+    },
+    {
+      "id": "tabla-tipos-espiga-y-referencias",
+      "heading": "Diferencia de replanteo entre espiga tradicional (90°) y punta húngara (Chevron)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque visualmente parecen similares, la espiga tradicional (herringbone) y la punta húngara (chevron) se alinean de forma distinta sobre el eje láser:"
+      ],
+      "table": {
+        "caption": "Guía rápida de alineación sobre el eje láser según patrón",
+        "headers": [
+          "Patrón",
+          "Ángulo de corte de lama",
+          "Qué punto apoya sobre el eje láser"
+        ],
+        "rows": [
+          [
+            "Espiga tradicional (Herringbone)",
+            "90° (recto)",
+            "Alternancia de vértice superior y esquina interior, o centro de la 'V'"
+          ],
+          [
+            "Punta húngara (Chevron)",
+            "45° o 60° (inglete)",
+            "La junta recta central donde se besan los dos ingletes"
+          ],
+          [
+            "Doble espiga",
+            "90° (pares)",
+            "Eje central del encuentro entre pares de lamas enfrentadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-laser-vs-tiralineas",
+      "heading": "Por qué combinar el láser con un tiralíneas de tiza mejora la velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Durante la instalación estarás continuamente moviendo cajas de tarima, rodilleras o cubos de cemento cola por el suelo, lo que puede tapar temporalmente el haz del láser o golpear el trípode si trabajas en zonas estrechas.",
+        "La técnica más fiable consiste en proyectar el eje maestro con el láser, validar los cortes laterales en seco y, acto seguido, marcar dos pequeños puntos en los extremos para tirar una línea de azulete (tiralíneas) fijada al suelo. De este modo puedes apagar o apartar el láser mientras colocas las primeras filas y volver a encenderlo cada hora para comprobar que el eje de las puntas sigue clavado al milímetro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué nivel láser elegir para instalar suelos en espiga",
+    "paragraphs": [
+      "Para tarima flotante y madera en viviendas completas, un nivel láser verde 3D o 4D de 360° permite lanzar el plano vertical desde detrás de la zona de trabajo sin que el cuerpo del aparato estorbe al colocar las primeras piezas.",
+      "Si solo colocas baldosa cerámica en cuartos de baño o cocinas pequeñas, una escuadra láser específica de solador como la Bosch GTL 3 resulta muy práctica porque proyecta directamente el haz a 45° a ras del mortero cola."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar un nivel láser de líneas cruzadas normal para poner tarima en espiga?",
+      "answer": "Un nivel de cruz frontal estándar no proyecta la línea vertical por el suelo justo debajo de sí mismo; empieza a unos metros por delante. Para tener un eje continuo desde la pared trasera necesitas un nivel con plano vertical 360° (3D/4D) o inclinar un nivel básico bloqueando el péndulo."
+    },
+    {
+      "question": "¿Cómo sé si el suelo está suficientemente plano para tarima en espiga?",
+      "answer": "Coloca un nivel 4D con diodo inferior a ras de suelo o un nivel de líneas cruzadas horizontal a 10 cm del pavimento y mide con un metro vertical en distintos puntos. La mayoría de fabricantes exige que el desnivel no supere los 2-3 mm por cada 2 metros lineales."
+    },
+    {
+      "question": "¿Qué hago si el salón forma una 'L' con el pasillo?",
+      "answer": "Traza el eje maestro a lo largo del tramo más largo y visible (generalmente desde la entrada principal hacia el ventanal del salón) y usa el segundo plano vertical a 90° del láser para asegurar que el giro hacia el brazo de la 'L' mantiene la escuadra exacta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones"
+  ]
+}

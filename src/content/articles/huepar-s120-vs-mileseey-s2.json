@@ -1,0 +1,225 @@
+{
+  "id": 295,
+  "slug": "huepar-s120-vs-mileseey-s2",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Huepar S120 vs Mileseey S2: Largo Alcance Económico",
+  "metaDescription": "Comparamos dos superventas económicos de 100–120 m en Amazon: inclinómetro electrónico, alimentación, precisión y durabilidad.",
+  "primaryKeyword": "huepar s120 vs mileseey s2",
+  "secondaryKeywords": [
+    "huepar s120 vs mileseey s2 amazon",
+    "huepar s120 vs mileseey s2 precio",
+    "huepar s120 vs mileseey s2 comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en huepar s120 vs mileseey s2 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Huepar S120",
+    "Mileseey S2"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa Largo Alcance Económico",
+    "range": "120 m vs 100–120 m",
+    "precision": "±2,0 mm",
+    "beamType": "Láser Rojo 635 nm",
+    "powerSource": "NiMH USB-C vs 2× AAA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Huepar S120 supera al Mileseey S2 gracias a su sensor de inclinación electrónico de doble eje (X e Y), sus 120 m reales de serie, pantalla retroiluminada más amplia (2,4\") y carga USB-C para pilas NiMH recargables incluidas. El Mileseey S2 es más compacto y ligeramente más barato, ideal como medidor de bolsillo para interiores grandes y naves.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Huepar S120 vs Mileseey S2",
+    "headers": [
+      "Especificación",
+      "Huepar S120",
+      "Mileseey S2 (100/120 m)"
+    ],
+    "rows": [
+      [
+        "Alcance máximo",
+        "120 m",
+        "100 m o 120 m (según versión)"
+      ],
+      [
+        "Precisión nominal",
+        "±2,0 mm",
+        "±2,0 mm"
+      ],
+      [
+        "Inclinómetro / Nivel",
+        "Sensor de ángulo electrónico doble eje",
+        "Sensor de ángulo electrónico simple"
+      ],
+      [
+        "Alimentación",
+        "3× AAA NiMH recargables (USB-C) o alcalinas",
+        "2× pilas AAA (1,5 V)"
+      ],
+      [
+        "Pantalla",
+        "LCD retroiluminada 2,4\"",
+        "LCD retroiluminada 2,0\" (4 líneas)"
+      ],
+      [
+        "Memoria interna",
+        "30 grupos de datos",
+        "20 – 30 grupos de datos"
+      ],
+      [
+        "Protección / Rosca",
+        "IP54 / Rosca 1/4\"",
+        "IP54 / Sin rosca en versiones base"
+      ],
+      [
+        "Visor de cámara",
+        "No (solo punto láser rojo)",
+        "No (solo punto láser rojo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar S120",
+      "badge": "Más Completo por su Precio",
+      "bestFor": "Reformistas, montadores, carpinteros y bricolaje avanzado que buscan 120 m, nivel digital y carga USB-C sin gastar 200 €",
+      "rangeSpec": "120 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Rojo 635 nm (<1 mW)",
+      "powerSpec": "3× AAA NiMH USB-C / AAA",
+      "priceRange": "45–65 €/$",
+      "keySpecs": [
+        "Inclinómetro electrónico en 2 ejes",
+        "Carga directa USB-C + compatible con AAA",
+        "Rosca inferior 1/4\" para trípode"
+      ],
+      "pros": [
+        "Incluye pilas recargables NiMH y puerto USB-C en el cuerpo",
+        "Nivel digital en tiempo real con lectura de ángulo muy estable",
+        "Rosca metálica de 1/4\" imprescindible para disparar a >40 m"
+      ],
+      "cons": [
+        "Sin visor de cámara para días de sol intenso en exteriores",
+        "Algo más grueso en el bolsillo que el Mileseey"
+      ],
+      "analysis": "El Huepar S120 demuestra que no hace falta gastar 200 euros para tener un distanciómetro largo y bien construido. Su gran acierto es combinar tres pilas NiMH recargables mediante puerto USB-C integrado (pudiendo sustituirlas por pilas alcalinas normales en caso de apuro) con una rosca de 1/4\" en la base. Esta rosca es fundamental: a 80 o 100 metros en una nave industrial o al anochecer en exterior, apoyar el equipo en un trípode evita que el punto rojo baile y facilita clavar los ±2,0 mm de precisión.",
+      "queryES": "Huepar S120 medidor laser 120m",
+      "queryUS": "Huepar S120 393ft Laser Distance Meter"
+    },
+    {
+      "name": "Mileseey S2",
+      "badge": "Ultra Económico de Bolsillo",
+      "bestFor": "Agentes inmobiliarios, electricistas, fontaneros y usuarios que priorizan tamaño compacto y precio mínimo",
+      "rangeSpec": "100–120 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Rojo 635 nm (<1 mW)",
+      "powerSpec": "2× pilas AAA",
+      "priceRange": "30–45 €/$",
+      "keySpecs": [
+        "Cuerpo ligero y compacto IP54",
+        "Sensor de ángulo electrónico integrado",
+        "Pantalla retroiluminada de 4 líneas"
+      ],
+      "pros": [
+        "Precio imbatible en Amazon para 100–120 m",
+        "Muy ligero y cómodo para llevar en el bolsillo del pantalón",
+        "Lectura rápida en interiores y naves"
+      ],
+      "cons": [
+        "Sin carga USB-C integrada (depende de 2 pilas AAA)",
+        "Carcasa menos robusta que gamas profesionales"
+      ],
+      "analysis": "El Mileseey S2 es uno de los medidores láser más vendidos en Amazon por una razón sencilla: ofrece alcances de 100 o 120 metros (según variante S2-100 o S2-120) con sensor de inclinación electrónico por menos de 45 euros. En interiores amplios, almacenes, garajes y viviendas responde con rapidez y una precisión de ±2,0 mm más que válida para presupuestar materiales, cables o pintura. Eso sí, al carecer de cámara visor y en muchas versiones de rosca para trípode, está pensado principalmente para uso en interiores o exteriores en sombra.",
+      "queryES": "Mileseey S2 medidor laser 100m 120m",
+      "queryUS": "Mileseey S2 328ft Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alcance-real-sin-camara-en-exteriores",
+      "heading": "La verdad sobre medir a 100–120 metros sin visor de cámara",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Huepar S120 como el Mileseey S2 anuncian 100 a 120 metros de alcance a un precio cuatro veces inferior al de un Bosch o Leica con cámara. Es fundamental entender dónde brillan y dónde está su límite físico: ninguno de los dos incorpora cámara visor digital, por lo que dependen de que tus ojos vean el punto rojo del láser sobre la pared.",
+        "En naves industriales, garajes subterráneos, pasillos largos, pabellones deportivos o fachadas a la sombra al atardecer, ambos miden sin problemas entre 60 y 110 metros. Sin embargo, bajo sol directo de mediodía, el punto rojo de 635 nm desaparece visualmente a partir de los 15–20 metros. En ese escenario necesitarás una placa diana reflectante roja y mucha paciencia para localizar el punto."
+      ],
+      "bullets": [
+        "En interiores grandes (naves, locales diáfanos), el alcance de 120 m es 100 % aprovechable.",
+        "En exteriores soleados, considera estos modelos válidos hasta 20–25 m con diana reflectante; si mides fachadas al sol a diario, da el salto a un modelo con cámara.",
+        "La rosca de 1/4\" del Huepar S120 te permite montarlo en un trípode ligero para estabilizar disparos largos en interiores."
+      ]
+    },
+    {
+      "id": "inclinometro-y-precision-pitagoras",
+      "heading": "Inclinómetro electrónico, doble eje y funciones de cálculo",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos sustituyen la antigua burbuja de plástico por un sensor de inclinación electrónico en tiempo real. Esto permite dos cosas muy útiles en obra: comprobar la pendiente exacta de una rampa o tejado en grados y utilizar la función de medición horizontal automática (el medidor calcula el coseno del ángulo para darte la distancia recta salvando pilares o muebles).",
+        "El Huepar S120 da un paso más al integrar un sensor de ángulo de doble eje (ejes X e Y), lo que permite usarlo también como nivel digital plano sobre una encimera o viga y mejora la estabilidad en cálculos indirectos de altura por Pitágoras."
+      ],
+      "callout": {
+        "label": "Consejo de precisión",
+        "text": "En medidores económicos de ±2,0 mm, evita usar la función Pitágoras a mano alzada por encima de 15 metros: cualquier inclinación de 1 grado en la muñeca genera errores de varios centímetros en la altura calculada."
+      }
+    },
+    {
+      "id": "alimentacion-usb-c-vs-aaa-y-durabilidad",
+      "heading": "Alimentación USB-C NiMH frente a pilas AAA y resistencia en obra",
+      "level": 2,
+      "paragraphs": [
+        "En el apartado energético, el Huepar S120 es claramente más práctico para uso frecuente: viene con tres pilas recargables NiMH y un puerto USB-C en el lateral para recargarlas directamente sin sacarlas, además de admitir pilas alcalinas AAA estándar si te quedas sin batería en mitad de una medición.",
+        "El Mileseey S2 funciona exclusivamente con dos pilas AAA tradicionales. Si lo usas de forma esporádica dos veces al mes, dos pilas alcalinas te durarán todo el año; si lo usas a diario en obra, acabarás comprando cargador y pilas recargables aparte. Ambos ofrecen protección IP54 frente a polvo y salpicaduras ligeras y botones engomados.",
+        "En cuanto a ergonomía de trabajo, el Huepar S120 presenta una carcasa ligeramente más robusta con refuerzos laterales de goma TPE que amortiguan mejor pequeños golpes contra el suelo o la caja de herramientas. Su pantalla de 2,4 pulgadas muestra cifras de mayor tamaño y un contraste superior en pasillos con poca luz, mientras que el Mileseey S2 prioriza un perfil delgado que entra sin abultar en cualquier bolsillo de chaleco técnico."
+      ],
+      "bullets": [
+        "El Huepar S120 incluye cordón de muñeca, funda de nylon resistente, cable USB-C y las 3 pilas NiMH listas para usar.",
+        "Ambos modelos permiten silenciar el pitido acústico de confirmación, un detalle útil al medir en oficinas ocupadas o viviendas habitadas.",
+        "En ambos equipos puedes alternar entre metros, pies y pulgadas con una pulsación prolongada del botón de unidades."
+      ]
+    },
+    {
+      "id": "veredicto-cual-elegir-por-menos-de-65-euros",
+      "heading": "Veredicto: cuál comprar según tu presupuesto y uso",
+      "level": 2,
+      "paragraphs": [
+        "Por una diferencia habitual de apenas 15 a 20 euros en Amazon, el Huepar S120 es la opción superior para la mayoría de profesionales y aficionados exigentes: te llevas carga USB-C con pilas incluidas, pantalla de 2,4\" más legible, inclinómetro de doble eje y rosca 1/4\" para trípode.",
+        "El Mileseey S2 sigue siendo una compra muy acertada si buscas el precio más bajo posible, un tamaño algo más fino para el bolsillo o un segundo medidor de batalla para comerciales, inmobiliarias o presupuestos rápidos en interiores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves para acertar con un distanciómetro económico de largo alcance",
+    "paragraphs": [
+      "Al revisar anuncios del Mileseey S2 en Amazon, fíjate bien en el selector de variante: Mileseey vende el mismo chasis en versiones de 50 m, 70 m, 100 m y 120 m. Asegúrate de elegir la variante S2-100 o S2-120 si necesitas largo alcance interior.",
+      "Para ambos modelos, recuerda seleccionar correctamente el punto de referencia (parte trasera, parte delantera o rosca de trípode en el Huepar) antes de disparar: el icono en la esquina de la pantalla evita errores de 11 o 12 cm al medir entre paredes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar el Huepar S120 o el Mileseey S2 bajo lluvia?",
+      "answer": "No bajo lluvia intensa. Ambos cuentan con certificación IP54, lo que los protege frente a polvo de obra y salpicaduras ocasionales, pero no son estancos ni lavables bajo el grifo."
+    },
+    {
+      "question": "¿El Huepar S120 y el Mileseey S2 tienen Bluetooth para pasar datos al móvil?",
+      "answer": "No, ninguno de estos dos modelos económicos incorpora Bluetooth. Si necesitas exportar cotas a una app de planos como MeasureOn o DISTO Plan, tendrás que subir de gama hacia modelos como el Bosch GLM 50-27 C o el Leica DISTO D2."
+    },
+    {
+      "question": "¿Puedo poner pilas alcalinas normales en el Huepar S120?",
+      "answer": "Sí, pero recuerda no enchufar nunca el cable USB-C si llevas pilas alcalinas no recargables en su interior. El puerto USB-C está pensado exclusivamente para las pilas NiMH recargables incluidas en la caja original, evitando fugas de electrolito o daños en el circuito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

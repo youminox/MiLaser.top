@@ -1,0 +1,197 @@
+{
+  "id": 160,
+  "slug": "como-usar-modo-medicion-continua-min-max-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Modo Medición Continua (Min/Max): Diagonal y Perpendicular Exacta",
+  "metaDescription": "Cómo usar el rastreo continuo del distanciómetro láser para hallar la distancia perpendicular mínima a una pared y la diagonal real.",
+  "primaryKeyword": "medicion continua min max medidor laser",
+  "secondaryKeywords": [
+    "medicion continua min max medidor laser guia",
+    "medicion continua min max medidor laser trucos obra",
+    "medicion continua min max medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver medicion continua min max medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Bosch GLM 50-27 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Técnica de Medición con Distanciómetro",
+    "range": "0,05 a 100 m según equipo",
+    "precision": "±1,0 a ±1,5 mm",
+    "beamType": "Rastreo continuo en tiempo real",
+    "powerSource": "Pilas AAA / Batería Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo de medición continua (tracking Min/Max) de un medidor láser realiza lecturas constantes varias veces por segundo mientras mueves el aparato en abanico. La lectura mínima (Min) registra automáticamente la distancia perpendicular exacta a una pared sin necesidad de escuadra, mientras que la lectura máxima (Max) captura la diagonal real hasta la esquina más alejada de una habitación.",
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Referencia Min/Max",
+      "bestFor": "Arquitectos, tasadores y carpinteros que necesitan rapidez y precisión ±1,5 mm",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× pilas AAA",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Activación manteniendo pulsado el botón DIST",
+        "Muestra Min, Max y lectura en vivo a la vez",
+        "Puntero abatible automático para esquinas",
+        "Bluetooth Smart para planos"
+      ],
+      "pros": [
+        "La pieza trasera desplegable facilita pivotar en esquinas interiores al buscar el Max",
+        "Refresco rápido en pantalla al barrer paredes largas"
+      ],
+      "cons": [
+        "Sin pantalla a color ni inclinómetro digital integrado"
+      ],
+      "analysis": "El Leica DISTO D2 es un clásico para trabajar con medición continua Min/Max. Su pieza final abatible se introduce exactamente en el vértice de dos paredes para girar el medidor en arco y obtener la diagonal máxima de la estancia al milímetro, mostrando simultáneamente los valores mínimo, máximo y en tiempo real.",
+      "queryES": "Leica DISTO D2 medidor laser",
+      "queryUS": "Leica DISTO D2 Laser Measure"
+    },
+    {
+      "name": "Bosch Professional GLM 50-27 C",
+      "badge": "Mejor Pantalla en Obra",
+      "bestFor": "Mediciones continuas de replanteo con registro en app MeasureOn",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm (también versión CG verde)",
+      "powerSpec": "2× AA o batería BA 3.7V",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Modo medición continua dedicado",
+        "Alerta visual y vibración en obra",
+        "Inclinómetro 360° integrado",
+        "IP65 resistente a polvo y chorros de agua"
+      ],
+      "pros": [
+        "La pantalla IPS grande permite leer claramente el Min/Max desde ángulos incómodos",
+        "Carcasa muy robusta IP65 para trabajo diario en obra sucia"
+      ],
+      "cons": [
+        "Alcance limitado a 50 m frente a los 100 m del DISTO D2"
+      ],
+      "analysis": "El Bosch GLM 50-27 C destaca por su legibilidad cuando estás haciendo un barrido en modo continuo: su pantalla en color con dígitos grandes muestra la distancia activa en grande y los extremos mínimo y máximo justo encima, permitiendo además enviar la cota final por Bluetooth a un plano.",
+      "queryES": "Bosch GLM 50-27 C",
+      "queryUS": "Bosch GLM165-27C Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-rastreo-min-max",
+      "heading": "Qué es el modo medición continua y por qué evita errores de ángulo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando disparas un medidor láser en modo puntual, cualquier ligera desviación de la muñeca hace que el haz golpee la pared opuesta en diagonal en lugar de hacerlo a 90° exactos. En una habitación de 6 metros de ancho, una desviación de apenas 5 grados introduce un error de más de 2 centímetros por exceso.",
+        "Al activar la medición continua (también llamada tracking o Min/Max), el distanciómetro emite lecturas de forma ininterrumpida y guarda en memoria dos cifras clave: el valor más corto medido durante el barrido (Min) y el valor más largo (Max). Geométricamente, la distancia más corta entre un punto y un plano es siempre la línea perpendicular exacta."
+      ],
+      "bullets": [
+        "En casi todos los Bosch GLM y Leica DISTO se activa manteniendo pulsado el botón principal de medición durante 2 segundos.",
+        "Mientras el icono de medición continua parpadea, el equipo actualiza la distancia en pantalla varias veces por segundo.",
+        "Al pulsar de nuevo el botón de disparo, el rastreo se detiene y los valores Min y Max quedan congelados en pantalla."
+      ]
+    },
+    {
+      "id": "hallar-perpendicular-exacta-min",
+      "heading": "Uso 1: Hallar la distancia perpendicular exacta a una pared (Min)",
+      "level": 2,
+      "paragraphs": [
+        "Esta técnica es imprescindible cuando quieres medir el ancho real de un pasillo largo, la distancia libre entre dos pilares o la altura vertical exacta hasta un techo alto sin usar un nivel de burbuja.",
+        "Apoya firmemente la base trasera del medidor contra la pared de origen (asegurándote de que la referencia de medición en pantalla está configurada desde la parte trasera). Activa el modo continuo y mueve lentamente el extremo delantero del láser arriba, abajo y hacia los lados formando un pequeño cono. Cuando detengas el barrido, el número registrado en 'Min' será la distancia perpendicular auténtica a 90°."
+      ],
+      "callout": {
+        "label": "Aplicación rápida en carpintería",
+        "text": "Para medir el ancho de un hueco de puerta o armario en tres alturas distintas sin riesgo de cruzar la medida en diagonal, haz un pequeño arco vertical en cada cota usando el modo Min."
+      }
+    },
+    {
+      "id": "medir-diagonal-real-esquina-max",
+      "heading": "Uso 2: Medir la diagonal exacta de una habitación o ventana (Max)",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar si una estancia está a escuadra (regla 3-4-5 o comparación de diagonales) o para tomar la medida diagonal máxima de un hueco, el procedimiento es el inverso y aprovecha el valor 'Max'.",
+        "Despliega la pieza final abatible de tu medidor (si dispone de ella, como el Leica DISTO D2 o Bosch GLM 50-27) y encájala justo en el vértice de la esquina de partida. Activa la medición continua y barre lentamente el puntero láser por la esquina opuesta —moviéndolo de izquierda a derecha y de arriba a abajo alrededor del rincón—. El valor máximo (Max) capturado será la diagonal real de vértice a vértice, aunque el punto rojo sea difícil de mantener quieto a pulso en la esquina contraria."
+      ]
+    },
+    {
+      "id": "tabla-resumen-usos-min-max",
+      "heading": "Cuándo usar lectura puntual, valor Min o valor Max",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el modo adecuado en el distanciómetro ahorra segundas comprobaciones en obra y evita pedir tableros o cristales con holguras equivocadas."
+      ],
+      "table": {
+        "caption": "Guía rápida de selección de modo en distanciómetros láser",
+        "headers": [
+          "Situación de medición",
+          "Modo recomendado",
+          "Por qué funciona mejor"
+        ],
+        "rows": [
+          [
+            "Ancho de habitación larga (> 5 m)",
+            "Continuo · Valor Min",
+            "Elimina el error por inclinación lateral o vertical de la muñeca"
+          ],
+          [
+            "Diagonal de esquina a esquina",
+            "Continuo · Valor Max",
+            "Captura el vértice exacto al barrer con el puntero en el rincón"
+          ],
+          [
+            "Altura libre hasta techo sin burbuja",
+            "Continuo · Valor Min",
+            "Garantiza la verticalidad real entre suelo y forjado"
+          ],
+          [
+            "Replanteo de un punto a distancia fija (ej. 2,40 m)",
+            "Continuo · Lectura en vivo",
+            "Permite deslizar una marca o soporte hasta ver la cifra exacta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "replanteo-en-tiempo-real",
+      "heading": "Uso extra: replanteo rápido deslizando la lectura en vivo",
+      "level": 2,
+      "paragraphs": [
+        "Además de los extremos Min y Max, la lectura central en vivo del modo continuo sirve como cinta métrica virtual para replantear. Si necesitas colocar un soporte de aire acondicionado o una vigueta exactamente a 3,25 metros de un muro de referencia, apoya una tabla o el propio láser sobre la marca móvil y deslízala hacia delante o atrás mientras miras la pantalla hasta clavar los 3,250 m."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta de batería el modo medición continua?",
+      "answer": "Al mantener el diodo láser emitiendo de forma ininterrumpida, consume más batería que un disparo puntual, por lo que conviene detener el rastreo en cuanto obtengas la lectura Min/Max."
+    },
+    {
+      "question": "¿Por qué algunos medidores baratos no muestran Min y Max a la vez?",
+      "answer": "Los modelos de entrada suelen ofrecer medición continua en vivo (muestran la distancia cambiando), pero solo los equipos de gama media y profesional (Bosch GLM, Leica DISTO, Huepar avanzados) almacenan y muestran simultáneamente los extremos Min y Max."
+    },
+    {
+      "question": "¿Funciona el modo Min/Max a través de un cristal?",
+      "answer": "No es fiable: el láser puede rebotar en el vidrio o atravesarlo parcialmente. Para medir hasta un cristal, pega primero una nota adhesiva opaca o una placa reflectante sobre la superficie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

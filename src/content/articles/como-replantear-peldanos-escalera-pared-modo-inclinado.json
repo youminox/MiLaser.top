@@ -1,0 +1,191 @@
+{
+  "id": 284,
+  "slug": "como-replantear-peldanos-escalera-pared-modo-inclinado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Cómo Replantear Peldaños de Escalera sobre Pared con Láser",
+  "metaDescription": "Combina trípode a altura del arranque y línea inclinada bloqueada para marcar la zanca y cada contrahuella con total exactitud.",
+  "primaryKeyword": "como replantear escalera en pared con nivel laser",
+  "secondaryKeywords": [
+    "como replantear escalera en pared con nivel laser guia",
+    "como replantear escalera en pared con nivel laser trucos obra",
+    "como replantear escalera en pared con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como replantear escalera en pared con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch BT 150",
+    "Huepar B03CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Replanteo en Modo Inclinado",
+    "range": "Hasta 25 m en interior",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "Línea verde 3×360° + Péndulo bloqueado",
+    "powerSource": "Li-Ion / Pilas AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para replantear los peldaños de una escalera sobre la pared con nivel láser, calcula primero el número exacto de contrahuellas y huellas, marca en la pared el punto de arranque inferior y el vértice de llegada en el forjado superior, bloquea el péndulo de tu nivel láser en modo manual e inclina el trípode con rótula hasta que la línea horizontal atraviese ambos vértices. Sobre esa línea maestra de zanca, usa el modo autonivelante para trazar cada contrahuella vertical y cada huella horizontal.",
+  "products": [
+    {
+      "name": "Huepar B03CG",
+      "badge": "Láser 3×360° con Modo Manual",
+      "bestFor": "Albañiles, herreros y carpinteros que replantean escaleras y barandillas",
+      "rangeSpec": "25 m (50 m receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser Verde 3×360° (Osram)",
+      "powerSpec": "Batería Li-Ion 5200 mAh USB-C",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Modo péndulo bloqueado para pendientes",
+        "Tres planos 360° para cruzar huella y contrahuella",
+        "Rosca 1/4\" y 5/8\""
+      ],
+      "pros": [
+        "Permite proyectar línea inclinada continua a lo largo de toda la caja de escalera",
+        "Batería de 5200 mAh recargable por USB-C con gran autonomía",
+        "Excelente visibilidad del haz verde sobre ladrillo tosco o cemento"
+      ],
+      "cons": [
+        "La carcasa es algo voluminosa si trabajas en huecos de escalera muy estrechos",
+        "No incluye rótula inclinable en el kit básico; necesitas trípode con cabezal basculante"
+      ],
+      "analysis": "El Huepar B03CG resulta especialmente práctico para el replanteo de escaleras porque reúne tres planos completos de 360° y un bloqueo de péndulo muy accesible desde el interruptor lateral. Primero trazas la línea inclinada de la zanca bloqueando el péndulo; después desbloqueas el nivel para que la línea horizontal y la vertical autoniveladas formen la escuadra perfecta de cada peldaño sin necesidad de escuadras de mano ni plomadas.",
+      "queryES": "Huepar B03CG nivel laser",
+      "queryUS": "Huepar B03CG 3x360 Green Laser Level"
+    },
+    {
+      "name": "Bosch BT 150",
+      "badge": "Trípode con Rótula Basculante",
+      "bestFor": "Inclinar el nivel láser con suavidad y fijar el ángulo exacto de la zanca",
+      "rangeSpec": "55 a 157 cm",
+      "precisionSpec": "Cabezal inclinable en 2 ejes",
+      "beamSpec": "Rosca 1/4\" estándar",
+      "powerSpec": "Aluminio (1,3 kg)",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Mango largo para inclinar con precisión",
+        "Columna central con cremallera",
+        "Patas adaptables a desniveles"
+      ],
+      "pros": [
+        "Su cabezal tipo vídeo permite inclinar el láser hasta coincidir con la pendiente exacta",
+        "La columna con manivela facilita subir o bajar el láser milímetros sin mover las patas",
+        "Ligero para apoyarlo en descansillos o sobre los primeros peldaños"
+      ],
+      "cons": [
+        "La rosca es exclusivamente 1/4\"; niveles pesados requieren reductor si usan 5/8\"",
+        "En pendientes superiores a 45° conviene comprobar que el mango no choque con la columna"
+      ],
+      "analysis": "Aunque muchos usuarios compran el Bosch BT 150 pensando solo en horizontalidad, su cabezal basculante con palanca de bloqueo es la pieza clave para replantear escaleras y barandillas. Al combinar la cremallera vertical con la inclinación suave de la zapata, puedes hacer coincidir el haz láser con el punto inferior y el punto superior de la zanca en menos de un minuto.",
+      "queryES": "Bosch Professional BT 150 tripode",
+      "queryUS": "Bosch BT 150 Compact Tripod"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-previo-huellas-y-contrahuellas",
+      "heading": "Antes de encender el láser: calcula el desnivel real de suelo a suelo",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave al replantear una escalera es dibujar peldaños basándose en planos teóricos sin medir la cota real entre el pavimento acabado inferior y el pavimento acabado superior. Con el nivel láser autonivelado, traslada una cota de referencia a la pared superior y mide con cinta o distanciómetro la altura total exacta de suelo a suelo.",
+        "Divide esa altura total entre un número entero de contrahuellas cómodas (habitualmente entre 17 y 18,5 cm en vivienda). Comprueba también la longitud disponible en planta para definir la huella (entre 27 y 30 cm) aplicando la fórmula de Blondel (2 contrahuellas + 1 huella = 62 a 64 cm)."
+      ],
+      "table": {
+        "caption": "Referencia rápida de dimensiones cómodas de peldaños según uso",
+        "headers": [
+          "Tipo de escalera",
+          "Contrahuella (tabica)",
+          "Huella (pisada)",
+          "Ángulo aproximado"
+        ],
+        "rows": [
+          [
+            "Vivienda estándar",
+            "17,5 – 18,5 cm",
+            "27 – 29 cm",
+            "31° – 34°"
+          ],
+          [
+            "Uso público / Edificios",
+            "16,0 – 17,5 cm",
+            "28 – 31 cm",
+            "27° – 32°"
+          ],
+          [
+            "Escalera secundaria / Buhardilla",
+            "19,0 – 20,5 cm",
+            "24 – 26 cm",
+            "36° – 40°"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trazar-linea-maestra-zanca-modo-inclinado",
+      "heading": "Paso 1: Trazar la línea inclinada de la zanca con el péndulo bloqueado",
+      "level": 2,
+      "paragraphs": [
+        "Una vez definidos los peldaños, marca con lápiz el vértice exterior del primer peldaño en el suelo (o el punto de arranque de la zanca) y el vértice superior donde termina el último peldaño en el forjado de la planta alta. Para que la línea de pendiente quede limpia, la altura de la línea debe pasar exactamente por las aristas exteriores de todos los peldaños.",
+        "Enrosca el nivel láser sobre un trípode con cabezal basculante (como el Bosch BT 150) situado en el descansillo o frente a la pared de la escalera. Activa el modo manual o de bloqueo de péndulo (el láser parpadeará brevemente cada pocos segundos para recordarte que no está autonivelando) e inclina el cabezal hasta que el haz horizontal cruce simultáneamente la marca inferior y la marca superior."
+      ],
+      "bullets": [
+        "Aprieta firme el mango de inclinación del trípode antes de empezar a marcar la pared.",
+        "Marca con tiralíneas o lápiz de albañil varios puntos a lo largo del haz inclinado para materializar la línea de nariz de los peldaños.",
+        "Si vas a instalar una zanca metálica o de madera, esta línea inclinada es tu guía directa para anclar el perfil."
+      ]
+    },
+    {
+      "id": "marcar-peldanos-autonivelante",
+      "heading": "Paso 2: Marcar cada huella y contrahuella sin usar escuadra de mano",
+      "level": 2,
+      "paragraphs": [
+        "Con la línea inclinada ya dibujada en la pared con lápiz o azulillo, desbloquea el péndulo del nivel láser para volver al modo autonivelante normal. Ahora proyectarás una cruz de 90° perfectamente a nivel y a plomo sobre la pared.",
+        "Ajusta la altura de la columna del trípode hasta que el haz horizontal coincida con la cota del primer peldaño (por ejemplo, a 18 cm del suelo acabado). El punto donde esa línea horizontal corta tu línea inclinada maestra es exactamente la nariz del primer peldaño. Desde ese cruce, la línea vertical del láser te dibuja al instante la contrahuella hacia abajo, y la línea horizontal hacia el interior te marca la huella hasta encontrarse con la siguiente vertical."
+      ],
+      "callout": {
+        "label": "Truco de precisión en obra",
+        "text": "Si usas un nivel con receptor o simplemente un flexómetro, sube la columna del trípode exactamente una contrahuella cada vez, o bien marca todas las huellas midiendo verticalmente desde el suelo en el arranque y trasladando cada corte sobre la línea inclinada de la zanca. Comprobarás que al llegar arriba el último peldaño muere justo a cota de forjado sin errores acumulados."
+      }
+    },
+    {
+      "id": "errores-comunes-al-replantear-escaleras",
+      "heading": "Tres errores habituales al replantear escaleras con láser",
+      "level": 2,
+      "paragraphs": [
+        "El primer fallo frecuente es olvidar descontar el espesor del pavimento acabado (gres, tarima o mármol) tanto en el arranque inferior como en el desembarco superior. Si el solado final suma 3 cm en la planta baja y 2 cm en la alta, el primer peldaño quedará 3 cm más bajo y el último 2 cm más alto si replanteaste sobre el hormigón en bruto.",
+        "El segundo error consiste en apoyar el trípode sobre un suelo vibratorio o golpear las patas al pasar por la escalera mientras el haz está inclinado. En modo manual el láser no te avisa si se desnivela; verifica siempre al terminar que el haz sigue tocando los dos vértices extremos de referencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve cualquier nivel láser para hacer líneas inclinadas?",
+      "answer": "Necesitas un modelo que disponga de modo manual o bloqueo de péndulo (presente en la mayoría de niveles Bosch, Huepar, DeWalt o Leica modernos). Si tu láser solo se enciende desbloqueando el péndulo y pita al inclinarlo, no podrás usarlo para pendientes porque apagará el diodo."
+    },
+    {
+      "question": "¿Puedo inclinar el láser sin un trípode basculante?",
+      "answer": "Si no tienes trípode con cabezal inclinable, puedes usar un soporte magnético o pinza fijada a una regla metálica o puntal vertical, girando el soporte con la mano. Sin embargo, el ajuste fino sobre un trípode con mango resulta mucho más rápido y estable."
+    },
+    {
+      "question": "¿Qué hago si la pared de la escalera es muy larga y el haz no llega de punta a punta?",
+      "answer": "Con un nivel 3×360° (como el Huepar B03CG) colocado en el centro de la caja de escalera, el haz envuelve toda la longitud sin cortes. Si usas un láser de líneas frontales (110°-120°), colócalo lo más atrás posible en el descansillo o frente a la pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

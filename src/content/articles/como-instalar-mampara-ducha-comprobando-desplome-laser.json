@@ -1,0 +1,202 @@
+{
+  "id": 194,
+  "slug": "como-instalar-mampara-ducha-comprobando-desplome-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Comprobar el Desplome de Paredes Antes de Poner Mampara",
+  "metaDescription": "Mide los milímetros de desviación de los azulejos con tu nivel láser para saber si el perfil de compensación absorberá el error.",
+  "primaryKeyword": "como comprobar desplome pared mampara ducha laser",
+  "secondaryKeywords": [
+    "como comprobar desplome pared mampara ducha laser guia",
+    "como comprobar desplome pared mampara ducha laser trucos obra",
+    "como comprobar desplome pared mampara ducha laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como comprobar desplome pared mampara ducha laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "Huepar BOX-1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Alicatado y Baños",
+    "range": "15–25 m",
+    "precision": "±0,3 mm / m",
+    "beamType": "Láser Verde (Vertical + Horizontal)",
+    "powerSource": "AA / Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar el desplome de una pared antes de instalar una mampara de ducha, coloca un nivel láser autonivelante proyectando una línea vertical paralela al azulejo a unos 5 cm de distancia. Mide con una regla milimetrada la separación entre el haz láser y la pared arriba, en el centro y abajo; la diferencia máxima entre lecturas es el desplome real, que debe quedar por debajo del margen de compensación del perfil (normalmente 10 a 20 mm).",
+  "products": [
+    {
+      "name": "Bosch GLL 2-15 G",
+      "badge": "Precisión en Baños",
+      "bestFor": "Fontaneros, alicatadores y montadores de mamparas que necesitan línea vertical nítida",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm / m",
+      "beamSpec": "Láser Verde en cruz",
+      "powerSpec": "4× AA",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Soporte magnético LB 10 incluido",
+        "Línea verde de alta visibilidad sobre azulejo blanco",
+        "IP64 resistente a humedad",
+        "Bloqueo de péndulo"
+      ],
+      "pros": [
+        "Muy fácil de pegar a un perfil metálico o colocar en el suelo del baño",
+        "Haz fino que permite leer milímetros exactos en la regla"
+      ],
+      "cons": [
+        "No tiene plano 360° (para un solo baño no hace falta)"
+      ],
+      "analysis": "En cuartos de baño pequeños con mucha luz de focos LED sobre azulejos brillantes, el Bosch GLL 2-15 G proyecta una línea vertical verde muy definida con ±0,3 mm/m de precisión, suficiente para detectar desplomes de apenas 1 o 2 milímetros.",
+      "queryES": "Bosch GLL 2-15 G nivel laser",
+      "queryUS": "Bosch GLL 2-15 G green cross line laser"
+    },
+    {
+      "name": "Huepar BOX-1G",
+      "badge": "Económico para Bricolaje",
+      "bestFor": "Particulares que montan su propia mampara y muebles de baño",
+      "rangeSpec": "25–30 m",
+      "precisionSpec": "±2 mm / 10 m",
+      "beamSpec": "Láser Verde en cruz (130° H / 150° V)",
+      "powerSpec": "4× AA",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Gran ángulo vertical de 150°",
+        "Soporte magnético L incluido",
+        "Modo pulso",
+        "IP54"
+      ],
+      "pros": [
+        "Su amplio abanico vertical cubre desde el plato de ducha hasta el techo a poca distancia",
+        "Excelente precio para uso doméstico y reformas puntuales"
+      ],
+      "cons": [
+        "Línea ligeramente más gruesa a menos de 1 metro que modelos Leica o Bosch"
+      ],
+      "analysis": "Gracias a su apertura vertical de 150°, el Huepar BOX-1G permite situar el nivel dentro de un baño estrecho y proyectar la línea desde el plato hasta los 2 metros de altura sin tener que alejar el aparato al pasillo.",
+      "queryES": "Huepar BOX-1G nivel laser verde",
+      "queryUS": "Huepar BOX-1G green laser level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-desplome-en-mamparas-de-vidrio",
+      "heading": "Por qué unos milímetros de desplome impiden cerrar la mampara",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio templado de una mampara de ducha (habitualmente de 6 u 8 mm) es completamente rígido: no se puede cepillar ni recortar en obra si la pared está inclinada. Para absorber las irregularidades normales de la albañilería, los fabricantes incorporan un perfil de compensación en forma de U que abraza la pared y permite deslizar el marco hacia dentro o hacia fuera.",
+        "Sin embargo, ese margen de compensación tiene un límite estricto. Si tu pared tiene un desplome de 22 mm de arriba a abajo y has comprado una mampara minimalista sin perfil (fijada con grapas directas a pared) o con un perfil que solo compensa 10 mm, la puerta abatible quedará abierta por abajo, rozará con el plato o dejará una rendija por la que saldrá el agua."
+      ]
+    },
+    {
+      "id": "metodo-del-laser-desplazado-paso-a-paso",
+      "heading": "Cómo medir el desplome exacto con el método de la línea paralela",
+      "level": 2,
+      "paragraphs": [
+        "Nunca intentes pegar el haz láser directamente rasante al azulejo, porque cualquier pequeño bulto en la baldosa cortará la línea y te impedirá medir si la pared se mete hacia dentro. El método profesional consiste en proyectar una línea vertical desplazada unos 5 centímetros hacia el interior del plato.",
+        "Sitúa el nivel láser autonivelante fuera o dentro del baño apuntando perpendicularmente hacia la pared donde irá fijado el perfil (o colócalo de lado sobre un trípode). Enciende la línea vertical y mide en tres alturas con una regla metálica o flexómetro apoyado perpendicularmente al azulejo."
+      ],
+      "table": {
+        "caption": "Interpretación del desplome medido y compatibilidad con mamparas",
+        "headers": [
+          "Desviación máx. (arriba vs. abajo)",
+          "Estado de la pared",
+          "Tipo de mampara recomendada",
+          "Solución en montaje"
+        ],
+        "rows": [
+          [
+            "0 a 3 mm",
+            "Pared a plomo excelente",
+            "Cualquiera (incluidas sin perfil / grapas)",
+            "Montaje directo estándar"
+          ],
+          [
+            "4 a 12 mm",
+            "Desplome leve habitual",
+            "Mampara con perfil de compensación estándar (15–20 mm)",
+            "Ajustar tornillos en perfil U y sellar"
+          ],
+          [
+            "13 a 20 mm",
+            "Desplome pronunciado",
+            "Solo perfiles de gran compensación (25–30 mm)",
+            "Calzar o usar perfil suplementario"
+          ],
+          [
+            "> 20 mm",
+            "Pared muy fuera de plomo",
+            "Requiere fabricación a medida con corte en ángulo",
+            "Pedir vidrio con falsa escuadra de fábrica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comprobar-el-nivel-del-plato-de-ducha",
+      "heading": "No olvides comprobar también el borde del plato de ducha",
+      "level": 2,
+      "paragraphs": [
+        "El desplome vertical de la pared es solo la mitad de la ecuación. Antes de taladrar ningún azulejo, activa la línea horizontal del nivel láser y proyéctala a unos centímetros por encima del borde del plato de ducha donde apoyará la mampara.",
+        "Mide la altura desde el borde del plato hasta la línea horizontal en la esquina de la pared y en el extremo exterior. Aunque el plato debe tener caída interna hacia el desagüe, su borde perimetral superior debe estar nivelado (tolerancia máxima de 2–3 mm). Si el borde exterior cae 8 mm, una mampara corredera tenderá a abrirse sola por gravedad."
+      ],
+      "callout": {
+        "label": "Truco para alinear el perfil U antes de taladrar",
+        "text": "Una vez medido el desplome, proyecta la línea vertical láser exactamente por la línea central de los agujeros del perfil de pared. Así te aseguras de que el perfil quede perfectamente vertical a plomo aunque el azulejo esté ligeramente inclinado por detrás."
+      }
+    },
+    {
+      "id": "marcado-y-taladrado-sin-romper-azulejos",
+      "heading": "Consejos rápidos para pasar del láser al taladro sobre porcelánico",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tengas el perfil de pared presentado y alineado con la línea verde del láser, marca los puntos de taladro con un rotulador fino indeleble. Antes de perforar, verifica con un detector de tuberías que no pase una bajante o un latiguillo justo en la vertical de la grifería.",
+        "Usa cinta de carrocero sobre el azulejo para que la broca de diamante o carburo de tungsteno no patine al arrancar, taladra siempre sin percutor y recuerda que la silicona neutra antimoho se aplica únicamente por la cara exterior de la mampara una vez terminada, nunca por el interior."
+      ],
+      "bullets": [
+        "Si hay dos paredes enfrentadas (mampara entre paredes), mide el ancho arriba, en medio y abajo justo en la línea vertical marcada por el láser.",
+        "Para porcelánico duro, refrigera la broca de diamante con una esponja húmeda cada pocos segundos.",
+        "Deja secar el cordón de silicona 24 horas completas antes de usar la ducha."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué nivel láser facilita el montaje de mamparas y baños",
+    "paragraphs": [
+      "Un nivel láser de líneas cruzadas en haz verde es la herramienta ideal para reformar baños, porque el contraste sobre cerámica blanca o gris clara es muy superior al rojo bajo la luz de los focos del techo.",
+      "Busca un modelo con ángulo vertical amplio (130°–150°) para poder trabajar dentro de cuartos de baño pequeños sin tener que sacar el trípode al pasillo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el nivel de burbuja clásico en lugar del láser para poner la mampara?",
+      "answer": "Se puede si tienes una regla de albañil de 2 metros perfectamente recta, pero un nivel corto de 40 o 60 cm no detecta si la pared hace panza o se inclina progresivamente en los 1,95 m de altura de la mampara."
+    },
+    {
+      "question": "¿Qué hago si el azulejo tiene un resalte en el centro (pared convexa)?",
+      "answer": "En lugar de medir solo arriba y abajo, toma medidas cada 40 cm a lo largo de la línea vertical del láser. Si el centro sobresale más de 4 mm, tendrás que rebajar o rellenar con silicona la junta del perfil tras atornillarlo sin forzarlo."
+    },
+    {
+      "question": "¿A qué distancia de la pared debo colocar el nivel láser?",
+      "answer": "Basta con situarlo a entre 1 y 2 metros de distancia en línea recta, o en la puerta del baño apuntando al plato, siempre que el haz proyecte una línea vertical continua desde el plato hasta los 2 metros de altura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

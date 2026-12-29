@@ -1,0 +1,172 @@
+{
+  "id": 296,
+  "slug": "diferencia-alcance-diametro-vs-radio-niveles-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Alcance en Radio vs Diámetro en Niveles Láser: El Truco de Ficha",
+  "metaDescription": "Por qué un nivel de 30 m de radio equivale a 60 m de diámetro y cómo comparar marcas en igualdad de condiciones antes de comprar.",
+  "primaryKeyword": "diferencia alcance radio diametro nivel laser",
+  "secondaryKeywords": [
+    "diferencia alcance radio diametro nivel laser guia",
+    "diferencia alcance radio diametro nivel laser trucos obra",
+    "diferencia alcance radio diametro nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver diferencia alcance radio diametro nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "DeWalt DCE089D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía Técnica de Alcance",
+    "range": "Radio vs Diámetro (1× vs 2×)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "Diodo Verde / Rojo / Rotativo",
+    "powerSource": "Con y sin receptor LR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El alcance en radio mide la distancia máxima desde el nivel láser hasta la pared o diana en una sola dirección, mientras que el diámetro duplica esa cifra al abarcar el área total de cobertura de extremo a extremo cuando el equipo se coloca en el centro. Así, un nivel con 30 metros de radio ofrece exactamente 60 metros de diámetro de trabajo efectivo.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Referencia 3×360°",
+      "bestFor": "Tabiquería, falsos techos y replanteos interiores de gran superficie",
+      "rangeSpec": "30 m radio (120 m diámetro con LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 500–540 nm",
+      "powerSpec": "Batería 12V GBA / 4× AA",
+      "priceRange": "460–540 €/$",
+      "keySpecs": ["3 planos 360°", "Modo pulso para receptor LR 7", "Bluetooth Simply Connected"],
+      "pros": ["Especificación transparente en radio y diámetro", "Gran nitidez de diodo verde hasta 30 m en interior"],
+      "cons": ["Precio elevado frente a marcas chinas", "El receptor LR 7 suele venderse aparte"],
+      "analysis": "Bosch especifica de forma clara los 30 m de radio sin receptor y los 120 m de diámetro con receptor LR 7. En obra real, colocándolo centrado en una nave de 55 metros, cubre ambos extremos sin perder nitidez ni requerir traslados constantes del trípode.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Alta Resistencia",
+      "bestFor": "Instaladores de pladur y estructuras metálicas en entornos exigentes",
+      "rangeSpec": "30 m radio (50 m con detector DE0892G)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "Batería XR 10.8V / 12V",
+      "priceRange": "390–470 €/$",
+      "keySpecs": ["3 líneas 360°", "Carcasa sobremoldeada IP65", "Bloqueo de péndulo integrado"],
+      "pros": ["Soporte magnético robusto con ajuste fino", "Muy resistente a caídas y polvo de obra"],
+      "cons": ["Menor alcance con detector que el sistema Bosch", "Haz ligeramente más grueso a 25-30 m"],
+      "analysis": "DeWalt publica su alcance en distancia lineal desde el emisor (radio), que ronda los 30 metros visibles en interior y 50 metros con el detector DE0892G. En estancias medianas permite trabajar desde una esquina sin tener que centrar el trípode obligatoriamente.",
+      "queryES": "DeWalt DCE089D1G",
+      "queryUS": "DeWalt DW089LG 12V Green 3x360 Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-marcas-mezclan-radio-y-diametro",
+      "heading": "Por qué los fabricantes mezclan radio y diámetro en la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas dos niveles láser 360° o rotativos en tiendas online, es habitual ver un modelo anunciado con '60 metros de alcance' junto a otro de gama superior que declara '30 metros'. A primera vista parece que el primero duplica en potencia al segundo, pero en muchos casos ambos tienen exactamente el mismo diodo emisor y la misma distancia máxima de lectura.",
+        "La diferencia radica en el sistema de referencia geométrico utilizado por el departamento de marketing. En los niveles de líneas de 360° y en los láseres rotativos de obra, colocar el aparato en el centro de una estancia o parcela permite proyectar un plano continuo en todas direcciones. Si el haz es visible hasta 30 metros desde el aparato hacia el norte y otros 30 metros hacia el sur, el área total cubierta de pared a pared mide 60 metros de diámetro.",
+        "Por el contrario, los niveles de cruz frontal convencionales (que proyectan solo 110° o 130° hacia adelante) únicamente pueden trabajar en una dirección, por lo que su alcance útil siempre coincide con el radio. Usar el diámetro en la caja de un equipo de 360° es técnicamente correcto, pero confunde al comprador si no lee la letra pequeña."
+      ],
+      "bullets": [
+        "Radio (R): distancia máxima desde el centro óptico del láser hasta la superficie de proyección o el receptor.",
+        "Diámetro (D = 2 × R): distancia total de extremo a extremo cuando el nivel se ubica en el punto medio de la zona de trabajo.",
+        "Alcance con receptor: suele expresarse en diámetro para niveles rotativos (ej. 300 m, 500 m u 800 m) y en radio o diámetro según marca en líneas 360°."
+      ],
+      "callout": {
+        "label": "Regla rápida en obra",
+        "text": "Si ves una cifra muy redonda y elevada en un nivel 360° económico (por ejemplo, 40 m o 60 m sin receptor), verifica si el manual indica 'diámetro'. Si es diámetro, el alcance real desde el aparato hasta una pared será exactamente la mitad: 20 m o 30 m."
+      }
+    },
+    {
+      "id": "tabla-equivalencias-marcas-principales",
+      "heading": "Cómo declara cada fabricante el alcance de sus niveles láser",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante sigue una convención distinta según el tipo de herramienta y el mercado al que se dirige. Marcas europeas como Bosch o Leica suelen indicar explícitamente tanto el alcance sin receptor (en radio) como el alcance máximo con receptor (a menudo en diámetro en equipos de 360° y rotativos), mientras que marcas orientadas al bricolaje o importadores asiáticos tienden a destacar únicamente el diámetro total para abultar el titular.",
+        "Entender esta tabla evita devolver un equipo tras comprobar que en una fachada de 35 metros la línea verde apenas se distingue cuando el nivel está situado en un extremo."
+      ],
+      "table": {
+        "caption": "Convenciones habituales de alcance por marca y categoría de nivel láser",
+        "headers": ["Marca / Serie", "Formato típico en ficha", "Alcance sin receptor (Radio real)", "Alcance con receptor (Diámetro total)"],
+        "rows": [
+          ["Bosch GLL 3-80 CG", "30 m (120 m con LR 7)", "30 m desde el aparato", "120 m (60 m de radio)"],
+          ["DeWalt DCE089D1G", "30 m (50 m con detector)", "30 m desde el aparato", "100 m teóricos (50 m radio)"],
+          ["Leica Lino L6G", "Hasta 35 m (70 m radio / 140 m ø)", "35 m desde el aparato", "140 m (70 m de radio)"],
+          ["Huepar / Cigman 360°", "30 m – 45 m (varía según modelo)", "15 m – 25 m reales en interior", "80 m – 100 m (40–50 m radio)"],
+          ["Rotativos (Rugby / GRL)", "300 m – 800 m (diámetro)", "No aplica (uso con receptor)", "300 m – 800 m (150–400 m radio)"]
+        ]
+      }
+    },
+    {
+      "id": "impacto-en-precision-y-grosor-del-haz",
+      "heading": "Qué pasa con la precisión y el grosor de la línea al duplicar la distancia",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de si el haz llega a verse a 30 metros, hay dos factores físicos que determinan si puedes trabajar con garantías en el límite del diámetro: la divergencia del haz y el error acumulado de nivelación.",
+        "Ningún láser de construcción es un punto infinitamente delgado; todos sufren divergencia óptica. A 5 metros de distancia, una línea verde de buena calidad mide entre 1,5 mm y 2 mm de grosor. Sin embargo, a 30 metros de radio (60 metros de diámetro entre paredes opuestas), esa misma línea puede ensancharse hasta los 5 o 7 mm. Si estás replanteando carpintería metálica o tabiquería de precisión, marcar el centro exacto de una franja de 6 mm introduce un margen de error humano considerable.",
+        "Además, el error del péndulo es proporcional al radio, no al diámetro total, pero la diferencia relativa entre dos paredes opuestas sí suma ambos radios. Con una tolerancia de ±0,3 mm/m, a 30 metros del centro la desviación máxima en una pared es de ±9 mm; en la pared opuesta podría ser de ±9 mm en sentido contrario, acumulando hasta 18 mm de desfase potencial entre extremos si la calibración estuviera al límite."
+      ],
+      "bullets": [
+        "Usa siempre el centro de la línea láser (no el borde superior ni inferior) cuando marques cotas a más de 15 metros.",
+        "Si necesitas trasladar un nivel de suelo acabado en una nave de 40 metros, emplea un receptor electrónico milimétrico en lugar de fiarte del ojo humano.",
+        "Comprueba el estado de calibración del péndulo antes de trabajos largos realizando una prueba de inversión a 10 metros."
+      ]
+    },
+    {
+      "id": "pasos-para-calcular-alcance-real-obra",
+      "heading": "Cómo calcular el alcance que realmente necesitas antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir un nivel láser basándote en los metros impresos en la caja, analiza la geometría real de tus trabajos habituales. No es lo mismo nivelar cocinas y baños que replantear naves industriales o muros perimetrales.",
+        "Sigue este procedimiento sencillo para no quedarte corto ni pagar de más por potencia que no aprovecharás:"
+      ],
+      "bullets": [
+        "1. Mide la diagonal máxima de tus estancias habituales. En una vivienda estándar (salón de 8×5 m), la diagonal ronda los 9,5 metros: cualquier nivel de 15 m de radio te sobra.",
+        "2. Decide dónde colocarás el trípode. Si trabajas pegado a una pared para aprovechar el soporte magnético en un perfil de pladur, necesitas que el radio cubra toda la longitud de la sala, no solo la mitad.",
+        "3. Resta un 30 % al alcance declarado si trabajas con luz natural intensa. En reformas con ventanales sin persianas, un láser declarado de 30 m de radio suele perder visibilidad clara a partir de los 18-20 metros.",
+        "4. Exige modo pulso (Pulse Mode) si superas los 25 metros de radio o sales al exterior. Sin receptor electrónico, ni siquiera un diodo verde de alta potencia será visible a plena luz del día."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "En exteriores con sol directo, el alcance visual cae drásticamente a unos 3-5 metros. En ese escenario, la única cifra que importa en la ficha es el alcance con receptor electrónico (LR), expresado en diámetro para rotativos o en radio/diámetro para líneas."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un nivel láser de 60 m de diámetro sirve para medir una fachada de 60 m desde una esquina?",
+      "answer": "No. Un alcance de 60 metros de diámetro significa que el equipo debe colocarse exactamente en el punto medio (a 30 metros de cada extremo). Si lo sitúas en una esquina, la luz solo llegará con visibilidad útil hasta los 30 metros."
+    },
+    {
+      "question": "¿Por qué los niveles láser rotativos siempre indican el alcance en diámetro?",
+      "answer": "Porque giran 360° completos de forma continua y están pensados para ubicarse en el centro de la parcela o solera, permitiendo que varios operarios tomen cotas alrededor con receptores en un radio igual a la mitad del diámetro indicado."
+    },
+    {
+      "question": "¿El alcance con receptor duplica siempre el alcance visual del nivel?",
+      "answer": "Normalmente lo multiplica entre 2 y 4 veces. Por ejemplo, un nivel 360° con 30 m de radio visual suele alcanzar entre 60 m y 80 m de radio (120–160 m de diámetro) al activar el modo pulso y usar un detector compatible."
+    },
+    {
+      "question": "¿Influye el color del láser en la diferencia entre radio y diámetro?",
+      "answer": "La geometría es idéntica para rojo y verde (diámetro = 2 × radio), pero el láser verde (515 nm) resulta hasta cuatro veces más visible para el ojo humano, lo que permite aprovechar un mayor radio útil sin necesidad de receptor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 98,
+  "slug": "como-usar-temporizador-disparo-retardado-medidor-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Para Qué Sirve el Disparo Retardado (Timer) en Distanciómetros",
+  "metaDescription": "Elimina la vibración del dedo al pulsar el botón en mediciones exteriores de más de 80 metros usando temporizador y trípode.",
+  "primaryKeyword": "funcion temporizador medidor laser para que sirve",
+  "secondaryKeywords": [
+    "funcion temporizador medidor laser para que sirve guia",
+    "funcion temporizador medidor laser para que sirve trucos obra",
+    "funcion temporizador medidor laser para que sirve paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver funcion temporizador medidor laser para que sirve con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 150-27 C",
+    "Leica TRI 100"
+  ],
+  "laserSpecBadge": {
+    "category": "Técnica de Medición",
+    "range": "80 – 250 m en exterior",
+    "precision": "Elimina error angular por pulso",
+    "beamType": "Disparo retardado 3–60 s",
+    "powerSource": "Trípode 1/4\" + Timer"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La función de temporizador o disparo retardado (timer) en un medidor láser retrasa la lectura entre 3 y 60 segundos después de pulsar el botón. Sirve para eliminar la microvibración del dedo sobre la carcasa cuando el distanciómetro está montado en un trípode, evitando que el haz se desvíe del objetivo en mediciones exteriores de largo alcance (más de 80 metros) o sobre dianas pequeñas.",
+  "products": [
+    {
+      "name": "Bosch GLM 150-27 C",
+      "badge": "Visor Cámara + Timer",
+      "bestFor": "Mediciones exteriores de hasta 150 m con temporizador y visor digital con zoom",
+      "rangeSpec": "0,08 – 150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 650 nm + Cámara 5 MP",
+      "powerSpec": "Batería Li-Ion 3,6V integrada",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "Temporizador configurable",
+        "Visor cámara con zoom 3×",
+        "Protección IP54 + Bluetooth"
+      ],
+      "pros": [
+        "El visor con retícula permite comprobar que el punto está centrado antes de que dispare el timer",
+        "Rosca metálica de 1/4\" muy firme para trabajar sobre trípode en fachadas"
+      ],
+      "cons": [
+        "La pantalla consume más batería si se abusa del visor de cámara al máximo brillo",
+        "Tamaño mayor que un medidor de bolsillo"
+      ],
+      "analysis": "En el Bosch GLM 150-27 C, combinar el zoom de su cámara con el disparo retardado permite acertar a un canalón o esquina de cubierta a 120 metros sin que el dedo mueva la retícula en el instante crítico de la lectura.",
+      "queryES": "Bosch GLM 150-27 C",
+      "queryUS": "Bosch GLM165-27C"
+    },
+    {
+      "name": "Leica TRI 100",
+      "badge": "Trípode Recomendado",
+      "bestFor": "Sujetar el distanciómetro sin cabeceo durante la cuenta atrás del temporizador",
+      "rangeSpec": "70 – 172 cm",
+      "precisionSpec": "Cabezal basculante 3D",
+      "beamSpec": "Rosca universal 1/4\"",
+      "powerSpec": "Aluminio (2,4 kg)",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Altura hasta 172 cm",
+        "Nivel de burbuja integrado",
+        "Patas con arriostramiento"
+      ],
+      "pros": [
+        "Absorbe las vibraciones en menos de 2 segundos tras soltar el botón",
+        "Cabezal fluido para encuadrar detalles pequeños antes de activar el timer"
+      ],
+      "cons": [
+        "Peso de 2,4 kg menos cómodo para desplazamientos largos a pie",
+        "No incluye adaptador micrométrico FTA 360"
+      ],
+      "analysis": "De poco sirve activar un temporizador de 5 segundos si el trípode oscila con una ligera brisa. El peso y el triángulo central del Leica TRI 100 estabilizan el haz antes de que acabe la cuenta atrás.",
+      "queryES": "Leica TRI 100",
+      "queryUS": "Leica TRI 100"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-error-por-pulsacion-larga-distancia",
+      "heading": "Por qué pulsar el botón arruina una medición a más de 80 metros",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando montas un distanciómetro sobre un trípode estable, el propio gesto de apretar el botón de medición ejerce una fuerza lateral o vertical de varios newtons sobre la carcasa. A 5 metros dentro de una habitación ese microdesplazamiento es imperceptible, pero por simple trigonometría el error crece de forma lineal con la distancia.",
+        "Una desviación angular de apenas 0,5° en el momento exacto del disparo desplaza el punto láser 87 centímetros a 100 metros de distancia. Si estás apuntando a un pilar metálico estrecho, al canto de un forjado o a una tarjeta diana de 10×15 cm, el haz se sale del blanco y el medidor lee el cielo (error de señal) o la pared trasera situada 20 metros más allá."
+      ],
+      "callout": {
+        "label": "Cálculo rápido de desviación",
+        "text": "Un cabeceo de solo 0,3° en el trípode al pulsar el botón desplaza el punto láser más de 50 cm a 100 metros de distancia y casi 80 cm a 150 metros."
+      }
+    },
+    {
+      "id": "tabla-tiempos-y-escenarios-timer",
+      "heading": "Cuándo usar el temporizador y cuántos segundos configurar",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de distanciómetros profesionales (como Leica DISTO X3/X4/D510 o Bosch GLM 100-25 C y GLM 150-27 C) permiten ajustar la cuenta atrás entre 3 y 60 segundos. Elegir el retardo adecuado evita perder tiempo innecesario en obra sin comprometer la estabilidad."
+      ],
+      "table": {
+        "caption": "Guía práctica de configuración del disparo retardado según la situación de obra",
+        "headers": [
+          "Escenario de medición",
+          "Distancia habitual",
+          "Retardo recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Apoyo manual contra pared/esquina",
+            "15 – 50 m",
+            "3 – 5 segundos",
+            "Permite asentar las dos manos y estabilizar la presión sobre la base"
+          ],
+          [
+            "Trípode en nave o interior amplio",
+            "50 – 100 m",
+            "5 segundos",
+            "Tiempo suficiente para retirar la mano y que cese la vibración del cabezal"
+          ],
+          [
+            "Exterior con viento ligero + visor cámara",
+            "80 – 150 m",
+            "5 – 10 segundos",
+            "Permite esperar a que amaine la oscilación de la racha de aire"
+          ],
+          [
+            "Autodisparo con operario sujetando diana",
+            "30 – 120 m",
+            "15 – 60 segundos",
+            "Da tiempo a caminar hasta el punto destino y sujetar la placa reflectante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-activar-y-usar-timer-paso-a-paso",
+      "heading": "Cómo usar el disparo retardado paso a paso sobre trípode",
+      "level": 2,
+      "paragraphs": [
+        "El flujo de trabajo con temporizador es sencillo, pero conviene seguir un orden estricto para no olvidar el punto de referencia configurado (base trasera, frontal o rosca de trípode):"
+      ],
+      "bullets": [
+        "Paso 1 — Cambia el punto de referencia a rosca de trípode: en el menú del medidor, selecciona el icono de trípode para que sume o reste exactamente la distancia desde el eje de la rosca de 1/4\" y no desde el culo del aparato.",
+        "Paso 2 — Encuadra el blanco: apunta el láser (o centra la retícula en el visor digital con zoom) sobre el objetivo y bloquea los frenos del cabezal del trípode.",
+        "Paso 3 — Activa la función Timer: mantén pulsado el icono del reloj o selecciónalo en el menú rápido y fija el retardo (5 segundos es el estándar más ágil).",
+        "Paso 4 — Pulsa y suelta por completo: presiona el botón rojo de disparo, retira inmediatamente las manos del trípode y deja que la cuenta atrás llegue a cero sin tocar ni pisar cerca de las patas si el suelo es flexible."
+      ]
+    },
+    {
+      "id": "usos-avanzados-trabajo-en-solitario",
+      "heading": "Truco de obra en solitario: medir con diana a distancia sin ayudante",
+      "level": 2,
+      "paragraphs": [
+        "El temporizador largo (de 20 a 60 segundos) tiene una segunda utilidad muy valorada por técnicos que trabajan solos en naves industriales, solares o terrazas sin pared donde rebotar el haz.",
+        "Si necesitas medir la distancia exacta hasta una línea de replanteo en suelo abierto o hasta un pilar lejano donde el sol impide ver un buen rebote, deja el medidor fijo en el trípode apuntando hacia esa dirección, configura 30 segundos de retardo, pulsa el botón y camina con una placa diana reflectante hasta el punto objetivo. Al llegar, coloca la diana perpendicular al haz y espera el pitido de confirmación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todos los medidores láser tienen función de temporizador?",
+      "answer": "No. Los modelos básicos de interior de 20 a 40 metros (como el Bosch GLM 30 o UniversalDistance 40C/50C) suelen omitirla porque no están pensados para trípode. Es habitual en gamas de 50 a 250 metros con rosca de 1/4\"."
+    },
+    {
+      "question": "¿Por qué hay que cambiar el punto de referencia al usar trípode?",
+      "answer": "Porque al girar el cabezal del trípode hacia arriba o hacia abajo (por ejemplo en mediciones Pitágoras), el único punto que permanece fijo en el espacio es el eje de la rosca de 1/4\". Si dejas la referencia en la base trasera, el origen se desplaza varios centímetros al inclinar el equipo."
+    },
+    {
+      "question": "¿El disparo retardado consume mucha más batería?",
+      "answer": "Apenas. Durante la cuenta atrás el diodo suele parpadear o mantenerse activo unos segundos para que compruebes la puntería, pero el impacto en la autonomía diaria es mínimo comparado con mantener encendido el visor de cámara o el Bluetooth de forma continua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

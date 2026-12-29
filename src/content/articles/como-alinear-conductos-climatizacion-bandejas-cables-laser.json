@@ -1,0 +1,201 @@
+{
+  "id": 224,
+  "slug": "como-alinear-conductos-climatizacion-bandejas-cables-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Alinear Conductos de Clima y Bandejas Portacables con Láser",
+  "metaDescription": "Replanteo rápido de varillas de cuelgue en techos técnicos e instalaciones industriales vistas usando líneas verticales 360°.",
+  "primaryKeyword": "alinear conductos climatizacion bandejas con nivel laser",
+  "secondaryKeywords": [
+    "alinear conductos climatizacion bandejas con nivel laser guia",
+    "alinear conductos climatizacion bandejas con nivel laser trucos obra",
+    "alinear conductos climatizacion bandejas con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver alinear conductos climatizacion bandejas con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "DeWalt DCE089D1G",
+    "Makita SK700GD"
+  ],
+  "laserSpecBadge": {
+    "category": "Instalaciones Mecánicas 3D",
+    "range": "30 m – 50 m (con receptor)",
+    "precision": "±0,2 – 0,3 mm/m",
+    "beamType": "3×360° Verde (2V + 1H)",
+    "powerSource": "Batería Plataforma 12V/18V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alinear conductos de climatización y bandejas portacables con nivel láser, sitúa un equipo 3×360° en el suelo sobre el eje teórico de la tirada o desplazado a una distancia fija de seguridad. Proyecta el plano vertical continuo sobre el forjado superior para taladrar las varillas roscadas perfectamente rectas y usa el plano horizontal con soporte telescópico para nivelar todas las traviesas.",
+  "products": [
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Estándar Industrial 12V",
+      "bestFor": "Instaladores de HVAC y contraincendios que usan baterías DeWalt XR en obra",
+      "rangeSpec": "30 m (50 m receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Verde (2 Verticales + 1 Horizontal)",
+      "powerSpec": "Batería DeWalt 12V XR 2.0 Ah",
+      "priceRange": "410–470 €/$",
+      "keySpecs": [
+        "IP65 resistente al polvo de obra",
+        "Ajuste fino lateral manual",
+        "Base magnética integrada"
+      ],
+      "pros": [
+        "Rueda de ajuste fino lateral que alinea la línea vertical sobre una marca lejana sin mover el trípode",
+        "Protección IP65 y carcasa blindada frente a golpes en plataformas elevadoras"
+      ],
+      "cons": [
+        "Peso superior a modelos compactos de bolsillo",
+        "Precio elevado si no compartes baterías DeWalt"
+      ],
+      "analysis": "El DeWalt DCE089D1G es una herramienta habitual en montaje de instalaciones vistas en naves y centros comerciales. Su rueda de ajuste fino permite colocar el equipo en un extremo del pasillo, apuntar al eje del conducto y girar milimétricamente el plano vertical de 360° hasta clavarlo en la marca del extremo opuesto a 25 o 30 metros, garantizando filas rectas de varillas roscadas.",
+      "queryES": "DeWalt DCE089D1G nivel laser 3x360",
+      "queryUS": "DeWalt DCE089D1G 12V 3x360 Green Laser"
+    },
+    {
+      "name": "Makita SK700GD",
+      "badge": "Máxima Precisión de Eje",
+      "bestFor": "Montadores de techos técnicos y conductos largos que exigen ajuste fino excéntrico",
+      "rangeSpec": "35 m (70 m receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde (4 puntos de cruce)",
+      "powerSpec": "Batería Makita 12V CXT",
+      "priceRange": "460–530 €/$",
+      "keySpecs": [
+        "Precisión ±0,2 mm/m",
+        "Mecanismo excéntrico 360°",
+        "Modo brillo regulable (3 niveles)"
+      ],
+      "pros": [
+        "Precisión de ±0,2 mm/m ideal para tiradas de 30–50 metros sin deriva visible",
+        "Base excéntrica que gira el plano vertical sobre el punto de plomada sin desplazar el eje"
+      ],
+      "cons": [
+        "Requiere batería CXT de 12V (no compatible con 18V LXT sin adaptador)",
+        "Sin maletín Makpac en algunas versiones básicas"
+      ],
+      "analysis": "El Makita SK700GD destaca en pasillos técnicos largos donde varias bandejas eléctricas y conductos circulares corren en paralelo. Su precisión de ±0,2 mm/m y su dial excéntrico permiten alinear paralelas a 90° exactos con gran rapidez, manteniendo las varillas M8/M10 perfectamente alineadas en el forjado.",
+      "queryES": "Makita SK700GD nivel laser 360",
+      "queryUS": "Makita SK700GD 12V Max CXT 360 Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventaja-plano-vertical-360-techos",
+      "heading": "Por qué un láser 3×360° multiplica la velocidad en techos técnicos",
+      "level": 2,
+      "paragraphs": [
+        "Marcar cincuenta parejas de anclajes en un forjado de 4,5 metros de altura usando plomada de gravedad y cuerda de tiza obliga a subir y bajar la plataforma elevadora o el andamio decenas de veces. Con un nivel láser 3×360°, dejas el aparato en el suelo protegido bajo una esquina o sobre un trípode bajo y proyectas un plano vertical continuo que recorre suelo, pared y techo al mismo tiempo.",
+        "Mientras el láser permanece fijo abajo proyectando la línea verde sobre las bovedillas o la losa de hormigón, el operario arriba en la tijera elevadora solo tiene que apoyar la broca sobre el haz de luz y medir el ancho entre varillas con un metro corto. Así eliminas los descuelgues en zigzag y aseguras que el conducto o la bandeja de rejilla entren sin forzar."
+      ],
+      "bullets": [
+        "Alineación continua de 360°: ves la línea en la losa de techo y en la pared opuesta para verificar el paralelismo respecto a fachada.",
+        "Cruce de 90° instantáneo: los dos planos verticales perpendiculares marcan automáticamente los giros de codos y derivaciones en T.",
+        "Trabajo con una sola persona: no necesitas un ayudante abajo sujetando el cordel de azulete."
+      ]
+    },
+    {
+      "id": "replanteo-varillas-roscadas-paso-a-paso",
+      "heading": "Paso a paso: replanteo de varillas roscadas y traviesas desde el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener una instalación limpia y paralela a los muros maestros del edificio, trabaja siempre con una línea de desplazamiento (offset) respecto a la pared o a los pilares principales, evitando medir desde tabiques secundarios que puedan estar desplomados.",
+        "Si vas a instalar un conducto rectangular de 600 mm de ancho, replantea primero el eje central en el suelo con dos marcas de lápiz en los extremos del tramo y coloca la línea vertical del láser exactamente sobre ellas."
+      ],
+      "bullets": [
+        "1. Define el eje paralelo: mide la distancia desde la línea de pilares en ambos extremos del pasillo y marca dos puntos en el suelo.",
+        "2. Posiciona el láser 3×360°: coloca el punto de plomada (cruce inferior) sobre la primera marca y usa la rueda de ajuste fino para alinear el haz vertical con la segunda marca.",
+        "3. Marca los pares de taladros: sube al forjado y traslada medio ancho del perfil (ej. 350 mm a izquierda y derecha del haz láser) en cada intervalo de soporte (cada 1,5 m o 2 m según norma RITE / REBT).",
+        "4. Nivela las traviesas en altura: una vez colgadas las varillas M8/M10, sube el láser con un puntal telescópico a la cota exacta de fondo de bandeja y ajusta las tuercas siguiendo el plano horizontal de 360°."
+      ],
+      "table": {
+        "caption": "Configuración recomendada según tipo de instalación suspendida",
+        "headers": [
+          "Instalación",
+          "Plano láser principal",
+          "Tolerancia práctica",
+          "Accesorio clave"
+        ],
+        "rows": [
+          [
+            "Conductos chapa HVAC",
+            "Vertical 360° (eje) + Horizontal (fondo)",
+            "±2 mm cada 10 m",
+            "Puntal telescópico + target magnético"
+          ],
+          [
+            "Bandejas portacables rejilla",
+            "Vertical 360° (borde lateral)",
+            "±3 mm en tirada",
+            "Base con ajuste fino lateral"
+          ],
+          [
+            "Tubería clima con pendiente (condensados)",
+            "Horizontal bloqueado (modo manual)",
+            "1% – 2% de caída constante",
+            "Trípode con cabezal inclinable"
+          ],
+          [
+            "Derivaciones a 90° en cuartos técnicos",
+            "Doble vertical cruzado (2V)",
+            "Escuadra 90° (±0,3 mm/m)",
+            "Gafas verdes o receptor en naves"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-dar-pendiente-tuberia-desagues-clima",
+      "heading": "Cómo dar pendiente exacta a tuberías de condensados con el modo manual",
+      "level": 2,
+      "paragraphs": [
+        "En climatización, las tuberías de desagüe de fancoils y splits requieren una pendiente continua del 1 % al 2 % (1 a 2 cm de caída por cada metro lineal) para evitar bolsas de agua y malos olores. En lugar de calcular alturas con flexómetro en cada varilla, activa el bloqueo de péndulo (modo manual) del nivel láser.",
+        "Calcula la caída total del tramo —por ejemplo, 15 cm en un pasillo de 10 metros para una pendiente del 1,5 %— y marca el punto inicial y el final en las paredes extremas. Inclina el cabezal del trípode hasta que la línea horizontal del láser pase exactamente por ambas marcas y ajusta todas las abrazaderas intermedias directamente sobre el haz inclinado."
+      ],
+      "callout": {
+        "label": "Precaución en modo manual",
+        "text": "Cuando trabajes con el péndulo bloqueado para dar pendientes, el láser parpadeará cada pocos segundos como recordatorio visual de que no está autonivelado. Al terminar, desbloquea el péndulo y comprueba la horizontal en una pared antes de seguir con las bandejas."
+      }
+    },
+    {
+      "id": "tiradas-largas-naves-uso-receptor",
+      "heading": "Tiradas de más de 25 metros en naves industriales: uso de receptor y placa diana",
+      "level": 2,
+      "paragraphs": [
+        "En naves logísticas con lucernarios abiertos o techos a más de 6 metros de altura, el ojo humano deja de distinguir con claridad la línea verde a partir de 20 o 25 metros. Para no mover el láser cada dos vanos y acumular errores de empalme, activa el modo pulso del equipo y acopla un receptor láser compatible en una mira corta o regla de mano.",
+        "Si el tramo no supera los 30 metros pero el techo es oscuro (chapa colaborante gris o cubierta metálica negra), basta con usar una tarjeta diana reflectante verde imantada al perfil o sostenida junto a la broca para multiplicar el contraste del haz sin gastar en receptor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde es mejor colocar el láser: en el suelo o en altura con puntal?",
+      "answer": "Para taladrar las varillas en el techo, es mucho más rápido y seguro dejar el láser en el suelo o en un trípode bajo lejos del paso de la elevadora. Solo debes subirlo al puntal telescópico cuando vayas a nivelar la altura de las traviesas."
+    },
+    {
+      "question": "¿Qué hago si los pilares o tabiques obstaculizan el haz?",
+      "answer": "Desplaza el eje paralelo 50 cm o 100 cm hacia el centro del pasillo libre de obstáculos (línea auxiliar) y traslada esa misma distancia fija con el flexómetro en cada punto de anclaje."
+    },
+    {
+      "question": "¿Sirve un láser de cruz básico de 2 líneas para bandejas de cables?",
+      "answer": "Sirve para tramos cortos de 5 a 8 metros frente a una pared, pero al no proyectar 360° en el techo justo encima del aparato te obliga a moverlo constantemente y no te da escuadras de 90° en planta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones"
+  ]
+}

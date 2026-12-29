@@ -1,0 +1,194 @@
+{
+  "id": 218,
+  "slug": "por-que-falla-bluetooth-medidor-laser-android-iphone",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Por Qué Falla el Bluetooth del Medidor Láser y Cómo Solucionarlo",
+  "metaDescription": "Permisos de ubicación BLE en Android, caché Bluetooth en iOS y emparejamiento desde la app en Bosch MeasureOn y Leica DISTO Plan.",
+  "primaryKeyword": "no conecta bluetooth medidor laser solucion",
+  "secondaryKeywords": [
+    "no conecta bluetooth medidor laser solucion guia",
+    "no conecta bluetooth medidor laser solucion trucos obra",
+    "no conecta bluetooth medidor laser solucion paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver no conecta bluetooth medidor laser solucion con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Leica DISTO D2"
+  ],
+  "laserSpecBadge": {
+    "category": "Conectividad BLE Obra",
+    "range": "Bluetooth 4.0 / 5.0 (10 m)",
+    "precision": "Transferencia sin errores",
+    "beamType": "Bosch MeasureOn / DISTO Plan",
+    "powerSource": "Android / iOS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El fallo más común al conectar un medidor láser Bluetooth en Android o iPhone ocurre por intentar emparejarlo desde los ajustes del sistema en lugar de hacerlo directamente dentro de la app (Bosch MeasureOn o Leica DISTO Plan), o por tener desactivado el permiso de Ubicación / Dispositivos cercanos que exige Bluetooth Low Energy (BLE).",
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "BLE Estable",
+      "bestFor": "Usuarios de Bosch MeasureOn en Android e iOS que buscan reconexión rápida",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm + BLE",
+      "powerSpec": "Batería Li-Ion / 2× AA",
+      "priceRange": "150–175 €/$",
+      "keySpecs": [
+        "Bluetooth Low Energy",
+        "App MeasureOn",
+        "IP65"
+      ],
+      "pros": [
+        "Reconexión automática rápida tras suspender pantalla en obra",
+        "Botón físico dedicado para activar y desactivar Bluetooth en segundos"
+      ],
+      "cons": [
+        "Requiere permisos de ubicación activos en versiones Android anteriores a 12"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG integra un módulo Bluetooth Low Energy de bajo consumo optimizado para trabajar en segundo plano con la app MeasureOn. Su tecla lateral dedicada permite reiniciar el emparejamiento al instante si cambias de teléfono o tablet en la obra.",
+      "queryES": "Bosch GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Bluetooth Smart",
+      "bestFor": "Profesionales que exportan planos con DISTO Plan o modo teclado HID",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm + BLE",
+      "powerSpec": "2× AAA",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Bluetooth Smart 4.0",
+        "App DISTO Plan",
+        "Modo teclado en app"
+      ],
+      "pros": [
+        "Muy estable tanto en iPhone como en iPad y teléfonos Android",
+        "Permite enviar la cota directamente al cursor de Excel o WhatsApp desde la app"
+      ],
+      "cons": [
+        "Si se vincula por error en ajustes del sistema puede bloquear la detección en DISTO Plan"
+      ],
+      "analysis": "El Leica DISTO D2 destaca por la madurez de su protocolo Bluetooth Smart y el soporte de la app DISTO Plan. Siguiendo la vinculación desde dentro de la aplicación, la transferencia de cada disparo tarda menos de medio segundo y evita errores de transcripción.",
+      "queryES": "Leica DISTO D2",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-numero-uno-emparejar-desde-ajustes",
+      "heading": "El error número 1: emparejar desde los Ajustes Bluetooth del teléfono",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de unos auriculares o un altavoz inalámbrico, el 95% de los distanciómetros láser modernos utilizan Bluetooth Low Energy (BLE) en modo perfil de datos propietario. Si entras en los Ajustes de Android o iOS, buscas el láser y lo vinculas ahí manualmente, el teléfono ocupa el canal de comunicación o espera un código PIN que no existe.",
+        "Cuando después abres Bosch MeasureOn, Leica DISTO Plan o DeWalt Tool Connect, la aplicación no encuentra el medidor o da error de conexión porque el sistema operativo ya lo tiene secuestrado. La regla básica es: desvincula ('Olvidar este dispositivo') en los ajustes del móvil y realiza la búsqueda exclusivamente desde el icono de conexión dentro de la propia aplicación."
+      ]
+    },
+    {
+      "id": "soluciones-android-ubicacion-ble",
+      "heading": "Por qué Android exige GPS/Ubicación y permisos de dispositivos cercanos",
+      "level": 2,
+      "paragraphs": [
+        "En teléfonos Android, es muy frecuente que el medidor aparezca un segundo y desaparezca, o que la app muestre una lista vacía aunque el icono de Bluetooth del láser esté parpadeando.",
+        "Esto sucede porque Google clasifica el escaneo BLE como una función capaz de triangular balizas cercanas. Si no concedes estos permisos, Android bloquea en silencio la detección del láser:"
+      ],
+      "bullets": [
+        "Android 12, 13, 14 y posteriores: entra en Ajustes > Aplicaciones > [Tu app del láser] > Permisos y activa 'Dispositivos cercanos' (Nearby Devices) en Permitir.",
+        "Android 11 o anteriores: además del permiso de la app, debes tener activado el interruptor general de Ubicación (GPS) en la barra rápida del teléfono mientras conectas el medidor.",
+        "Ahorro de batería agresivo (Xiaomi, Huawei, Samsung): desactiva la optimización de batería para MeasureOn o DISTO Plan para evitar que el sistema corte el enlace BLE al apagar la pantalla."
+      ],
+      "callout": {
+        "label": "Truco rápido en Android",
+        "text": "Si tras una actualización del sistema sigue sin aparecer el medidor, borra la caché de la app del sistema llamada 'Bluetooth' (Ajustes > Aplicaciones > Mostrar procesos del sistema) y reinicia el teléfono."
+      }
+    },
+    {
+      "id": "soluciones-iphone-ios-cache",
+      "heading": "Fallos habituales en iPhone e iPad (iOS / iPadOS)",
+      "level": 2,
+      "paragraphs": [
+        "En iOS el protocolo BLE suele ser más uniforme, pero presenta dos bloqueos típicos tras cambiar de medidor o actualizar el sistema operativo. El primero es denegar por error el aviso inicial 'La app quiere usar Bluetooth' al instalarla por primera vez; si ocurre, debes ir a Ajustes > Privacidad y seguridad > Bluetooth y activar el interruptor para esa aplicación.",
+        "El segundo problema ocurre cuando dos compañeros trabajan en la misma obra con medidores idénticos o el láser estuvo conectado previamente a otro iPad: la caché Bluetooth de iOS retiene la dirección antigua. Apaga el Bluetooth del iPhone desde Ajustes (no desde el Centro de Control, que solo desconecta temporalmente), apaga el medidor 10 segundos y vuelve a activar ambos."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-rapido",
+      "heading": "Tabla de diagnóstico rápido según el síntoma en obra",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pensar que el módulo inalámbrico de tu distanciómetro está averiado, comprueba esta matriz de síntomas y soluciones:"
+      ],
+      "table": {
+        "caption": "Guía de solución de fallos Bluetooth en medidores láser",
+        "headers": [
+          "Síntoma en pantalla",
+          "Causa más probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "La app no detecta el láser",
+            "Permiso BLE / Ubicación denegado o vinculado en Ajustes",
+            "Olvidar en Ajustes Bluetooth y dar permiso de Dispositivos cercanos"
+          ],
+          [
+            "Conecta pero no envía la medida",
+            "Otro dispositivo cercano ya está emparejado al láser",
+            "Apagar Bluetooth en el otro móvil o reiniciar el láser"
+          ],
+          [
+            "Se desconecta cada 2 minutos",
+            "Modo ahorro de batería del móvil o pilas bajas en el láser",
+            "Desactivar ahorro de energía para la app y cambiar/cargar pilas"
+          ],
+          [
+            "Pide código PIN al emparejar",
+            "Estás intentando vincular desde Ajustes del sistema",
+            "Cancelar y conectar únicamente desde dentro de MeasureOn / DISTO Plan"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para no perder conexiones durante un levantamiento",
+    "paragraphs": [
+      "Un detalle poco tenido en cuenta es el nivel de carga del propio distanciómetro: muchos medidores recortan la potencia de la antena Bluetooth cuando las pilas bajan del 20% para priorizar la estabilidad del diodo láser, provocando microcortes constantes.",
+      "Mantén siempre actualizado el firmware de tu medidor si la app oficial lo ofrece (como ocurre en la gama Bosch Connected y Leica DISTO) y evita alejar el teléfono más de 8-10 metros del láser cuando haya muros de hormigón armado de por medio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi medidor láser no aparece en la lista Bluetooth normal de mi iPhone o Android?",
+      "answer": "Es completamente normal en muchos equipos Bluetooth Low Energy (BLE). No están pensados para aparecer como dispositivo genérico en los Ajustes del sistema, sino para ser descubiertos directamente por su aplicación oficial."
+    },
+    {
+      "question": "¿Puedo conectar el mismo medidor láser a dos teléfonos a la vez?",
+      "answer": "No. El protocolo BLE punto a punto solo permite mantener una sesión activa simultánea. Si un compañero lo vinculó antes, deberá cerrar su app o apagar su Bluetooth para que tu teléfono pueda tomar el control."
+    },
+    {
+      "question": "¿Funciona el Bluetooth del láser si estoy en un sótano sin cobertura de internet ni datos?",
+      "answer": "Sí. La comunicación entre el medidor láser y el teléfono es directa por radiofrecuencia de 2,4 GHz y no requiere conexión Wi-Fi ni datos móviles para transferir cotas dentro de la app."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

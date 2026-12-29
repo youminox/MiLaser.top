@@ -1,0 +1,230 @@
+{
+  "id": 151,
+  "slug": "bosch-gtl-3-nivel-laser-azulejos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Bosch GTL 3 Professional: Análisis de la Escuadra Láser 90°/45°",
+  "metaDescription": "Análisis del Bosch GTL 3 para soladores y alicatadores: líneas a 0°, 45° y 90° sobre el pavimento, placa metálica IP54 y pruebas en porcelanato.",
+  "primaryKeyword": "bosch gtl 3 laser azulejos",
+  "secondaryKeywords": [
+    "bosch gtl 3 laser azulejos amazon",
+    "bosch gtl 3 laser azulejos precio",
+    "bosch gtl 3 laser azulejos comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch gtl 3 laser azulejos con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GTL 3",
+    "Huepar FL360G",
+    "Stabila FLS 90"
+  ],
+  "laserSpecBadge": {
+    "category": "Análisis · Escuadra Láser Suelos",
+    "range": "20 m",
+    "precision": "±0,2 mm/m",
+    "beamType": "3 líneas rojas (0°, 45°, 90°)",
+    "powerSource": "4× AA (1,5V)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GTL 3 Professional es una escuadra láser específica para soladores que proyecta simultáneamente dos líneas a 90° y una tercera línea bisectriz a 45° directamente sobre el pavimento con precisión de ±0,2 mm/m. Incluye placa metálica de posicionamiento IP54 y sustituye con enorme ventaja al cordel y la escuadra metálica en replanteos de porcelanato en cartabón o espiga.",
+  "comparisonTable": {
+    "caption": "Comparativa de niveles láser especializados en suelos y azulejos",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Bosch GTL 3",
+        "20 m",
+        "±0,2 mm/m",
+        "3 líneas rojas (0°, 45°, 90°)",
+        "IP54 · 4× AA · Placa metálica"
+      ],
+      [
+        "Stabila FLS 90",
+        "15 m",
+        "±0,3 mm/m",
+        "2 líneas rojas (0°, 90°)",
+        "IP54 · 3× AA · Base dual"
+      ],
+      [
+        "Huepar FL360G",
+        "30 m",
+        "±0,3 mm/m",
+        "1×360° horizontal baja Verde",
+        "IP54 · Li-Ion 5200 mAh USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch GTL 3",
+      "badge": "Modelo Analizado",
+      "bestFor": "Soladores, colocadores de porcelanato en diagonal y reformistas de baños",
+      "rangeSpec": "20 m",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3 líneas rojas a ras de suelo (0°, 45°, 90°)",
+      "powerSpec": "4× pilas AA (hasta 18 h)",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Línea adicional de 45° integrada",
+        "Placa metálica magnética con orificios",
+        "Protección IP54 contra polvo y cemento cola"
+      ],
+      "pros": [
+        "La tercera línea a 45° acelera muchísimo los replanteos en cartabón y rombo",
+        "Precisión profesional de ±0,2 mm/m superior a la mayoría de escuadras económicas",
+        "Carcasa compacta muy fácil de limpiar tras trabajar con cemento cola"
+      ],
+      "cons": [
+        "Diodo láser rojo menos visible si entra sol directo por ventanales",
+        "No es autonivelante en gravedad: sirve para escuadrar en el plano del suelo, no para nivelar horizontalmente"
+      ],
+      "analysis": "El Bosch GTL 3 Professional es una herramienta de nicho que resuelve un problema muy concreto: escuadrar suelos sin perder tiempo tirando tiralíneas ni arrastrando escuadras metálicas pesadas. Al apoyarse sobre su placa metálica base (que queda fijada magnéticamente al cuerpo del láser), las tres líneas salen proyectadas a ras de suelo, permitiendo ver la junta exacta incluso sobre piezas de porcelanato rectificado de gran formato. La precisión de ±0,2 mm/m garantiza que en una estancia de 8 metros la desviación máxima no supere 1,6 mm, evitando cuñas antiestéticas junto al rodapié. Además, su sellado IP54 aguanta sin problemas el polvo de corte en seco y las salpicaduras de mortero.",
+      "queryES": "Bosch GTL 3 Professional",
+      "queryUS": "Bosch GTL3 Tile Laser"
+    },
+    {
+      "name": "Stabila FLS 90",
+      "badge": "Alternativa Alemana 90°",
+      "bestFor": "Colocación recta tradicional y carpintería de tarimas",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "2 líneas rojas (0°, 90°)",
+      "powerSpec": "3× AA",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Óptica Stabila de foco concentrado",
+        "Base con doble apoyo en esquina",
+        "IP54"
+      ],
+      "pros": [
+        "Líneas muy finas y nítidas en los primeros 10 metros gracias a su óptica",
+        "Base diseñada para encajar directamente en aristas de baldosas",
+        "Excelente calidad de ensamblaje y botones sellados"
+      ],
+      "cons": [
+        "No proyecta la línea diagonal de 45° como el Bosch GTL 3",
+        "Alcance algo más corto (15 m)"
+      ],
+      "analysis": "El Stabila FLS 90 compite directamente con el Bosch GTL 3 en calidad de construcción, con una base especialmente cómoda para apoyar contra cantos de baldosas ya pegadas. Sin embargo, al prescindir de la tercera línea a 45° y ofrecer 15 metros frente a los 20 del Bosch, el GTL 3 resulta más polivalente por un precio similar.",
+      "queryES": "Stabila FLS 90 laser suelos",
+      "queryUS": "Stabila FLS 90 Floor Line Laser"
+    },
+    {
+      "name": "Huepar FL360G",
+      "badge": "Complemento para Planitud",
+      "bestFor": "Nivelar recrecidos, soleras y comprobar resaltos del suelo",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "1×360° horizontal baja Verde",
+      "powerSpec": "Li-Ion 5200 mAh USB-C",
+      "priceRange": "85–115 €/$",
+      "keySpecs": [
+        "Línea horizontal a solo 8 mm del suelo",
+        "Diodo verde Osram muy visible",
+        "Autonivelante por péndulo"
+      ],
+      "pros": [
+        "Permite medir desniveles y panzas de la solera en toda la habitación",
+        "Haz verde mucho más brillante en obras muy iluminadas",
+        "Batería USB-C de larga duración"
+      ],
+      "cons": [
+        "No proyecta escuadra de 90° ni línea de 45° en el suelo",
+        "Cumple una función distinta: nivelar alturas, no escuadrar juntas"
+      ],
+      "analysis": "Es fundamental no confundir el Bosch GTL 3 con un láser de plano bajo 360° como el Huepar FL360G. El Huepar sirve para comprobar la planitud horizontal del pavimento antes de solar, mientras que el Bosch GTL 3 sirve para marcar la escuadra exacta a 0°, 45° y 90° sobre esa superficie.",
+      "queryES": "Huepar FL360G nivel laser suelo",
+      "queryUS": "Huepar FL360G Green Floor Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-placa-metalica-gtl-3",
+      "heading": "Cómo funciona la placa metálica base y el replanteo en suelos",
+      "level": 2,
+      "paragraphs": [
+        "El Bosch GTL 3 no utiliza un péndulo interno porque su misión no es buscar la horizontalidad gravitatoria, sino proyectar ángulos fijos de 0°, 45° y 90° paralelos al plano sobre el que se apoya. En la base incorpora imanes que lo acoplan a una placa metálica de posicionamiento incluida en la funda.",
+        "Esta placa tiene dos funciones prácticas muy bien pensadas: sirve de tope para apoyar exactamente contra una baldosa ya colocada o contra el tabique maestro, y cuenta con orificios para clavarla o fijarla en suelos de madera o recrecidos donde no quieres que el equipo se desplace ni un milímetro."
+      ],
+      "bullets": [
+        "Línea 0° y 90°: definen la escuadra principal para colocación ortogonal y pasillos largos.",
+        "Línea 45°: divide exactamente el ángulo recto para arrancar colocaciones en diagonal o espiga sin cálculos.",
+        "Altura de salida rasante: el haz roza prácticamente la superficie, evitando errores de paralaje al colocar piezas de 10 mm."
+      ]
+    },
+    {
+      "id": "pruebas-en-porcelanato-y-visibilidad",
+      "heading": "Visibilidad del haz rojo sobre porcelanato y suelos claros",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un láser rojo de 635 nm, su visibilidad en interiores estándar (baños, cocinas, salones con luz artificial o natural moderada) es buena hasta unos 12–15 metros, especialmente sobre hormigón gris, pasta autonivelante o azulejo mate.",
+        "Donde sí pierde contraste es en terrazas exteriores a pleno sol o en salones con grandes ventanales orientados al sur sobre gres blanco brillante. En esos casos, la tarjeta reflectante roja incluida en el kit ayuda a localizar el haz a 20 metros, aunque conviene bajar persianas si trabajas con luz solar directa."
+      ],
+      "callout": {
+        "label": "Consejo de solador",
+        "text": "En habitaciones muy descuadradas, no apoyes nunca la placa base directamente contra la pared: toma el eje longitudinal del pasillo o el frente de muebles de cocina como línea maestra de 0° y deja que el GTL 3 reparta la falsa escuadra hacia los extremos menos visibles."
+      }
+    },
+    {
+      "id": "diferencia-escuadra-laser-vs-nivel-autonivelante",
+      "heading": "No lo confundas con un nivel autonivelante de paredes",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual antes de comprar el Bosch GTL 3 es pensar que también sirve para alicatar paredes en altura o sacar niveles horizontales en un baño. Al no disponer de péndulo ni rosca estándar de 1/4\" para trípode, el GTL 3 es una herramienta exclusiva para el plano del suelo (o para apoyar sobre superficies planas).",
+        "Si necesitas un equipo único que sirva tanto para replantear el suelo como para sacar la línea de arranque horizontal del alicatado en las paredes, te conviene más un nivel 3×360° o 4D de líneas cruzadas. En cambio, si colocas muchos metros de pavimento al año, el GTL 3 es más rápido, limpio y preciso para escuadrar."
+      ]
+    },
+    {
+      "id": "autonomia-y-mantenimiento-en-obra",
+      "heading": "Autonomía con pilas AA y limpieza tras el mortero cola",
+      "level": 2,
+      "paragraphs": [
+        "Funciona con cuatro pilas AA convencionales que ofrecen hasta 18 horas de uso continuo cuando proyectas solo las líneas de 90°, y unas 12 horas con las tres líneas encendidas a la vez. Un botón único permite conmutar entre 0°/90° y 0°/45°/90° con un solo toque.",
+        "La carcasa está sellada con grado IP54 y las ventanas de salida del láser quedan ligeramente rehundidas, lo que facilita limpiar restos secos de cemento cola o polvo de radial con un paño húmedo sin rayar las lentes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena comprar el Bosch GTL 3",
+    "paragraphs": [
+      "El Bosch GTL 3 es una inversión muy rentable para soladores profesionales, instaladores de tarima y reformistas que realizan baños y cocinas habitualmente. Por poco más de 120 euros eliminas los errores de escuadra en piezas de gran formato donde una desviación de 3 mm arruina el encuentro con el rodapié.",
+      "Si solo vas a alicatar un baño puntual y también necesitas nivelar muebles altos o falsos techos, prioriza un nivel láser autonivelante de líneas cruzadas o 360°."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch GTL 3 sirve para comprobar si un suelo está nivelado o tiene caída?",
+      "answer": "No. El GTL 3 proyecta líneas paralelas a la superficie donde se apoya, por lo que sigue la pendiente que tenga el suelo. Para comprobar planitud o caídas necesitas un nivel láser autonivelante horizontal."
+    },
+    {
+      "question": "¿Se puede usar el Bosch GTL 3 en exteriores para terrazas?",
+      "answer": "Solo al amanecer, al atardecer o en zonas de sombra. Al ser un láser rojo sin modo pulso para receptor, la luz solar directa hace invisible el haz a más de 3 o 4 metros."
+    },
+    {
+      "question": "¿Qué incluye la caja original del Bosch GTL 3 Professional?",
+      "answer": "Incluye el láser GTL 3, la placa metálica de alineación, la tarjeta reflectante roja, 4 pilas AA de 1,5V y una funda protectora de tela resistente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos"
+  ]
+}

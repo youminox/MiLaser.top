@@ -1,0 +1,243 @@
+{
+  "id": 307,
+  "slug": "mejores-niveles-medidores-laser-dewalt",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Mejores Niveles y Medidores Láser DeWalt (12V y 18V XR)",
+  "metaDescription": "Guía completa de herramientas de medición láser DeWalt: niveles DW088CG, DCE089D1G, rotativo DCE079 y distanciómetros DW055PL y DW03050.",
+  "primaryKeyword": "niveles y medidores laser dewalt",
+  "secondaryKeywords": [
+    "niveles y medidores laser dewalt amazon",
+    "niveles y medidores laser dewalt precio",
+    "niveles y medidores laser dewalt comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en niveles y medidores laser dewalt con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DeWalt DCE089D1G",
+    "DeWalt DW088CG-XJ",
+    "DeWalt DW055PL-XJ",
+    "DeWalt DW03050-XJ",
+    "DeWalt DCE079D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Catálogo Láser DeWalt (12V / 18V XR / AA)",
+    "range": "16 m a 600 m (según modelo)",
+    "precision": "±1,5 mm a ±3 mm/10 m",
+    "beamType": "Láser Verde 510–530 nm / Rojo 635 nm",
+    "powerSource": "Baterías XR 12V/18V, USB o Pilas AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1540,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo DeWalt, el DCE089D1G (3×360° verde 12V XR) es el referente para pladuristas y reformistas integrales, mientras que el DW088CG-XJ ofrece la mejor relación precio-robustez para cruz básica con pilas AA. En exterior, el rotativo DCE079D1G de 18V XR alcanza 600 m con receptor, y en distanciómetros destacan el compacto DW055PL (16 m) y el profesional DW03050 (50 m).",
+  "comparisonTable": {
+    "caption": "Comparativa de niveles y medidores láser DeWalt más vendidos",
+    "headers": ["Modelo DeWalt", "Tipo de herramienta", "Alcance (con receptor)", "Precisión", "Alimentación / IP"],
+    "rows": [
+      ["DeWalt DCE089D1G", "Nivel 3×360° (12 líneas verdes)", "30 m (60 m con receptor)", "±3 mm a 10 m", "Batería 12V XR (compat. 10,8V) · IP65"],
+      ["DeWalt DW088CG-XJ", "Nivel de cruz (2 líneas verdes)", "20 m (50 m con receptor)", "±3 mm a 10 m", "3× AA · IP54 / caída 1 m"],
+      ["DeWalt DCE079D1G", "Nivel rotativo verde exterior", "76 m (600 m con receptor)", "±1,5 mm a 30 m", "Batería 18V XR · IP67 / caída 2 m"],
+      ["DeWalt DW03050-XJ", "Medidor láser de distancia", "50 m", "±1,5 mm", "2× AAA · IP65 / caída 2 m"],
+      ["DeWalt DW055PL-XJ", "Medidor láser bolsillo USB", "16 m", "±6 mm a 10 m", "Batería Li-Ion recargable USB"]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Mejor Nivel 3×360° DeWalt",
+      "bestFor": "Pladur, falsos techos, alicatados y reformas integrales",
+      "rangeSpec": "30 m (60 m rec.)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería 12V XR 2,0 Ah",
+      "priceRange": "420–510 €/$",
+      "keySpecs": ["3 planos de 360°", "IP65", "Modo pulso 60 m", "Base magnética integrada"],
+      "pros": [
+        "Carcasa blindada con certificación IP65 y goma gruesa diseñada para aguantar golpes reales de obra",
+        "Funciona con baterías DeWalt 12V XR (y las antiguas 10,8V) de carga rápida",
+        "Rueda de ajuste fino lateral muy suave para alinear líneas verticales sobre tabiques largos"
+      ],
+      "cons": [
+        "Precio elevado frente a marcas chinas 3×360° como Huepar o Cigman",
+        "No admite baterías 18V XR de forma nativa (usa la plataforma 12V XR)"
+      ],
+      "analysis": "El DeWalt DCE089D1G es la columna vertebral de la gama amarilla para obra interior. Proyecta tres haces verdes de 360 grados (uno horizontal y dos verticales a 90°), permitiendo escuadrar tabiques, pasar cotas perimetrales de falso techo y alicatar baños completos sin mover el trípode. A diferencia de niveles más delicados, su péndulo bloqueable y su chasis con protección IP65 soportan el polvo abrasivo del yeso y pequeñas caídas accidentales. Incorpora modo pulso compatible con el receptor DeWalt DE0892G para estirar el alcance hasta 60 metros. El kit D1G incluye maletín TSTAK, batería de 2,0 Ah, cargador y pinza de techo, aunque conviene recordar que emplea baterías 12V XR y no las de 18V de los atornilladores grandes.",
+      "queryES": "DeWalt DCE089D1G nivel laser",
+      "queryUS": "DEWALT DCE089D1G 12V MAX 3x360 Green Laser"
+    },
+    {
+      "name": "DeWalt DW088CG-XJ",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Electricistas, fontaneros, carpinteros y montaje de mobiliario",
+      "rangeSpec": "20 m (50 m rec.)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser Verde Cruz",
+      "powerSpec": "3× AA (1,5 V)",
+      "priceRange": "155–205 €/$",
+      "keySpecs": ["Cruz verde 20 m", "Modo pulso 50 m", "Soporte magnético integrado", "IP54"],
+      "pros": [
+        "Soporte pivotante magnético integrado que se agarra con firmeza a perfilería metálica",
+        "Compatible con receptor DE0892G para trabajar en exteriores o naves de hasta 50 m",
+        "Resistencia probada a caídas de 1 metro y manejo con dos botones muy directo"
+      ],
+      "cons": [
+        "Sin puntos de plomada ni proyección de 360 grados",
+        "No incluye bloqueo manual de péndulo para líneas inclinadas en algunos lotes antiguos (conviene verificar)"
+      ],
+      "analysis": "El DW088CG-XJ es la evolución en diodo verde del mítico DW088K rojo que lleva años en las furgonetas de medio mundo. Su gran virtud es la simplicidad indestructible: carcasa sobremoldeada, dos botones separados para línea horizontal y vertical, y un soporte magnético trasero que se fija directo a montantes de acero o tuberías. A diferencia de otros niveles de cruz económicos, sí incluye modo pulso para emparejarse con receptor hasta 50 metros, algo muy práctico si puntualmente necesitas nivelar un muro de jardín o una valla. Funciona con 3 pilas AA estándar que entregan unas 12–16 horas de uso intermitente.",
+      "queryES": "DeWalt DW088CG-XJ",
+      "queryUS": "DEWALT DW088CG Green Cross Line Laser"
+    },
+    {
+      "name": "DeWalt DCE079D1G",
+      "badge": "Top Rotativo Exterior",
+      "bestFor": "Cimentaciones, excavación, soleras de hormigón y fachadas",
+      "rangeSpec": "76 m (600 m rec.)",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Rotativo Verde",
+      "powerSpec": "Batería 18V XR",
+      "priceRange": "1.100–1.400 €/$",
+      "keySpecs": ["Alcance 600 m con receptor", "IP67 sumergible", "Caída 2 m", "Pendiente dual"],
+      "pros": [
+        "Compatible con las mismas baterías 18V XR de tus taladros y radiales DeWalt",
+        "Protección IP67 real contra lluvia intensa y barro de obra civil, más prueba de caída de 2 m",
+        "Precisión de ±1,5 mm a 30 m con función de inclinación en dos ejes"
+      ],
+      "cons": [
+        "Inversión alta pensada exclusivamente para empresas de construcción y obra exterior",
+        "Equipo pesado que exige trípode de aluminio con rosca 5/8\" y regla graduada"
+      ],
+      "analysis": "Cuando sales de los tabiques y entras en movimiento de tierras, soleras o encofrados, los niveles de líneas se quedan cortos. El DCE079D1G es el rotativo verde de DeWalt dentro de la plataforma 18V XR. Alcanza 600 metros de diámetro con el receptor incluido en el kit, mantiene ±1,5 mm cada 30 metros y resiste caídas de hasta 2 metros sobre hormigón con sellado IP67. Además, permite programar pendientes simples o dobles para desagües y rampas de garaje.",
+      "queryES": "DeWalt DCE079D1G nivel rotativo",
+      "queryUS": "DEWALT DCE079D1G 20V MAX Green Rotary Laser"
+    },
+    {
+      "name": "DeWalt DW03050-XJ",
+      "badge": "Medidor Láser Obra",
+      "bestFor": "Mediciones de obra hasta 50 m con caídas frecuentes",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "95–130 €/$",
+      "keySpecs": ["Alcance 50 m", "IP65", "Caída 2 m", "Cálculo área/volumen/Pitágoras"],
+      "pros": [
+        "Uno de los distanciómetros más resistentes del mercado: IP65 y caída certificada de 2 metros",
+        "Botones grandes de goma pensados para pulsar con guantes puestos",
+        "Pantalla retroiluminada de lectura clara en garajes y cuartos oscuros"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth ni cámara de apuntado",
+        "Haz rojo de 635 nm que pierde visibilidad a pleno sol sin tarjeta"
+      ],
+      "analysis": "El DW03050-XJ aplica la filosofía de herramienta pesada DeWalt a un distanciómetro de 50 metros. Mientras que otros medidores se rajan tras caer de una escalera, este modelo aguanta impactos de 2 metros y chorros de agua IP65. Cubre áreas, volúmenes, Pitágoras y medición continua con ±1,5 mm de precisión, siendo ideal para jefes de obra y montadores que priorizan durabilidad frente a apps móviles.",
+      "queryES": "DeWalt DW03050-XJ",
+      "queryUS": "DEWALT DW03050 165ft Laser Distance Measurer"
+    },
+    {
+      "name": "DeWalt DW055PL-XJ",
+      "badge": "Bolsillo USB",
+      "bestFor": "Presupuestos rápidos, tasaciones y bricolaje avanzado",
+      "rangeSpec": "16 m",
+      "precisionSpec": "±6 mm a 10 m",
+      "beamSpec": "Láser Rojo",
+      "powerSpec": "Batería Li-Ion USB",
+      "priceRange": "40–55 €/$",
+      "keySpecs": ["Peso pluma ~80 g", "Carga por USB", "Operación con 1 botón"],
+      "pros": [
+        "Tamaño minúsculo que cabe en el bolsillo pequeño del vaquero o chaleco",
+        "Te olvidas de comprar pilas AAA gracias a su batería interna recargable por USB"
+      ],
+      "cons": [
+        "Precisión de ±6 mm a 10 m, insuficiente para carpintería de ajuste fino",
+        "Alcance limitado a 16 metros en interiores"
+      ],
+      "analysis": "El DW055PL-XJ es un medidor de bolsillo de un solo botón pensado para sustituir al flexómetro en mediciones rápidas de habitaciones, alturas de techos o huecos de puertas. No pretende competir con un Bosch GLM 50-27 CG ni con el propio DW03050 en exactitud milimétrica, pero como herramienta auxiliar ligera recargable por USB cumple con creces.",
+      "queryES": "DeWalt DW055PL-XJ",
+      "queryUS": "DEWALT DW055PL 55ft Pocket Laser Measurer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ecosistema-baterias-dewalt-12v-vs-18v",
+      "heading": "El ecosistema de baterías DeWalt en láseres: 12V XR vs 18V XR vs pilas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar un nivel láser DeWalt por internet es asumir que todos funcionan con las baterías de 18V XR (20V MAX en América) de los taladros. En realidad, DeWalt divide sus plataformas láser según el peso y la exigencia energética de cada equipo.",
+        "Los niveles multilínea de interior como el DCE089D1G (3×360°) o el DCE088D1G (cruz 12V) utilizan baterías deslizantes de 12V XR para mantener el cuerpo compacto y el péndulo equilibrado sin añadir medio kilo extra en la base. Muchos cargadores DeWalt son multivoltaje (cargan tanto 12V como 18V), lo que facilita llevar un único cargador en la furgoneta.",
+        "Por su parte, los modelos de entrada como el DW088CG-XJ optan por 3 pilas AA para contener el precio, mientras que la gama pesada de obra civil como el rotativo DCE079D1G sí monta las baterías grandes de 18V XR."
+      ],
+      "bullets": [
+        "Revisa siempre las siglas finales del código DeWalt: 'D1G' suele indicar kit con 1 batería, cargador y haz verde; 'XJ' es la referencia comercial europea.",
+        "Las baterías DeWalt 10,8V antiguas son mecánicamente compatibles con la gama actual 12V XR en niveles láser."
+      ],
+      "callout": {
+        "label": "Compatibilidad de cargadores",
+        "text": "Si ya tienes un cargador rápido DeWalt DCB112 o DCB115 de tu taladro 18V XR, podrás cargar con él las baterías 12V XR del nivel DCE089D1G sin comprar otro cargador."
+      }
+    },
+    {
+      "id": "que-nivel-laser-dewalt-elegir-segun-oficio",
+      "heading": "Qué nivel o medidor DeWalt elegir según tu oficio",
+      "level": 2,
+      "paragraphs": [
+        "Para albañiles de reforma, pladuristas y soladores de interior, el DCE089D1G es la apuesta más rentable a medio plazo porque sus tres planos de 360 grados cubren suelo, techo y cuatro paredes sin recolocar el trípode. Si trabajas solo con instalaciones eléctricas, fontanería o montaje de muebles, el DW088CG-XJ cuesta menos de la mitad y su imán integrado es comodísimo.",
+        "En cuanto a distanciómetros, evita quedarte corto con el DW055PL si vas a medir cocinas o carpintería metálica al milímetro: su tolerancia de ±6 mm a 10 m es orientativa. Para precisión real de ±1,5 mm en obra, ve directo al DW03050-XJ (50 m) o al DW099E si buscas conectividad Bluetooth."
+      ]
+    },
+    {
+      "id": "resistencia-ip-y-caidas-en-gama-amarilla",
+      "heading": "Resistencia real IP65/IP67 y pruebas de caída en la gama DeWalt",
+      "level": 2,
+      "paragraphs": [
+        "DeWalt construye sus instrumentos láser con el mismo criterio de resistencia al impacto que sus herramientas electroportátiles. Casi toda la gama actual incorpora carcasa sobremoldeada en elastómero amarillo y negro, lo que absorbe vibraciones en el transporte y golpes sobre hormigón.",
+        "El sellado IP54 del DW088CG protege frente a polvo común y salpicaduras ligeras, mientras que el IP65 del DCE089D1G y del medidor DW03050 permite limpiar el equipo con un paño húmedo tras jornadas de lijado de pladur sin temor a que entre yeso en los rodamientos del péndulo."
+      ]
+    },
+    {
+      "id": "receptor-de0892g-tripodes-y-soportes-dewalt",
+      "heading": "Receptor DE0892G, roscas de trípode y soportes del sistema DeWalt",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja diferencial de los niveles verdes DeWalt frente a gamas de bricolaje es que tanto el DW088CG-XJ como el DCE089D1G incorporan modo pulso permanente para emparejarse con el receptor DeWalt DE0892G. Con este detector electrónico puedes localizar el haz verde a plena luz del día hasta 50 metros con el nivel de cruz y hasta 60 metros con el 3×360°, con aviso acústico y pantalla LCD de doble cara.",
+        "En materia de sujeción, ambos equipos integran en su soporte magnético trasero doble rosca hembra de 1/4 de pulgada (compatible con trípodes fotográficos y puntales telescópicos suelo-techo como el DeWalt DE0882) y de 5/8 de pulgada para trípodes topográficos de aluminio. Además, la pinza de techo incluida en los kits D1G permite fijar el DCE089D1G directamente a los ángulos perimetrales de escayola o pladur y ajustar la altura al milímetro con su corredera vertical."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar herramientas láser DeWalt en Amazon",
+    "paragraphs": [
+      "Fíjate en dos detalles antes de añadir al carrito: el color del haz (la letra 'G' al final del modelo confirma diodo verde; la 'R' o ausencia de 'G' en referencias antiguas indica rojo) y el contenido del maletín. Algunos vendedores listan el cuerpo desnudo ('N' o 'bare tool') del DCE089 sin batería ni cargador a un precio muy atractivo que luego obliga a gastar otros 80 € en batería 12V.",
+      "Si compras en España o Latinoamérica y ves nomenclaturas americanas (20V MAX en lugar de 18V XR, o DW088LG en lugar de DW088CG), ten en cuenta que son herramientas equivalentes en prestaciones, aunque la garantía oficial local puede depender de la región de distribución."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el DeWalt DW088CG y el DW088K?",
+      "answer": "Ambos son niveles de cruz con soporte magnético integrado y ±3 mm a 10 m, pero el DW088CG incorpora diodo láser verde (hasta 4 veces más visible en interiores luminosos y 20 m de alcance sin receptor), mientras que el DW088K clásico utiliza láser rojo con menor visibilidad diurna."
+    },
+    {
+      "question": "¿Puedo usar baterías DeWalt 18V XR en el nivel láser DCE089D1G?",
+      "answer": "No. El DCE089D1G utiliza exclusivamente la plataforma compacta de 12V XR (y antiguas 10,8V). Solo el nivel rotativo de exterior DCE079D1G acepta las baterías grandes de 18V XR."
+    },
+    {
+      "question": "¿Qué receptor es compatible con los niveles láser verdes DeWalt?",
+      "answer": "Para los niveles de línea verde con modo pulso como el DW088CG y el DCE089D1G, el receptor oficial de la marca es el DeWalt DE0892G, que permite detectar el haz hasta 50–60 metros en exteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

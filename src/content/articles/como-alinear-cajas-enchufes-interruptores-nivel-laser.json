@@ -1,0 +1,193 @@
+{
+  "id": 162,
+  "slug": "como-alinear-cajas-enchufes-interruptores-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Alinear Cajas de Enchufes e Interruptores con Nivel Láser",
+  "metaDescription": "Alturas reglamentarias (30 cm enchufes, 110 cm interruptores) y técnica rápida para marcar rozas y cajas en toda una vivienda.",
+  "primaryKeyword": "como alinear enchufes e interruptores con nivel laser",
+  "secondaryKeywords": [
+    "como alinear enchufes e interruptores con nivel laser guia",
+    "como alinear enchufes e interruptores con nivel laser trucos obra",
+    "como alinear enchufes e interruptores con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como alinear enchufes e interruptores con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Klein Tools 93LCLS",
+    "Bosch GCL 2-15 G"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Electricidad y Albañilería",
+    "range": "15 a 30 m en interiores",
+    "precision": "±0,3 mm/m",
+    "beamType": "Líneas cruzadas o 360° horizontal",
+    "powerSource": "Batería Li-Ion / Pilas AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alinear todas las cajas de enchufes e interruptores de una vivienda con nivel láser, toma primero la cota de suelo terminado (no del forjado en bruto), sitúa el plano horizontal del láser a 30 cm del suelo terminado para tomas de corriente y a 105–110 cm para interruptores, y utiliza la línea vertical en cruz para aplomar cajas superpuestas y guiar el corte recto de las rozas.",
+  "products": [
+    {
+      "name": "Bosch Professional GCL 2-15 G",
+      "badge": "Más Práctico en Tabiquería",
+      "bestFor": "Electricistas en reformas de viviendas y locales comerciales",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde cruzado + 2 puntos de plomada",
+      "powerSpec": "3× pilas AA",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Soporte giratorio magnético RM 1 incluido",
+        "Haz verde muy visible en ladrillo y yeso",
+        "Puntos de plomada para bajar rozas desde techo",
+        "Protección IP54"
+      ],
+      "pros": [
+        "El soporte RM 1 se imanta a montantes de pladur o cajas metálicas",
+        "Línea verde clara incluso en habitaciones con luz de obra"
+      ],
+      "cons": [
+        "Al no ser 360°, hay que girarlo sobre su eje para cubrir las cuatro paredes"
+      ],
+      "analysis": "El Bosch GCL 2-15 G es una herramienta muy cómoda para electricistas porque combina una cruz verde muy nítida con puntos de plomada superior e inferior. Con su soporte magnético RM 1 puedes fijarlo directamente a los perfiles de acero del pladur o apoyarlo en el suelo para marcar enchufes e interruptores a la altura exacta.",
+      "queryES": "Bosch GCL 2-15 G",
+      "queryUS": "Bosch GCL 2-160G Green Laser"
+    },
+    {
+      "name": "Klein Tools 93LCLS",
+      "badge": "Favorito Electricistas USA/Latam",
+      "bestFor": "Trazado rápido de conducciones, cajas y cuadros eléctricos",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±4,5 mm a 10 m",
+      "beamSpec": "Láser Rojo cruzado + punto de plomada",
+      "powerSpec": "3× pilas AA",
+      "priceRange": "120–150 €/$",
+      "keySpecs": [
+        "Soporte magnético integrado de alta fuerza",
+        "Resistencia a caídas de 1 metro",
+        "Rosca 1/4\" estándar",
+        "Diseño compacto para bolsa de herramientas"
+      ],
+      "pros": [
+        "Imanes de tierras raras integrados en el soporte para sujetarse a bandejas y cajas",
+        "Muy robusto frente a golpes diarios"
+      ],
+      "cons": [
+        "Haz rojo menos brillante que el verde del Bosch GCL 2-15 G"
+      ],
+      "analysis": "El Klein Tools 93LCLS está diseñado específicamente pensando en electricistas: su soporte magnético integrado se adhiere con firmeza a canalizaciones, montantes y cuadros metálicos, permitiendo proyectar líneas verticales y horizontales limpias sin necesidad de trípode en espacios reducidos.",
+      "queryES": "Klein Tools 93LCLS nivel laser",
+      "queryUS": "Klein Tools 93LCLS Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "referencia-suelo-terminado-antes-de-marcar",
+      "heading": "El paso previo obligatorio: medir desde el suelo terminado",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al replantear cajas de mecanismos en una reforma integral es medir los 30 cm o 110 cm desde el suelo actual en bruto. Si todavía falta por colocar mortero autonivelante, tarima flotante o baldosa cerámica con su adhesivo, los enchufes quedarán entre 2 y 5 centímetros más bajos de lo previsto al terminar la obra.",
+        "Antes de encender el nivel láser, pide al albañil o jefe de obra la línea de cota de +1,00 m respecto al suelo terminado (la clásica 'línea de metro'). Si tienes esa marca en una pared, solo tienes que restar 70 cm hacia abajo para situar el láser a 30 cm reales de enchufes, o sumar 10 cm hacia arriba para dejar los interruptores a 1,10 m exactos."
+      ],
+      "callout": {
+        "label": "Truco con el nivel de 360°",
+        "text": "Si dispones de un nivel láser 3×360°, colócalo sobre un trípode con manivela en el centro de la habitación y marca el perímetro completo de las cuatro paredes de una sola vez sin mover el aparato."
+      }
+    },
+    {
+      "id": "tabla-alturas-reglamentarias-cajas",
+      "heading": "Alturas habituales de montaje en vivienda (España y Latam)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las normativas locales (como el REBT en España) fijan márgenes amplios de seguridad, en obra residencial se siguen alturas estándar para mantener estética uniforme y ergonomía."
+      ],
+      "table": {
+        "caption": "Alturas de referencia medidas al centro de la caja desde suelo terminado",
+        "headers": [
+          "Elemento eléctrico",
+          "Altura estándar habitual",
+          "Observaciones en obra"
+        ],
+        "rows": [
+          [
+            "Enchufes generales (salón, pasillo)",
+            "30 cm (25–35 cm)",
+            "Misma cota en toda la planta"
+          ],
+          [
+            "Interruptores y conmutadores",
+            "105–110 cm",
+            "A 15–20 cm del marco de la puerta"
+          ],
+          [
+            "Enchufes sobre mesilla de dormitorio",
+            "65–75 cm",
+            "Alineados con interruptor de cabecera"
+          ],
+          [
+            "Enchufes sobre encimera de cocina",
+            "105–115 cm",
+            "Por encima del copete (encimera suele ir a 90 cm)"
+          ],
+          [
+            "Tomas de TV colgada en pared",
+            "120–140 cm",
+            "Centradas respecto al eje del mueble"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alinear-cajas-multiples-y-rozas",
+      "heading": "Cómo marcar cajas dobles, triples y rozas verticales perfectas",
+      "level": 2,
+      "paragraphs": [
+        "Una vez proyectada la línea láser horizontal a la altura deseada (por ejemplo, 30 cm), decide si vas a tomar esa línea como el eje central de las cajas universales o como el borde inferior. Usar la línea láser como eje central de la caja es el método más rápido y limpio: casi todas las cajas de empotrar llevan muescas laterales en el centro que coinciden directamente con el haz verde o rojo al presentarlas antes de dar yeso.",
+        "Para grupos de dos, tres o cuatro mecanismos juntos, mantén la línea horizontal encendida mientras fijas las cajas con yeso rápido; así evitas que la última caja de la fila quede caída medio centímetro y el marco embellecedor múltiple entre forzado. Después, activa la línea vertical del láser centrada sobre la caja y traza con lápiz o marcador dos líneas paralelas hacia el techo o el suelo para guiar la rozadora."
+      ],
+      "bullets": [
+        "Marca siempre las dos caras de la roza antes de cortar con la radial o rozadora.",
+        "En tabiques de pladur, utiliza la línea vertical para no taladrar justo encima de un montante metálico.",
+        "En cajas superpuestas (por ejemplo, interruptor arriba a 110 cm y enchufe abajo a 30 cm), deja fija la línea vertical y solo mueve la altura."
+      ]
+    },
+    {
+      "id": "comprobacion-antes-de-recibir-con-yeso",
+      "heading": "Comprobación final antes de que fragüe el yeso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando recibes cajas de mecanismos en pared de ladrillo con yeso o mortero rápido, el propio peso del cableado o un golpe de paleta puede girar la caja un par de grados. Deja el nivel láser encendido proyectando sobre las cajas recién puestas durante los 3 minutos que tarda en tirar el yeso para corregir cualquier inclinación al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se mide la altura de los enchufes al borde inferior o al centro de la caja?",
+      "answer": "Lo más habitual y preciso en obra es medir al centro de la caja (el eje del mecanismo), ya que así las cajas simples, dobles y triples quedan simétricas y alineadas aunque cambie el diseño del marco."
+    },
+    {
+      "question": "¿A qué altura se ponen los enchufes en baños y cocinas?",
+      "answer": "En encimeras de cocina suelen colocarse a 105–115 cm (15–25 cm por encima de la encimera de 90 cm). En baños deben respetar los volúmenes de protección alrededor de bañera o ducha, situándose normalmente a 110 cm junto al lavabo."
+    },
+    {
+      "question": "¿Necesito un nivel láser 360° para marcar enchufes o basta uno de líneas cruzadas?",
+      "answer": "Uno de líneas cruzadas (2D) sirve perfectamente si lo vas girando pared por pared sobre un trípode, aunque un nivel de 360° horizontal ahorra mucho tiempo porque proyecta la cota en las cuatro paredes a la vez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

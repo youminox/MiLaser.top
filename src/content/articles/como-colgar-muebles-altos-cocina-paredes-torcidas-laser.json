@@ -1,0 +1,192 @@
+{
+  "id": 154,
+  "slug": "como-colgar-muebles-altos-cocina-paredes-torcidas-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Colgar Muebles de Cocina Nivelados en Paredes Torcidas",
+  "metaDescription": "Toma la cota de referencia del punto más alto de la encimera y transfiere el riel de fijación con precisión en toda la cocina.",
+  "primaryKeyword": "como nivelar muebles altos de cocina con nivel laser",
+  "secondaryKeywords": [
+    "como nivelar muebles altos de cocina con nivel laser guia",
+    "como nivelar muebles altos de cocina con nivel laser trucos obra",
+    "como nivelar muebles altos de cocina con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como nivelar muebles altos de cocina con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "Huepar 902CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de montaje · Cocinas y carpintería",
+    "range": "15–30 m",
+    "precision": "±0,3 mm/m",
+    "beamType": "Láser Verde líneas cruzadas / 360°",
+    "powerSource": "AA / Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar muebles altos de cocina nivelados sobre suelos o paredes torcidas, nunca midas desde el suelo ni desde el techo. Toma como referencia el punto más alto de los muebles bajos (o de la encimera ya nivelada), suma la altura libre del salpicadero más la altura del colgador trasero del casco, y proyecta una única línea láser horizontal continua para atornillar todo el riel de fijación.",
+  "products": [
+    {
+      "name": "Bosch GLL 2-15 G",
+      "badge": "Más Cómodo para Cocinas",
+      "bestFor": "Montadores de cocinas, carpinteros y reformas domésticas",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde líneas cruzadas",
+      "powerSpec": "4× AA",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Soporte universal LB 10 magnético",
+        "Haz verde muy visible sobre azulejos",
+        "IP64 contra polvo de taladro"
+      ],
+      "pros": [
+        "Línea verde nítida incluso sobre azulejos blancos brillantes de cocina",
+        "Soporte magnético LB 10 rápido de fijar en regletas o campanas metálicas",
+        "Resistencia IP64 ideal al taladrar cerámica y yeso"
+      ],
+      "cons": [
+        "No proyecta plano horizontal completo de 360° en cocinas en U sin girar el trípode",
+        "Sin batería recargable de serie (usa 4× AA)"
+      ],
+      "analysis": "El Bosch GLL 2-15 G es una herramienta muy equilibrada para instalar muebles altos en frentes rectos o en L. Su haz verde de ±0,3 mm/m ofrece una línea fina para centrar con exactitud los taladros del riel de suspensión sin errores de paralaje.",
+      "queryES": "Bosch GLL 2-15 G Professional",
+      "queryUS": "Bosch GLL 2-15 G Green Cross Line Laser"
+    },
+    {
+      "name": "Huepar 902CG",
+      "badge": "Mejor 360° para Cocinas en U",
+      "bestFor": "Cocinas en L, en U o con muebles en paredes enfrentadas",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "2×360° Verde Osram",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "110–140 €/$",
+      "keySpecs": [
+        "Plano horizontal 360° continuo",
+        "Soporte magnético giratorio",
+        "Carga USB-C"
+      ],
+      "pros": [
+        "Proyecta la misma cota del riel en todas las paredes de la cocina a la vez",
+        "El plano vertical 360° sirve para aplomar columnas de horno y frigorífico",
+        "Excelente precio para incluir línea horizontal completa"
+      ],
+      "cons": [
+        "Soporte básico menos fino que el de gamas Bosch o DeWalt",
+        "Requiere trípode o puntal para subirlo cómodamente a 2 metros"
+      ],
+      "analysis": "En cocinas en U o con islas, el Huepar 902CG evita tener que girar el láser de pared en pared. Sus dos planos de 360° marcan simultáneamente la línea del riel superior y el plomo vertical de arranque desde la pared más desplazada.",
+      "queryES": "Huepar 902CG nivel laser 360",
+      "queryUS": "Huepar 902CG 360 Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-de-medir-desde-techo-o-suelo",
+      "heading": "Por qué nunca debes medir desde el techo ni desde el suelo",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas antiguas y en muchas obras nuevas, los falsos techos tienen caídas de hasta 1,5 o 2 centímetros entre un extremo y otro de la cocina, y los suelos rara vez están perfectamente planos. Si marcas la altura de los muebles altos midiendo 30 cm hacia abajo desde el techo, la fila de armarios quedará inclinada y las puertas nunca ajustarán a escuadra.",
+        "La referencia maestra de una cocina siempre es la línea horizontal real de los muebles bajos ya nivelados sobre sus patas regulables (o la cara superior de la encimera). A partir de esa horizontal absoluta se construye todo lo demás."
+      ],
+      "callout": {
+        "label": "Regla de oro del montador",
+        "text": "Si todavía no está colocada la encimera, nivela primero todos los muebles bajos con el láser, anota la cota exacta de su parte superior y suma el espesor de la encimera prevista (2, 3 o 4 cm) para fijar la altura del salpicadero."
+      }
+    },
+    {
+      "id": "calculo-cota-riel-fijacion",
+      "heading": "Paso a paso para calcular y proyectar la cota del riel de colgado",
+      "level": 2,
+      "paragraphs": [
+        "Una vez nivelados los cascos inferiores, sitúa el trípode del nivel láser en una zona despejada de la cocina y ajusta la altura hasta obtener una referencia cómoda y visible en todo el frente de pared."
+      ],
+      "bullets": [
+        "1. Define la altura libre del salpicadero entre la encimera y la base de los muebles altos (lo estándar son 55 a 60 cm; comprueba la altura mínima exigida por la placa o campana).",
+        "2. Mide la altura total del mueble alto (por ejemplo, 70 u 80 cm) y resta la distancia exacta desde el borde superior del casco hasta el centro del gancho o riel de colgado (habitualmente 3,5 a 5 cm según el herraje).",
+        "3. Sitúa la línea horizontal del láser exactamente a esa altura de taladro del riel en toda la pared.",
+        "4. Marca los puntos de taco y atornilla el riel continuo (o las pletinas individuales) siguiendo el centro del haz verde."
+      ]
+    },
+    {
+      "id": "como-absorber-paredes-torcidas-y-desplomes",
+      "heading": "Cómo lidiar con paredes arqueadas o fuera de plomo",
+      "level": 2,
+      "paragraphs": [
+        "Una pared puede estar perfectamente nivelada en horizontal pero tener 'panza' en el centro o estar desplomada hacia adelante o hacia atrás. Si atornillas el riel directamente contra una pared cóncava, al apretar los tornillos doblarás el riel metálico y los muebles quedarán girados, dejando juntas abiertas en forma de V entre puerta y puerta.",
+        "Antes de fijar el riel, proyecta una línea vertical del láser pegada a la pared (o apoya una regla larga de 2 metros) para localizar los puntos hundidos:"
+      ],
+      "table": {
+        "caption": "Soluciones según el tipo de irregularidad en la pared de la cocina",
+        "headers": [
+          "Defecto de la pared",
+          "Cómo detectarlo con el láser",
+          "Solución de montaje"
+        ],
+        "rows": [
+          [
+            "Pared con hueco en el centro (cóncava)",
+            "Proyectando el haz paralelo a 2 cm del muro",
+            "Calzar detrás del riel con cuñas plásticas antes de apretar"
+          ],
+          [
+            "Esquina a más o menos de 90°",
+            "Línea vertical en esquina + escuadra",
+            "Dejar regleta de ajuste lateral (tapeta) junto a la pared"
+          ],
+          [
+            "Pared desplomada hacia atrás arriba",
+            "Plomada láser desde el mueble bajo",
+            "Regular el tornillo de profundidad del colgador interior"
+          ],
+          [
+            "Techo caído en un extremo",
+            "Distancia variable techo-mueble",
+            "Instalar copete superior o regleta de remate cepillada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-final-colgadores-y-puertas",
+      "heading": "Ajuste milimétrico de los colgadores y alineación de puertas",
+      "level": 2,
+      "paragraphs": [
+        "Cuelga primero el mueble de esquina o el mueble próximo a la columna de horno, ya que marca la posición lateral del conjunto. Los colgadores ocultos modernos permiten regular tanto la altura (±8 mm) como la profundidad (±12 mm) mediante dos tornillos frontales.",
+        "Con todos los cascos colgados y atornillados entre sí con sargentos y tornillos de unión M4, vuelve a proyectar la línea horizontal del láser por el borde inferior de los muebles para comprobar en un segundo que toda la fila forma un plano perfecto antes de regular las bisagras de las puertas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura se suelen colgar los muebles altos de cocina respecto al suelo?",
+      "answer": "Con encimeras estándar de 90 cm y un hueco libre de 55 a 60 cm, la base de los muebles altos queda entre 145 y 150 cm del suelo. Aun así, mide siempre desde la encimera nivelada, nunca desde el suelo."
+    },
+    {
+      "question": "¿Es mejor usar un riel corrido o pletinas individuales en paredes irregulares?",
+      "answer": "El riel metálico corrido es mucho más fácil de alinear con el nivel láser y reparte mejor el peso en paredes de pladur o ladrillo hueco, siempre que calces los huecos de la pared antes de apretar."
+    },
+    {
+      "question": "¿Qué hago si un mueble alto queda ligeramente separado de la pared por abajo?",
+      "answer": "Es señal de que la pared está desplomada o el colgador necesita ajuste. Gira el tornillo de profundidad del colgador para acercar el casco arriba o coloca un listón tope inferior oculto si el desplome es muy acusado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

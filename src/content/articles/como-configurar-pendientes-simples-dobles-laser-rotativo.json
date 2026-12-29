@@ -1,0 +1,208 @@
+{
+  "id": 156,
+  "slug": "como-configurar-pendientes-simples-dobles-laser-rotativo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Cómo Configurar Pendientes Simples y Dobles en un Láser Rotativo",
+  "metaDescription": "Alinea los ejes X e Y del rotativo con la dirección del drenaje y programa inclinaciones exactas en porcentaje para explanadas y colectores.",
+  "primaryKeyword": "como programar pendientes en nivel laser rotativo",
+  "secondaryKeywords": [
+    "como programar pendientes en nivel laser rotativo guia",
+    "como programar pendientes en nivel laser rotativo trucos obra",
+    "como programar pendientes en nivel laser rotativo paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como programar pendientes en nivel laser rotativo con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GRL 600 CHV",
+    "DeWalt DCE079D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía Técnica de Obra Civil",
+    "range": "Hasta 600–800 m con receptor",
+    "precision": "±0,05 mm/m en plano inclinado",
+    "beamType": "Plano rotativo con servo-inclinación X / Y",
+    "powerSource": "Baterías 18V / NiMH de obra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar una pendiente simple o doble en un nivel láser rotativo debes estacionar el equipo sobre el trípode, orientar las marcas direccionales de la carcasa (eje X para pendiente simple, ejes X e Y para pendiente doble) alineadas con la dirección real de caída de la zanja o losa, activar el modo manual o servo-asistido e introducir el porcentaje de inclinación (+ o -) en el teclado o mando a distancia.",
+  "products": [
+    {
+      "name": "Bosch Professional GRL 600 CHV",
+      "badge": "Referencia Doble Pendiente",
+      "bestFor": "Explanadas, soleras industriales y drenajes con doble pendiente digital",
+      "rangeSpec": "600 m de diámetro con LR 60",
+      "precisionSpec": "±0,05 mm/m",
+      "beamSpec": "Láser Rojo 635 nm rotativo",
+      "powerSpec": "Batería Bosch 18V ProCORE / 4× D",
+      "priceRange": "1.050–1.250 €/$",
+      "keySpecs": [
+        "Pendiente digital hasta ±8,5 % en ejes X e Y",
+        "Autonivelación electrónica por servomotores",
+        "IP68 resistente a inmersión temporal",
+        "Mando y app Levelling Remote"
+      ],
+      "pros": [
+        "Introduce el porcentaje exacto en pantalla sin cálculos manuales",
+        "Mantiene el eje perpendicular autonivelado en pendiente simple"
+      ],
+      "cons": [
+        "Requiere inversión elevada frente a rotativos manuales básicos"
+      ],
+      "analysis": "El Bosch GRL 600 CHV simplifica el replanteo de caídas gracias a sus servomotores de doble eje. Permite introducir digitalmente hasta ±8,5 % tanto en el eje X como en el Y desde el receptor LR 60 o desde el móvil, manteniendo la precisión de ±0,05 mm/m incluso en tiradas largas de saneamiento o pavimentación exterior.",
+      "queryES": "Bosch Professional GRL 600 CHV",
+      "queryUS": "Bosch GRL4000-80CHV Rotary Laser"
+    },
+    {
+      "name": "DeWalt DCE079D1G",
+      "badge": "Alternativa Haz Verde 18V",
+      "bestFor": "Obra civil con plataforma DeWalt XR 18V/20V MAX",
+      "rangeSpec": "600 m con detector",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Láser Verde rotativo",
+      "powerSpec": "Batería DeWalt 18V / 20V MAX",
+      "priceRange": "950–1.150 €/$",
+      "keySpecs": [
+        "Pendiente simple y doble hasta ±10 %",
+        "Protección IP67 contra polvo y agua",
+        "Mando a distancia incluido",
+        "Carcasa con jaula antivuelco"
+      ],
+      "pros": [
+        "Excelente visibilidad de punto verde en distancias cortas",
+        "Muy robusto frente a caídas de hasta 2 metros sobre hormigón"
+      ],
+      "cons": [
+        "Menor variedad de receptores de lectura milimétrica que Bosch o Leica"
+      ],
+      "analysis": "El DeWalt DCE079D1G permite programar inclinaciones de hasta ±10 % en ambos ejes con control remoto. Es una opción muy sólida para contratistas de hormigón impreso, rampas de garaje y excavaciones que ya utilizan baterías DeWalt XR.",
+      "queryES": "DeWalt DCE079D1G nivel laser rotativo",
+      "queryUS": "DeWalt DW079LG Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-pendiente-simple-y-doble",
+      "heading": "Diferencia entre pendiente simple, pendiente doble y modo manual",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel láser rotativo estándar solo proyecta un plano completamente horizontal (0,00 %). Para replantear rampas, colectores de saneamiento o soleras exteriores con evacuación de aguas pluviales necesitas inclinar ese plano de giro respecto a uno o dos ejes perpendiculares.",
+        "En pendiente simple, el láser inclina únicamente el eje X mientras el eje Y permanece autonivelado a 0,00 % (ideal para zanjas de tuberías o rampas rectas). En pendiente doble, ambos ejes X e Y se inclinan simultáneamente con porcentajes independientes, algo imprescindible en explanadas de aparcamiento, pistas deportivas o patios con sumidero en esquina."
+      ],
+      "bullets": [
+        "Rotativos semiautomáticos (pendiente manual): desactivan la autonivelación en un eje y ajustas la caída a ojo hasta hacer coincidir el receptor con una estaca de referencia.",
+        "Rotativos digitales (servo-pendiente): tecleas el porcentaje exacto (por ejemplo, +1,5 % en X y -0,8 % en Y) y los motores internos inclinan el cabezal con precisión."
+      ]
+    },
+    {
+      "id": "alinear-ejes-x-e-y-en-obra",
+      "heading": "Paso 1: Alinear los ejes X e Y con la dirección del drenaje",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente en obra al programar pendientes no está en el teclado, sino en una mala orientación del cabezal. Si el eje X del rotativo está girado 15° respecto al eje real de la zanja, el porcentaje introducido se reparte entre ambos ejes y la cota final al cabo de 40 metros quedará desviada varios centímetros.",
+        "En la parte superior de la carcasa de todos los rotativos verás dos flechas grabadas o en relieve marcadas como X y Y (con signos + y -). Utiliza las muescas de puntería superior —como el alza y el punto de mira de una escopeta— mirando por encima del cabezal hacia una estaca o jalón situado al final de la línea de trabajo."
+      ],
+      "callout": {
+        "label": "Regla de signos (+ / -)",
+        "text": "Una pendiente positiva (+2,0 %) eleva el plano láser en la dirección hacia donde apunta la flecha +X o +Y. Una pendiente negativa (-2,0 %) lo inclina hacia abajo en esa misma dirección."
+      }
+    },
+    {
+      "id": "programar-pendiente-paso-a-paso",
+      "heading": "Paso 2: Programación digital vs. método de mira de referencia",
+      "level": 2,
+      "paragraphs": [
+        "Una vez alineados los ejes y estabilizado el trípode, espera a que el láser complete su autonivelación horizontal inicial. A continuación, selecciona el modo de pendiente en el panel o en el mando a distancia. En modelos digitales, pulsa el botón del eje X, ajusta el valor porcentual con las flechas y confirma; si necesitas caída compuesta, repite la operación en el eje Y.",
+        "Si tu rotativo es de ajuste manual (sin pantalla de porcentaje), coloca el trípode en el punto alto, mide la altura del láser horizontal sobre ese punto y traslada la mira graduada al extremo opuesto. Calcula el desnivel total multiplicando la distancia en metros por el porcentaje dividido entre 100, desliza el receptor esa cantidad en la mira e inclina el láser con el mando hasta que el receptor pite en centro."
+      ]
+    },
+    {
+      "id": "tabla-equivalencias-porcentaje-cm",
+      "heading": "Tabla de equivalencias: porcentaje de pendiente a centímetros por metro",
+      "level": 2,
+      "paragraphs": [
+        "Para verificar rápidamente en obra que la pendiente programada coincide con la realidad física del terreno, conviene comprobar siempre un punto de control a 10 o 20 metros del trípode utilizando esta relación directa."
+      ],
+      "table": {
+        "caption": "Equivalencia práctica de inclinación en obra civil y albañilería",
+        "headers": [
+          "Pendiente (%)",
+          "Desnivel a 1 metro",
+          "Desnivel a 10 metros",
+          "Uso habitual en obra"
+        ],
+        "rows": [
+          [
+            "0,5 %",
+            "0,5 cm (5 mm)",
+            "5 cm",
+            "Soleras industriales y colectores de gran diámetro"
+          ],
+          [
+            "1,0 %",
+            "1,0 cm (10 mm)",
+            "10 cm",
+            "Pavimentos exteriores y terrazas"
+          ],
+          [
+            "2,0 %",
+            "2,0 cm (20 mm)",
+            "20 cm",
+            "Tuberías de saneamiento PVC y cunetas"
+          ],
+          [
+            "5,0 %",
+            "5,0 cm (50 mm)",
+            "50 cm",
+            "Rampas peatonales accesibles"
+          ],
+          [
+            "8,0 %",
+            "8,0 cm (80 mm)",
+            "80 cm",
+            "Límite habitual de servomotor en rotativos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-alerta-golpe",
+      "heading": "Precauciones con la alerta de golpe (ADS / TILT) en modo pendiente",
+      "level": 2,
+      "paragraphs": [
+        "Cuando activas la inclinación en un solo eje, la mayoría de rotativos profesionales mantienen activa la vigilancia de altura (función TILT o ADS). Si pasa un dumper cerca o alguien golpea una pata del trípode, el láser se detiene para evitar replanteos falsos.",
+        "Sin embargo, al trabajar en modo manual sin servomotor en ambos ejes, algunos equipos desactivan el bloqueo de seguridad para permitir inclinaciones extremas. En esos casos, marca siempre una referencia fija en una pared o estaca testigo al empezar la jornada y compruébala al mediodía."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la pendiente máxima que admite un nivel láser rotativo?",
+      "answer": "Los modelos con servomotor digital suelen alcanzar entre ±5 % y ±10 % (unos 5,7°). Para rampas de garaje del 12 % al 16 % es necesario trabajar en modo manual o inclinar la placa base del trípode."
+    },
+    {
+      "question": "¿Puedo usar un nivel láser de líneas 360° para hacer pendientes largas?",
+      "answer": "Solo en distancias cortas de interior (hasta 15–20 m) bloqueando el péndulo, pero carecen de ejes graduados X/Y calibrados y su precisión cae en tiradas de obra civil."
+    },
+    {
+      "question": "¿Por qué el receptor no detecta el haz al inclinar el láser más de un 5 %?",
+      "answer": "A 50 metros de distancia, una pendiente del 5 % supone un desnivel vertical de 2,5 metros respecto a la horizontal; debes subir o bajar la mira telescópica en esa misma proporción para interceptar el plano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

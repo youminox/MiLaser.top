@@ -1,0 +1,214 @@
+{
+  "id": 254,
+  "slug": "como-dar-pendiente-desague-tuberias-plato-ducha-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Dar la Pendiente Exacta (1,5%–2%) a Desagües y Duchas",
+  "metaDescription": "Usa la línea horizontal del láser como cota fija para bajar 1,5 a 2 cm por metro en tuberías PVC y duchas de obra sin charcos.",
+  "primaryKeyword": "como calcular pendiente desague plato ducha nivel laser",
+  "secondaryKeywords": [
+    "como calcular pendiente desague plato ducha nivel laser guia",
+    "como calcular pendiente desague plato ducha nivel laser trucos obra",
+    "como calcular pendiente desague plato ducha nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como calcular pendiente desague plato ducha nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "Huepar B03CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Fontanería y Albañilería de Baños",
+    "range": "1 m a 15 m",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "Línea Horizontal Fija o Modo Inclinado",
+    "powerSource": "Péndulo bloqueable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dar una pendiente exacta del 1,5% al 2% en desagües de PVC o platos de ducha de obra sin errores de cálculo, deja el nivel láser en modo autonivelante horizontal y úsalo como cota fija superior: por cada metro que te alejas hacia el bote sifónico o bajante, la tubería o la solera debe bajar 1,5 o 2 centímetros respecto al haz láser.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 2-15 G",
+      "badge": "Compacto para Baños IP64",
+      "bestFor": "Fontaneros y alicatadores en cuartos de baño y aseos con humedad o polvo",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Láser Verde",
+      "powerSpec": "4× AA",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Protección IP64 contra salpicaduras",
+        "Modo bloqueo de péndulo para trazar pendientes directas",
+        "Soporte magnético LB 10 incluido"
+      ],
+      "pros": [
+        "Tamaño reducido ideal para cuartos de baño estrechos",
+        "Haz verde muy claro sobre cemento cola o PVC gris",
+        "Permite tanto método de cota horizontal fija como línea inclinada"
+      ],
+      "cons": [
+        "No tiene línea horizontal inferior pegada al suelo",
+        "No es 360°, hay que girar el cuerpo si cambias de pared"
+      ],
+      "analysis": "El Bosch GLL 2-15 G encaja muy bien en trabajos de fontanería de baño porque combina protección IP64 frente a salpicaduras con un modo de péndulo bloqueado sencillo de activar. Para trazar la caída de un tubo de PVC desde el inodoro o ducha hasta la bajante, basta con proyectar su línea horizontal fija y medir la caída progresiva con el metro desde el haz hacia abajo.",
+      "queryES": "Bosch Professional GLL 2-15 G",
+      "queryUS": "Bosch GLL55G Green Cross Line Laser"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "3×360° con Base Baja",
+      "bestFor": "Duchas de obra a ras de suelo y baños completos en una sola puesta",
+      "rangeSpec": "25 m (60 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3 × 360° Láser Verde",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "140–175 €/$",
+      "keySpecs": [
+        "3 planos de 360° simultáneos",
+        "Base elevadora metálica para ajustar altura al milímetro",
+        "Puerto de carga USB-C"
+      ],
+      "pros": [
+        "Cubre las cuatro paredes del baño sin mover el trípode",
+        "Las líneas verticales ayudan a alinear la mampara y el sumidero lineal",
+        "Buena autonomía para jornadas completas de reforma"
+      ],
+      "cons": [
+        "La línea horizontal no está tan cerca del suelo como en modelos 4D",
+        "Plásticos menos robustos que la gama Bosch"
+      ],
+      "analysis": "Cuando estás haciendo un plato de ducha de obra con mortero hidrófugo y tela impermeable, tener un láser 3×360° como el Huepar B03CG te permite proyectar el plano horizontal perimetral en todo el recinto y, al mismo tiempo, usar el plano vertical para centrar la canaleta de desagüe y las maestras de caída con total limpieza.",
+      "queryES": "Huepar B03CG",
+      "queryUS": "Huepar B03CG 3D Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-entre-1-5-y-2-por-ciento",
+      "heading": "Por qué el estándar de obra es del 1,5% al 2% (y no más)",
+      "level": 2,
+      "paragraphs": [
+        "En fontanería sanitaria y duchas de obra, la pendiente correcta es un equilibrio hidráulico delicado. Si das menos del 1% (menos de 1 cm por metro), el agua evacua con demasiada lentitud, quedan charcos en las juntas del gresite o porcelánico y los restos de jabón y cal se depositan en el tubo.",
+        "Por el contrario, dar una pendiente excesiva (4% o 5% en un tubo horizontal) provoca que el agua corra mucho más rápido que los sólidos o restos orgánicos, dejándolos secos y adheridos en el interior del PVC hasta provocar atascos. Además, en un plato de ducha de 120 cm, una caída superior al 2,5% resulta incómoda al pisar y dificulta cortar en diagonal las piezas de cerámica de gran formato."
+      ],
+      "bullets": [
+        "Tubería PVC de Ø40–50 mm (ducha, lavabo): 1,5% a 2% (15 a 20 mm de caída por metro).",
+        "Colector PVC de Ø110 mm (inodoro): 1,5% a 2% para garantizar arrastre conjunto.",
+        "Plato de ducha de obra: 1,5% con cerámica lisa de gran formato; 2% con mosaico o piedra antideslizante."
+      ]
+    },
+    {
+      "id": "metodo-cota-horizontal-fija-paso-a-paso",
+      "heading": "Método 1 (el más preciso): usar la línea horizontal autonivelada como cota fija",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos usuarios piensan primero en inclinar el láser manualmente, en obra el método más limpio, rápido y libre de errores consiste en dejar el nivel láser perfectamente horizontal (autonivelado) y medir hacia abajo desde el haz hasta el tubo o la maestra.",
+        "Coloca el trípode a una altura cómoda donde la línea verde recorra toda la pared o zona de ducha. Mide la distancia vertical desde el haz láser hasta el punto más alto del desagüe o del perímetro de la ducha (por ejemplo, 80,0 cm). Ese será tu punto de partida (0%)."
+      ],
+      "bullets": [
+        "Paso 1: Mide la distancia longitudinal hasta la bajante o sumidero (por ejemplo, 2,5 metros).",
+        "Paso 2: Multiplica esa distancia por la caída elegida: a 2% (2 cm/m), 2,5 m × 2 cm = 5,0 cm de caída total.",
+        "Paso 3: Suma esa caída a la cota inicial desde el láser: 80,0 cm + 5,0 cm = 85,0 cm.",
+        "Paso 4: Marca o coloca las abrazaderas del tubo y las maestras de mortero midiendo siempre desde la línea láser fija hasta la cota calculada en cada punto intermedio."
+      ],
+      "callout": {
+        "label": "Ventaja clave en obra",
+        "text": "Con la línea horizontal autonivelada nunca pierdes la referencia si alguien roza el tubo o si tienes que girar el láser 90° para dar la vuelta a una esquina del baño."
+      }
+    },
+    {
+      "id": "tabla-caida-milimetros-segun-longitud",
+      "heading": "Tabla rápida de caída en milímetros y centímetros según distancia",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla de referencia para no tener que hacer cálculos mentales mientras sujetas el tubo de PVC o nivelas las maestras del plato de ducha."
+      ],
+      "table": {
+        "caption": "Caída acumulada desde el punto alto según porcentaje de pendiente",
+        "headers": [
+          "Longitud del tramo",
+          "Pendiente 1,5% (15 mm/m)",
+          "Pendiente 2,0% (20 mm/m)",
+          "Pendiente 2,5% (25 mm/m)"
+        ],
+        "rows": [
+          [
+            "0,80 m (Ducha estándar)",
+            "12 mm (1,2 cm)",
+            "16 mm (1,6 cm)",
+            "20 mm (2,0 cm)"
+          ],
+          [
+            "1,00 m",
+            "15 mm (1,5 cm)",
+            "20 mm (2,0 cm)",
+            "25 mm (2,5 cm)"
+          ],
+          [
+            "1,20 m (Ducha amplia)",
+            "18 mm (1,8 cm)",
+            "24 mm (2,4 cm)",
+            "30 mm (3,0 cm)"
+          ],
+          [
+            "1,50 m",
+            "22,5 mm (2,25 cm)",
+            "30 mm (3,0 cm)",
+            "37,5 mm (3,75 cm)"
+          ],
+          [
+            "2,50 m (Ramal baño)",
+            "37,5 mm (3,75 cm)",
+            "50 mm (5,0 cm)",
+            "62,5 mm (6,25 cm)"
+          ],
+          [
+            "4,00 m (Colector)",
+            "60 mm (6,0 cm)",
+            "80 mm (8,0 cm)",
+            "100 mm (10,0 cm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-2-bloqueo-pendulo-para-trazar-tubos",
+      "heading": "Método 2: usar el bloqueo de péndulo para marcar la línea inclinada directa",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas marcar directamente con lápiz sobre la pared el trazado inclinado de una roza para tubería, puedes usar el modo manual o bloqueo de péndulo. En este modo, el láser proyecta una línea rígida que no se corrige al inclinar el cuerpo, parpadeando cada pocos segundos para recordarte que no está autonivelado.",
+        "Para ajustarlo con precisión, marca primero dos puntos usando el método horizontal (punto A en el inicio y punto B a 2 metros con 4 cm más abajo si buscas 2%). Luego bloquea el péndulo, inclina el nivel sobre un cabezal giratorio o rótula hasta que la línea láser pase exactamente por A y por B, y traza la roza de un extremo al otro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué porcentaje debo hacer la pendiente de una ducha de obra con canaleta lineal?",
+      "answer": "Lo óptimo es entre 1,5% y 2%. Con canaleta lineal en un extremo solo necesitas una caída en un único plano (un agua), lo que permite colocar baldosas de gran formato sin cortes diagonales en forma de sobre."
+    },
+    {
+      "question": "¿Mido la pendiente desde la parte superior o inferior del tubo de PVC?",
+      "answer": "Puedes hacerlo desde cualquiera de las dos siempre que uses la misma referencia en todos los puntos y el tubo mantenga el mismo diámetro. Medir sobre la generatriz superior (lomo del tubo) suele ser lo más cómodo en obra."
+    },
+    {
+      "question": "¿Sirve un medidor láser de distancia con inclinómetro para dar pendientes?",
+      "answer": "Sí, si el distanciómetro incluye sensor de inclinación en grados o porcentaje, puedes apoyarlo sobre una regla de aluminio encima del tubo. Aun así, la línea continua de un nivel láser resulta mucho más cómoda para fijar varias abrazaderas seguidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

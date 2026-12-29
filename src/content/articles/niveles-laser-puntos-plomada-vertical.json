@@ -1,0 +1,270 @@
+{
+  "id": 215,
+  "slug": "niveles-laser-puntos-plomada-vertical",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Niveles Láser con Puntos de Plomada (Techo a Suelo)",
+  "metaDescription": "Comparativa de niveles combinados de líneas cruzadas y plomada vertical para transferir puntos de iluminación y tabiques: Bosch GCL 2-15 G y Klein.",
+  "primaryKeyword": "niveles laser con puntos de plomada",
+  "secondaryKeywords": [
+    "niveles laser con puntos de plomada amazon",
+    "niveles laser con puntos de plomada precio",
+    "niveles laser con puntos de plomada comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en niveles laser con puntos de plomada con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GCL 2-15 G",
+    "Bosch GCL 2-50 G",
+    "Huepar 9211G",
+    "Klein Tools 93LCLS"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Combinado + Plomada",
+    "range": "15 – 30 m (50 m receptor)",
+    "precision": "±0,3 mm/m",
+    "beamType": "Líneas Cruzadas + 2 Puntos",
+    "powerSource": "3× / 4× AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un nivel láser con puntos de plomada (láser combinado) proyecta simultáneamente una cruz horizontal/vertical y dos puntos perpendiculares hacia el techo y el suelo. Esta doble función permite trasladar puntos exactos desde el pavimento hasta techos altos para centrar luminarias, fijar canales de pladur o alinear bajantes sin usar plomada de hilo. Destacan el Bosch GCL 2-15 G, el Bosch GCL 2-50 G y el Huepar 9211G.",
+  "comparisonTable": {
+    "caption": "Comparativa de niveles láser combinados con puntos de plomada",
+    "headers": [
+      "Modelo",
+      "Alcance Líneas / Puntos",
+      "Precisión",
+      "Color Haz / Puntos",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Bosch GCL 2-15 G",
+        "15 m / 10 m",
+        "±0,3 mm/m (líneas)",
+        "Líneas verdes / Puntos rojos",
+        "IP54 · 3× AA"
+      ],
+      [
+        "Bosch GCL 2-50 G",
+        "15 m (50 m rec.) / 10 m",
+        "±0,3 mm/m (líneas)",
+        "Líneas y puntos verdes",
+        "IP64 · 4× AA"
+      ],
+      [
+        "Huepar 9211G",
+        "25 m (60 m rec.) / 60 m",
+        "±0,3 mm/m",
+        "Líneas y puntos verdes",
+        "IP54 · 4× AA"
+      ],
+      [
+        "Klein Tools 93LCLS",
+        "15 m (líneas y puntos)",
+        "±0,24 mm/m",
+        "Líneas y puntos rojos",
+        "IP54 · 3× AA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GCL 2-15 G",
+      "badge": "Más Popular en Obra",
+      "bestFor": "Electricistas, instaladores de falsos techos y reformistas de interiores",
+      "rangeSpec": "15 m (10 m plomada)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde + 2 Puntos Rojos",
+      "powerSpec": "3× AA (hasta 6–22 h según modo)",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Soporte giratorio RM 1",
+        "Bloqueo péndulo",
+        "IP54"
+      ],
+      "pros": [
+        "Líneas verdes hasta 4 veces más visibles que el rojo en estancias iluminadas",
+        "El soporte RM 1 permite girar el láser alrededor del punto de plomada sin mover la base",
+        "Tamaño muy compacto para trabajar cerca de paredes y esquinas"
+      ],
+      "cons": [
+        "No es compatible con receptor láser exterior para ampliar alcance",
+        "Los puntos de plomada son rojos, algo menos intensos en techos muy altos con claridad"
+      ],
+      "analysis": "El Bosch GCL 2-15 G es el estándar de referencia en reformas de viviendas y locales comerciales cuando se necesita trasladar referencias del suelo al techo con rapidez. Su punto fuerte no es solo la nitidez de la cruz verde de 15 metros, sino su integración con el soporte giratorio magnético RM 1: puedes centrar el punto de plomada inferior sobre una marca en el suelo y rotar todo el cuerpo del nivel 360 grados sin que el punto inferior se desplace del centro. Su precisión de ±0,3 mm/m en líneas y ±0,7 mm/m en plomada garantiza arranques de tabiquería y alineación de downlights impecables.",
+      "queryES": "Bosch GCL 2-15 G",
+      "queryUS": "Bosch GCL 2-15 G Green Laser"
+    },
+    {
+      "name": "Bosch Professional GCL 2-50 G",
+      "badge": "Mejor Gama Profesional",
+      "bestFor": "Equipos de pladur y montadores en naves o locales amplios con receptor",
+      "rangeSpec": "15 m (50 m con receptor LR 7)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde + 2 Puntos Verdes",
+      "powerSpec": "4× AA",
+      "priceRange": "210–245 €/$",
+      "keySpecs": [
+        "Modo receptor 50 m",
+        "IP64 reforzado",
+        "Soporte RM 10"
+      ],
+      "pros": [
+        "Tanto las líneas como los dos puntos de plomada son verdes de alta visibilidad",
+        "Carcasa engomada IP64 preparada para polvo intenso y salpicaduras de mortero",
+        "Compatible con receptor Bosch LR 7 para alcanzar hasta 50 metros"
+      ],
+      "cons": [
+        "Precio superior frente a modelos de iniciación sin modo pulso",
+        "Consumo de pilas AA notable si se dejan líneas y puntos encendidos a la vez"
+      ],
+      "analysis": "El Bosch GCL 2-50 G evoluciona la plataforma del 2-15 G resolviendo sus dos limitaciones principales: incorpora diodos verdes también en los puntos de plomada superior e inferior y añade modo receptor para trabajar hasta a 50 metros con el detector LR 7. Además, su sellado sube a IP64 y viene acompañado del soporte RM 10 con imanes de neodimio más potentes y ajuste fino de precisión, ideal para encajar canales metálicos de 48 o 70 mm sin que el soporte resbale sobre perfiles galvanizados.",
+      "queryES": "Bosch GCL 2-50 G",
+      "queryUS": "Bosch GCL 2-50 G Green Laser"
+    },
+    {
+      "name": "Huepar 9211G",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Instaladores y bricolaje avanzado que buscan alcance verde al menor coste",
+      "rangeSpec": "25 m (60 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde Osram + 2 Puntos Verdes",
+      "powerSpec": "4× AA",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Diodo Osram 510-530 nm",
+        "Modo pulso 60 m",
+        "Soporte magnético 360°"
+      ],
+      "pros": [
+        "Excelente relación prestaciones-precio con líneas y puntos verdes",
+        "Alcance nominal de 25 metros en interior y hasta 60 metros con receptor Huepar",
+        "Incluye base magnética en L con roscas 1/4 y 5/8 de pulgada"
+      ],
+      "cons": [
+        "La base magnética incluida no tiene ajuste fino micrométrico tan suave como Bosch RM 10",
+        "Plástico exterior más rígido y menos protegido frente a caídas fuertes"
+      ],
+      "analysis": "El Huepar 9211G demuestra que no hace falta gastar más de 200 euros para disponer de un nivel combinado con plomada vertical verde y modo pulso. Monta diodos láser Osram que proyectan líneas nítidas hasta 25 metros en interiores, además de puntos superior e inferior bien definidos para centrar luminarias o tuberías verticales. Su único compromiso frente a marcas europeas está en la ergonomía de la pinza magnética y la ausencia de carcasa con certificación IP64, aunque cumple sobradamente con IP54 para trabajo diario.",
+      "queryES": "Huepar 9211G",
+      "queryUS": "Huepar 9211G Green Cross Line Laser"
+    },
+    {
+      "name": "Klein Tools 93LCLS",
+      "badge": "Referencia Electricistas",
+      "bestFor": "Electricistas en América y técnicos que prefieren precisión de punto rojo",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,24 mm/m",
+      "beamSpec": "Cruz Roja + Puntos Rojos",
+      "powerSpec": "3× AA",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Imán tierras raras",
+        "Nivelación ±4°",
+        "Estuche rígido incluido"
+      ],
+      "pros": [
+        "Precisión destacada de ±2,4 mm a 10 metros en línea y plomada",
+        "Soporte magnético integrado con imanes de tierras raras de gran agarre",
+        "Autonomía superior gracias al menor consumo del diodo rojo"
+      ],
+      "cons": [
+        "Haz rojo menos visible que el verde en naves con grandes ventanales",
+        "No dispone de modo receptor para exteriores"
+      ],
+      "analysis": "El Klein Tools 93LCLS es un clásico entre electricistas por su robustez mecánica y su soporte magnético integrado directamente en el cuerpo del nivel, sin piezas sueltas que perder en la caja de herramientas. Aunque utiliza láser rojo de 635 nm —menos brillante a plena luz del día que los modelos verdes—, ofrece una línea fina muy precisa y un consumo energético reducido que alarga la vida de las tres pilas AA durante jornadas completas de replanteo de cajas y bandejas.",
+      "queryES": "Klein Tools 93LCLS",
+      "queryUS": "Klein Tools 93LCLS Self-Leveling Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-nivel-combinado-plomada",
+      "heading": "Qué diferencia a un nivel con puntos de plomada de un nivel de cruz normal",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel de líneas cruzadas convencional proyecta un plano horizontal y otro vertical hacia la pared frontal, pero no alcanza el suelo justo debajo del aparato ni el techo directamente encima de él. Cuando necesitas trasladar la posición exacta de un pilar, una caja de registro o un tabique desde el suelo hasta el forjado superior, la línea vertical normal se queda corta.",
+        "Los niveles combinados resuelven este vacío añadiendo dos haces puntuales perpendiculares (cenit y nadir) alineados exactamente con el eje óptico vertical. Colocas el láser en el suelo sobre la marca de replanteo, miras hacia arriba y marcas el punto exacto en el techo en menos de tres segundos, sin esperar a que deje de oscilar una plomada de latón."
+      ]
+    },
+    {
+      "id": "aplicaciones-practicas-obra",
+      "heading": "Cuatro trabajos donde los puntos de plomada ahorran horas de replanteo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque un nivel 360° 3D también puede crear una intersección en techo y suelo cruzando dos planos verticales, los niveles combinados de 2 líneas + 2 puntos siguen siendo más compactos, económicos y fáciles de centrar sobre una marca puntual:",
+        "En instalaciones eléctricas e iluminación, permiten alinear hileras de focos empotrados o lámparas colgantes directamente sobre el eje de mesas o islas de cocina ya marcadas en el pavimento."
+      ],
+      "bullets": [
+        "Tabiquería de pladur: trasladas los extremos de la canal inferior del suelo al techo sin errores de inclinación, incluso en naves de 5 o 6 metros de altura.",
+        "Fontanería y climatización: verificas el aplomado exacto de pasatubos entre plantas al perforar forjados para bajantes o conductos.",
+        "Carpintería y cerrajería: centras pilares metálicos o frentes de armario respecto a juntas del pavimento.",
+        "Control de verticalidad: compruebas en segundos si una columna o marco de puerta existente está desplomado midiendo la distancia del punto superior e inferior."
+      ],
+      "callout": {
+        "label": "Regla de oro del punto inferior",
+        "text": "Para ver el punto de plomada inferior sin que el propio trípode o soporte lo tape, usa soportes tipo RM 1 / RM 10 con pata elevada o apoya el láser sobre una regla perforada dejando libre el haz descendente."
+      }
+    },
+    {
+      "id": "laser-verde-vs-rojo-puntos",
+      "heading": "Por qué conviene fijarse en el color de los puntos (no solo de las líneas)",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que pasa desapercibido en muchas fichas técnicas es que ciertos modelos económicos o intermedios combinan líneas verdes con puntos de plomada rojos para abaratar costes de fabricación (como ocurre en el Bosch GCL 2-15 G).",
+        "En viviendas de altura estándar (2,50 a 2,70 m), un punto rojo se distingue perfectamente en el techo. Sin embargo, si trabajas en locales comerciales de 4 a 6 metros de altura con focos de obra LED encendidos, tener también puntos verdes (como en el Bosch GCL 2-50 G o el Huepar 9211G) marca la diferencia entre localizar el punto al instante o perder tiempo buscando el destello."
+      ]
+    },
+    {
+      "id": "soporte-giratorio-eje-plomada",
+      "heading": "La importancia del soporte giratorio centrado en el punto de plomada",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a comprar un nivel con plomada para replantear tabiques o escuadras, revisa que el soporte permita pivotar el cuerpo del láser exactamente sobre el eje del punto inferior. Si el punto gira excéntrico al orientar la línea hacia otra pared, perderás la referencia del suelo cada vez que rotes el equipo.",
+        "Los soportes con ajuste fino lateral (tornillo micrométrico) facilitan muchísimo alinear el haz vertical a varios metros de distancia sin tener que dar pequeños golpecitos a la base."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu nivel láser con puntos de plomada",
+    "paragraphs": [
+      "Define primero la altura habitual de tus techos y el nivel de iluminación ambiental. Para pisos y reformas residenciales, el Bosch GCL 2-15 G o el Huepar 9211G ofrecen precisión más que sobrada (±0,3 mm/m) y un tamaño muy cómodo para trabajar pegado a las paredes.",
+      "Si trabajas en naves, garajes o reformas comerciales de gran superficie donde superas los 15 metros de tirada, elige obligatoriamente un modelo con modo pulso compatible con receptor óptico, como el Bosch GCL 2-50 G o el Huepar 9211G."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor un nivel con 2 puntos de plomada o un nivel 360° 3D?",
+      "answer": "El nivel 3D 360° es más versátil porque proyecta planos completos en las cuatro paredes y cruza líneas en techo y suelo, pero es más caro y voluminoso. El nivel combinado con 2 puntos es más ligero, económico y rápido para transferir puntos concretos de suelo a techo."
+    },
+    {
+      "question": "¿Los puntos de plomada se autonivelan igual que las líneas?",
+      "answer": "Sí. Tanto las líneas cruzadas como los puntos superior e inferior van montados sobre el mismo péndulo interno compensado. Si el equipo supera su rango de inclinación (habitualmente ±4°), las líneas y los puntos parpadean para avisar de que está fuera de nivel."
+    },
+    {
+      "question": "¿Puedo usar un nivel con puntos de plomada en un trípode fotográfico normal?",
+      "answer": "Sí, siempre que la base del nivel o su soporte magnético incluya rosca de 1/4 o 5/8 de pulgada, aunque en un trípode estándar el punto inferior quedará bloqueado por la columna central a menos que uses un soporte lateral."
+    },
+    {
+      "question": "¿Qué precisión tiene el punto de plomada respecto a la línea?",
+      "answer": "En equipos profesionales la precisión de las líneas suele ser de ±0,3 mm/m y la de los puntos de plomada entre ±0,3 y ±0,7 mm/m, lo que equivale a menos de 2 milímetros de desviación en un techo estándar de 2,7 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "diferencia-laser-verde-vs-laser-rojo-visibilidad",
+    "como-usar-nivel-laser-autonivelante-desde-cero"
+  ]
+}

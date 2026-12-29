@@ -1,0 +1,213 @@
+{
+  "id": 188,
+  "slug": "como-nivelar-caseta-piscina-desmontable-jardin-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Cómo Nivelar el Terreno para Piscina Desmontable o Caseta",
+  "metaDescription": "Comprueba el desnivel exacto de tu jardín en cuadrícula con láser al atardecer antes de excavar para evitar presiones peligrosas.",
+  "primaryKeyword": "como nivelar terreno piscina desmontable con laser",
+  "secondaryKeywords": [
+    "como nivelar terreno piscina desmontable con laser guia",
+    "como nivelar terreno piscina desmontable con laser trucos obra",
+    "como nivelar terreno piscina desmontable con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como nivelar terreno piscina desmontable con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar B03CG",
+    "Huepar LR-6RG"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivelación de Terrenos",
+    "range": "20–50 m (con receptor)",
+    "precision": "±3 mm en 10 m",
+    "beamType": "Láser Verde 515 nm (360°)",
+    "powerSource": "Li-Ion recargable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para nivelar el terreno de una piscina desmontable o caseta de jardín con láser, coloca un nivel de 360° en el centro o en una esquina sobre trípode, traza una cuadrícula de estacas cada metro y mide la distancia vertical desde la línea láser hasta el suelo. Rebaja siempre las zonas altas hasta la cota de la esquina más baja; nunca rellenes con tierra suelta.",
+  "products": [
+    {
+      "name": "Huepar B03CG",
+      "badge": "Recomendado para Jardín",
+      "bestFor": "Propietarios y reformistas que nivelan parcelas de hasta 20 m al atardecer",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±3 mm / 10 m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería Li-Ion 5200 mAh",
+      "priceRange": "130–160 €/$",
+      "keySpecs": [
+        "Plano horizontal 360°",
+        "Modo pulso exterior",
+        "Puerto USB-C",
+        "IP54"
+      ],
+      "pros": [
+        "Cubre toda la parcela sin girar el cabezal",
+        "Compatible con receptor Huepar LR-6RG para pleno sol"
+      ],
+      "cons": [
+        "Sin receptor resulta difícil ver el haz a mediodía"
+      ],
+      "analysis": "Un nivel 3×360° de haz verde como el Huepar B03CG proyecta un plano horizontal continuo alrededor de toda la huella de la piscina o caseta, permitiendo leer cotas con un simple metro o regla de albañil en segundos.",
+      "queryES": "Huepar B03CG nivel laser verde",
+      "queryUS": "Huepar B03CG 3x360 green laser level"
+    },
+    {
+      "name": "Huepar LR-6RG",
+      "badge": "Imprescindible a Pleno Sol",
+      "bestFor": "Trabajar a cualquier hora del día en exteriores sin esperar al ocaso",
+      "rangeSpec": "Hasta 50–60 m",
+      "precisionSpec": "±1,5 mm / ±3 mm",
+      "beamSpec": "Detecta haz rojo y verde pulsado",
+      "powerSpec": "2× AA",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Doble pantalla LCD retroiluminada",
+        "Señal acústica multinivel",
+        "Abrazadera para mira",
+        "Nivel de burbuja integrado"
+      ],
+      "pros": [
+        "Elimina el problema de visibilidad del láser bajo luz solar directa",
+        "Se acopla a cualquier listón o mira telescópica"
+      ],
+      "cons": [
+        "Solo funciona con niveles láser que dispongan de modo pulso (Pulse Mode)"
+      ],
+      "analysis": "Si no puedes esperar al anochecer para excavar o comprobar la rasante del jardín, un receptor portátil como el Huepar LR-6RG capta la frecuencia pulsada del láser a pleno sol y te indica mediante pitidos si debes subir o bajar el listón.",
+      "queryES": "Huepar LR-6RG receptor laser",
+      "queryUS": "Huepar LR-6RG laser receiver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-critico-el-nivel-en-piscinas-y-casetas",
+      "heading": "Por qué unos pocos centímetros de desnivel arruinan una piscina o caseta",
+      "level": 2,
+      "paragraphs": [
+        "Un metro cúbico de agua pesa exactamente 1.000 kilogramos. En una piscina desmontable tubular mediana de 4×2 metros con 1 metro de profundidad, hay 8 toneladas de agua empujando hacia los laterales. Si el terreno presenta un desnivel de apenas 4 o 5 centímetros, la columna de agua se desplaza hacia el lado bajo y somete a las patas metálicas y a las costuras del liner a una tensión asimétrica constante.",
+        "En casetas de madera, resina o chapa, el problema es distinto pero igual de caro: una base inclinada o con panzas provoca que las paredes queden descuadradas, las puertas rocen o no cierren a los pocos meses y la humedad se filtre por las juntas inferiores. A simple vista, un césped parece plano cuando en realidad cae 8 centímetros de un extremo a otro."
+      ],
+      "callout": {
+        "label": "Tolerancia máxima admisible",
+        "text": "Para piscinas desmontables de estructura tubular o chapa, la desviación máxima entre cualquier punto del perímetro no debe superar 10 a 15 mm (1 a 1,5 cm). En soleras para casetas con puertas correderas conviene quedarse por debajo de 5 mm."
+      }
+    },
+    {
+      "id": "preparacion-del-equipo-y-hora-de-medicion",
+      "heading": "Preparación del equipo láser y elección de la hora de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "La luz solar directa contiene todo el espectro visible y enmascara incluso un diodo verde de 515 nm a partir de 3 o 4 metros. Si trabajas sin receptor electrónico (detector), programa el replanteo al atardecer, durante la última hora de luz o en un día muy nublado. Con un receptor en modo pulso, puedes medir a mediodía sin problema.",
+        "Coloca el nivel láser horizontal sobre un trípode estable fuera del área que vas a excavar, idealmente en una zona firme (como un bordillo o una terraza anexa) para que las pisadas o el movimiento de tierra no desnivelen el péndulo. Si tu láser es de 360°, sitúalo a una altura cómoda entre 80 cm y 1,20 m sobre el suelo."
+      ],
+      "bullets": [
+        "Marca primero el perímetro exacto con cuerda de albañil y estacas, añadiendo 30 cm extra por cada lado como margen de trabajo.",
+        "Prepara un listón recto de madera o aluminio (o una mira de nivelación) y marca con cinta aislante una línea de referencia.",
+        "Lleva un rotulador permanente y estacas de madera cortas para anotar directamente los centímetros que sobran en cada punto."
+      ]
+    },
+    {
+      "id": "metodo-de-la-cuadricula-paso-a-paso",
+      "heading": "Método de la cuadrícula paso a paso para mapear el jardín",
+      "level": 2,
+      "paragraphs": [
+        "No basta con medir las cuatro esquinas. Un jardín puede tener las esquinas a cota similar y ocultar un lomo de tierra o una depresión en el centro. Divide la superficie en una cuadrícula de 1×1 metro (o de 1,5×1,5 m si la piscina supera los 6 metros de largo) clavando estacas o usando marcas temporales.",
+        "Enciende el láser en modo autonivelante y apoya el listón verticalmente junto al primer punto. Desliza un dedo o el receptor hasta interceptar el haz láser y anota la lectura desde la base del listón hasta la marca del láser. Repite la operación en todos los nudos de la cuadrícula sin mover el trípode."
+      ],
+      "table": {
+        "caption": "Ejemplo práctico de lectura de cotas y cálculo de excavación",
+        "headers": [
+          "Punto de la cuadrícula",
+          "Lectura láser en listón",
+          "Diferencia vs. punto más bajo",
+          "Acción en el terreno"
+        ],
+        "rows": [
+          [
+            "Esquina Noreste (referencia baja)",
+            "112 cm",
+            "0 cm (Cota cero)",
+            "No excavar, solo retirar césped"
+          ],
+          [
+            "Centro Norte",
+            "107 cm",
+            "+5 cm más alto",
+            "Rebajar 5 cm de tierra"
+          ],
+          [
+            "Esquina Noroeste",
+            "103 cm",
+            "+9 cm más alto",
+            "Rebajar 9 cm de tierra"
+          ],
+          [
+            "Centro de la parcela",
+            "106 cm",
+            "+6 cm más alto",
+            "Rebajar 6 cm de tierra"
+          ],
+          [
+            "Esquina Suroeste",
+            "98 cm",
+            "+14 cm más alto",
+            "Rebajar 14 cm de tierra"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-de-oro-excavar-nunca-rellenar",
+      "heading": "La regla de oro: rebajar la cota alta y nunca rellenar con tierra suelta",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al nivelar un jardín es excavar la mitad superior y echar esa tierra suelta en la mitad inferior para ahorrar trabajo. Con el peso del agua o de la caseta, la tierra de relleno se compacta de forma desigual en cuestión de semanas, generando hundimientos localizados que tuercen las patas o agrietan el suelo.",
+        "La cota de referencia definitiva siempre debe ser el punto donde la lectura del listón fue mayor (es decir, el punto físicamente más bajo del terreno firme). Todo lo que esté por encima de esa cota se excava hasta dejar suelo virgen compacto. Una vez retirada la capa vegetal y raíces, puedes extender una cama fina de 2 a 3 cm de arena lavada de río o gravilla compactada para asentar las losetas de apoyo o el geotextil."
+      ],
+      "bullets": [
+        "Si el desnivel total supera los 20–25 cm, valora construir un muro de contención bajo o una solera de hormigón armado antes de montar la piscina.",
+        "Para casetas pesadas sobre losetas de hormigón, comprueba cada loseta individualmente con el láser apoyando el listón en sus cuatro esquinas.",
+        "Vuelve a pasar el láser por toda la cuadrícula tras rastrillar y pisar el terreno; la tolerancia final debe quedar dentro de ±1 cm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué nivel láser necesitas para nivelar tu jardín",
+    "paragraphs": [
+      "Para una piscina o caseta doméstica de entre 3 y 8 metros, un nivel láser autonivelante con plano horizontal de 360° en haz verde es la herramienta más cómoda porque no te obliga a ir girando el aparato manualmente. Comprueba que incluya modo pulso si prevés trabajar a plena luz del día junto con un receptor.",
+      "Solo en parcelas de más de 25 metros, pendientes pronunciadas o preparación de pistas completas compensa alquilar o comprar un nivel láser rotativo de obra con trípode de aluminio y mira telescópica de 5 metros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un nivel láser de líneas cruzadas normal de 180° en lugar de uno de 360°?",
+      "answer": "Sí, pero deberás colocarlo en una esquina fuera del perímetro mirando hacia el centro para que el abanico cubra toda la superficie. Si el ángulo no alcanza los cuatro bordes, tendrás que girarlo sobre el trípode sin alterar la altura del cabezal ni mover las patas."
+    },
+    {
+      "question": "¿Se ve la línea del láser verde en el jardín a plena luz del día?",
+      "answer": "No más allá de 2 o 3 metros bajo sol directo. Para trabajar sin receptor electrónico necesitas esperar al atardecer, aprovechar la sombra total o usar gafas intensificadoras junto a una placa reflectante, aunque la solución fiable de día es el receptor láser."
+    },
+    {
+      "question": "¿Qué hago si el suelo tiene piedras o raíces tras nivelar con el láser?",
+      "answer": "Retira cualquier piedra angulosa y raíz gruesa unos 2 cm por debajo de la cota final y rellena únicamente esos huecos pequeños con arena fina húmeda bien apisonada, cubriendo después todo con una manta geotextil de al menos 200 g/m²."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

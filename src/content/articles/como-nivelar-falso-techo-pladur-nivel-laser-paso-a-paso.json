@@ -1,0 +1,196 @@
+{
+  "id": 52,
+  "slug": "como-nivelar-falso-techo-pladur-nivel-laser-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Nivelar y Replantear un Falso Techo de Pladur con Láser",
+  "metaDescription": "Colocación del láser a 2 cm bajo el angular perimetral, trazado en 360° y control de nivelación de primarios y secundarios paso a paso.",
+  "primaryKeyword": "como nivelar falso techo pladur con nivel laser",
+  "secondaryKeywords": [
+    "como nivelar falso techo pladur con nivel laser guia",
+    "como nivelar falso techo pladur con nivel laser trucos obra",
+    "como nivelar falso techo pladur con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como nivelar falso techo pladur con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Huepar B03CG",
+    "Bosch TP 320"
+  ],
+  "laserSpecBadge": {
+    "category": "Tabiquería Seca y Techos",
+    "range": "25–30 m (interior)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "Plano 360° Verde + Soporte Techo",
+    "powerSource": "Li-Ion / 12V"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para nivelar un falso techo de pladur con láser, fija un nivel 360° verde sobre un puntal telescópico o soporte magnético en un perfil perimetral, proyectando el plano horizontal exactamente 2 o 3 cm por debajo de la línea deseada del angular. Así evitas tapar el haz al atornillar las maestras y compruebas todo el emparrillado de un vistazo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Favorito de Pladuristas",
+      "bestFor": "Montadores profesionales de techos continuos y registrables",
+      "rangeSpec": "30 m (120 m con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde brillante",
+      "powerSpec": "Batería 12V 2,0 Ah + AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Torreta superior muy próxima al techo",
+        "Soporte magnético BM 1 en kits completos",
+        "Aviso de descalibración por impacto"
+      ],
+      "pros": [
+        "Línea verde muy fina que permite ajustar las horquillas al milímetro",
+        "El soporte BM 1 se engancha directamente al angular perimetral de chapa",
+        "Alta resistencia al polvo fino de yeso y lija (IP54)"
+      ],
+      "cons": [
+        "Inversión elevada si solo haces reformas puntuales",
+        "El maletín L-BOXX ocupa espacio en vehículos pequeños"
+      ],
+      "analysis": "En obra de tabiquería seca, el Bosch GLL 3-80 CG destaca por la nitidez de su diodo verde a 15–20 metros y por su soporte BM 1, que permite colgar el láser de cualquier perfil metálico o tornillo en la pared. Su plano horizontal superior queda muy cerca de la parte alta de la carcasa, reduciendo el espacio muerto bajo el forjado.",
+      "queryES": "Bosch GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "Bosch TP 320",
+      "badge": "Accesorio Imprescindible",
+      "bestFor": "Posicionar el láser cerca del techo sin ocupar espacio en el suelo",
+      "rangeSpec": "Altura 0,10 a 3,20 m",
+      "precisionSpec": "Sujeción por resorte",
+      "beamSpec": "Rosca 1/4\" deslizante",
+      "powerSpec": "Manual (aluminio)",
+      "priceRange": "70–95 €/$",
+      "keySpecs": [
+        "4 secciones telescópicas hasta 3,20 m",
+        "Fijación suelo-techo por muelle",
+        "Base deslizante para ajustar cota"
+      ],
+      "pros": [
+        "Permite situar cualquier láser 360° justo debajo del falso techo",
+        "No estorba al paso de la escalera o plataforma de trabajo",
+        "Sirve tanto para techos bajos como para naves de hasta 3,2 metros"
+      ],
+      "cons": [
+        "No compatible con rosca 5/8\" sin adaptador",
+        "Hay que asegurarlo bien si el forjado tiene polvo suelto"
+      ],
+      "analysis": "El puntal telescópico Bosch TP 320 resuelve el mayor problema al nivelar techos: alcanzar 2,50 metros de altura con estabilidad. Mientras un trípode convencional obliga a trabajar con la columna al límite y se tambalea al pisar cerca, este puntal queda acuñado entre el suelo y el forjado dejando deslizar el láser por toda su altura.",
+      "queryES": "Bosch TP 320 Barra Telescopica",
+      "queryUS": "Bosch TP 320 Telescoping Pole"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-colocar-el-laser-2-cm-por-debajo",
+      "heading": "El truco de los 2 cm: por qué nunca debes proyectar sobre la línea del perfil",
+      "level": 2,
+      "paragraphs": [
+        "Quien monta su primer falso techo con nivel láser suele cometer el mismo fallo: sitúa el haz horizontal exactamente a la altura donde irá la base del perfil angular perimetral (L). En cuanto fija el primer tramo de chapa en la pared o cuelga los primeros perfiles primarios, la propia estructura metálica intercepta el haz y deja en sombra el resto de la habitación.",
+        "La técnica profesional consiste en proyectar el plano láser 2 o 3 centímetros por debajo de la cota inferior de la estructura metálica (o 5 cm por debajo, según el grosor de una galga o taco de madera de referencia). De este modo, el haz viaja libre por debajo de todos los primarios, secundarios y varillas roscadas sin interrumpirse nunca."
+      ],
+      "bullets": [
+        "Distancia recomendada del haz bajo el perfil: 20 mm, 30 mm o 50 mm fijos.",
+        "Herramienta de lectura rápida: una pequeña escuadra o taco de madera con la marca de los 2–3 cm.",
+        "Ventaja clave: una sola persona controla toda la planimetría del techo antes de atornillar las placas."
+      ],
+      "callout": {
+        "label": "Truco con tarjeta magnética de pladur",
+        "text": "Si usas una placa receptora magnética pegada a la cara inferior de los perfiles maestras (TC 47 o F-530), fija visualmente la línea láser en la marca de los 2 o 5 cm de la tarjeta mientras aprietas las tuercas de las varillas o horquillas."
+      }
+    },
+    {
+      "id": "paso-a-paso-replanteo-falso-techo",
+      "heading": "Replanteo completo de un falso techo de pladur paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar el láser, comprueba cuál es el punto más bajo del forjado existente o de las instalaciones que quedarán ocultas (conductos de aire acondicionado, bajantes de PVC o cajas de registro). Ese punto determinará la altura libre mínima de tu falso techo."
+      ],
+      "bullets": [
+        "1. Define la cota del techo terminado y resta el espesor de la placa de yeso laminado (habitualmente 12,5 mm o 15 mm) para obtener la cara inferior del perfil metálico.",
+        "2. Instala el láser 360° en un puntal telescópico o fijado con pinza magnética a una esquina, situando el plano horizontal exactamente a esa cota de perfil.",
+        "3. Marca el perímetro completo con lápiz o traza directamente la línea con bota de tiralíneas entre marcas de esquina.",
+        "4. Atornilla el angular perimetral (L) o canal siguiendo la línea trazada, respetando la modulación de tacos cada 50–60 cm.",
+        "5. Baja el nivel láser exactamente 2 cm o 3 cm usando la columna del puntal o una pletina magnética graduada.",
+        "6. Cuelga las varillas con horquillas o cuelgues rápidos y coloca los perfiles primarios y secundarios comprobando con tu galga de 2–3 cm que toda la retícula queda exactamente en el mismo plano horizontal."
+      ]
+    },
+    {
+      "id": "tabla-tolerancias-y-modulacion-pladur",
+      "heading": "Distancias de modulación y tolerancias en techos continuos",
+      "level": 2,
+      "paragraphs": [
+        "Un falso techo bien nivelado no solo evita sombras incómodas con iluminación rasante (foseados LED o focos empotrados), sino que previene tensiones en las juntas que acaban fisurando la pasta de agarre con los cambios térmicos."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos habituales en falsos techos de cartón-yeso",
+        "headers": ["Elemento", "Separación máxima recomendada", "Tolerancia de nivelación", "Observación técnica"],
+        "rows": [
+          ["Perfiles primarios (estructura doble)", "100 a 120 cm entre ejes", "±2 mm en 2 m", "Nivelar primero en los extremos y luego centro"],
+          ["Perfiles secundarios / maestras", "40 a 50 cm entre ejes", "±1,5 mm entre contiguos", "40 cm obligatorio si lleva doble placa o humedad"],
+          ["Varillas roscadas / cuelgues", "90 a 100 cm a lo largo del perfil", "Aplomadas a 90°", "Evitar varillas inclinadas que tiren del perfil"],
+          ["Fijación angular perimetral", "50 a 60 cm entre tacos", "±1 mm respecto al haz", "Usar taco de golpe o nylon según soporte"]
+        ]
+      }
+    },
+    {
+      "id": "uso-planos-verticales-en-foseados-y-luces",
+      "heading": "Cómo aprovechar los planos verticales 360° para foseados y tabiques",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con un nivel láser 3D de 12 líneas, no te limites a usar el plano horizontal. Los dos planos verticales a 90 grados proyectan líneas continuas sobre el techo que permiten alinear las maestras paralelas a la pared principal y evitar que las placas entren cruzadas al final de la habitación.",
+        "En techos con foseados perimetrales para tiras LED o cortineros ocultos, los planos verticales aseguran que los cajones de pladur mantengan exactamente el mismo ancho paralelo a la fachada en toda la longitud del salón, compensando muros antiguos que no estén a escuadra."
+      ]
+    },
+    {
+      "id": "consejos-iluminacion-rasante",
+      "heading": "Control final antes de atornillar las placas",
+      "level": 2,
+      "paragraphs": [
+        "Una vez ajustados todos los cuelgues, dedica cinco minutos a recorrer con la galga el centro de cada paño y las uniones entre perfiles mediante piezas de empalme. Es frecuente que al apretar una horquilla en el centro del salón el perfil vecino ceda 2 o 3 milímetros si no está bien bloqueado.",
+        "En estancias donde el cliente instalará iluminación indirecta en el perímetro, cualquier escalón de 2 milímetros entre dos perfiles contiguos se proyectará como una sombra marcada sobre la placa encintada. Corregirlo con el láser encendido antes de subir la primera placa te ahorra horas de emplastecido y lijado posterior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué equipo necesita un montador de pladur para techos",
+    "paragraphs": [
+      "El formato ideal para falsos techos es un nivel láser 3D de 12 líneas con diodo verde y soporte magnético con ajuste fino vertical. El diodo verde es determinante porque en obra nueva sin persianas la luz natural suele entrar por los huecos sin carpintería.",
+      "Combina el láser con un puntal telescópico de suelo a techo o un soporte magnético de pinza para perfil: ganarás velocidad y evitarás tener un trípode abierto justo debajo de la escalera o andamio donde estás atornillando."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede nivelar un falso techo de pladur con un láser de solo 2 líneas?",
+      "answer": "En habitaciones pequeñas sí, pero te obliga a girar el aparato cuatro veces para marcar cada pared y no te permite comprobar toda la retícula de perfiles a la vez. Un láser 360° reduce el tiempo de replanteo a menos de la mitad."
+    },
+    {
+      "question": "¿Por qué algunos pladuristas ponen el láser 5 cm por debajo en lugar de 2 cm?",
+      "answer": "Cualquiera de las dos distancias funciona igual de bien; 5 cm resulta muy cómodo para leer directamente con el flexómetro o un taco de madera de 50 mm sin forzar la vista cerca del techo."
+    },
+    {
+      "question": "¿Qué hago si el soporte magnético no se pega a los perfiles de pladur?",
+      "answer": "La perfilería de acero galvanizado de pladur sí es ferromagnética, pero algunos perfiles de aluminio decorativo no lo son. En ese caso usa la pinza de mordaza del propio soporte o el puntal telescópico apoyado entre suelo y forjado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

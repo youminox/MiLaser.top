@@ -1,0 +1,269 @@
+{
+  "id": 173,
+  "slug": "telemetros-laser-compensacion-pendiente-slope",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Telémetros Láser con Compensación de Pendiente (Slope)",
+  "metaDescription": "Modelos con cálculo instantáneo de ángulo y distancia horizontal compensada para golf, topografía de ladera y trazado exterior.",
+  "primaryKeyword": "telemetros laser con slope pendiente",
+  "secondaryKeywords": [
+    "telemetros laser con slope pendiente amazon",
+    "telemetros laser con slope pendiente precio",
+    "telemetros laser con slope pendiente comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en telemetros laser con slope pendiente con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bushnell Tour V6 Shift",
+    "Nikon COOLSHOT PROII STABILIZED",
+    "Mileseey PF260 Tour",
+    "Gogogo Sport Vpro GS24"
+  ],
+  "laserSpecBadge": {
+    "category": "Telémetros Ópticos con Slope",
+    "range": "600 – 1,200 m",
+    "precision": "±0,5 m a ±1 m",
+    "beamType": "Infrarrojo 905 nm (Clase 1)",
+    "powerSource": "CR2 3V / Batería USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un telémetro láser con compensación de pendiente (Slope) combina un medidor de distancia óptico de largo alcance con un inclinómetro interno. Mide la distancia en línea recta al objetivo, detecta el ángulo de elevación o descenso y calcula al instante la distancia real compensada. Destacan el Bushnell Tour V6 Shift y Nikon COOLSHOT PROII STABILIZED en gama alta, y los Mileseey PF260 Tour y Gogogo GS24 en presupuesto contenido.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores telémetros láser con función Slope en Amazon",
+    "headers": [
+      "Modelo",
+      "Alcance Máximo",
+      "Aumentos / Óptica",
+      "Interruptor Slope",
+      "Alimentación / Protección"
+    ],
+    "rows": [
+      [
+        "Bushnell Tour V6 Shift",
+        "1.188 m (500+ yd a bandera)",
+        "6× óptico",
+        "Botón físico deslizable",
+        "Pila CR2 3V / IPX6"
+      ],
+      [
+        "Nikon COOLSHOT PROII STABILIZED",
+        "1.090 m (1.200 yd)",
+        "6× con estabilizador",
+        "Modo seleccionable + LED torneo",
+        "Pila CR2 3V / IPX4"
+      ],
+      [
+        "Mileseey PF260 Tour",
+        "600 m (660 yd)",
+        "6× multitratada",
+        "Interruptor físico lateral",
+        "Batería Li-Ion USB-C / IP65"
+      ],
+      [
+        "Gogogo Sport Vpro GS24",
+        "600 m / 800 m",
+        "6× óptico",
+        "Interruptor físico exterior",
+        "2× AAA o USB-C (según versión)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bushnell Tour V6 Shift",
+      "badge": "Referencia Profesional",
+      "bestFor": "Jugadores y técnicos que exigen lectura ultrarrápida, imán BITE y máxima resistencia climática",
+      "rangeSpec": "1.188 m (1.300 yd)",
+      "precisionSpec": "±1 yd (±0,9 m)",
+      "beamSpec": "Láser 905 nm Clase 1",
+      "powerSpec": "1× Pila CR2 3V",
+      "priceRange": "370–430 €/$",
+      "keySpecs": [
+        "Slope-Switch físico",
+        "PinSeeker con JOLT visual",
+        "Imán BITE integrado",
+        "IPX6"
+      ],
+      "pros": [
+        "Velocidad de adquisición instantánea incluso sobre objetivos pequeños a 400 metros",
+        "Interruptor físico Slope-Switch claro y visible para activar o desactivar la compensación",
+        "Sellado IPX6 superior para días de lluvia intensa y soporte magnético integrado en el chasis"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas asiáticas de 600 m",
+        "No incorpora estabilizador óptico activo como el modelo de Nikon"
+      ],
+      "analysis": "El Bushnell Tour V6 Shift representa el estándar de referencia en telémetros con compensación de pendiente. Su algoritmo de cálculo de Slope tiene en cuenta no solo la trigonometría básica del ángulo, sino la curva balística real en golf y la variación efectiva en desniveles pronunciados. En la práctica, destaca por su ergonomía y por el sistema PinSeeker con Visual JOLT: cuando el haz engancha un poste, árbol o bandera delante de un fondo lejano, el anillo rojo del visor parpadea acompañado de una vibración nítida. La carcasa cuenta con protección IPX6, soportando lluvia fuerte sin empañamiento interno, y su potente imán BITE permite adherirlo directamente a estructuras metálicas o carros.",
+      "queryES": "Bushnell Tour V6 Shift Telemetro",
+      "queryUS": "Bushnell Tour V6 Shift Golf Rangefinder"
+    },
+    {
+      "name": "Nikon COOLSHOT PROII STABILIZED",
+      "badge": "Óptica Estabilizada",
+      "bestFor": "Usuarios con pulso inestable o mediciones a mano alzada a más de 250 metros",
+      "rangeSpec": "1.090 m (1.200 yd)",
+      "precisionSpec": "±0,75 m (hasta 700 m)",
+      "beamSpec": "Láser 905 nm Clase 1",
+      "powerSpec": "1× Pila CR2 3V",
+      "priceRange": "390–450 €/$",
+      "keySpecs": [
+        "Estabilizador óptico VR",
+        "Pantalla OLED roja",
+        "0,3 s de respuesta",
+        "Indicador LED de modo"
+      ],
+      "pros": [
+        "La estabilización óptica reduce un 80% la vibración de la mano al apuntar a objetivos estrechos",
+        "Visor OLED rojo de alto contraste, mucho más legible al amanecer o en zonas sombrías",
+        "Respuesta HYPER READ en 0,3 segundos independientemente de la distancia"
+      ],
+      "cons": [
+        "Carece de imán integrado en la carcasa",
+        "Resistencia IPX4 (salpicaduras), algo más limitada que el IPX6 de Bushnell"
+      ],
+      "analysis": "Quien ha intentado medir un poste fino o una bandera a 220 metros con 6 aumentos sabe que el menor temblor del pulso hace que el haz salte al bosque de atrás. Nikon resuelve este problema heredando la tecnología de estabilización óptica de sus objetivos fotográficos. Al pulsar el botón de medición, la imagen en el visor se congela suavemente, permitiendo centrar la retícula con una facilidad pasmosa. Además, su pantalla OLED iluminada en rojo ajusta el brillo automáticamente según la luz ambiente, evitando ese efecto de números negros ilegibles sobre fondos oscuros. Incluye compensación de pendiente ID (Incline/Decline) y un LED verde frontal que certifica cuando la función está apagada.",
+      "queryES": "Nikon COOLSHOT PROII STABILIZED",
+      "queryUS": "Nikon COOLSHOT PROII STABILIZED Laser Rangefinder"
+    },
+    {
+      "name": "Mileseey PF260 Tour",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Presupuesto medio que busca batería recargable USB-C, imán y Slope físico",
+      "rangeSpec": "600 m",
+      "precisionSpec": "±0,5 m",
+      "beamSpec": "Láser 905 nm Clase 1",
+      "powerSpec": "Batería Li-Ion recargable USB-C",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Carga USB-C",
+        "Interruptor Slope lateral",
+        "IP65",
+        "Imán integrado"
+      ],
+      "pros": [
+        "Batería interna recargable por USB-C que evita comprar pilas CR2 constantemente",
+        "Muestra simultáneamente distancia real, ángulo en grados y distancia compensada",
+        "Cuerpo compacto con goma antideslizante, imán lateral e IP65"
+      ],
+      "cons": [
+        "Óptica menos luminosa al anochecer que la de Nikon o Bushnell",
+        "Alcance efectivo limitado a 600 metros en condiciones óptimas"
+      ],
+      "analysis": "Mileseey lleva años fabricando medidores láser de obra y traslada esa experiencia al PF260 Tour. Frente a modelos más caros que siguen dependiendo de pilas CR2 de litio, este equipo integra una batería recargable mediante USB-C con autonomía para cientos de mediciones. En el visor ofrece una lectura muy limpia con precisión de ±0,5 metros, indicando el ángulo exacto de inclinación en grados junto a la distancia horizontal o compensada. Su interruptor físico lateral activa o desactiva el Slope al instante, y la carcasa sellada IP65 aguanta perfectamente polvo de campo y lluvia moderada. Es la opción más equilibrada si no necesitas superar los 600 metros.",
+      "queryES": "Mileseey PF260 Tour Telemetro",
+      "queryUS": "Mileseey PF260 Golf Rangefinder Slope"
+    },
+    {
+      "name": "Gogogo Sport Vpro GS24",
+      "badge": "Económico de Entrada",
+      "bestFor": "Uso ocasional en campo, senderismo o primeras mediciones con Slope",
+      "rangeSpec": "600 m (versión 650 yd)",
+      "precisionSpec": "±1 m",
+      "beamSpec": "Láser 905 nm Clase 1",
+      "powerSpec": "2× Pilas AAA (o recargable según edición)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Modo Slope con interruptor",
+        "Escaneo continuo",
+        "Vibración al fijar objetivo",
+        "6 aumentos"
+      ],
+      "pros": [
+        "Precio muy accesible con interruptor físico de Slope incluido",
+        "Funciona con pilas AAA fáciles de encontrar en cualquier tienda",
+        "Modo de escaneo continuo útil para barrer laderas o árboles"
+      ],
+      "cons": [
+        "Plásticos más sencillos y menor contraste óptico en días nublados",
+        "Algo más lento al enganchar objetivos pequeños por encima de 200 m"
+      ],
+      "analysis": "El Gogogo Sport Vpro GS24 es uno de los telémetros con Slope más vendidos en Amazon por su sencillez y bajo coste. No compite en nitidez de lentes ni velocidad de procesado con Bushnell o Nikon, pero cumple con solvencia para obtener distancias compensadas de hasta 500–600 metros en condiciones de luz normales. Incorpora interruptor físico lateral para anular el cálculo de pendiente, bloqueo de objetivo con vibración y modo de barrido continuo. Si buscas un equipo de iniciación para salidas puntuales o para llevar en la mochila sin preocuparte por dañar un aparato de 400 euros, ofrece prestaciones muy difíciles de igualar en su franja de precio.",
+      "queryES": "Gogogo Sport Vpro GS24 Telemetro",
+      "queryUS": "Gogogo Sport Vpro GS24 Laser Rangefinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-slope",
+      "heading": "¿Cómo funciona exactamente la compensación de pendiente (Slope)?",
+      "level": 2,
+      "paragraphs": [
+        "Un telémetro convencional mide únicamente la distancia en línea recta (hipotenusa) desde tu ojo hasta el objetivo. Si estás en lo alto de un terraplén midiendo un punto en el valle, la distancia real sobre el plano horizontal es menor que la línea recta inclinada.",
+        "Los modelos con Slope incorporan un inclinómetro electrónico de precisión. Al disparar el láser infrarrojo, el procesador multiplica la distancia medida por el coseno del ángulo (en uso topográfico) o aplica algoritmos de trayectoria balística (en golf). En pantalla verás tres datos clave: la distancia recta, el ángulo en grados (±°) y la distancia compensada final."
+      ],
+      "bullets": [
+        "Pendiente ascendente (+°): el objetivo está más alto; en golf equivale a jugar una distancia mayor, mientras que la proyección horizontal pura es menor.",
+        "Pendiente descendente (-°): el objetivo está más bajo; la gravedad ayuda en lanzamientos y la distancia equivalente se reduce.",
+        "Distancia horizontal real (HD): útil en topografía forestal, tendidos de cableado o montaje de cercados en ladera."
+      ]
+    },
+    {
+      "id": "diferencia-topografia-vs-golf",
+      "heading": "Slope para golf vs. distancia horizontal para topografía y obra",
+      "level": 2,
+      "paragraphs": [
+        "Conviene no confundir ambos cálculos antes de comprar. Los telémetros pensados exclusivamente para golf calculan una 'distancia jugable' basada en la parábola de la bola (por ejemplo, un tiro de 150 m cuesta arriba a +5° puede marcar 165 m compensados).",
+        "En cambio, si trabajas en topografía forestal, instalación de líneas eléctricas o agricultura en pendiente, necesitas un telémetro que muestre la distancia horizontal pura (HD = Distancia × cos α) y la altura vertical (VD = Distancia × sen α). Modelos como los Mileseey de doble modo permiten elegir entre lectura horizontal/vertical o modo golf."
+      ],
+      "callout": {
+        "label": "Dato técnico importante",
+        "text": "En competiciones oficiales de golf está prohibido usar la función Slope. Por eso los mejores modelos incluyen un interruptor físico lateral que desactiva el inclinómetro y muestra un indicador externo visible para los árbitros."
+      }
+    },
+    {
+      "id": "criterios-optica-y-estabilizacion",
+      "heading": "Óptica, pantalla OLED y estabilización: lo que marca el precio",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, casi todos los telémetros anuncian 6× aumentos y 600 o 1.000 metros de alcance. La diferencia real al mirar por el ocular reside en el tratamiento antirreflejos de las lentes, el diámetro del objetivo y el tipo de retícula.",
+        "Las pantallas LCD negras tradicionales se vuelven difíciles de leer cuando apuntas hacia árboles oscuros o al atardecer. Los visores OLED rojos o duales (como el del Nikon COOLSHOT PROII) proyectan caracteres iluminados que destacan sobre cualquier fondo, reduciendo errores de lectura en entornos complejos."
+      ]
+    },
+    {
+      "id": "modo-prioridad-primer-objetivo-y-fijacion",
+      "heading": "Prioridad al primer objetivo y fijación de mástiles o árboles",
+      "level": 2,
+      "paragraphs": [
+        "Al medir un poste, una torre eléctrica o una bandera delante de una ladera arbolada, un telémetro sin filtrado inteligente suele devolver la distancia al bosque del fondo porque tiene mayor superficie reflectante.",
+        "Los modelos con bloqueo de objetivo (PinSeeker en Bushnell, Locked On en Nikon o Flagpole Lock en Mileseey) priorizan siempre el eco más cercano dentro del área de la retícula y confirman la lectura con una breve vibración o aviso visual en el visor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu telémetro láser con Slope según el uso",
+    "paragraphs": [
+      "Si juegas con frecuencia, compites y quieres la máxima velocidad bajo lluvia o viento, el Bushnell Tour V6 Shift es la apuesta más sólida por su imán BITE, sellado IPX6 y lectura instantánea. Si notas que el pulso te tiembla al apuntar lejos o sueles medir al amanecer, la estabilización óptica y el visor OLED del Nikon COOLSHOT PROII marcan una diferencia palpable.",
+      "Para un presupuesto ajustado sin renunciar a buenos materiales, el Mileseey PF260 Tour aporta batería USB-C, protección IP65 y lectura de ángulo muy clara por menos de un tercio del precio de las gamas altas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es legal usar un telémetro con Slope en torneos?",
+      "answer": "No mientras la función Slope esté activa. Sin embargo, las reglas permiten usar telémetros que dispongan de un interruptor físico que desactive el cálculo de pendiente y la muestre deshabilitada."
+    },
+    {
+      "question": "¿Puedo usar un telémetro óptico con Slope para medir habitaciones por dentro?",
+      "answer": "No es lo recomendable. Estos telémetros tienen una distancia mínima de enfoque y medición de unos 4 a 5 metros y una precisión de ±0,5 m a ±1 m; para interiores y obra fina necesitas un medidor láser de arquitectura (precisión ±1,5 mm)."
+    },
+    {
+      "question": "¿Qué pila dura más: CR2 o batería recargable USB-C?",
+      "answer": "Una pila de litio CR2 3V ofrece entre 2.000 y 5.000 mediciones y soporta mejor el frío extremo, pero obliga a llevar repuesto. Las baterías USB-C como la del Mileseey PF260 resultan más cómodas y económicas a largo plazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "diferencia-medidor-laser-arquitectura-vs-telemetro-optico",
+    "como-medir-altura-arbol-poste-telemetro-laser-3-puntos"
+  ]
+}

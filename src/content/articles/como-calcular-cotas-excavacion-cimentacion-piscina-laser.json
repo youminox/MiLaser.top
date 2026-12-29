@@ -1,0 +1,197 @@
+{
+  "id": 148,
+  "slug": "como-calcular-cotas-excavacion-cimentacion-piscina-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Cómo Sacar Cotas de Excavación para Cimentaciones y Piscinas",
+  "metaDescription": "Establece un banco de nivel fijo (BM), calcula la cota de fondo y verifica el vaciado en tiempo real mientras trabaja la retroexcavadora.",
+  "primaryKeyword": "como sacar niveles de excavacion con laser rotativo",
+  "secondaryKeywords": [
+    "como sacar niveles de excavacion con laser rotativo guia",
+    "como sacar niveles de excavacion con laser rotativo trucos obra",
+    "como sacar niveles de excavacion con laser rotativo paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como sacar niveles de excavacion con laser rotativo con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Topcon RL-H5A",
+    "Bosch GRL 400 H"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de obra · Topografía y excavación",
+    "range": "400–800 m diámetro con receptor",
+    "precision": "±1,5–2,4 mm a 30 m",
+    "beamType": "Rotativo horizontal rojo",
+    "powerSource": "Batería recargable / D-Cell"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar cotas de excavación con un láser rotativo, establece primero un banco de nivel fijo (BM) fuera del área de trabajo de la máquina, toma una lectura sobre él con la mira telescópica para obtener la altura del plano láser y suma la profundidad de proyecto deseada. Así sabrás exactamente qué lectura debe marcar el receptor en la mira al tocar el fondo de la zanja o vaso de piscina.",
+  "products": [
+    {
+      "name": "Topcon RL-H5A",
+      "badge": "Estándar en Excavación",
+      "bestFor": "Contratistas de movimiento de tierras, piscinas y cimentaciones",
+      "rangeSpec": "800 m diámetro",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Rotativo Rojo 635 nm",
+      "powerSpec": "Batería Ni-MH o 4× D",
+      "priceRange": "750–950 €/$",
+      "keySpecs": [
+        "Receptor LS-80X / LS-100D",
+        "IP66 polvo y lluvia intensa",
+        "Alerta de cambio de altura (HI Alert)"
+      ],
+      "pros": [
+        "Alcance de hasta 400 m de radio ideal para parcelas grandes",
+        "Autonivelación electrónica rápida y función de pendiente en un eje",
+        "Muy resistente a vibraciones de retroexcavadoras y compactadoras"
+      ],
+      "cons": [
+        "Inversión elevada si solo haces una reforma puntual",
+        "No proyecta plano vertical para alinear encofrados a 90°"
+      ],
+      "analysis": "El Topcon RL-H5A es uno de los rotativos más fiables del sector para vaciados de piscinas y zapatas. Su función HI Alert detiene la rotación y avisa si alguien golpea el trípode, evitando excavar por debajo de la cota de firme por culpa de un desajuste inadvertido.",
+      "queryES": "Topcon RL-H5A nivel laser rotativo",
+      "queryUS": "Topcon RL-H5A Rotary Laser Level"
+    },
+    {
+      "name": "Bosch GRL 400 H",
+      "badge": "Fácil de Operar",
+      "bestFor": "Constructores de piscinas, paisajistas y obra residencial",
+      "rangeSpec": "400 m diámetro",
+      "precisionSpec": "±2,4 mm a 30 m",
+      "beamSpec": "Rotativo Rojo",
+      "powerSpec": "Ni-MH / 2× D",
+      "priceRange": "580–720 €/$",
+      "keySpecs": [
+        "Un solo botón de encendido",
+        "Receptor LR 1 incluido en kit",
+        "IP56"
+      ],
+      "pros": [
+        "Manejo inmediato con un único botón sin menús complejos",
+        "Sistema ADS anti-choque que bloquea el láser si se mueve el trípode",
+        "Doble opción de alimentación con pilas tipo D de repuesto en obra"
+      ],
+      "cons": [
+        "Alcance y precisión ligeramente inferiores al Topcon RL-H5A",
+        "Sin pendiente manual en grados"
+      ],
+      "analysis": "El Bosch GRL 400 H está pensado para sacar niveles horizontales en exteriores sin complicaciones. Su receptor LR 1 ofrece lectura acústica y visual clara incluso a pleno sol mientras el operario dirige la pala desde el borde de la zanja.",
+      "queryES": "Bosch GRL 400 H Professional",
+      "queryUS": "Bosch GRL400H Self-Leveling Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "establecer-banco-de-nivel-bm",
+      "heading": "Paso 1: Fijar el Banco de Nivel (BM) lejos de la retroexcavadora",
+      "level": 2,
+      "paragraphs": [
+        "Nunca uses como referencia una estaca clavada junto al borde del vaciado: las orugas de la máquina, el paso de camiones y los acopios de tierra la moverán o la sepultarán en menos de una hora. El Banco de Nivel (Bench Mark o BM) debe estar en un elemento inamovible fuera del radio de giro: el umbral de la vivienda, un bordillo de hormigón o un clavo topográfico sobre una solera existente.",
+        "Coloca el trípode del láser rotativo en una zona despejada con visibilidad directa tanto al BM como al perímetro completo de la piscina o cimentación. Enciende el rotativo y espera a que complete su autonivelación."
+      ],
+      "callout": {
+        "label": "Regla de oro en excavación",
+        "text": "Activa siempre la alerta de cambio de altura (HI Alert / ADS) en tu láser rotativo. Si el trípode recibe un golpe o se hunde ligeramente en tierra blanda, el equipo se detendrá antes de que el maquinista siga excavando."
+      }
+    },
+    {
+      "id": "formula-calcular-lectura-de-fondo",
+      "heading": "Paso 2: Calcular la cota de fondo con la mira telescópica",
+      "level": 2,
+      "paragraphs": [
+        "Apoya la mira graduada verticalmente sobre tu Banco de Nivel (por ejemplo, la cota 0,00 m de la terraza terminada) y desliza el receptor láser arriba y abajo hasta que emita el pitido continuo de nivel exacto. Anota esa cifra: es tu Lectura de Referencia (LR).",
+        "Para saber dónde debe pitar el receptor cuando la mira apoye en el fondo de la excavación, aplica una suma sencilla: Lectura en Fondo = Lectura de Referencia + Profundidad total desde el BM. Ten en cuenta que la mira mide desde abajo hacia arriba; cuanto más hondo excaves, más alto subirá el receptor por la regla."
+      ],
+      "table": {
+        "caption": "Ejemplo real de cálculo de cotas para una piscina (BM = 0,00 m terraza)",
+        "headers": [
+          "Elemento a excavar",
+          "Cota proyecto (respecto BM)",
+          "Lectura Ref. (LR) en BM",
+          "Lectura objetivo en mira"
+        ],
+        "rows": [
+          [
+            "Coronación del vaso",
+            "0,00 m",
+            "1,35 m",
+            "1,35 m"
+          ],
+          [
+            "Zona playa / poca profundidad",
+            "-1,10 m",
+            "1,35 m",
+            "2,45 m"
+          ],
+          [
+            "Fondo zona profunda (bruto con hormigón)",
+            "-1,85 m",
+            "1,35 m",
+            "3,20 m"
+          ],
+          [
+            "Pozo de sumidero / drenaje",
+            "-2,10 m",
+            "1,35 m",
+            "3,45 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comprobacion-en-tiempo-real-con-maquina",
+      "heading": "Paso 3: Controlar el vaciado en tiempo real sin frenar a la máquina",
+      "level": 2,
+      "paragraphs": [
+        "Para no mover continuamente la abrazadera del receptor cada vez que cambias de cota, utiliza una mira de lectura directa (o regla milimetrada con cero ajustable) o marca con cinta aislante de colores las alturas clave en tu mira estándar de 4 o 5 metros.",
+        "Cuando la retroexcavadora esté terminando el refino del fondo, baja a la zanja solo cuando el brazo esté detenido y en posición segura. Apoya la mira en las cuatro esquinas y el centro del vaso: si el receptor pita por debajo de la marca objetivo, falta excavar; si pita por encima, te has pasado de profundidad y habrá que rellenar con grava compactada o hormigón de limpieza."
+      ],
+      "bullets": [
+        "Deja siempre entre 15 y 25 cm extra en el cálculo bruto para la capa de encachado de grava y el hormigón de limpieza o gunitado.",
+        "Si la pendiente del fondo de la piscina es continua, marca la cota inicial y final en los extremos y verifica los puntos intermedios proporcionalmente.",
+        "En zapatas corridas, comprueba el fondo cada 2 metros para evitar sobreconsumos de hormigón."
+      ]
+    },
+    {
+      "id": "errores-criticos-en-vaciados",
+      "heading": "Errores críticos que cuestan dinero en hormigón",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro en cimentaciones es pasarse 5 o 10 cm de excavación en toda la planta y rellenarlo directamente con hormigón estructural en lugar de zahorra compactada. En una losa de 100 m², 5 cm de error suponen 5 m³ extra de hormigón.",
+        "También es frecuente confundir la cota de lámina de agua terminada con la cota de excavación en bruto. Antes de fijar el receptor en la mira, suma siempre el espesor de la losa armada, el revestimiento (gresite o lámina armada) y la cama de grava drenante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un nivel láser de líneas verdes en lugar de un rotativo para excavar una piscina?",
+      "answer": "En exteriores a pleno sol, un nivel de líneas convencional pierde alcance muy rápido incluso con receptor (30–50 m máximo) y es mucho más sensible al viento. Un rotativo alcanza 400–800 m de diámetro y ofrece lecturas estables con cualquier luz."
+    },
+    {
+      "question": "¿Qué longitud debe tener la mira telescópica para una piscina?",
+      "answer": "Para piscinas residenciales de hasta 1,80–2,00 m de profundidad, necesitas una mira de al menos 4 metros (idealmente 5 metros) porque debes sumar la altura a la que está montado el trípode sobre el terreno (aprox. 1,30–1,60 m)."
+    },
+    {
+      "question": "¿Qué pasa si el trípode se mueve a mitad de la excavación?",
+      "answer": "Si mueves o recolocas el trípode, la Lectura de Referencia cambia por completo. Debes volver a apoyar la mira sobre tu Banco de Nivel fijo (BM) y recalcular las lecturas objetivo antes de seguir excavando."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 152,
+  "slug": "como-medir-cristales-espejos-superficies-negras-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Medir Cristales, Espejos y Superficies Negras con Láser",
+  "metaDescription": "Por qué el haz láser falla sobre vidrio, acero pulido o paredes oscuras y los trucos de obra infalibles para obtener lecturas exactas.",
+  "primaryKeyword": "como medir vidrio espejo con medidor laser",
+  "secondaryKeywords": [
+    "como medir vidrio espejo con medidor laser guia",
+    "como medir vidrio espejo con medidor laser trucos obra",
+    "como medir vidrio espejo con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir vidrio espejo con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica GZM 26",
+    "Bosch GLM 50-27 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía técnica · Superficies difíciles",
+    "range": "0,05 – 80 m",
+    "precision": "±1,5 mm con placa objetivo",
+    "beamType": "Diodo rojo o verde",
+    "powerSource": "Medidor láser + tarjeta diana"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El medidor láser falla sobre cristales porque el haz atraviesa el vidrio y rebota en el objeto de detrás, sobre espejos porque el ángulo de reflexión desvía la señal fuera del receptor, y sobre superficies negro mate porque absorben más del 90 % de la luz. La solución exacta es pegar cinta de pintor blanca, apoyar una tarjeta objetivo (como la Leica GZM 26) o restar el espesor de una cartulina mate apoyada en el plano.",
+  "products": [
+    {
+      "name": "Leica GZM 26",
+      "badge": "Placa Objetivo Profesional",
+      "bestFor": "Arquitectos, tasadores y montadores de carpintería metálica y vidrio",
+      "rangeSpec": "Mejora alcance hasta +40 %",
+      "precisionSpec": "Superficie reflectante calibrada",
+      "beamSpec": "Compatible láser rojo y verde",
+      "powerSpec": "Pasiva (sin pilas)",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Tamaño A4 plegable o soporte estable",
+        "Recubrimiento microprismático mate",
+        "Válida para interior y exterior"
+      ],
+      "pros": [
+        "Permite medir cristales, huecos de ventana y superficies negro mate sin errores de rebote",
+        "Aumenta drásticamente la tasa de éxito en mediciones largas a pleno sol",
+        "Se apoya sola sobre repisas o antepechos gracias a su pliegue trasero"
+      ],
+      "cons": [
+        "Más cara que una cartulina normal si solo mides de vez en cuando",
+        "Debes recordar restar su espesor (~1 mm) solo en ajustes de vidrio milimétricos"
+      ],
+      "analysis": "La placa objetivo Leica GZM 26 es un accesorio diminuto que evita decenas de errores de lectura al medir escaparates, muros cortina y fachadas oscuras. Su recubrimiento devuelve exactamente la longitud de onda del láser hacia el fotodiodo receptor del distanciómetro sin saturar el sensor ni dispersar el haz.",
+      "queryES": "Leica GZM 26 placa objetivo laser",
+      "queryUS": "Leica GZM 26 Target Plate"
+    },
+    {
+      "name": "Bosch GLM 50-27 CG",
+      "badge": "Mejor Láser sobre Oscuros",
+      "bestFor": "Reformas, carpintería, acero oscuro y medición en condiciones de contraste difícil",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA o Li-Ion 3.7V",
+      "priceRange": "140–165 €/$",
+      "keySpecs": [
+        "Diodo verde de alta visibilidad",
+        "IP65 resistente a polvo y caídas",
+        "Bluetooth MeasureOn"
+      ],
+      "pros": [
+        "El punto verde se localiza mucho mejor sobre carpintería oscura o acero pavonado",
+        "Sensor óptico rápido y fiable con confirmación por vibración",
+        "Carcasa engomada robusta para uso diario en obra"
+      ],
+      "cons": [
+        "Como cualquier láser óptico, sigue necesitando tarjeta o cinta sobre vidrio transparente",
+        "Precio superior al de medidores básicos de haz rojo"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG mejora la localización visual del punto sobre madera oscura o pintura antracita gracias a su haz verde de 515 nm. Aunque ningún distanciómetro láser puede medir vidrio limpio por sí solo, su respuesta rápida facilita trabajar con tarjetas objetivo.",
+      "queryES": "Bosch GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-error-cristal-espejo-negro",
+      "heading": "Por qué falla el láser según el material del objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Un distanciómetro láser calcula la distancia midiendo el desfase de la luz que rebota en la superficie y regresa a la lente receptora del propio aparato. Cuando el material altera esa trayectoria o absorbe la energía luminosa, el procesador devuelve códigos de error (como 'Err 255' en Leica o 'Error' en Bosch) o, peor aún, muestra una medida falsa.",
+        "Cada superficie problemática produce un fallo físico distinto que requiere una respuesta concreta en obra:"
+      ],
+      "table": {
+        "caption": "Comportamiento del haz láser y solución rápida según superficie",
+        "headers": [
+          "Superficie",
+          "Qué ocurre con el haz láser",
+          "Síntoma en pantalla",
+          "Solución en obra"
+        ],
+        "rows": [
+          [
+            "Cristal / Vidrio transparente",
+            "El 90 % atraviesa el vidrio y rebota detrás",
+            "Mide la pared del fondo, no el cristal",
+            "Cinta de pintor o cartulina blanca pegada"
+          ],
+          [
+            "Espejo / Acero pulido",
+            "Reflexión especular (rebota como un billar)",
+            "Error de señal débil o lectura de otra pared",
+            "Apoyar papel mate o disparar a 90° exactos con tarjeta"
+          ],
+          [
+            "Negro mate / Terciopelo / Asfalto",
+            "Absorción extrema (>90 % de la luz)",
+            "Error de señal insuficiente a partir de 3–5 m",
+            "Tarjeta reflectante blanca o diana GZM 26"
+          ],
+          [
+            "Agua o líquidos claros",
+            "Refracción y absorción infrarroja/roja",
+            "Lectura errática o imposible",
+            "Usar flotador opaco plano sobre la superficie"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-infalibles-en-obra",
+      "heading": "Cuatro trucos de obra infalibles para medir sin errores",
+      "level": 2,
+      "paragraphs": [
+        "No siempre tienes a mano una placa objetivo profesional cuando estás tomando medidas en una vivienda o en un local comercial. Estos recursos resuelven el 99 % de los casos sin perder precisión:"
+      ],
+      "bullets": [
+        "1. Cinta de pintor (cinta de carrocero) blanca o crema: pega un trozo de 5 cm sobre el cristal o espejo. Es mate, no deja residuo de adhesivo y su grosor (0,12 mm) es despreciable frente a la tolerancia de ±1,5 mm del láser.",
+        "2. Nota adhesiva (Post-it) o tarjeta de visita mate: ideal para medir entre dos cristales de un escaparate. Colócala siempre con el lado mate hacia el láser, nunca con la cara plastificada brillante.",
+        "3. Medición al marco o junquillo en lugar del vidrio: si estás midiendo un hueco de ventana para encargar un estor o una mampara, dispara al perfil de aluminio o al junquillo de goma, nunca al paño de cristal.",
+        "4. Función de medición continua (Tracking) en esquinas oscuras: si una pared negra te da error puntual, activa el modo continuo y barre lentamente hacia un rodapié blanco o un interruptor cercano para verificar la cota."
+      ],
+      "callout": {
+        "label": "Cuidado con los espejos",
+        "text": "Si disparas un láser contra un espejo en ángulo oblicuo, el haz rebota hacia otra pared y el medidor puede mostrar en pantalla la suma de ambas distancias (medidor → espejo → pared opuesta) sin dar ningún aviso de error."
+      }
+    },
+    {
+      "id": "como-medir-entre-dos-cristales-sin-ayudante",
+      "heading": "Cómo medir el ancho entre dos mamparas de cristal sin ayudante",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas solo y necesitas medir la luz exacta entre dos mamparas de ducha o dos escaparates enfrentados, pega un trozo de cinta de pintor en el cristal opuesto a la altura de tu pecho. Apoya la base del medidor contra el primer cristal (asegurando que la referencia de medición esté configurada desde la base trasera del equipo) y dispara hacia la cinta.",
+        "Si necesitas una precisión de décimas de milímetro para pedir un vidrio templado a medida, recuerda comprobar si tu medidor permite usar la pieza final desplegable en los rincones de los perfiles metálicos en lugar de apoyarte en el vidrio."
+      ]
+    },
+    {
+      "id": "cuando-influye-el-color-del-laser",
+      "heading": "Láser rojo o verde sobre superficies negras: ¿hay diferencia?",
+      "level": 2,
+      "paragraphs": [
+        "En mediciones de distancia sobre pintura negro mate, carbón o caucho, el ojo humano distingue mucho mejor el punto verde (515 nm) que el rojo (635 nm), lo que te ayuda a saber exactamente dónde estás apuntando. Sin embargo, a nivel del sensor interno que calcula el retorno de luz, ambos sufren la misma absorción física del pigmento negro.",
+        "Por encima de 5 o 6 metros sobre una pared negra mate, tanto un medidor rojo como uno verde agradecerán una simple hoja de papel blanco apoyada en el muro para garantizar una lectura limpia al primer disparo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi medidor láser marca una distancia el doble de larga frente a un espejo?",
+      "answer": "Porque el espejo refleja el haz láser casi sin dispersión hacia otra superficie de la habitación (o de vuelta hacia ti), sumando el recorrido de ida y vuelta extra hasta el siguiente obstáculo opaco."
+    },
+    {
+      "question": "¿Puedo medir a través de un cristal de ventana hacia el exterior?",
+      "answer": "No de forma fiable. El doble acristalamiento con cámara de aire y tratamientos bajo emisivos atenúa, desvía y refleja parcialmente el haz, provocando errores de lectura o lecturas sobre el propio vidrio."
+    },
+    {
+      "question": "¿Sirve un papel normal de impresora como tarjeta objetivo?",
+      "answer": "Sí, en interiores funciona perfectamente para cristales, espejos y paredes negras. Solo debes sujetarlo plano contra la superficie y evitar doblarlo para no falsear la medida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": 45,
+  "slug": "como-medir-altura-fachada-edificio-desde-calle-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Medir la Altura de una Fachada o Edificio desde la Calle",
+  "metaDescription": "Compara el método Pitágoras, el inclinómetro integrado 360° y la cámara Pointfinder para calcular alturas de cornisas con exactitud.",
+  "primaryKeyword": "como medir altura de un edificio con medidor laser",
+  "secondaryKeywords": [
+    "como medir altura de un edificio con medidor laser guia",
+    "como medir altura de un edificio con medidor laser trucos obra",
+    "como medir altura de un edificio con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir altura de un edificio con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO X4",
+    "Bosch GLM 150-27 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Topografía de Fachada",
+    "range": "150 m exteriores",
+    "precision": "±1,0 a ±1,5 mm",
+    "beamType": "Rojo + Cámara Pointfinder",
+    "powerSource": "Li-Ion / 2× AA"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la altura de una fachada desde la calle sin montar andamios, utiliza un medidor láser con cámara visor digital (Pointfinder) e inclinómetro de 360°. Sitúate en la acera opuesta, apunta con la retícula de la pantalla a la cornisa superior y dispara una sola vez: el sensor calcula distancia y ángulo simultáneamente. Si tu medidor es básico, aplica Pitágoras doble sobre trípode.",
+  "products": [
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Referencia en Fachadas",
+      "bestFor": "Arquitectos, aparejadores y empresas de rehabilitación de fachadas",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo + Cámara Pointfinder 4x",
+      "powerSpec": "2× AA alcalinas o recargables",
+      "priceRange": "460–530 €/$",
+      "keySpecs": [
+        "Certificación IP65",
+        "Inclinómetro 360°",
+        "Bluetooth Smart P2P (con DST 360)"
+      ],
+      "pros": [
+        "Cámara con zoom 4x nítida incluso con sol directo sobre la piedra",
+        "Resiste caídas de 2 metros y lluvia intensa en obra"
+      ],
+      "cons": [
+        "Precio profesional elevado frente a modelos domésticos"
+      ],
+      "analysis": "El Leica DISTO X4 está diseñado específicamente para trabajar desde la calle. Su visor digital Pointfinder muestra una cruz de puntería en pantalla para localizar cornisas, canalones o aleros a 40 metros de altura cuando el ojo humano es incapaz de distinguir el punto rojo. Combinado con su inclinómetro de 360°, resuelve la cota vertical en un solo disparo.",
+      "queryES": "Leica DISTO X4",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLM 150-27 C",
+      "badge": "Mejor Relación Prestaciones-Precio",
+      "bestFor": "Instaladores de andamios, toldos, rótulos y cubiertas",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo + Cámara 5 MP",
+      "powerSpec": "Batería Li-Ion integrada USB-C",
+      "priceRange": "240–280 €/$",
+      "keySpecs": [
+        "Pantalla IPS 2,8\" Gorilla Glass",
+        "Memoria de 50 mediciones",
+        "Bluetooth MeasureOn"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el Leica con visor digital de alta resolución",
+        "Pantalla giratoria muy cómoda al inclinar el equipo hacia arriba"
+      ],
+      "cons": [
+        "En días de sol extremo la pantalla refleja más que la del DISTO X4"
+      ],
+      "analysis": "Para presupuestos de pintura de fachada, montaje de andamio tubular o cálculo de bajantes, el Bosch GLM 150-27 C cubre el 95 % de las necesidades reales desde la calle. Su cámara de 5 megapíxeles con zoom digital permite encuadrar el remate superior del edificio y guardar la fotografía con la cota impresa para revisarla luego en oficina.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM165-27CBL Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reto-medir-fachada-desde-calle",
+      "heading": "El problema real de medir un edificio desde la vía pública",
+      "level": 2,
+      "paragraphs": [
+        "Medir la altura de un edificio desde la calle implica tres obstáculos que no existen en una habitación cerrada: la falta de visibilidad del punto láser por culpa de la luz solar, la distancia diagonal de 20 a 60 metros hasta el remate de cubierta y los elementos arquitectónicos que sobresalen del plano de fachada, como balcones, marquesinas o cornisas.",
+        "Si intentas usar un distanciómetro básico de interior de 30 o 40 metros, te quedarás sin alcance o perderás el rastro del punto rojo en cuanto pases del primer piso. Por eso, antes de salir a tomar cotas, conviene elegir el método geométrico adecuado al equipo que tienes en la mano."
+      ],
+      "bullets": [
+        "Edificios de hasta 3 plantas (10–12 m): resolubles con un medidor con inclinómetro o Pitágoras sobre trípode al atardecer.",
+        "Edificios de 4 a 10 plantas (15–35 m): exigen cámara visor digital (Pointfinder) y alcance mínimo certificado de 100 a 150 metros.",
+        "Fachadas con balcones o aleros profundos: requieren medición por inclinómetro o cálculo de altura de perfil punto a punto."
+      ]
+    },
+    {
+      "id": "comparativa-metodos-altura-fachada",
+      "heading": "Comparativa de métodos: Pitágoras vs. Inclinómetro vs. Pointfinder",
+      "level": 2,
+      "paragraphs": [
+        "No todos los métodos ofrecen la misma fiabilidad cuando hay coches aparcados, árboles o peatones cruzando por la acera. Mientras que el Pitágoras clásico necesita una línea de visión despejada en la parte baja de la pared para el disparo horizontal, el inclinómetro integrado te permite medir por encima de obstáculos siempre que veas la cornisa.",
+        "La siguiente tabla resume qué precisión real puedes esperar en calle abierta según la tecnología empleada:"
+      ],
+      "table": {
+        "caption": "Métodos para calcular la altura de un edificio desde la acera",
+        "headers": ["Método utilizado", "Visibilidad requerida", "Obstáculos en planta baja", "Precisión real en edificio de 20 m"],
+        "rows": [
+          ["Pitágoras simple (2 puntos)", "Ver el punto rojo arriba y abajo", "Bloquea la medición", "±3 a ±8 cm (con trípode)"],
+          ["Inclinómetro 360° (1 disparo)", "Ver el punto en la cornisa", "No afectan si ves el remate", "±1 a ±2 cm (con trípode)"],
+          ["Inclinómetro + Cámara Pointfinder", "No hace falta ver el punto", "No afectan", "±0,5 a ±1,5 cm"],
+          ["Seguimiento de altura (Tracking)", "Ver el punto en todo el recorrido", "Afectan parcialmente", "±2 a ±4 cm"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-medir-fachada-inclinometro",
+      "heading": "Paso a paso para medir una fachada con exactitud desde la acera",
+      "level": 2,
+      "paragraphs": [
+        "1. Colócate en la acera opuesta buscando un ángulo de disparo entre 35° y 55° respecto al suelo. Evita pegarte demasiado al edificio porque a ángulos superiores a 75° el láser incide muy rasante sobre la cornisa y puede rebotar hacia el cielo sin devolver señal.",
+        "2. Monta el medidor en un trípode ligero o apóyalo sobre un muro estable. Activa el modo de medición de altura indirecta por inclinómetro (icono de triángulo con ángulo) o el modo de perfil de altura si tu equipo dispone de él.",
+        "3. Enciende la cámara Pointfinder y encuadra con el zoom digital el punto exacto del remate superior (antepecho, canalón o cumbrera). Dispara una vez para fijar la cota superior respecto a tu plano horizontal.",
+        "4. Si quieres la altura total desde la cota de acera del edificio (y no desde la altura de tu trípode), realiza un segundo disparo hacia la base del portal o zócalo del edificio. El medidor sumará la altura positiva por encima del horizonte y la altura negativa por debajo, entregando la cota total real de fachada aunque la calle tenga pendiente."
+      ],
+      "callout": {
+        "label": "Cuidado con las calles en cuesta",
+        "text": "Nunca des por hecho que la altura de tu trípode en la acera opuesta coincide con la cota del portal del edificio. En calles con pendiente, mide siempre el tramo superior y el tramo inferior hasta el zócalo con el inclinómetro para sumar ambos valores."
+      }
+    },
+    {
+      "id": "errores-frecuentes-cornisas-cristales",
+      "heading": "Cómo evitar lecturas falsas en cornisas, tejados y muros cortina",
+      "level": 2,
+      "paragraphs": [
+        "Al disparar hacia arriba desde la calle, el haz láser puede golpear un elemento equivocado si no prestas atención a la geometría del remate. Si apuntas al borde de un alero que vuela 80 cm hacia la calle, la distancia horizontal hasta ese alero es menor que hasta la pared de fachada, pero el cálculo de altura respecto al eje del trípode sigue siendo válido si mides la altura absoluta desde el suelo hasta ese punto concreto.",
+        "El problema surge en fachadas acristaladas o con chapa metálica brillante: un ángulo agudo sobre un vidrio hace que el láser se refleje hacia otro edificio en lugar de volver al receptor. En esos casos, apunta al perfil de aluminio de la carpintería, a un pilar de hormigón visto o al vierteaguas de piedra."
+      ],
+      "bullets": [
+        "Evita apuntar al cielo abierto justo por encima del peto: busca siempre un plano sólido donde el haz pueda rebotar.",
+        "Si el remate es de color negro mate o pizarra oscura, el alcance efectivo cae hasta un 40 %; acércate unos metros o usa un ángulo menos rasante.",
+        "En días de viento fuerte con trípode, usa el temporizador de 2 o 5 segundos para que la pulsación del dedo no mueva el encuadre del visor."
+      ]
+    },
+    {
+      "id": "alternativa-si-no-tienes-camara-pointfinder",
+      "heading": "Qué hacer si tu medidor láser no tiene cámara integrada",
+      "level": 2,
+      "paragraphs": [
+        "Si ya cuentas con un distanciómetro sin cámara y necesitas medir una fachada de forma puntual, la solución más práctica es aprovechar la caída de luz al atardecer o primera hora de la mañana, cuando el sol no incide directamente sobre la piedra. A esa hora el punto rojo vuelve a ser visible hasta 30 o 40 metros.",
+        "Como recurso adicional en edificios con ventanas accesibles, puedes pedir a un compañero que asome una tarjeta reflectante o un folio blanco por la última planta mientras tú disparas desde abajo con el modo de medición continua, registrando la cota exacta hasta el alféizar superior y sumando el tramo final de antepecho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir la altura de un edificio con un medidor láser verde sin cámara?",
+      "answer": "El láser verde mejora la visibilidad a corta distancia en interiores o sombra, pero a 25 o 35 metros de altura bajo sol directo tampoco verás el punto a simple vista. Para fachadas altas en exteriores, una cámara visor digital (Pointfinder) es mucho más eficaz que un diodo verde sin visor."
+    },
+    {
+      "question": "¿Cuánto cuesta un medidor láser capaz de medir edificios de 8 plantas?",
+      "answer": "Un equipo fiable con alcance de 150 metros, inclinómetro de 360° y visor digital parte de unos 240–280 €/$ (como el Bosch GLM 150-27 C) y alcanza los 460–530 €/$ en gamas topográficas robustas como el Leica DISTO X4."
+    },
+    {
+      "question": "¿El cálculo de altura tiene en cuenta si la calle está inclinada?",
+      "answer": "Sí, siempre que utilices el modo de inclinómetro midiendo tanto el punto superior (cornisa) como el punto inferior (base del edificio) desde la misma posición fija. El equipo toma como referencia la horizontal real de gravedad, no el suelo inclinado de la acera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

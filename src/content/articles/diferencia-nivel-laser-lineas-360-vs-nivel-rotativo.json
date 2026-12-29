@@ -1,0 +1,190 @@
+{
+  "id": 53,
+  "slug": "diferencia-nivel-laser-lineas-360-vs-nivel-rotativo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Nivel Láser de Líneas 360° vs Nivel Rotativo: Cuál Necesitas",
+  "metaDescription": "Compara alcance (60 m vs 800 m), precisión exterior, pendientes y coste para elegir correctamente entre un 3D y un rotativo motorizado.",
+  "primaryKeyword": "diferencia entre nivel laser 360 y nivel rotativo",
+  "secondaryKeywords": [
+    "diferencia entre nivel laser 360 y nivel rotativo guia",
+    "diferencia entre nivel laser 360 y nivel rotativo trucos obra",
+    "diferencia entre nivel laser 360 y nivel rotativo paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver diferencia entre nivel laser 360 y nivel rotativo con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GRL 400 H",
+    "Bosch GLL 3-80 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa Interior vs Exterior",
+    "range": "60–120 m vs 400–800 m",
+    "precision": "±0,2 mm/m vs ±0,08 mm/m",
+    "beamType": "Cono fijo vs Cabezal rotativo",
+    "powerSource": "12V/Li-Ion vs 18V/D-Cell"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un nivel láser de líneas 360° proyecta un plano continuo fijo mediante espejos cónicos y está pensado para reformas interiores hasta 30–120 m con receptor. Un nivel rotativo gira un único punto láser a 600 rpm mediante motor, alcanzando hasta 400–800 metros de diámetro exterior, mayor precisión (±0,08 mm/m) y trabajo con pendientes en obra civil.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch GRL 400 H",
+      "badge": "Estándar Rotativo Exterior",
+      "bestFor": "Movimiento de tierras, cimentaciones, terrazas y nivelación de parcelas",
+      "rangeSpec": "400 m de diámetro (con receptor LR 1)",
+      "precisionSpec": "±0,08 mm/m",
+      "beamSpec": "Láser Rojo rotativo 635 nm",
+      "powerSpec": "Batería NiMH / 2× D (1,5 V)",
+      "priceRange": "550–680 €/$",
+      "keySpecs": [
+        "Autonivelación horizontal ±5° en 15 s",
+        "Grado de protección IP56 polvo y lluvia",
+        "Sistema ADS de alerta antichoque"
+      ],
+      "pros": [
+        "Alcance real de hasta 200 m de radio a pleno sol con receptor LR 1",
+        "Precisión de ±0,08 mm/m, casi el triple que un láser 3D estándar",
+        "Manejo simplificado con un solo botón para obra exterior"
+      ],
+      "cons": [
+        "No proyecta planos verticales ni sirve para tabiquería interior",
+        "Requiere trípode de rosca 5/8\" y mira topográfica"
+      ],
+      "analysis": "El Bosch GRL 400 H es el ejemplo clásico de nivel rotativo horizontal diseñado para soportar lluvia, barro y largas distancias al aire libre. Al concentrar toda la energía del diodo en un único punto giratorio, el receptor electrónico lo detecta sin esfuerzo a 200 metros bajo sol intenso, algo imposible para cualquier láser de líneas 360°.",
+      "queryES": "Bosch GRL 400 H Nivel Rotativo",
+      "queryUS": "Bosch GRL400H Exterior Rotary Laser"
+    },
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Estándar Líneas 360°",
+      "bestFor": "Reformas interiores, pladur, alicatado, cocinas y carpintería",
+      "rangeSpec": "30 m (120 m diámetro con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde (12 líneas)",
+      "powerSpec": "Batería 12V 2,0 Ah + AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Tres planos completos sin partes móviles motorizadas",
+        "Visualización directa sin receptor en interior",
+        "Control Bluetooth y CAL Guard"
+      ],
+      "pros": [
+        "Línea continua visible en todo el cuarto sin necesidad de receptor",
+        "Escuadras a 90° simultáneas en suelo, pared y techo",
+        "Mucho más compacto y rápido de instalar en espacios reducidos"
+      ],
+      "cons": [
+        "En exteriores a plena luz pierde alcance útil más allá de 10–15 m sin receptor",
+        "Precisión inferior a un rotativo en tiradas superiores a 40 metros"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG domina en interiores porque proyecta tres planos simultáneos visibles a simple vista. No tiene motor rotativo que haga ruido ni desgaste mecánico, y permite alicatar o montar falsos techos directamente sobre la línea verde sin tener que llevar un receptor en la mano.",
+      "queryES": "Bosch GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-proyecta-cada-uno-la-luz",
+      "heading": "Cómo funciona ópticamente un láser 360° frente a un rotativo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos dispositivos dibujan un plano horizontal de 360 grados alrededor de la zona de trabajo, su arquitectura interna es completamente distinta. Un nivel de líneas 360° (2D, 3D o 4D) dispara el haz del diodo hacia un prisma cónico fijo que reparte la luz en todas direcciones simultáneamente. Al dividir la potencia del láser en un anillo completo de 360°, la intensidad luminosa por milímetro disminuye rápidamente con la distancia.",
+        "Por el contrario, un nivel rotativo dirige el haz concentrado de un solo punto hacia un pentaprisma montado sobre un rotor motorizado que gira entre 300 y 800 revoluciones por minuto. En interiores ese punto giratorio parece una línea continua por persistencia retiniana, pero en exteriores toda la potencia concentrada del punto impacta de golpe contra el sensor del receptor electrónico, multiplicando el alcance útil."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-360-vs-rotativo",
+      "heading": "Comparativa directa: láser de líneas 360° vs nivel rotativo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en un equipo, conviene comparar las cifras reales de trabajo en obra, ya que el precio de un kit rotativo completo con trípode y mira suele duplicar al de un láser 3D."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas clave entre niveles láser 360° y rotativos",
+        "headers": ["Parámetro", "Nivel Láser Líneas 360° (3D)", "Nivel Láser Rotativo", "Ganador práctico"],
+        "rows": [
+          ["Alcance sin receptor (interior)", "20–35 metros", "25–40 metros (línea punteada)", "Líneas 360° (línea continua)"],
+          ["Alcance con receptor (exterior)", "50–120 m diámetro", "300–800 m diámetro", "Rotativo por goleada"],
+          ["Precisión típica", "±0,2 a ±0,3 mm/m", "±0,05 a ±0,1 mm/m", "Rotativo"],
+          ["Escuadras verticales 90°", "Sí (2 planos verticales)", "Solo en modelos H/V (punto plomada)", "Líneas 360°"],
+          ["Pendientes digitales (%)", "No (solo bloqueo manual)", "Sí en modelos de doble pendiente", "Rotativo"],
+          ["Resistencia en exterior", "IP54 habitual", "IP56 / IP66 / IP68", "Rotativo"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-el-360-no-sirve-para-explanaciones",
+      "heading": "Por qué un láser 360° se queda corto en exteriores y obra civil",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente intentar aprovechar un láser 3D de reformas para nivelar una solera de hormigón exterior, una piscina o el drenaje de una parcela. A pleno sol, el ojo humano deja de ver la línea verde más allá de los 4 o 5 metros. Aunque compres un receptor compatible en modo pulso, la dispersión del cono óptico limita su lectura fiable a unos 40–60 metros de radio en el mejor de los casos.",
+        "Además, en excavaciones, cimentaciones o rampas de garaje necesitas trabajar con pendientes controladas (por ejemplo, un 1,5 % o 2 % de caída para evacuación de aguas pluviales). Los niveles rotativos de pendiente permiten introducir ese porcentaje exacto en un eje o dos ejes sin cálculos manuales, algo que un nivel 360° de péndulo no puede hacer."
+      ],
+      "callout": {
+        "label": "Regla de los 30 metros",
+        "text": "Si el 80 % de tus trabajos ocurren dentro de pisos, locales o viviendas de menos de 25 metros de lado, un láser 360° es más rápido. Si trabajas en parcelas abiertas, naves industriales o movimiento de tierras por encima de 30 metros, necesitas un rotativo."
+      }
+    },
+    {
+      "id": "desventajas-del-rotativo-en-reforma-interior",
+      "heading": "Por qué un rotativo no sustituye a un 360° en interiores",
+      "level": 2,
+      "paragraphs": [
+        "A la inversa, llevar un nivel rotativo a la reforma de un baño o a un montaje de pladur resulta poco práctico. La mayoría de rotativos básicos (como los modelos solo horizontales) no proyectan líneas verticales para aplomar montantes ni forman escuadras en el suelo.",
+        "Incluso los rotativos horizontal-verticales (H/V) que permiten tumbarse de lado tienen que reducir su velocidad de giro o usar modo escaneo para verse en una pared cercana, generando un parpadeo molesto a la vista y ocupando mucho espacio sobre un trípode pesado de rosca 5/8\"."
+      ],
+      "bullets": [
+        "Peso y volumen: un rotativo con maletín, mira de 5 metros y trípode de aluminio pesa el triple que un kit 3D.",
+        "Sin línea continua a baja velocidad: el parpadeo del rotor cansa la vista al marcar detalles finos como muebles de cocina o azulejos.",
+        "Coste de reparación: un cabezal rotativo motorizado descalibrado por caída es más caro de reparar que un péndulo fijo."
+      ]
+    },
+    {
+      "id": "cuando-combinar-ambos-en-obra",
+      "heading": "Cuándo conviene tener ambos equipos en la furgoneta",
+      "level": 2,
+      "paragraphs": [
+        "En empresas constructoras integrales y equipos de reformas de chalets con jardín, ambos aparatos se complementan sin solaparse. El nivel rotativo se encarga de excavar la zapata, nivelar la solera de hormigón, marcar los sumideros de la terraza y replantear los muros exteriores de parcela.",
+        "Una vez cerrada la envolvente del edificio, el rotativo vuelve al almacén y entra en escena el láser de líneas 360° para pasar la cota de 1 metro interior, levantar tabiquería de cartón-yeso, nivelar falsos techos, alicatar baños y ajustar el mobiliario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra según tu oficio",
+    "paragraphs": [
+      "Elige un nivel láser de líneas 360° (3D o 4D) si eres pladurista, alicatador, carpintero, electricista, fontanero o reformista de interiores. Ganarás rapidez visual, escuadras instantáneas y portabilidad.",
+      "Elige un nivel láser rotativo con receptor y mira topográfica si te dedicas a albañilería exterior, jardinería, excavaciones, pavimentación de naves, hormigón impreso o replanteo de estructuras a larga distancia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un nivel rotativo dentro de una casa para poner pladur?",
+      "answer": "Técnicamente puedes pasar un nivel horizontal, pero es lento, pesado y no te dará las dos líneas verticales simultáneas para aplomar y escuadrar tabiques. Para pladur es muy superior un láser 3D de 12 líneas."
+    },
+    {
+      "question": "¿Los niveles rotativos también existen en láser verde?",
+      "answer": "Sí, existen rotativos con diodo verde para naves interiores muy luminosas, aunque en exteriores a más de 30 metros da igual el color del haz porque trabajarás siempre guiado por los pitidos del receptor electrónico."
+    },
+    {
+      "question": "¿Qué rosca de trípode usa cada tipo de nivel?",
+      "answer": "Los láseres de líneas 360° suelen incluir doble rosca de 1/4\" y 5/8\", mientras que los niveles rotativos utilizan prácticamente siempre rosca pesada de 5/8\" compatible con trípodes topográficos de obra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 270,
+  "slug": "como-comprobar-escuadra-90-grados-planos-verticales-laser-3d",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Cómo Comprobar si los Dos Planos Verticales de tu Láser Forman 90°",
+  "metaDescription": "Test de precisión en suelo con tres marcas a 5 metros para detectar errores de ortogonalidad antes de replantear tabiques o suelos.",
+  "primaryKeyword": "como comprobar escuadra 90 grados nivel laser 3d",
+  "secondaryKeywords": [
+    "como comprobar escuadra 90 grados nivel laser 3d guia",
+    "como comprobar escuadra 90 grados nivel laser 3d trucos obra",
+    "como comprobar escuadra 90 grados nivel laser 3d paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como comprobar escuadra 90 grados nivel laser 3d con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar B03CG",
+    "Bosch GLL 3-80 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Calibración y Ortogonalidad",
+    "range": "Test en espacio de 10 m × 5 m",
+    "precision": "Tolerancia ≤ ±2 a 3 mm / 10 m",
+    "beamType": "Niveles 3D (3×360°)",
+    "powerSource": "Método geométrico de 3 puntos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si los dos planos verticales de un nivel láser 3D forman exactamente 90° entre sí, coloca el láser en el centro de una sala de al menos 10 metros de largo, marca el cruce en el suelo (O) y dos puntos opuestos sobre una línea vertical (A y B a 5 m cada uno). Gira el láser 90° para alinear la segunda línea vertical con O y A, y mide la desviación respecto a B: si la diferencia supera el doble de la tolerancia del fabricante (unos 3–4 mm a 5 m), el equipo está descalibrado en escuadra.",
+  "sections": [
+    {
+      "id": "por-que-importa-comprobar-ortogonalidad",
+      "heading": "Por qué comprobar la escuadra de 90° antes de replantear pladur o suelo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios comprueba únicamente si la línea horizontal de su nivel láser está nivelada, olvidando que en un nivel 3×360° existen dos torretas verticales independientes que deben cruzarse formando un ángulo recto exacto de 90 grados.",
+        "Un pequeño golpe en la caja de herramientas o un cambio brusco de temperatura puede desplazar uno de los prismas internos apenas medio milímetro. A dos metros de distancia es imperceptible, pero al arrancar un tabique de pladur de 8 metros o al colocar baldosas rectificadas de gran formato, esa desviación genera cuñas triangulares muy visibles en los remates."
+      ],
+      "callout": {
+        "label": "Frecuencia recomendada",
+        "text": "Realiza este test de escuadra siempre que recibas un nivel 3D nuevo, después de cualquier caída o golpe fuerte y antes de empezar un solado completo o una tabiquería larga."
+      }
+    },
+    {
+      "id": "metodo-paso-a-paso-tres-marcas",
+      "heading": "Método de verificación paso a paso en suelo (test de 5 metros)",
+      "level": 2,
+      "paragraphs": [
+        "Solo necesitas una habitación diáfana o un pasillo ancho de unos 10 metros de largo por 5 metros de ancho, cinta de carrocero para no ensuciar el pavimento, un lápiz fino y una regla o flexómetro milimetrado."
+      ],
+      "bullets": [
+        "Paso 1 — Marca el centro (Punto O) y la primera recta (A–B): coloca el nivel láser 3D en el suelo, en el centro de la estancia, con ambos planos verticales encendidos. Marca con lápiz sobre cinta de carrocero el punto de cruce exacto bajo el equipo (O) y dos puntos opuestos sobre la primera línea vertical (V1): el punto A a 5 metros hacia un lado y el punto B a 5 metros hacia el lado contrario. En la línea perpendicular (V2), marca un punto C a 5 metros de distancia.",
+        "Paso 2 — Gira el láser 90° exactos: sin desplazar el centro del cruce respecto al punto O, rota el nivel láser 90 grados sobre su eje hasta que la primera línea vertical (V1) pase exactamente por encima del punto C.",
+        "Paso 3 — Compara la segunda línea (V2) con B: observa dónde cae ahora la línea V2 respecto al punto B que marcaste al principio. Para mayor precisión, mide la distancia lateral en milímetros entre el centro de la línea V2 y la marca B."
+      ]
+    },
+    {
+      "id": "tabla-interpretacion-tolerancias",
+      "heading": "Cómo interpretar la desviación en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Al girar el equipo 90 grados y comparar el mismo ángulo en sentidos opuestos, cualquier error de ortogonalidad real queda duplicado en la lectura final. Por eso debes dividir entre dos la separación medida en el punto B para conocer el error real de tu nivel láser."
+      ],
+      "table": {
+        "caption": "Interpretación de resultados del test de escuadra a 5 m de radio (10 m totales)",
+        "headers": [
+          "Desviación medida en B (a 5 m)",
+          "Error real a 5 m",
+          "Estado del nivel láser 3D"
+        ],
+        "rows": [
+          [
+            "0 a 2 mm",
+            "0 a 1,0 mm (≤0,2 mm/m)",
+            "Óptimo — Escuadra perfecta para alicatado y carpintería fina"
+          ],
+          [
+            "2,5 a 4 mm",
+            "1,25 a 2,0 mm (≤0,4 mm/m)",
+            "Aceptable — Dentro de tolerancia estándar de obra (±3 mm/10 m)"
+          ],
+          [
+            "5 a 8 mm",
+            "2,5 a 4,0 mm",
+            "Desviación apreciable — Requiere recalibración si haces solados largos"
+          ],
+          [
+            "Más de 8 mm",
+            "> 4,0 mm",
+            "Descalibrado — No apto para escuadras; enviar a SAT o tramitar garantía"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativa-triangulo-3-4-5",
+      "heading": "Alternativa rápida en obra: comprobación por triángulo 3-4-5",
+      "level": 2,
+      "paragraphs": [
+        "Si estás en una obra con poco espacio diáfano y no dispones de 10 metros en línea recta, puedes comprobar la escuadra proyectando los dos planos verticales en un rincón libre y aplicando el teorema de Pitágoras (triángulo 3-4-5):",
+        "Mide exactamente 3 metros desde el cruce central sobre la línea V1 y haz una marca. Mide 4 metros desde el cruce sobre la línea V2 y haz otra marca. Con una cinta métrica o un distanciómetro láser, mide la diagonal entre ambas marcas: si el láser forma 90 grados exactos, la diagonal debe medir exactamente 5,000 metros (con una tolerancia máxima de ±2 mm)."
+      ]
+    },
+    {
+      "id": "niveles-3d-con-mayor-estabilidad-de-escuadra",
+      "heading": "Niveles láser 3D fiables para trabajos de escuadra",
+      "level": 2,
+      "paragraphs": [
+        "Un buen chasis de aluminio o base magnética con ajuste fino facilita muchísimo mantener el cruce sobre el punto O durante el replanteo. Estos dos modelos destacan por la estabilidad de sus torretas verticales."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Máxima Fiabilidad",
+      "bestFor": "Soladores, pladuristas y jefes de obra que exigen precisión certificada",
+      "rangeSpec": "30 m (120 m receptor)",
+      "precisionSpec": "±2,0 mm / 10 m",
+      "beamSpec": "3 planos verdes 360° (515 nm)",
+      "powerSpec": "Batería Li-Ion 12V o 4× AA",
+      "priceRange": "430–510 €/$",
+      "keySpecs": [
+        "Sistema CAL Guard de detección de golpes",
+        "Precisión ±0,2 mm/m",
+        "Soporte BM 1 con ajuste fino"
+      ],
+      "pros": [
+        "Tolerancia estricta de ±2 mm a 10 metros, superior a la media",
+        "Avisa mediante LED si ha sufrido una caída o cambio térmico severo"
+      ],
+      "cons": [
+        "Precio profesional elevado",
+        "El soporte BM 1 o trípode se adquiere aparte según el kit"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es uno de los niveles 3×360° más estables en ortogonalidad del mercado gracias a su tolerancia de ±0,2 mm/m y a la supervisión electrónica CAL Guard, que registra impactos y te recuerda verificar la calibración antes de replantear.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser Level"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "Mejor Calidad-Precio 3D",
+      "bestFor": "Autónomos, reformas de baños/cocinas y tabiquería seca",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±3,0 mm / 10 m",
+      "beamSpec": "3 planos verdes 360° (Osram 515 nm)",
+      "powerSpec": "Batería Li-Ion USB-C (5200 mAh)",
+      "priceRange": "155–195 €/$",
+      "keySpecs": [
+        "Diodos Osram verdes brillantes",
+        "Incluye base magnética pivotante",
+        "Carga directa por USB-C"
+      ],
+      "pros": [
+        "Excelente relación prestaciones/precio con tres planos completos",
+        "Base magnética incluida con roscas 1/4\" y 5/8\""
+      ],
+      "cons": [
+        "Tolerancia algo más abierta (±3 mm/10 m) que el Bosch",
+        "Conviene comprobar la escuadra al recibirlo para mayor tranquilidad"
+      ],
+      "analysis": "El Huepar B03CG democratiza los tres planos verdes de 360° con diodos Osram y batería recargable por USB-C. Incluye una base magnética pivotante muy práctica para alinear el cruce sobre la marca O durante el test de escuadra.",
+      "queryES": "Huepar B03CG nivel laser 3x360",
+      "queryUS": "Huepar B03CG 360 Green Laser Level"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede recalibrar en casa la escuadra de 90° de un nivel láser 3D?",
+      "answer": "En la gran mayoría de niveles modernos los tornillos de ajuste de las torretas vienen sellados con laca bajo la carcasa. Si está en garantía, no lo abras y solicita sustitución o calibración oficial; abrirlo anula la garantía y puede desajustar el péndulo horizontal."
+    },
+    {
+      "question": "¿Afecta el trípode al resultado del test de 90 grados?",
+      "answer": "Sí, si el trípode tiene holgura en la rótula puede desplazar el centro O al girar el equipo. Por eso se recomienda apoyar el nivel directamente en un suelo plano o usar una base rotatoria con eje centrado."
+    },
+    {
+      "question": "¿Cuánta desviación es aceptable para alicatar un baño?",
+      "answer": "En un baño estándar de 2 a 3 metros de lado, una desviación de hasta 1,5 mm a 5 metros (3 mm en el test) es prácticamente imperceptible y queda absorbida por la junta de colocación."
+    },
+    {
+      "question": "¿Por qué hay que girar el láser 90° y no 180° en este test?",
+      "answer": "Girar 180° sirve para comprobar la rectitud o nivelación de un mismo plano horizontal, pero para verificar que dos planos distintos (V1 y V2) son perpendiculares entre sí debes intercambiarlos girando 90°."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

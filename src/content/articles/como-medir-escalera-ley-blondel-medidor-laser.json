@@ -1,0 +1,154 @@
+{
+  "id": 82,
+  "slug": "como-medir-escalera-ley-blondel-medidor-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Medir una Escalera (Huella, Contrahuella y Pendiente)",
+  "metaDescription": "Aplica la Ley de Blondel (2C + H = 63 cm) midiendo altura libre, desarrollo y cabezada con distanciómetro e inclinómetro láser.",
+  "primaryKeyword": "como medir una escalera con medidor laser",
+  "secondaryKeywords": [
+    "como medir una escalera con medidor laser guia",
+    "como medir una escalera con medidor laser trucos obra",
+    "como medir una escalera con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir una escalera con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Leica DISTO X3"
+  ],
+  "laserSpecBadge": {
+    "category": "Replanteo de Escaleras y Pendientes",
+    "range": "0,05 – 50 m (interior/obra)",
+    "precision": "±1,5 mm lineal / ±0,2° angular",
+    "beamType": "Distanciómetro + Inclinómetro 360°",
+    "powerSource": "Guía técnica de cálculo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir una escalera con medidor láser debes tomar la altura total de piso acabado a piso acabado (desnivel vertical), el desarrollo horizontal disponible en el hueco y la altura libre de cabezada bajo el forjado superior. Con esos tres datos aplicas la Ley de Blondel (2 contrahuellas + 1 huella = 62 a 64 cm) para calcular el número exacto de peldaños cómodos y verificar la pendiente con el inclinómetro del láser.",
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Ideal para Replanteo de Escaleras",
+      "bestFor": "Carpinteros, herreros y constructores que calculan pendientes y zancas",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm / ±0,2°",
+      "beamSpec": "Láser Verde 515 nm + Inclinómetro",
+      "powerSpec": "2× AA o Li-Ion BA 3.7V",
+      "priceRange": "155–185 €/$",
+      "keySpecs": ["Inclinómetro 360°", "Medición indirecta de altura", "IP65"],
+      "pros": ["El punto verde se ve con claridad en huecos de escalera mal iluminados", "Permite medir la pendiente exacta de la zanca en grados o porcentaje"],
+      "cons": ["Carece de pestaña trasera abatible para apoyar en aristas de peldaño", "Bluetooth opcional si prefieres libreta"],
+      "analysis": "Su inclinómetro digital de 360° integrado facilita comprobar en segundos si la inclinación real de una escalera ya construida cae dentro del rango ergonómico (30° a 37°) y permite proyectar cotas de suelo a techo sin ayuda.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Leica DISTO X3",
+      "badge": "Máxima Precisión en Aristas",
+      "bestFor": "Fabricantes de escaleras metálicas, de madera y barandillas a medida",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm / ±0,2°",
+      "beamSpec": "Láser Rojo 635 nm + Smart Room",
+      "powerSpec": "2× AA",
+      "priceRange": "320–380 €/$",
+      "keySpecs": ["Pieza final desplegable inteligente", "IP65", "Cálculo de altura y pendiente P2P opcional"],
+      "pros": ["La pestaña trasera automática permite medir desde el borde exacto de cada huella", "Precisión de ±1,0 mm certificada"],
+      "cons": ["Precio superior", "Haz rojo menos llamativo en exteriores muy soleados"],
+      "analysis": "Para medir peldaños existentes o tomar diagonales entre rellanos sin errores de apoyo, la pieza final desplegable del DISTO X3 detecta automáticamente el cambio de origen y garantiza exactitud milimétrica en cantos y esquinas.",
+      "queryES": "Leica DISTO X3 medidor laser",
+      "queryUS": "Leica DISTO X3 Laser Distance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tres-medidas-criticas-con-distanciometro-laser",
+      "heading": "Las 3 medidas críticas antes de dibujar un solo peldaño",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más costosos al diseñar o reformar una escalera es medir sobre el hormigón en bruto sin descontar el recrecido de mortero ni el pavimento final. Con el distanciómetro láser configurado en referencia trasera (base apoyada en el suelo), debes obtener primero la altura total a salvar: apoya el equipo en el arranque inferior y apunta verticalmente hacia el forjado superior, o si el hueco está abierto, apunta al techo de la planta alta y resta el espesor exacto del forjado medido en el canto del hueco.",
+        "La segunda medida es el desarrollo horizontal total, desde la línea de arranque del primer peldaño hasta el frente del desembarco superior. Si hay tabiques irregulares, usa la función de medición continua (mínimo) para asegurar la perpendicularidad real. La tercera medida, a menudo olvidada, es la cabezada: la distancia vertical libre desde el borde del peldaño situado justo bajo la arista del forjado superior hasta ese techo, que nunca debe bajar de 210 cm (200 cm en reformas muy justas según normativa local)."
+      ],
+      "bullets": [
+        "Altura total (H_total): siempre de cota de pavimento terminado inferior a cota de pavimento terminado superior.",
+        "Desarrollo (D_total): longitud horizontal real disponible descontando puertas de paso o radiadores.",
+        "Cabezada mínima: comprueba verticalmente en el punto más desfavorable del hueco del forjado."
+      ]
+    },
+    {
+      "id": "aplicar-ley-de-blondel-paso-a-paso",
+      "heading": "Cómo aplicar la Ley de Blondel (2C + H = 63 cm)",
+      "level": 2,
+      "paragraphs": [
+        "El arquitecto francés François Blondel estableció en el siglo XVII la relación antropométrica que sigue rigiendo los códigos técnicos actuales: al subir una escalera, el esfuerzo vertical equivale aproximadamente al doble que el avance horizontal. Por eso, la suma de dos contrahuellas (C) más una huella (H) debe situarse entre 62 y 64 cm, siendo 63 cm el valor óptimo.",
+        "Supongamos que con tu medidor láser obtienes una altura total de piso a piso de 288 cm. Divides 288 entre una contrahuella ideal de 18 cm, lo que da exactamente 16 contrahuellas (15 huellas, ya que el último paso desembarca en la planta superior). Aplicando Blondel: 63 − (2 × 18) = 27 cm de huella. Multiplica 15 huellas por 27 cm y sabrás al instante que necesitas un desarrollo horizontal mínimo de 405 cm para una escalera cómoda y reglamentaria."
+      ],
+      "table": {
+        "caption": "Combinaciones ergonómicas según la Ley de Blondel (2C + H = 62–64 cm)",
+        "headers": ["Tipo de escalera", "Contrahuella (C)", "Huella (H)", "Resultado 2C + H", "Pendiente aproximada"],
+        "rows": [
+          ["Pública / Exterior suave", "16,0 cm", "30,0 – 31,0 cm", "62,0 – 63,0 cm", "28° (muy cómoda)"],
+          ["Vivienda estándar óptima", "17,5 cm", "28,0 cm", "63,0 cm", "32° (equilibrio ideal)"],
+          ["Vivienda compacta", "18,5 cm", "26,0 cm", "63,0 cm", "35,4° (límite habitual)"],
+          ["Acceso secundario / Altillo", "20,0 cm", "23,0 cm", "63,0 cm", "41° (empinada)"]
+        ]
+      }
+    },
+    {
+      "id": "medir-pendiente-y-comprobar-escalera-existente",
+      "heading": "Cómo comprobar la pendiente y regularidad de una escalera ya construida",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a revestir una escalera de hormigón existente con peldaños de madera, microcemento o gres porcelánico, nunca asumas que todos los escalones miden lo mismo. Los albañiles a menudo absorben errores de nivel en el primer o último peldaño. Utiliza el láser apoyando un listón recto sobre las narices de tres o cuatro peldaños consecutivos y coloca encima el inclinómetro del medidor: una escalera residencial cómoda debe marcar entre 30° y 36°.",
+        "Para medir cada huella existente sin error de redondeo en el canto, usa un medidor con pestaña trasera o apoya una escuadra metálica contra la contrahuella y dispara el láser hacia el borde frontal. Anota todas las contrahuellas de abajo arriba; si detectas diferencias superiores a 5 mm entre peldaños, conviene regularizar con mortero autonivelante antes de colocar el revestimiento definitivo."
+      ],
+      "callout": {
+        "label": "Cuidado con el primer y último escalón",
+        "text": "Si colocas suelo laminado de 10 mm en la planta baja pero gres de 15 mm con cemento cola en la planta superior, la primera contrahuella perderá 10 mm y la última ganará 15 mm. Recalcula siempre las alturas sobre cotas terminadas."
+      }
+    },
+    {
+      "id": "truco-pitagoras-para-zancas-y-barandillas",
+      "heading": "Medición de zancas y pasamanos con inclinómetro o Pitágoras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando encargas una zanca metálica o un pasamanos de acero inoxidable a taller, necesitas la longitud inclinada real (la hipotenusa) y el ángulo exacto de corte a inglete en los extremos. Muchos distanciómetros modernos permiten medir la hipotenusa directamente con un solo disparo si disponen de inclinómetro 360°: al apuntar desde el arranque hasta la arista del desembarco, la pantalla muestra simultáneamente la distancia inclinada, la altura vertical, la proyección horizontal y el ángulo en grados.",
+        "Si tu medidor no tiene inclinómetro, usa la función de Pitágoras simple apoyando el equipo en el suelo y disparando primero horizontalmente al frente del desembarco y luego en diagonal al borde superior, aunque la precisión angular será menor que la de un sensor de inclinación dedicado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas huellas tiene una escalera respecto al número de contrahuellas?",
+      "answer": "Siempre hay una huella menos que contrahuellas (N − 1), porque la última contrahuella te sitúa directamente sobre el pavimento de la planta superior, que actúa como última superficie de pisada."
+    },
+    {
+      "question": "¿Cuál es la contrahuella máxima recomendada en una vivienda?",
+      "answer": "En la mayoría de normativas de edificación residencial (como el CTE en España), la contrahuella máxima para uso general en viviendas es de 18,5 cm (hasta 20 cm en escaleras de uso restringido), con una huella mínima de 28 cm en zonas comunes."
+    },
+    {
+      "question": "¿Cómo mido la cabezada si aún no están puestos los peldaños?",
+      "answer": "Dibuja la línea inclinada teórica de la pendiente sobre la pared lateral o calcula a qué distancia horizontal coincide el borde del forjado superior. Resta la altura acumulada de los peldaños hasta ese punto respecto a la altura del techo medida con el láser."
+    },
+    {
+      "question": "¿Sirve cualquier medidor láser para medir escaleras?",
+      "answer": "Cualquier distanciómetro mide la altura y el desarrollo, pero para medir escaleras con comodidad es muy recomendable que incluya inclinómetro digital de 360° (para obtener ángulos de zanca y barandillas) y referencia trasera y delantera seleccionable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

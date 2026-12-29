@@ -1,0 +1,166 @@
+{
+  "id": 142,
+  "slug": "como-usar-soporte-magnetico-microajuste-perfileria-pladur",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Cómo Usar un Soporte Magnético con Microajuste en Perfiles Pladur",
+  "metaDescription": "Saca partido a los tornillos micrométricos X/Y/Z y la pinza trasera para calcar la línea láser exactamente sobre una marca de lápiz.",
+  "primaryKeyword": "como usar soporte magnetico nivel laser en perfiles pladur",
+  "secondaryKeywords": [
+    "como usar soporte magnetico nivel laser en perfiles pladur guia",
+    "como usar soporte magnetico nivel laser en perfiles pladur trucos obra",
+    "como usar soporte magnetico nivel laser en perfiles pladur paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como usar soporte magnetico nivel laser en perfiles pladur con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar PV10+",
+    "Bosch RM 10"
+  ],
+  "laserSpecBadge": {
+    "category": "Soportes y Fijación de Obra",
+    "range": "Microajuste 4 ejes (X/Y/Z + Giro)",
+    "precision": "Ajuste submilimétrico (< 0,5 mm)",
+    "beamType": "Rosca 1/4\" y 5/8\"",
+    "powerSource": "Imanes N52 + Pinza trasera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar un soporte magnético con microajuste en perfilería de pladur, imanta la base sobre el montante vertical o el angular del techo (reforzando con la pinza trasera si el acero es fino de 0,5 mm), acerca el nivel láser a 1-2 cm de la marca de lápiz y utiliza exclusivamente las perillas micrométricas de altura (Z), desplazamiento lateral (X/Y) y rotación fina para clavar el haz sobre el trazo sin deslizar los imanes ni desnivelar el péndulo.",
+  "products": [
+    {
+      "name": "Huepar PV10+",
+      "badge": "El Más Completo 4 Ejes",
+      "bestFor": "Montadores de pladur y techos registrables que necesitan microajuste en altura, profundidad, lateral y giro 360° más pinza para angulares",
+      "rangeSpec": "Recorrido vertical 9 cm",
+      "precisionSpec": "Ajuste fino X / Y / Z / 360°",
+      "beamSpec": "Rosca 1/4\" + Adaptador 5/8\"",
+      "powerSpec": "Imanes N52 + Pinza trasera",
+      "priceRange": "28–38 €/$",
+      "keySpecs": ["4 diales micrométricos", "Pinza para techo incluida", "Bloqueo de altura", "Ranura para tornillo"],
+      "pros": [
+        "Permite mover el láser adelante/atrás e izquierda/derecha sin despegar el imán del montante",
+        "Incluye pinza trasera con pletina de acero que evita resbalones en perfiles galvanizados finos",
+        "Trae adaptador específico para colgar directamente de angulares de techo registrable"
+      ],
+      "cons": [
+        "Algo más pesado y voluminoso que un soporte en L básico",
+        "Con niveles láser muy pesados de 4×360° conviene apretar bien el tornillo de bloqueo vertical"
+      ],
+      "analysis": "El Huepar PV10+ es el soporte multifunción más versátil de Amazon para trabajar sobre acero galvanizado. Su gran ventaja frente a las escuadras simples es que incorpora cuatro reguladores independientes: altura vertical de hasta 9 cm, desplazamiento frontal, desplazamiento lateral y rotación fina de 360°. Además, su pinza trasera muerde directamente el perfil cuando la chapa del montante es demasiado delgada para sujetar un nivel pesado solo por magnetismo.",
+      "queryES": "Huepar PV10+ soporte magnetico",
+      "queryUS": "Huepar PV10+ Fine-tuning Magnetic Bracket"
+    },
+    {
+      "name": "Bosch RM 10",
+      "badge": "Compacto Profesional",
+      "bestFor": "Usuarios de Bosch GLL 2-15 G o GLL 3-80 que buscan un soporte rápido, robusto y con ajuste fino de altura",
+      "rangeSpec": "Deslizamiento vertical preciso",
+      "precisionSpec": "Perilla de altura + giro sobre eje",
+      "beamSpec": "Carril deslizante Bosch + 1/4\"",
+      "powerSpec": "Imanes extra fuertes",
+      "priceRange": "35–48 €/$",
+      "keySpecs": ["Imanes de alta retención", "Ajuste fino de altura", "Compatible DK 10", "IP64 entorno obra"],
+      "pros": [
+        "Imanes muy potentes con goma antideslizante para no resbalar en montantes verticales",
+        "Mecanismo de cremallera muy suave y sin holguras al girar la perilla",
+        "Se acopla por carril rápido a varios niveles Bosch Professional"
+      ],
+      "cons": [
+        "No tiene microajuste lateral X/Y independiente como el Huepar PV10+",
+        "La pinza de techo (DK 10) suele venderse por separado según el kit"
+      ],
+      "analysis": "El Bosch RM 10 apuesta por la simplicidad y la rigidez mecánica. Aunque no dispone de carros micrométricos en los ejes X e Y, su cremallera vertical es muy precisa y sus imanes con superficie de fricción aguantan sin deslizarse incluso en perfiles de pladur de 46 mm o 70 mm ligeramente empolvados.",
+      "queryES": "Bosch Professional RM 10 soporte",
+      "queryUS": "Bosch RM 10 Rotating Magnetic Mount"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-imanes-solos-resbalan-en-pladur",
+      "heading": "Por qué los imanes simples resbalan en perfilería de pladur y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "La perfilería estándar de cartón yeso (montantes de 46, 70 o 90 mm y maestras de techo) suele fabricarse en chapa de acero galvanizado de apenas 0,5 a 0,6 mm de espesor. A diferencia de una viga IPN maciza de 8 mm, una chapa tan fina satura rápidamente el flujo magnético de los imanes de neodimio, reduciendo la fuerza de agarre real a menos de la mitad.",
+        "Si a eso sumas el polvo de yeso en el perfil y el peso de un nivel láser 3×360° con batería de litio (entre 700 y 950 gramos), es habitual que un soporte magnético barato se deslice lentamente hacia abajo o caiga al suelo al vibrar el taladro. Por eso es fundamental limpiar el polvo del perfil antes de imantar y utilizar la pinza trasera de mordaza siempre que trabajes en altura."
+      ],
+      "callout": {
+        "label": "Seguridad en obra",
+        "text": "Si vas a colgar un nivel láser 3×360° a más de 2 metros de altura sobre un montante fino de 0,5 mm, nunca confíes únicamente en el imán: cierra siempre la pinza trasera o pasa una correa/brida por el ojal superior del soporte."
+      }
+    },
+    {
+      "id": "funcion-de-cada-tornillo-micrometrico",
+      "heading": "Para qué sirve cada eje del soporte con microajuste (X, Y, Z y rotación)",
+      "level": 2,
+      "paragraphs": [
+        "Quien intenta clavar una línea láser sobre una marca de lápiz moviendo el soporte con la mano acaba desesperado: cuando sueltas el imán, la línea se desplaza 3 milímetros. Los tornillos micrométricos eliminan ese problema aislando cada movimiento en un eje independiente.",
+        "Primero fija el soporte a mano dejándolo en un margen aproximado de 1 o 2 centímetros respecto a tu cota o plomo. Una vez que el péndulo del láser se haya estabilizado, utiliza exclusivamente las perillas de ajuste fino para llevar el haz al centro exacto del trazo."
+      ],
+      "table": {
+        "caption": "Guía de uso de los 4 ejes de microajuste en un soporte tipo Huepar PV10+",
+        "headers": ["Eje / Perilla", "Movimiento que realiza", "Aplicación práctica en Pladur / Alicatado", "Truco de uso"],
+        "rows": [
+          ["Eje Z (Vertical)", "Sube y baja la plataforma 5–9 cm", "Calcar la línea horizontal a una cota de metro o a la altura del angular de techo", "Aprieta el freno lateral tras ajustar para que no ceda por peso"],
+          ["Eje X (Lateral)", "Desplaza el láser a izquierda o derecha", "Alinear la línea vertical con el eje de un tabique o una puerta", "Útil cuando el montante de apoyo no está alineado con el eje"],
+          ["Eje Y (Profundidad)", "Acerca o aleja el láser del perfil", "Separar la línea vertical exactamente 46 mm o 70 mm de la pared", "Permite replantear trasdosados autoportantes sin medir con flexómetro"],
+          ["Rotación fina (360°)", "Gira el láser suavemente sobre su eje", "Llevar la línea vertical a una marca lejana a 8–10 metros sin golpear el equipo", "A 10 metros, 1 mm de giro en el soporte mueve varios cm la línea"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-trasdosado-y-tabiqueria",
+      "heading": "Paso a paso: cómo replantear un trasdosado o tabique sin flexómetro",
+      "level": 2,
+      "paragraphs": [
+        "Una de las maniobras más rápidas en pladur consiste en utilizar el eje Y (profundidad) o la base del soporte magnético para desplazar el plano láser vertical a la distancia exacta de la cara vista del perfil.",
+        "Coloca un trozo de canal o montante fijado provisionalmente en una esquina. Imanta el soporte sobre el ala del perfil, proyecta el plano vertical paralelo a la pared existente y ajusta la perilla de profundidad hasta que el haz roce el canto del perfil en ambos extremos de la habitación. De este modo, todo el tabique quedará perfectamente alineado y a plomo sin tener que ir tirando medidas desde la pared vieja (que casi siempre está desplomada o con panza)."
+      ],
+      "bullets": [
+        "1. Limpia el perfil galvanizado con un guante seco para quitar la película de aceite de fábrica o polvo de obra.",
+        "2. Fija el soporte con imanes + pinza en el punto de partida y enciende el láser en modo autonivelante.",
+        "3. Centra aproximadamente el haz y espera 3 segundos a que el péndulo deje de oscilar.",
+        "4. Ajusta primero la altura (Z) o la profundidad (Y) y termina siempre con la rotación fina (360°) mirando el extremo más lejano de la pared.",
+        "5. Bloquea las perillas que tengan tornillo de freno antes de empezar a atornillar cerca del soporte."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-con-soportes-magneticos",
+      "heading": "Tres errores habituales que arruinan la precisión del soporte",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es colocar el soporte sobre un montante que todavía no está arriostrado o que vibra cuando el compañero atornilla placas en el otro extremo del tabique. Cada vibración hace oscilar el péndulo del nivel láser y te obliga a esperar varios segundos.",
+        "El segundo fallo es usar la rosca de 1/4\" del soporte sin comprobar que el nivel láser tiene su centro de gravedad bien apoyado: si el aparato pesa más de 800 g y queda muy volado hacia adelante al extender el eje Y, el plástico del soporte puede flexar ligeramente 1 o 2 milímetros. Por último, evita imantar el soporte directamente sobre cajas de mecanismos metálicas o conductos eléctricos energizados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un soporte magnético en perfiles de madera o aluminio?",
+      "answer": "Los imanes no se adhieren a madera ni aluminio. Para esos materiales debes usar un soporte que incluya pinza trasera de mordaza (como el Huepar PV10+) o fijarlo mediante la ranura trasera de ojo de cerradura a un tornillo provisional en la pared."
+    },
+    {
+      "question": "¿Qué rosca llevan los soportes magnéticos de niveles láser?",
+      "answer": "La inmensa mayoría utiliza rosca macho de 1/4\"-20 para acoplarse al nivel láser y roscas hembra inferiores de 1/4\" y 5/8\" para poder montar todo el conjunto encima de un trípode convencional."
+    },
+    {
+      "question": "¿Cuántos kilos soporta un buen soporte magnético sobre chapa de pladur?",
+      "answer": "Sobre acero grueso (vigas IPN) aguantan 3 o 4 kg sin problema, pero sobre chapa fina de pladur de 0,5 mm la retención magnética real ronda 1 a 1,5 kg como máximo. Si tu nivel pesa cerca de 1 kg, usa siempre la pinza de seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": 119,
+  "slug": "tripodes-obra-pesada-rosca-5-8-manivela",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Trípodes de Obra Pesada Rosca 5/8\" con Columna de Manivela",
+  "metaDescription": "Trípodes de aluminio reforzado con patas de punta metálica para niveles láser rotativos y exteriores con viento.",
+  "primaryKeyword": "tripodes obra pesada rosca 5/8",
+  "secondaryKeywords": [
+    "tripodes obra pesada rosca 5/8 amazon",
+    "tripodes obra pesada rosca 5/8 precio",
+    "tripodes obra pesada rosca 5/8 comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en tripodes obra pesada rosca 5/8 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch BT 170 HD",
+    "Bosch BT 300 HD",
+    "Leica TRI 200",
+    "Huepar TPD16"
+  ],
+  "laserSpecBadge": {
+    "category": "Trípodes de Obra Pesada 5/8\"",
+    "range": "Altura de trabajo 0,97 a 2,95 m",
+    "precision": "Estabilidad ante viento y vibración",
+    "beamType": "Rosca topográfica 5/8\"-11",
+    "powerSource": "Columna de manivela / Abrazadera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un trípode de obra pesada con rosca 5/8\" y columna de manivela garantiza que un nivel láser rotativo o un 360° pesado no vibre con el viento ni pierda la cota al ajustar la altura. El Bosch BT 300 HD lidera en altura (2,95 m) y columna de cremallera, mientras el Leica TRI 200 destaca en rigidez torsional y el Huepar TPD16 ofrece la mejor alternativa económica.",
+  "comparisonTable": {
+    "caption": "Comparativa de trípodes de aluminio reforzado con rosca 5/8\" para obra exterior",
+    "headers": [
+      "Modelo",
+      "Altura trabajo",
+      "Columna / Ajuste",
+      "Rosca / Patas",
+      "Peso / Uso ideal"
+    ],
+    "rows": [
+      [
+        "Bosch BT 300 HD",
+        "122 – 295 cm",
+        "Manivela (cremallera)",
+        "5/8\" · Puntas metálicas",
+        "7,2 kg · Rotativos y techos altos"
+      ],
+      [
+        "Bosch BT 170 HD",
+        "107 – 165 cm",
+        "Base fija (sin manivela)",
+        "5/8\" · Puntas metálicas",
+        "5,5 kg · Obra civil y zanjas"
+      ],
+      [
+        "Leica TRI 200",
+        "75 – 115 cm (+ adapt.)",
+        "Manivela de precisión",
+        "5/8\" (con adapt.) · Aluminio",
+        "3,5 kg · Estación / Rotativo"
+      ],
+      [
+        "Huepar TPD16",
+        "55 – 165 cm",
+        "Manivela con burbuja",
+        "5/8\" (incl. 1/4\") · Goma/Punta",
+        "2,6 kg · 360° y rotativos ligeros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch BT 300 HD",
+      "badge": "El Más Completo (2,95 m)",
+      "bestFor": "Rotativos, niveles 360° y trabajo en naves o falsos techos por encima de obstáculos",
+      "rangeSpec": "122 a 295 cm",
+      "precisionSpec": "Columna de manivela milimétrica",
+      "beamSpec": "Rosca macho 5/8\"-11",
+      "powerSpec": "Aluminio reforzado + puntas de acero",
+      "priceRange": "155–195 €/$",
+      "keySpecs": [
+        "Altura máxima de casi 3 metros",
+        "Columna telescópica con manivela y bloqueo",
+        "Doble fijación rápida y nivel de burbuja"
+      ],
+      "pros": [
+        "Supera muros, camiones o acopios de material sin perder visibilidad",
+        "Columna de cremallera muy estable incluso con rotativos de 3 kg",
+        "Puntas metálicas de hincado para tierra y grava"
+      ],
+      "cons": [
+        "Peso de 7,2 kg que exige algo de esfuerzo en desplazamientos largos",
+        "Altura mínima de 122 cm algo alta para cotas bajas"
+      ],
+      "analysis": "El Bosch BT 300 HD es la referencia indiscutible cuando necesitas unir dos mundos: la robustez física de un trípode topográfico de obra pesada y la precisión milimétrica de una columna elevadora con manivela. Con sus 7,2 kg de aluminio de pared gruesa y 2,95 metros de altura máxima, permite colocar un nivel rotativo por encima de vallas, maquinaria o tabiques a media altura. El sistema de cremallera sube y baja con suavidad sin holguras laterales y dispone de tornillo de bloqueo para que el peso del láser no haga descender la columna con las vibraciones de la obra. Es la compra definitiva para cuadrillas de construcción que alternan exteriores con naves industriales.",
+      "queryES": "Bosch Professional BT 300 HD",
+      "queryUS": "Bosch BT300HD Elevator Tripod"
+    },
+    {
+      "name": "Bosch BT 170 HD",
+      "badge": "Tanque de Obra Civil",
+      "bestFor": "Niveles láser rotativos pesados en exteriores con viento fuerte y terreno irregular",
+      "rangeSpec": "107 a 165 cm",
+      "precisionSpec": "Cabezal plano sin holguras",
+      "beamSpec": "Rosca macho 5/8\"-11",
+      "powerSpec": "Aluminio HD con cierres Quick-Clamp",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Cierres rápidos de leva metálica",
+        "Correa de transporte integrada",
+        "Puntas de acero con estribo para pisar"
+      ],
+      "pros": [
+        "Rigidez extrema frente a ráfagas de viento al carecer de columna central",
+        "Cierres rápidos muy cómodos incluso con guantes de obra",
+        "Precio muy contenido para su durabilidad"
+      ],
+      "cons": [
+        "No tiene columna de manivela: ajustar la altura exacta requiere mover la mira o las patas",
+        "Altura máxima limitada a 1,65 m"
+      ],
+      "analysis": "Si vas a trabajar exclusivamente con un nivel rotativo y una mira telescópica en movimiento de tierras, el Bosch BT 170 HD suele ser mejor herramienta que un trípode con columna elevadora. ¿Por qué? Al prescindir de mástil central, el láser apoya directamente sobre la meseta triangular de aluminio donde convergen las tres patas, eliminando cualquier brazo de palanca frente al viento. Sus cierres Quick-Clamp aguantan barro y cemento seco mucho mejor que los tornillos de plástico baratos. No tiene manivela, pero en trabajos de zanja y solera la cota exacta se ajusta deslizando el receptor por la mira, no subiendo el trípode.",
+      "queryES": "Bosch Professional BT 170 HD",
+      "queryUS": "Bosch BT170HD Heavy Duty Tripod"
+    },
+    {
+      "name": "Leica TRI 200",
+      "badge": "Precisión de Marca",
+      "bestFor": "Instaladores que buscan un trípode compacto con manivela de tolerancia cero",
+      "rangeSpec": "75 a 115 cm (hasta 180+ cm según versión/extensión)",
+      "precisionSpec": "Tolerancia mínima en cremallera",
+      "beamSpec": "Rosca 1/4\" con adaptador a 5/8\" (o plato Leica)",
+      "powerSpec": "Aluminio anodizado de alta rigidez",
+      "priceRange": "130–175 €/$",
+      "keySpecs": [
+        "Ajuste fino por manivela sin juego lateral",
+        "Compacto para transportar en maletero",
+        "Patas de goma antideslizantes de alto agarre"
+      ],
+      "pros": [
+        "Acabados y ajuste de la manivela superiores a la media",
+        "Muy estable en suelos lisos de hormigón pulido o gres"
+      ],
+      "cons": [
+        "Altura máxima más contenida que un BT 300 HD",
+        "En algunos packs requiere comprobar si incluye el adaptador a 5/8\""
+      ],
+      "analysis": "El Leica TRI 200 está diseñado con la filosofía topográfica de Leica Geosystems: cero holguras mecánicas. Mientras en trípodes económicos la columna central baila un par de milímetros al girar la manivela —desviando el plano láser cuando trabajas a 30 metros—, el TRI 200 mantiene el eje firme en todo su recorrido. Es menos voluminoso que un trípode clásico de obra pesada, por lo que encaja muy bien en furgonetas pequeñas o trabajos mixtos de interior y patio exterior donde necesitas ajustar la altura exacta del haz al milímetro.",
+      "queryES": "Leica TRI 200 Tripode",
+      "queryUS": "Leica TRI 200 Tripod"
+    },
+    {
+      "name": "Huepar TPD16",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Niveles láser 360°/4D y rotativos ligeros con presupuesto contenido",
+      "rangeSpec": "55 a 165 cm",
+      "precisionSpec": "Manivela + burbuja circular",
+      "beamSpec": "Rosca 1/4\" con adaptador 5/8\" incluido",
+      "powerSpec": "Aluminio reforzado + pies giratorios goma/punta",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Cabezal plano panorámico de 360°",
+        "Gancho inferior para contrapeso",
+        "Incluye bolsa de transporte acolchada"
+      ],
+      "pros": [
+        "Excelente relación prestaciones/precio con manivela incluida",
+        "Pies reversibles para pasar de suelo delicado interior a tierra exterior",
+        "Gancho central para colgar una bolsa de arena si hace viento"
+      ],
+      "cons": [
+        "No tiene la masa ni el grosor de tubo de un Bosch BT 300 HD para rotativos de 3 kg",
+        "Con la columna extendida al máximo conviene no tocarlo"
+      ],
+      "analysis": "Para quienes utilizan niveles láser 3D/4D pesados (como un Huepar S04CG o un Bosch GLL 3-80 CG) o rotativos compactos, un trípode topográfico de 7 kg puede resultar excesivo, pero un trípode de cámara de 30 € se tambalea al menor roce. El Huepar TPD16 resuelve ese punto medio con solvencia: pesa 2,6 kg, sube hasta 1,65 metros mediante columna de manivela, incluye adaptador metálico a rosca 5/8\" y añade un gancho inferior para lastrarlo con peso en días ventosos. No es un trípode para soportar un golpe de retroexcavadora, pero ofrece una estabilidad muy superior a cualquier trípode fotográfico convencional.",
+      "queryES": "Huepar TPD16 Tripode Laser",
+      "queryUS": "Huepar TPD16 Laser Tripod"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-sirve-un-tripode-fotografico",
+      "heading": "Por qué un trípode de cámara arruina las mediciones en obra",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan ahorrar acoplando un adaptador de 1/4\" a 5/8\" sobre un trípode fotográfico ligero de aluminio fino. En interiores sin corrientes de aire puede sacarte de un apuro puntual, pero en obra abierta es una fuente constante de errores y caídas.",
+        "Un trípode de fotografía pesa en torno a 1 kg y apoya sobre tacos blandos de goma. En cuanto sopla una brisa de 20 km/h o pasa una carretilla cerca, el cabezal oscila lo suficiente como para que el péndulo o los servomotores del láser entren en bucle de autonivelación o parpadeen de forma continua."
+      ],
+      "bullets": [
+        "Masa y centro de gravedad: un trípode de obra de 5 a 7 kg ancla el conjunto al terreno.",
+        "Puntas metálicas con estribo: permiten clavar las patas en tierra, grava o barro pisando con la bota."
+      ]
+    },
+    {
+      "id": "manivela-vs-meseta-fija",
+      "heading": "Columna de manivela o meseta fija: qué conviene según tu láser",
+      "level": 2,
+      "paragraphs": [
+        "La columna elevadora de manivela resulta indispensable cuando usas niveles láser de líneas 360° o rotativos sin mira graduada y necesitas hacer coincidir el haz exactamente con una marca de metro en la pared (por ejemplo, la cota de +1,00 m de pavimento terminado).",
+        "Por el contrario, si trabajas en exteriores con un nivel láser rotativo y receptor sobre mira, la columna de manivela introduce un punto adicional de flexión si la subes demasiado en días de viento. En ese escenario, una meseta fija como la del Bosch BT 170 HD ofrece mayor rigidez estructural."
+      ],
+      "callout": {
+        "label": "Regla de estabilidad",
+        "text": "En cualquier trípode con manivela, intenta ganar el 80% de la altura abriendo las patas y usa la columna central únicamente para el ajuste fino de los últimos 15–25 centímetros."
+      }
+    },
+    {
+      "id": "cabezal-plano-vs-cabezal-esferico",
+      "heading": "Meseta plana vs. cabezal esférico en rosca 5/8\"",
+      "level": 2,
+      "paragraphs": [
+        "Los trípodes con rosca 5/8\" suelen montar una meseta plana o ligeramente abombada (cabezal domo) con un tornillo central pasante que permite desplazar lateralmente el láser unos milímetros antes de apretar. Este sistema es ideal para centrar un nivel sobre un punto de plomada en el suelo.",
+        "Asegúrate también de que el trípode incorpore una burbuja de nivel circular en la base: aunque tu láser sea autonivelante hasta ±4° o ±5°, nivelar previamente las patas del trípode ahorra esfuerzo a los motores internos y evita que el equipo entre en error en pendientes fuertes."
+      ]
+    },
+    {
+      "id": "mantenimiento-cierres-y-cremallera",
+      "heading": "Mantenimiento de cierres y cremallera en ambientes con polvo",
+      "level": 2,
+      "paragraphs": [
+        "El enemigo número uno de los trípodes con manivela en obra es el polvo de cemento y la arena fina mezclados con grasa. Si notas que la cremallera empieza a ir dura, nunca apliques aceite líquido convencional ni aflojatodo tipo WD-40, porque atrapará más suciedad y formará una pasta abrasiva.",
+        "Limpia los dientes de la columna con un cepillo seco o aire comprimido y aplica únicamente lubricante seco de PTFE (teflón) o silicona seca en cantidad mínima. Revisa periódicamente el apriete de los tornillos de las bisagras superiores de las patas para mantener la rigidez original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para elegir tu trípode de obra pesada 5/8\"",
+    "paragraphs": [
+      "Antes de comprar, confirma tres datos: el peso real de tu nivel láser (un rotativo suele pesar entre 1,8 y 3,2 kg), la altura máxima de trabajo que necesitas en tus obras y el tipo de suelo habitual. Si trabajas en exteriores con tierra y viento, prioriza puntas metálicas y cierres rápidos de leva como los del Bosch BT 170 HD o BT 300 HD.",
+      "Si alternas suelos terminados de cerámica o madera en reformas interiores con patios exteriores, el Huepar TPD16 o el Leica TRI 200 con pies de goma protegen el pavimento acabado sin renunciar a la rosca 5/8\" y a la comodidad de la manivela."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo montar un nivel láser de rosca 1/4\" en un trípode de obra 5/8\"?",
+      "answer": "Sí, basta con enroscar un pequeño adaptador metálico reductor de 5/8\" hembra a 1/4\" macho (cuesta entre 5 y 10 euros). Quedará mucho más estable que en cualquier trípode ligero."
+    },
+    {
+      "question": "¿Qué diferencia hay entre cierres de rosca y cierres rápidos (Quick-Clamp)?",
+      "answer": "Los cierres de rosca tradicionales soportan muy bien el paso de los años con cemento y polvo, aunque son algo más lentos de ajustar. Los cierres rápidos de leva permiten desplegar las patas en segundos incluso con guantes gruesos, siempre que sean metálicos y de buena calidad."
+    },
+    {
+      "question": "¿Hasta qué altura es seguro subir la columna de manivela con viento?",
+      "answer": "En exterior con viento moderado, no conviene extender la columna central más de 20–30 cm. Si necesitas trabajar a 2,5 metros de altura, utiliza un trípode alto como el Bosch BT 300 HD abriendo al máximo sus patas telescópicas para ampliar la base de sustentación."
+    },
+    {
+      "question": "¿Para qué sirve el gancho que traen algunos trípodes bajo la columna central?",
+      "answer": "Sirve para colgar un contrapeso (una bolsa de arena, un cubo con agua o la propia caja de herramientas pesada). Al añadir masa en el centro vertical, el centro de gravedad baja drásticamente y el trípode resiste mucho mejor las ráfagas de viento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "diferencia-roscas-1-4-y-5-8-niveles-tripodes-laser",
+    "como-fijar-puntal-telescopico-sin-danar-techo-pladur"
+  ]
+}

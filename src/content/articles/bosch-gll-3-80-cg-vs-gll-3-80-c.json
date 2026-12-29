@@ -1,0 +1,213 @@
+{
+  "id": 317,
+  "slug": "bosch-gll-3-80-cg-vs-gll-3-80-c",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Bosch GLL 3-80 CG vs GLL 3-80 C: ¿Compensa el Verde?",
+  "metaDescription": "Comparamos visibilidad real, duración de la batería 12V y diferencia de precio entre el 3×360° verde y el rojo de Bosch Professional.",
+  "primaryKeyword": "bosch gll 3-80 cg vs gll 3-80 c",
+  "secondaryKeywords": [
+    "bosch gll 3-80 cg vs gll 3-80 c amazon",
+    "bosch gll 3-80 cg vs gll 3-80 c precio",
+    "bosch gll 3-80 cg vs gll 3-80 c comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en bosch gll 3-80 cg vs gll 3-80 c con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Bosch GLL 3-80 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa Verde vs Rojo 3×360°",
+    "range": "30 m (120 m con receptor)",
+    "precision": "±0,2 mm/m",
+    "beamType": "Verde 500–540 nm vs Rojo 630–650 nm",
+    "powerSource": "Batería Bosch 12V GBA / 4× AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GLL 3-80 CG (verde) y el Bosch GLL 3-80 C (rojo) comparten chasis, precisión (±0,2 mm/m), Bluetooth, sistema CAL Guard y alcance de hasta 120 metros con receptor. La diferencia decisiva está en la visibilidad y la autonomía: el diodo verde del CG se ve hasta cuatro veces mejor en interiores muy iluminados, pero consume más batería (unas 6 horas frente a 8 horas del modelo rojo) y cuesta entre 110 y 150 euros más.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas reales entre Bosch GLL 3-80 CG (Verde) y GLL 3-80 C (Rojo)",
+    "headers": [
+      "Parámetro",
+      "Bosch GLL 3-80 CG (Verde)",
+      "Bosch GLL 3-80 C (Rojo)"
+    ],
+    "rows": [
+      [
+        "Color y longitud de onda",
+        "Verde (500–540 nm)",
+        "Rojo (630–650 nm)"
+      ],
+      [
+        "Visibilidad percibida sin receptor",
+        "Hasta 4× superior con luz diurna interior",
+        "Estándar (mejor en penumbra o interiores cerrados)"
+      ],
+      [
+        "Precisión de nivelación",
+        "±0,2 mm/m",
+        "±0,2 mm/m"
+      ],
+      [
+        "Alcance sin / con receptor",
+        "30 m / 120 m (con LR 7)",
+        "30 m / 120 m (con LR 6 o LR 7)"
+      ],
+      [
+        "Autonomía con batería 12V 2.0 Ah",
+        "~6 horas (3 planos activos)",
+        "~8 horas (3 planos activos)"
+      ],
+      [
+        "Conectividad y seguridad",
+        "Bluetooth + CAL Guard",
+        "Bluetooth + CAL Guard"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Máxima Visibilidad en Obra",
+      "bestFor": "Instaladores que trabajan en locales con ventanales, naves iluminadas o reformas con mucha luz natural",
+      "rangeSpec": "30 m (120 m con LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 500–540 nm",
+      "powerSpec": "Batería GBA 12V / 4× AA (AA1)",
+      "priceRange": "460–560 €/$",
+      "keySpecs": [
+        "Visibilidad 4× superior frente al haz rojo",
+        "Precisión ±0,2 mm/m y CAL Guard",
+        "Bluetooth para control desde móvil"
+      ],
+      "pros": [
+        "Se distingue con claridad sobre pladur blanco o ladrillo incluso junto a ventanas",
+        "Reduce la fatiga visual en jornadas largas sin necesidad de gafas verdes",
+        "Mismo chasis, roscas y compatibilidad con LR 7 que el resto de la serie"
+      ],
+      "cons": [
+        "Sobrecoste aproximado de 110–150 € frente al modelo rojo GLL 3-80 C",
+        "Consume alrededor de un 25% más de batería con los tres planos encendidos"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG responde a la demanda de quienes necesitan ver el plano láser a simple vista sin tener que bajar persianas ni apagar focos LED de obra. El ojo humano tiene su pico de sensibilidad espectral en torno a los 555 nm (verde-amarillo), por lo que a igual potencia óptica (Clase 2, <1 mW), la línea verde del GLL 3-80 CG parece cuatro veces más brillante que la del GLL 3-80 C rojo. En locales comerciales con escaparates grandes o en reformas de oficinas con iluminación de techo potente, esa diferencia te evita sacar el receptor constantemente para marcas de 10 o 15 metros. Por lo demás, ofrece exactamente la misma electrónica avanzada de Bosch: monitoreo de golpes CAL Guard, ajuste de intensidad en tres niveles desde la app Levelling Remote y alimentación dual 12V o pilas AA mediante adaptador.",
+      "queryES": "Bosch GLL 3-80 CG Professional",
+      "queryUS": "Bosch GLL3-330CG green laser level"
+    },
+    {
+      "name": "Bosch GLL 3-80 C",
+      "badge": "Mejor Relación Precio-Precisión",
+      "bestFor": "Profesionales que trabajan en interiores cerrados o usan habitualmente receptor en exteriores",
+      "rangeSpec": "30 m (120 m con LR 6 / LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Rojo 630–650 nm",
+      "powerSpec": "Batería GBA 12V / 4× AA (AA1)",
+      "priceRange": "340–420 €/$",
+      "keySpecs": [
+        "Idéntica precisión de ±0,2 mm/m que el CG",
+        "Hasta 8 horas de autonomía continua",
+        "Compatible con receptores LR 6 y LR 7"
+      ],
+      "pros": [
+        "Más económico manteniendo exactamente el mismo nivel de precisión y Bluetooth",
+        "Mayor duración de batería por carga en jornadas completas",
+        "El haz rojo suele ofrecer una línea ligeramente más nítida a muy corta distancia"
+      ],
+      "cons": [
+        "En habitaciones muy soleadas pierde visibilidad a partir de 6–8 metros",
+        "Exige usar tarjeta diana roja o receptor antes que la versión verde"
+      ],
+      "analysis": "El Bosch GLL 3-80 C demuestra que el láser rojo sigue teniendo todo el sentido del mundo cuando sabes en qué condiciones trabajas. Mantiene al milímetro las especificaciones nobles del modelo verde: ±0,2 mm/m de precisión, 3 planos de 360°, Bluetooth, CAL Guard y alcance de 120 metros con receptor. Además, aporta dos ventajas prácticas que a menudo se pasan por alto: su diodo rojo de 635 nm es más eficiente energéticamente, estirando la batería 12V 2.0 Ah hasta las 8 horas reales, y su precio es significativamente inferior. Si instalas mobiliario de cocina, alicatas baños interiores, montas tabiquería en edificios ya cerrados o trabajas en exteriores directamente con el receptor Bosch LR 6 o LR 7, ahorrarás más de cien euros sin sacrificar ni una décima de milímetro de exactitud.",
+      "queryES": "Bosch GLL 3-80 C Professional",
+      "queryUS": "Bosch GLL3-330C red laser level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lo-que-comparten-cg-y-c",
+      "heading": "Qué comparten exactamente el GLL 3-80 CG y el GLL 3-80 C",
+      "level": 2,
+      "paragraphs": [
+        "En el catálogo de Bosch Professional, la letra 'C' significa Conectividad (Bluetooth) y la 'G' añade Green (láser verde). Todo lo que está debajo de la carcasa azul IP54 es idéntico en ambos modelos: mismo péndulo de autocompensación de ±4° en menos de 4 segundos, misma tolerancia de ±0,2 mm/m y exactamente las mismas tres torretas cónicas que proyectan un plano horizontal y dos verticales de 360°.",
+        "También comparten el sistema de seguridad CAL Guard, que registra posibles caídas o exposiciones térmicas fuera de rango y avisa mediante un LED para que verifiques la calibración antes de continuar la obra. En resumen, no estás comprando un nivel 'mejor construido' al elegir el CG: estás pagando exclusivamente por el cambio de longitud de onda del diodo emisor."
+      ]
+    },
+    {
+      "id": "visibilidad-en-interiores-y-exteriores",
+      "heading": "Visibilidad real: cuándo se nota el salto del rojo al verde",
+      "level": 2,
+      "paragraphs": [
+        "En una vivienda sin tabiques con ventanales orientados al sur, la línea roja del GLL 3-80 C se difumina sobre el ladrillo o el hormigón a partir de los 7 u 8 metros, obligándote a colocar una tarjeta reflectante o acercarte para buscar el punto. En esas mismas condiciones, el haz verde del GLL 3-80 CG sigue siendo perfectamente legible a 15 o 20 metros.",
+        "Ahora bien, conviene desmontar un mito frecuente: ninguno de los dos sirve para trabajar a pleno sol en un patio o cubierta sin receptor. A la luz directa del sol, tanto el haz rojo como el verde desaparecen a pocos metros. En exteriores, ambos dependen al 100% del receptor (el LR 7 funciona con los dos; el LR 6 solo con el modelo rojo C), y ahí ambos empatan en alcance máximo de 120 metros."
+      ],
+      "callout": {
+        "label": "Regla práctica de ahorro",
+        "text": "Si tu trabajo exige usar receptor casi siempre (soleras, excavaciones, fachadas), compra el GLL 3-80 C rojo y destina los 120–150 € de diferencia a comprar el receptor Bosch LR 7 o el puntal TP 320."
+      }
+    },
+    {
+      "id": "autonomia-y-comportamiento-termico",
+      "heading": "Consumo de batería 12V y comportamiento con el frío",
+      "level": 2,
+      "paragraphs": [
+        "Los diodos verdes tradicionales solían sufrir bastante con temperaturas bajas y consumían el doble que un láser rojo. Bosch ha mejorado mucho este apartado en el GLL 3-80 CG usando diodos verdes directos (sin conversión por cristal duplicador de frecuencia antiguo), lo que permite trabajar entre -10 °C y +40 °C con estabilidad.",
+        "Aun así, la física óptica sigue favoreciendo al rojo en eficiencia eléctrica: con una batería GBA 12V de 2.0 Ah y los tres planos activos al máximo brillo, el GLL 3-80 C ronda las 8 horas de uso, mientras que el GLL 3-80 CG se sitúa cerca de las 6 horas. Si usas el modo Eco o apagas los planos verticales cuando solo necesitas la línea horizontal, ambos completan sin apuros la jornada laboral."
+      ],
+      "bullets": [
+        "Bosch GLL 3-80 CG: ~6 horas con 3 planos activos (batería 12V 2.0 Ah).",
+        "Bosch GLL 3-80 C: ~8 horas con 3 planos activos (batería 12V 2.0 Ah).",
+        "Ambos admiten el adaptador AA1 para 4 pilas alcalinas AA en emergencias."
+      ]
+    },
+    {
+      "id": "diferencia-de-precio-y-kits",
+      "heading": "Diferencia de precio en Amazon y qué incluye cada kit",
+      "level": 2,
+      "paragraphs": [
+        "La brecha de precio habitual oscila entre 110 y 150 euros según la oferta y los accesorios del maletín L-BOXX (versión solo cuerpo, kit con 1 batería y soporte BM 1, o kit completo con receptor LR 7). Para un autónomo que trabaja todos los días en reformas diurnas con mucha luz ambiental, amortizar esos 130 euros extra en comodidad visual es muy fácil durante el primer mes.",
+        "En cambio, para cuadrillas que ya trabajan con receptor, o para instaladores de interiores cerrados (electricistas en obra nueva sin ventanas abiertas, fontaneros en sótanos, montadores de muebles), el GLL 3-80 C ofrece exactamente la misma precisión profesional por bastante menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar: guía rápida de decisión entre CG y C",
+    "paragraphs": [
+      "Compra el Bosch GLL 3-80 CG (verde) si trabajas habitualmente a plena luz interior (locales con escaparates, naves con lucernarios, pisos con ventanales abiertos) y marcas directamente a ojo sin receptor entre 8 y 25 metros. La claridad del haz verde ahorra tiempo y evita forzar la vista.",
+      "Compra el Bosch GLL 3-80 C (rojo) si buscas la máxima precisión de Bosch (±0,2 mm/m) al menor coste posible, priorizas 2 horas extra de batería, trabajas en estancias con luz controlada o vas a emparejarlo siempre con un receptor láser en exteriores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch GLL 3-80 CG es más preciso que el GLL 3-80 C?",
+      "answer": "No. Ambos modelos tienen exactamente la misma precisión certificada de ±0,2 mm/m y el mismo margen de autonivelación de ±4°."
+    },
+    {
+      "question": "¿El receptor Bosch LR 6 sirve para el GLL 3-80 CG verde?",
+      "answer": "No. El Bosch LR 6 solo detecta láseres de líneas rojas (como el GLL 3-80 C). Para el modelo verde GLL 3-80 CG necesitas obligatoriamente el receptor Bosch LR 7, que es dual (detecta tanto rojo como verde)."
+    },
+    {
+      "question": "¿Puedo usar baterías Bosch 18V en estos niveles láser?",
+      "answer": "No, ambos pertenecen a la gama Bosch Professional 12V (compatibles también con baterías antiguas 10,8V de Bosch). No son compatibles con baterías de 18V."
+    },
+    {
+      "question": "¿Cuál tiene la línea más fina en la pared?",
+      "answer": "A distancias cortas (2 a 5 metros), el diodo rojo del GLL 3-80 C suele percibirse ligeramente más fino y sin halo, mientras que el verde del CG brilla más pero puede mostrar un halo visual algo mayor sobre superficies muy brillantes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

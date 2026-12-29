@@ -1,0 +1,211 @@
+{
+  "id": 76,
+  "slug": "como-calcular-placas-perfiles-pladur-medidor-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Calcular Placas, Canales y Montantes de Pladur con Láser",
+  "metaDescription": "Mide el perímetro y altura con distanciómetro láser y aplica la tabla de rendimientos estándar (montantes cada 40/60 cm y tornillería).",
+  "primaryKeyword": "calcular materiales pladur tabique techo con laser",
+  "secondaryKeywords": [
+    "calcular materiales pladur tabique techo con laser guia",
+    "calcular materiales pladur tabique techo con laser trucos obra",
+    "calcular materiales pladur tabique techo con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver calcular materiales pladur tabique techo con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Huepar B03CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Cálculo de Materiales PYL (Pladur)",
+    "range": "0,05 – 50 m",
+    "precision": "±1,5 mm",
+    "beamType": "Medidor Láser + Nivel 360°",
+    "powerSource": "Li-Ion / Pilas AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular materiales de pladur con precisión mide longitud, altura y huecos con un distanciómetro láser y aplica los rendimientos estándar por metro cuadrado: en un tabique sencillo (1+1) modulado a 60 cm necesitas 2 m² de placa (más 10 % de merma), 0,85 ml de canal, 2 ml de montante, 0,85 ml de banda acústica y unos 28 tornillos PM25 por cada m² de tabique.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch GLM 50-27 CG",
+      "badge": "Medición y Presupuesto Rápido",
+      "bestFor": "Instaladores de pladur que toman cotas en obra y calculan m² al instante con el móvil",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA o batería BA 3.7V",
+      "priceRange": "140–170 €/$",
+      "keySpecs": [
+        "Bluetooth MeasureOn",
+        "Carcasa IP65 antigolpes",
+        "Cálculo directo de superficie y volumen"
+      ],
+      "pros": [
+        "Punto verde muy visible sobre ladrillo visto o cemento",
+        "Transfiere longitudes y áreas a planos en la app sin errores de transcripción"
+      ],
+      "cons": [
+        "La batería de litio BA 3.7V suele venderse por separado en el kit básico"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG agiliza el replanteo previo a pedir material: mide tramos de hasta 50 metros con tolerancia de ±1,5 mm, suma superficies de pared automáticamente y resiste caídas de 1,5 metros sobre hormigón gracias a su carcasa IP65.",
+      "queryES": "Bosch GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "Replanteo 3×360°",
+      "bestFor": "Trazado simultáneo de canales en suelo, techo y montantes verticales",
+      "rangeSpec": "25 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Verde",
+      "powerSpec": "Batería Li-Ion 5200 mAh",
+      "priceRange": "120–150 €/$",
+      "keySpecs": [
+        "Tres planos completos de 360°",
+        "Base magnética pivotante",
+        "Carga USB-C"
+      ],
+      "pros": [
+        "Proyecta suelo, pared y techo a la vez para fijar canales sin plomada manual",
+        "Autonomía sobrada para una jornada completa de tabiquería"
+      ],
+      "cons": [
+        "Las torretas de vidrio requieren cuidado frente a impactos directos"
+      ],
+      "analysis": "Una vez calculado el pedido con el distanciómetro, el Huepar B03CG permite trasladar la línea de los canales al suelo y al forjado superior en segundos, garantizando el aplomado de todo el tabique.",
+      "queryES": "Huepar B03CG nivel laser 360",
+      "queryUS": "Huepar B03CG 360 laser level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medicion-previa-distanciometro-laser",
+      "heading": "Paso 1: Toma de cotas de tabiques, techos y huecos con medidor láser",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al pedir placa de yeso laminado (PYL) no suele estar en las fórmulas, sino en medir con cinta métrica flexible habitaciones con obstáculos o alturas superiores a 2,60 metros. Con un distanciómetro láser apoyado contra el paramento existente, registra primero la longitud exacta de cada paño de suelo y comprueba la altura en tres puntos distintos (izquierda, centro y derecha) para detectar descuelgues del forjado.",
+        "Si el techo presenta una diferencia de cota de 3 o 4 centímetros entre extremos, deberás pedir placas de la longitud mayor (por ejemplo, 2,70 m o 3,00 m en lugar de 2,50 m) para evitar empalmes horizontales innecesarios. En el caso de falsos techos continuos, mide los dos lados perpendiculares para obtener los metros cuadrados brutos y anota la distancia libre desde el forjado hasta la cota acabada para dimensionar las varillas roscadas o cuelgues."
+      ],
+      "bullets": [
+        "Usa la función de suma continua o cálculo de área del medidor láser para evitar errores al pasar datos al papel.",
+        "Descuenta puertas y ventanas solo si superan los 2 m²; los huecos pequeños compensan el recorte en jambas y dinteles.",
+        "Comprueba el plomo entre suelo y techo proyectando un plano vertical con un nivel láser 3D antes de replantear."
+      ]
+    },
+    {
+      "id": "tabla-rendimientos-pladur-tabiques-techos",
+      "heading": "Paso 2: Tabla de rendimientos estándar por m² (modulación 40 y 60 cm)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez obtenidos los metros cuadrados netos y los metros lineales de perímetro con el láser, aplica los coeficientes de consumo estándar según el sistema constructivo. En vivienda habitual se trabaja con montantes cada 60 cm (para placas de 120 cm de ancho), mientras que en zonas húmedas de alicatado cerámico o tabiques con doble placa sometidos a impacto se reduce la modulación a 40 cm.",
+        "La siguiente tabla resume las cantidades reales por cada metro cuadrado de sistema terminado antes de aplicar el porcentaje de desperdicio por recortes:"
+      ],
+      "table": {
+        "caption": "Consumo orientativo de materiales PYL por cada 1 m² de superficie instalada",
+        "headers": [
+          "Material",
+          "Tabique sencillo (1+1) a 60 cm",
+          "Tabique doble placa (2+2) a 40 cm",
+          "Falso techo continuo a 50 cm"
+        ],
+        "rows": [
+          [
+            "Placa PYL (12,5 / 15 mm)",
+            "2,00 m²",
+            "4,00 m²",
+            "1,00 m²"
+          ],
+          [
+            "Canal U (suelo/techo) o Angular L",
+            "0,85 ml",
+            "0,85 ml",
+            "0,60 – 0,80 ml"
+          ],
+          [
+            "Montante C / Maestra TC-47",
+            "2,00 ml",
+            "3,00 ml",
+            "2,20 – 2,50 ml"
+          ],
+          [
+            "Tornillería PM25 / PM35",
+            "28 uds",
+            "18 (PM25) + 32 (PM35)",
+            "18 – 22 uds"
+          ],
+          [
+            "Pasta de juntas + Cinta",
+            "0,70 kg + 3,0 ml",
+            "0,85 kg + 3,0 ml",
+            "0,40 kg + 1,5 ml"
+          ],
+          [
+            "Lana mineral (aislamiento)",
+            "1,00 m²",
+            "1,00 m²",
+            "1,00 m² (si aplica)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla rápida para puertas y refuerzos",
+        "text": "Por cada hueco de puerta estándar añade 2 montantes extra de refuerzo a ambos lados del premarco y 1 tramo de canal para formar el dintel superior."
+      }
+    },
+    {
+      "id": "ejemplo-practico-calculo-tabique",
+      "heading": "Paso 3: Ejemplo práctico paso a paso sobre una pared de 4,50 × 2,60 m",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que el medidor láser marca 4,50 metros de largo por 2,60 metros de altura (11,70 m² brutos) para levantar un tabique divisor con una placa de 13 mm por cada cara y montantes cada 60 cm. Al multiplicar 11,70 m² por 2 caras obtenemos 23,40 m² de placa. Añadiendo un 10 % de merma por recortes, necesitamos 25,74 m². Como cada placa estándar de 2,60 × 1,20 m cubre 3,12 m², dividimos 25,74 entre 3,12 y redondeamos hacia arriba: 9 placas completas.",
+        "Para la perfilería metálica multiplicamos la longitud de 4,50 m por 2 (suelo y techo) = 9 ml de canal (3 barras de 3 metros, más 1 extra para el dintel si hubiera puerta). Los montantes se colocan cada 0,60 m: (4,50 / 0,60) + 1 de arranque = 9 montantes de 2,60 m (comercialmente barras de 2,60 o 3,00 m). En tornillería necesitaremos unos 330 tornillos fosfatados de 25 mm, por lo que una caja estándar de 500 unidades cubre la obra con margen."
+      ],
+      "bullets": [
+        "Banda estanca acústica: 9 ml bajo los canales de suelo/techo + 5,20 ml en los montantes laterales de arranque contra muros.",
+        "Fijación a suelo y techo: 1 taco de golpe de 6×40 mm cada 50–60 cm (unos 18–20 tacos).",
+        "Lana de roca de 40 o 50 mm: 11,70 m² netos (suele venir en paquetes de ~7,2 a 8,6 m², así que 2 paquetes)."
+      ]
+    },
+    {
+      "id": "errores-comunes-pedido-pladur",
+      "heading": "Errores frecuentes al trasladar medidas láser al presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno en principiantes es olvidar que un tabique tiene dos caras y pedir la mitad de placas, pasta de juntas y tornillos. El segundo error habitual consiste en calcular los montantes por metro cuadrado sin comprobar la altura real de las barras disponibles en el almacén: si la habitación mide 2,75 metros y pides montantes de 2,60 metros, tendrás que empalmar piezas y perderás rigidez.",
+        "Por último, al medir techos continuos con un nivel láser rotativo o 360°, verifica siempre la caída real respecto a las ventanas o cajas de persiana. A veces la cota del techo acabado viene dictada por un registro de persiana o una viga de paso, y medir esa altura libre con el distanciómetro en modo mínimo/máximo evita comprar varillas roscadas demasiado cortas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas placas de pladur necesito por cada metro cuadrado de tabique?",
+      "answer": "En un tabique estándar de una placa por cara (1+1) necesitas 2 m² de placa por cada m² de tabique, más un 10 % adicional por recortes y desperdicios (2,20 m² totales)."
+    },
+    {
+      "question": "¿Cada cuántos centímetros se ponen los montantes de pladur?",
+      "answer": "La modulación estándar en tabiques interiores secos es de 60 cm entre ejes. En cuartos húmedos donde se vaya a alicatar con cerámica pesada o en tabiques de gran altura, se reduce a 40 cm."
+    },
+    {
+      "question": "¿Qué porcentaje de merma conviene añadir al calcular pladur?",
+      "answer": "Para estancias rectangulares sencillas basta con añadir un 10 % en placas y un 5–10 % en perfilería. En buhardillas, techos inclinados o pasillos con muchos quiebros, sube el margen al 15 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

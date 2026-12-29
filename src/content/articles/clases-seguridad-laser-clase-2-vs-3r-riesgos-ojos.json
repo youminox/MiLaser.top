@@ -1,0 +1,203 @@
+{
+  "id": 242,
+  "slug": "clases-seguridad-laser-clase-2-vs-3r-riesgos-ojos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Seguridad Láser IEC 60825-1: Clase 2 vs Clase 3R y Riesgo Ocular",
+  "metaDescription": "Potencia máxima (< 1 mW), reflejo palpebral natural y precauciones obligatorias en obra para proteger la vista de trabajadores y clientes.",
+  "primaryKeyword": "es peligroso el nivel laser para los ojos clase 2",
+  "secondaryKeywords": [
+    "es peligroso el nivel laser para los ojos clase 2 guia",
+    "es peligroso el nivel laser para los ojos clase 2 trucos obra",
+    "es peligroso el nivel laser para los ojos clase 2 paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver es peligroso el nivel laser para los ojos clase 2 con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "Leica Lino L2G"
+  ],
+  "laserSpecBadge": {
+    "category": "Seguridad Ocular IEC 60825-1",
+    "range": "Clase 2 (< 1 mW) / Clase 3R (< 5 mW)",
+    "precision": "Longitud de onda 500–670 nm",
+    "beamType": "Haz visible continuo / pulsado",
+    "powerSource": "Normativa PRL en obra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los niveles láser de Clase 2 (< 1 mW) son seguros ante exposiciones accidentales momentáneas gracias al reflejo natural de parpadeo (0,25 segundos), pero mirar fijamente el emisor o usar lupas y prismáticos sí puede causar daño retiniano. Los modelos Clase 3R (entre 1 y 5 mW) superan el límite del reflejo palpebral y exigen medidas de control más estrictas en obra.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 2-15 G",
+      "badge": "Clase 2 Certificada",
+      "bestFor": "Interiores habitados, reformas con clientes presentes y albañilería",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 500–540 nm (< 1 mW)",
+      "powerSpec": "4× AA",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Clasificación IEC 60825-1 Clase 2",
+        "Etiquetado homologado UE",
+        "Sin riesgo ante cruce accidental"
+      ],
+      "pros": [
+        "Cumple con la normativa europea de prevención de riesgos en obra",
+        "Excelente visibilidad verde sin necesidad de superar 1 mW",
+        "Bloqueo de transporte que impide encendido involuntario"
+      ],
+      "cons": [
+        "No incluye gafas de realce en el kit básico",
+        "Alcance limitado a 15 m en interior"
+      ],
+      "analysis": "El Bosch GLL 2-15 G demuestra que un diodo verde de última generación no necesita saltarse el límite de 1 mW para verse con nitidez en interiores luminosos. Su certificación Clase 2 garantiza que un operario que cruce la línea de forma accidental no sufrirá lesiones térmicas en la retina.",
+      "queryES": "Bosch Professional GLL 2-15 G",
+      "queryUS": "Bosch GLL 2-15 G Green Laser Level"
+    },
+    {
+      "name": "Leica Lino L2G",
+      "badge": "Óptica de Precisión Clase 2",
+      "bestFor": "Instaladores que buscan máxima nitidez con seguridad ocular garantizada",
+      "rangeSpec": "35 m (80 m con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 525 nm (< 1 mW)",
+      "powerSpec": "Batería Li-Ion / 3× AA",
+      "priceRange": "240–290 €/$",
+      "keySpecs": [
+        "Clase 2 según IEC 60825-1",
+        "Haz fino de baja divergencia",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Línea muy delgada que concentra la visibilidad sin aumentar potencia",
+        "Triple opción de alimentación",
+        "Seguro en oficinas o comercios en horario laboral"
+      ],
+      "cons": [
+        "Precio superior a modelos de gama entrada",
+        "Solo proyecta dos líneas (vertical y horizontal)"
+      ],
+      "analysis": "El Leica Lino L2G consigue 35 metros de alcance útil manteniéndose estrictamente por debajo de 1 mW (Clase 2). En lugar de subir la potencia del diodo como hacen algunos equipos sin homologación, Leica optimiza el colimador de vidrio para proyectar una línea fina y uniforme.",
+      "queryES": "Leica Lino L2G nivel laser verde",
+      "queryUS": "Leica Lino L2G Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "norma-iec-60825-1-explicada",
+      "heading": "Qué significa la norma IEC 60825-1 en tu nivel láser",
+      "level": 2,
+      "paragraphs": [
+        "La etiqueta amarilla o blanca pegada en el lateral de cualquier nivel láser serio indica su clase según la norma internacional IEC 60825-1 (equivalente a ANSI Z136 en Estados Unidos). Esta clasificación no mide el color ni el alcance anunciado en la caja, sino la potencia óptica máxima accesible en la ventana de emisión y el potencial de daño sobre la córnea o la retina.",
+        "En herramientas de construcción dentro de la Unión Europea, la inmensa mayoría de niveles de líneas, puntos y distanciómetros homologados pertenecen a la Clase 2 (< 1 mW). Sin embargo, en plataformas de comercio electrónico circulan equipos importados sin control metrológico que etiquetan «Clase 2» en la pegatina cuando en realidad montan diodos de Clase 3R o incluso Clase 3B para lograr líneas más brillantes."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de clases láser habituales en construcción",
+        "headers": [
+          "Clase IEC 60825-1",
+          "Potencia máxima (400–700 nm)",
+          "Mecanismo de protección",
+          "Uso habitual en obra"
+        ],
+        "rows": [
+          [
+            "Clase 1",
+            "< 0,39 mW (o encapsulado)",
+            "Inofensivo en cualquier condición",
+            "Algunos rotativos cerrados de baja potencia"
+          ],
+          [
+            "Clase 2",
+            "Hasta 1 mW (< 1 mW)",
+            "Reflejo de parpadeo humano (< 0,25 s)",
+            "Niveles de líneas, plomadas y medidores láser"
+          ],
+          [
+            "Clase 3R",
+            "De 1 mW a 5 mW",
+            "Riesgo bajo si se evita exposición directa",
+            "Rotativos antiguos o niveles importados de alto brillo"
+          ],
+          [
+            "Clase 3B",
+            "De 5 mW a 500 mW",
+            "Daño ocular inmediato incluso por reflejo",
+            "Prohibido en niveles de obra convencionales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-real-clase-2-vs-3r",
+      "heading": "Clase 2 vs Clase 3R: por qué importa el reflejo palpebral",
+      "level": 2,
+      "paragraphs": [
+        "La frontera crítica de 1 milivatio (1 mW) se establece porque el ojo humano reacciona de forma involuntaria ante una luz intensa cerrando el párpado y desviando la mirada en menos de 0,25 segundos. Con un láser Clase 2, esa fracción de segundo no basta para generar una quemadura térmica en la mácula.",
+        "En un láser Clase 3R (hasta 5 mW), la energía concentrada en la retina durante esos mismos 0,25 segundos ya supera el umbral de seguridad establecido por los comités fotobiológicos. Aunque el riesgo de lesión permanente tras un barrido rápido sigue siendo moderado, en entornos laborales exige señalización de zona láser, formación específica y evitar que el haz quede a la altura de los ojos de operarios o peatones."
+      ],
+      "bullets": [
+        "En niveles de líneas cruzadas 360°, la potencia de 1 mW se reparte a lo largo de todo el cono de 360°, reduciendo la densidad energética por centímetro cuadrado respecto a un puntero de punto fijo.",
+        "Los diodos verdes (515–532 nm) parecen hasta cuatro veces más brillantes al ojo humano que los rojos (635 nm) a igualdad exacta de potencia (1 mW), porque coinciden con el pico de sensibilidad diurna de la retina.",
+        "Un láser verde más visible no es necesariamente más peligroso si su potencia real se mantiene por debajo de 1 mW."
+      ]
+    },
+    {
+      "id": "gafas-verdes-o-rojas-protegen-realmente",
+      "heading": "Ojo con el mito: las gafas verdes o rojas del maletín NO protegen",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más peligrosos en obra es pensar que las gafas tintadas de rojo o verde que vienen en el maletín del nivel láser son equipos de protección individual (EPI). Es exactamente al revés: esas gafas son filtros de realce visual diseñadas para dejar pasar la longitud de onda del láser y bloquear otros colores del ambiente, haciendo que la línea se vea más intensa.",
+        "Si buscas protección ocular real frente a un equipo Clase 3R o 3B, necesitas gafas certificadas bajo la norma EN 207 con un grado de densidad óptica (OD) específico para la longitud de onda del diodo (por ejemplo, 515 nm o 635 nm). Para equipos Clase 2 convencionales, no hacen falta gafas filtrantes especiales; basta con no mirar directamente al diodo."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad",
+        "text": "Nunca mires un haz láser Clase 2 a través de lupas, prismáticos, niveles ópticos topográficos o visores telescópicos: estas lentes concentran toda la energía del haz sobre una zona minúscula de la retina y anulan el margen de seguridad de la Clase 2."
+      }
+    },
+    {
+      "id": "protocolo-seguro-en-obra",
+      "heading": "Cinco hábitos obligatorios para trabajar seguro en obra",
+      "level": 2,
+      "paragraphs": [
+        "La prevención con niveles láser es sencilla si se aplica de forma sistemática desde el replanteo inicial:"
+      ],
+      "bullets": [
+        "Coloca el plano horizontal por encima o por debajo de la altura media de los ojos (1,55–1,75 m) siempre que el trabajo lo permita; la cota habitual a 1,00 m es ideal porque queda a la altura de la cintura.",
+        "Evita orientar los haces hacia ventanales acristalados, espejos de baño recién colocados o chapas de acero inoxidable pulido que generen reflejos directos.",
+        "Apaga el equipo o bloquea el péndulo antes de mover el trípode de una habitación a otra.",
+        "Desconfía de niveles sin marca o sin marcado CE/FCC claro que anuncien alcances extremos sin receptor.",
+        "En reformas de viviendas habitadas o locales abiertos al público, advierte a los presentes y no dejes el nivel encendido sin supervisión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si me da un nivel láser de Clase 2 en el ojo un segundo me quedo ciego?",
+      "answer": "No. Por definición normativa, un láser Clase 2 (< 1 mW) no produce lesiones oculares ante exposiciones accidentales momentáneas gracias al reflejo de parpadeo. Solo existe riesgo si anulas ese reflejo y miras fijamente la ventana de emisión durante varios segundos."
+    },
+    {
+      "question": "¿Es más peligroso un nivel láser verde que uno rojo?",
+      "answer": "A igual clasificación (Clase 2, menos de 1 mW), ambos comparten el mismo límite de seguridad. El verde se percibe mucho más brillante porque el ojo humano es más sensible a los 515–532 nm, lo que además provoca que el reflejo de parpadeo actúe incluso más rápido."
+    },
+    {
+      "question": "¿Qué hago si sospecho que he recibido un impacto directo de un láser potente?",
+      "answer": "Apaga el equipo de inmediato, evita frotarte el ojo y, si percibes una mancha oscura fija en el centro de la visión (escotoma) o destellos persistentes tras unos minutos, acude a urgencias oftalmológicas indicando la potencia y longitud de onda del equipo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

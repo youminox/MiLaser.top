@@ -1,0 +1,244 @@
+{
+  "id": 95,
+  "slug": "leica-tri-100-tripode-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Leica TRI 100: Análisis del Trípode con Cabezal de Precisión",
+  "metaDescription": "Review del trípode Leica TRI 100 (70–172 cm) optimizado para distanciómetros Leica DISTO en mediciones Pitágoras y exteriores de 150 m.",
+  "primaryKeyword": "leica tri 100 tripode analisis",
+  "secondaryKeywords": [
+    "leica tri 100 tripode analisis amazon",
+    "leica tri 100 tripode analisis precio",
+    "leica tri 100 tripode analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en leica tri 100 tripode analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica TRI 100",
+    "Leica TRI 70",
+    "Bosch BT 150"
+  ],
+  "laserSpecBadge": {
+    "category": "Trípode de Precisión",
+    "range": "70 – 172 cm",
+    "precision": "Burbuja + Cabezal 3 vías",
+    "beamType": "Rosca universal 1/4\"",
+    "powerSource": "Aluminio (2,4 kg)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Leica TRI 100 es un trípode de aluminio de alta estabilidad (70 a 172 cm) diseñado específicamente para distanciómetros láser con cálculo Pitágoras y nivelación de precisión en obra. Su cabezal basculante con movimiento suave, el nivel de burbuja integrado y las patas telescópicas con bloqueo por palanca reducen la holgura en disparos a más de 100 metros, superando ampliamente a los trípodes fotográficos ligeros.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Leica TRI 100 frente a sus rivales directos de aluminio",
+    "headers": [
+      "Modelo",
+      "Altura trabajo",
+      "Rosca / Cabezal",
+      "Peso aprox.",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Leica TRI 100",
+        "70 – 172 cm",
+        "1/4\" con cabezal basculante 3D",
+        "2,4 kg",
+        "Mediciones Pitágoras, exteriores >100 m y niveles ligeros"
+      ],
+      [
+        "Leica TRI 70",
+        "40 – 115 cm",
+        "1/4\" con zapata inclinable",
+        "1,4 kg",
+        "Interiores rápidos y transporte en mochila"
+      ],
+      [
+        "Bosch BT 150",
+        "55 – 157 cm",
+        "1/4\" cabezal giratorio 360°",
+        "1,3 kg",
+        "Niveles láser de líneas cruzadas en reformas de interior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica TRI 100",
+      "badge": "Análisis Principal",
+      "bestFor": "Medidores Leica DISTO en fachadas, Pitágoras y disparos largos",
+      "rangeSpec": "70 – 172 cm",
+      "precisionSpec": "Ajuste fino con burbuja",
+      "beamSpec": "Rosca 1/4\" con placa fija",
+      "powerSpec": "Aluminio anodizado (2,4 kg)",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Altura máxima 172 cm",
+        "Nivel de burbuja integrado",
+        "Funda acolchada de transporte"
+      ],
+      "pros": [
+        "Rigidez torsional sobresaliente incluso con la columna central extendida",
+        "Cabezal fluido con palancas independientes para inclinación y giro",
+        "Punteras de goma antideslizantes aptas para terrazo, hormigón y tarima"
+      ],
+      "cons": [
+        "Peso de 2,4 kg y longitud plegada de 70 cm menos cómoda que un trípode compacto",
+        "No incluye rosca de 5/8\" nativa para niveles rotativos pesados"
+      ],
+      "analysis": "El Leica TRI 100 ocupa el punto medio exacto entre un trípode fotográfico convencional y un trípode topográfico pesado con rosca de 5/8 pulgadas. Cuando trabajas con un distanciómetro como el Leica DISTO X4 o D510 a distancias de 80 a 150 metros, una desviación angular de apenas medio grado en el apoyo desplaza el punto láser varios decímetros sobre la fachada objetivo. Aquí es donde los 2,4 kg de aluminio perfilado del TRI 100 marcan la diferencia frente a opciones ultraligeras como el Bosch BT 150. Su cabezal basculante permite bloquear el giro horizontal mientras ajustas con suavidad el ángulo vertical en mediciones indirectas por teorema de Pitágoras o seguimiento de altura. Además, la columna central con manivela facilita subir o bajar el plano de referencia sin tener que reajustar las tres patas en suelos irregulares.",
+      "queryES": "Leica TRI 100 tripode",
+      "queryUS": "Leica TRI 100 Tripod"
+    },
+    {
+      "name": "Leica TRI 70",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Arquitectos y tasadores que priorizan peso mínimo en mochila",
+      "rangeSpec": "40 – 115 cm",
+      "precisionSpec": "Ajuste básico con burbuja",
+      "beamSpec": "Rosca 1/4\" estándar",
+      "powerSpec": "Aluminio ligero (1,4 kg)",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Plegado compacto de 45 cm",
+        "Peso de 1,4 kg",
+        "Funda textil incluida"
+      ],
+      "pros": [
+        "Cabe dentro de una mochila de obra o maletín de herramientas",
+        "Despliegue muy rápido para mediciones en pisos y locales",
+        "Precio sensiblemente inferior al TRI 100"
+      ],
+      "cons": [
+        "Altura máxima de 115 cm obliga a agacharse en tomas continuas",
+        "Menor estabilidad frente a rachas de viento en exteriores"
+      ],
+      "analysis": "El Leica TRI 70 es el hermano menor pensado para visitas comerciales, levantamiento rápido de planos de viviendas y transporte diario en transporte público. Con 45 cm plegado y 1,4 kg, sacrifica altura máxima —se queda en 115 cm frente a los 172 cm del TRI 100— y robustez estructural. En interiores sin corrientes de aire cumple perfectamente con medidores de 40 a 60 metros, pero en naves industriales o fachadas con viento notarás antes las microvibraciones si extiendes por completo la columna central.",
+      "queryES": "Leica TRI 70 tripode",
+      "queryUS": "Leica TRI 70 Tripod"
+    },
+    {
+      "name": "Bosch BT 150",
+      "badge": "Mejor Económico",
+      "bestFor": "Niveles láser de líneas cruzadas en reformas de interior",
+      "rangeSpec": "55 – 157 cm",
+      "precisionSpec": "Nivel esférico básico",
+      "beamSpec": "Rosca 1/4\" extraíble",
+      "powerSpec": "Aluminio ligero (1,3 kg)",
+      "priceRange": "45–65 €/$",
+      "keySpecs": [
+        "Altura de 55 a 157 cm",
+        "Solo 1,3 kg de peso",
+        "Cabezal con bloqueo rápido"
+      ],
+      "pros": [
+        "Relación coste-utilidad imbatible para tabiquería ligera y alicatado",
+        "Muy ligero para cambiarlo de habitación constantemente",
+        "Rosca de 1/4\" compatible con cualquier nivel compacto"
+      ],
+      "cons": [
+        "El cabezal tiene más juego mecánico al apretar el freno que el TRI 100",
+        "Patas más finas que vibran al manipular botones sobre el trípode"
+      ],
+      "analysis": "El Bosch BT 150 es el estándar de entrada en obra interior para colocar niveles láser de cruz como el GLL 2-15 G o el UniversalLevel. Cuesta menos de la mitad que el Leica TRI 100 y pesa un kilo menos, lo que se agradece al replantear tabiques de pladur todo el día. Sin embargo, para distanciómetros de largo alcance o cálculos Pitágoras exigentes su cabezal presenta un ligero cabeceo residual al soltar la empuñadura, algo que el sistema de fricción del TRI 100 resuelve con mucha mayor firmeza.",
+      "queryES": "Bosch BT 150 tripode",
+      "queryUS": "Bosch BT 150 Tripod"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-estabilidad-en-obra",
+      "heading": "Construcción, perfil de patas y estabilidad real en obra",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que se percibe al sacar el Leica TRI 100 de su funda acolchada es la sección de sus tubos de aluminio. A diferencia de los trípodes fotográficos de supermercado con patas delgadas de sección circular, el TRI 100 emplea perfiles más anchos con un refuerzo radial central que une las tres patas a la columna principal. Este triángulo de arriostramiento elimina la torsión lateral cuando apoyas el equipo sobre hormigón rugoso o grava compactada.",
+        "Cada pata cuenta con cierres de palanca abatible de plástico técnico de alta densidad. Este sistema permite ajustar la altura de forma independiente en escaleras, rampas o aceras inclinadas en cuestión de segundos. Las punteras de goma articuladas mantienen un buen agarre tanto en gres pulido como en madera barnizada sin dejar marcas negras."
+      ],
+      "bullets": [
+        "Altura mínima de 70 cm para replanteos bajos de zócalos o tomas a ras de suelo.",
+        "Altura máxima de 172 cm que supera la línea de visión de la mayoría de operarios, evitando obstáculos como vallas o mobiliario.",
+        "Columna central dentada con manivela plegable y freno de rosca lateral para ajustes milimétricos de cota."
+      ],
+      "callout": {
+        "label": "Dato técnico de obra",
+        "text": "Si vas a medir alturas indirectas (Pitágoras) con un Leica DISTO, la estabilidad del eje de rotación en el cabezal es más crítica que la altura máxima: cualquier holgura entre la primera y la segunda lectura arruina el cálculo del cateto."
+      }
+    },
+    {
+      "id": "cabezal-de-precision-y-adaptadores",
+      "heading": "Cabezal de 3 vías y compatibilidad con adaptadores Leica FTA 360",
+      "level": 2,
+      "paragraphs": [
+        "El cabezal del Leica TRI 100 incorpora una rosca estándar de 1/4 de pulgada acompañada de una placa superior ancha con recubrimiento antideslizante. Incluye un nivel de burbuja circular bien visible junto a la base para dejar el plano de giro horizontal antes de iniciar una serie de mediciones perimetrales.",
+        "Aunque funciona de forma directa con cualquier distanciómetro que disponga de rosca inferior de 1/4\", su verdadero potencial aparece al combinarlo con un adaptador de ajuste fino como el Leica FTA 360 o el FTA 360-S. Con ese conjunto puedes apuntar el punto láser a dianas situadas a más de 120 metros mediante tornillos micrométricos sin tocar la palanca principal del trípode."
+      ],
+      "bullets": [
+        "Compatible de serie con Leica DISTO D2, X3, X4, D510, D810 touch y S910.",
+        "Apto también para niveles láser compactos con rosca de 1/4\" hasta 2,5 kg de carga.",
+        "Posibilidad de usar un adaptador de 1/4\" a 5/8\" de forma puntual, aunque no es su uso principal."
+      ]
+    },
+    {
+      "id": "rendimiento-en-mediciones-pitagoras-y-exteriores",
+      "heading": "Rendimiento en mediciones Pitágoras y disparos exteriores de largo alcance",
+      "level": 2,
+      "paragraphs": [
+        "A pulso, la mayoría de usuarios pierde la referencia estable del punto láser a partir de los 30 o 35 metros, especialmente bajo luz solar intensa donde hay que recurrir al visor digital con cámara del medidor. Al montar el equipo sobre el Leica TRI 100, el centro de gravedad queda bajo y centrado, lo que permite encuadrar la retícula en pantalla sin el temblor característico del pulso humano.",
+        "En mediciones Pitágoras de tres puntos (hipotenusa superior, horizontal perpendicular e hipotenusa inferior), el eje de giro vertical del TRI 100 mantiene constante el vértice de origen mientras basculas el cabezal hacia el alero y hacia la base del edificio. Si además activas el temporizador de disparo retardado de 5 segundos en tu distanciómetro, la lectura se ejecuta sin la mínima vibración por presión del dedo."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "¿Para quién merece la pena el Leica TRI 100 y cuándo elegir otro?",
+      "level": 2,
+      "paragraphs": [
+        "El Leica TRI 100 está pensado para aparejadores, topógrafos de edificación, instaladores de fachadas ventiladas y técnicos de rehabilitación que realizan mediciones exteriores frecuentes por encima de 50 metros. Si trabajas con distanciómetros de gama media-alta y necesitas fiabilidad repetible en obra, la inversión se amortiza evitando errores de replanteo.",
+        "En cambio, si tu trabajo se limita a medir habitaciones de 4×5 metros para presupuestos de pintura o tarima, el peso de 2,4 kg y los 70 cm plegado te resultarán excesivos. Para ese perfil encaja mejor un Leica TRI 70 o incluso un Bosch BT 150 si también alternas con un nivel de líneas cruzadas en interiores."
+      ],
+      "bullets": [
+        "Cómpralo si usas Leica DISTO X4, D510, D810 o Bosch GLM 150-27 C en exteriores.",
+        "Descártalo si buscas un trípode de bolsillo para llevar colgado de una bolsa pequeña.",
+        "No lo compres para niveles láser rotativos pesados con rosca 5/8\": para eso necesitas un trípode topográfico de patas anchas tipo BT 170 HD o Leica CTP104."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves antes de comprar tu trípode para distanciómetro o nivel láser",
+    "paragraphs": [
+      "Antes de decidirte por el Leica TRI 100, comprueba dos datos de tu equipo actual: el paso de rosca inferior (la inmensa mayoría de medidores láser y niveles compactos usan 1/4\", igual que las cámaras) y el rango habitual de tus mediciones. Por debajo de 40 metros en interiores, un trípode ligero de 1,3 kg cumple sin problemas; por encima de esa distancia o en jornadas con viento, los 2,4 kg y el arriostramiento central del TRI 100 marcan una diferencia real en la estabilidad del puntero.",
+      "Valora también la altura máxima útil. Alcanzar los 172 cm te permite librar barandillas de obra, vehículos aparcados o setos cuando tomas cotas desde la acera hacia una fachada, evitando desplazamientos forzados que te obligarían a recalcular ángulos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Leica TRI 100 sirve para medidores láser Bosch, DeWalt o Huepar?",
+      "answer": "Sí. Su rosca superior es estándar de 1/4\"-20, exactamente la misma que utilizan los distanciómetros Bosch GLM, DeWalt DW099/DW03050 y la gran mayoría de niveles láser compactos del mercado."
+    },
+    {
+      "question": "¿Incluye el adaptador Leica FTA 360 en la caja?",
+      "answer": "No, el Leica TRI 100 incluye el trípode completo con su cabezal basculante y la funda de transporte acolchada. El adaptador micrométrico FTA 360 se vende por separado para quienes requieren ajuste fino por tornillo sin fin."
+    },
+    {
+      "question": "¿Se puede usar en suelos delicados de interior sin rayarlos?",
+      "answer": "Sí. Las patas terminan en topes de goma basculantes que se adaptan al ángulo de apertura y protegen parqué, tarima flotante o mármol pulido, además de ofrecer buen agarre."
+    },
+    {
+      "question": "¿Cuál es la diferencia principal frente al Leica TRI 70?",
+      "answer": "El TRI 100 alcanza 172 cm de altura y pesa 2,4 kg con estructura reforzada para exteriores; el TRI 70 llega solo a 115 cm, pesa 1,4 kg y está enfocado a portabilidad en mochila para interiores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "diferencia-roscas-1-4-y-5-8-niveles-tripodes-laser",
+    "como-fijar-puntal-telescopico-sin-danar-techo-pladur"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 275,
+  "slug": "mileseey-dp20-pro-vs-cigman-cd-60g",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "medidores-laser-distancia",
+  "title": "Mileseey DP20 Pro vs Cigman CD-60G: Duelo Bilateral",
+  "metaDescription": "Enfrentamos los dos medidores láser de doble haz más vendidos en Amazon: precisión, visibilidad verde vs OLED, app y relación calidad-precio.",
+  "primaryKeyword": "mileseey dp20 pro vs cigman cd-60g",
+  "secondaryKeywords": [
+    "mileseey dp20 pro vs cigman cd-60g amazon",
+    "mileseey dp20 pro vs cigman cd-60g precio",
+    "mileseey dp20 pro vs cigman cd-60g comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en mileseey dp20 pro vs cigman cd-60g con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Mileseey DP20 Pro",
+    "Cigman CD-60G"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor Láser Bilateral",
+    "range": "120 m (2×60 m)",
+    "precision": "±2,0 mm",
+    "beamType": "Rojo vs Verde Dual",
+    "powerSource": "Li-Ion USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mileseey DP20 Pro es el ganador en acabados, pantalla OLED de alta nitidez, conectividad Bluetooth con app Smart Life y línea auxiliar de marcado por unos 75–95 €. El Cigman CD-60G destaca por ser más económico (55–70 €) e incorporar diodos de láser verde de alta visibilidad en ambos extremos, aunque prescinde de aplicación móvil y tiene un cuerpo algo más básico.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica bilateral: Mileseey DP20 Pro vs Cigman CD-60G",
+    "headers": [
+      "Especificación",
+      "Mileseey DP20 Pro",
+      "Cigman CD-60G"
+    ],
+    "rows": [
+      [
+        "Alcance total bilateral",
+        "120 m (60 m por cada lado)",
+        "120 m (60 m por cada lado)"
+      ],
+      [
+        "Color del haz láser",
+        "Rojo (630–670 nm) + línea roja de referencia",
+        "Verde (505–530 nm, mayor visibilidad interior)"
+      ],
+      [
+        "Precisión declarada",
+        "±2,0 mm",
+        "±2,0 mm"
+      ],
+      [
+        "Pantalla",
+        "OLED retroiluminada en chasis de aleación",
+        "LCD invertida a color"
+      ],
+      [
+        "Conectividad Bluetooth / App",
+        "Sí (app Smart Life / Mileseey)",
+        "No"
+      ],
+      [
+        "Inclinómetro digital",
+        "Sí (sensor de ángulo integrado)",
+        "Sí (nivel electrónico bilateral)"
+      ],
+      [
+        "Batería y carga",
+        "Li-Ion 1000 mAh recargable por USB-C",
+        "Li-Ion 850 mAh recargable por USB-C"
+      ],
+      [
+        "Memoria interna",
+        "Hasta 100 grupos de datos",
+        "Hasta 100 grupos de datos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mileseey DP20 Pro",
+      "badge": "Más Completo y Premium",
+      "bestFor": "Arquitectos, diseñadores de interiores, montadores de muebles y usuarios que valoran pantalla OLED y app",
+      "rangeSpec": "120 m (2×60 m)",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Doble Láser Rojo + Guía",
+      "powerSpec": "Li-Ion 1000 mAh USB-C",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Cuerpo aleación magnesio/aluminio",
+        "Pantalla OLED antirreflejo",
+        "Bluetooth + App croquis",
+        "Línea láser de alineación"
+      ],
+      "pros": [
+        "Acabado metálico muy cuidado con pantalla OLED que se lee perfecto desde cualquier ángulo",
+        "Proyecta una línea láser roja en la base para alinear exactamente el punto medio de medición",
+        "Permite enviar mediciones por Bluetooth al móvil para dibujar planos rápidos",
+        "Modo de medición segmentada muy útil para marcar puntos equidistantes en pared sin cinta"
+      ],
+      "cons": [
+        "El láser rojo se ve peor que el verde del Cigman en naves muy iluminadas",
+        "Cuesta entre 20 y 25 € más que el Cigman CD-60G"
+      ],
+      "analysis": "El Mileseey DP20 Pro ha redefinido la gama media de distanciómetros bilaterales en Amazon. Su chasis en aleación ligera transmite sensación de instrumento de precisión nada más sacarlo de la caja, y su pantalla OLED negra ofrece un contraste excelente tanto en sótanos oscuros como en estancias con grandes ventanales. Su detalle más ingenioso, además de disparar hacia ambos lados simultáneamente hasta sumar 120 metros, es la función de línea láser auxiliar y medición por segmentos: puedes apoyar el aparato en el centro de una pared y localizar exactamente dónde va cada foco o soporte de estantería sin hacer marcas previas con lápiz. Si además necesitas pasar cotas por Bluetooth al teléfono para no equivocarte en presupuestos, supera claramente al Cigman.",
+      "queryES": "Mileseey DP20 Pro medidor laser",
+      "queryUS": "Mileseey DP20 Pro Bilateral Laser Measure"
+    },
+    {
+      "name": "Cigman CD-60G",
+      "badge": "Mejor Haz Verde Económico",
+      "bestFor": "Instaladores de pladur, electricistas y bricolaje que buscan visibilidad verde bilateral al menor precio",
+      "rangeSpec": "120 m (2×60 m)",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Doble Láser Verde 520 nm",
+      "powerSpec": "Li-Ion 850 mAh USB-C",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Doble diodo láser verde",
+        "Cuerpo compacto USB-C",
+        "Inclinómetro digital 2 ejes",
+        "Cálculo área, volumen y Pitágoras"
+      ],
+      "pros": [
+        "Los dos puntos láser verdes son hasta 4 veces más visibles que los rojos en estancias luminosas",
+        "Precio muy competitivo para un medidor bilateral de 120 metros totales",
+        "Carcasa con agarre lateral de goma antideslizante y puerto USB-C estándar"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni compatibilidad con aplicaciones móviles",
+        "La pantalla LCD tiene menor ángulo de visión que la OLED del Mileseey"
+      ],
+      "analysis": "El Cigman CD-60G ataca justo donde el Mileseey DP20 Pro cojea: sustituye los diodos rojos por láseres verdes en ambos extremos y recorta el precio por debajo de los 70 euros. En la práctica, si trabajas montando estructuras de techo, mamparas de oficina o midiendo naves con lucernarios abiertos, ver con claridad dónde impactan los dos puntos opuestos a 25 o 30 metros de distancia agiliza muchísimo el trabajo y evita que tengas que acercarte a comprobar si apuntabas a un tubo o a la pared. A cambio, pierdes el Bluetooth, la carcasa metálica y la pantalla OLED, conformándote con una LCD invertida correcta pero más sencilla.",
+      "queryES": "Cigman CD-60G medidor laser",
+      "queryUS": "Cigman CD-60G Dual Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-un-medidor-bilateral",
+      "heading": "Para qué sirve realmente un medidor láser bilateral (doble haz)",
+      "level": 2,
+      "paragraphs": [
+        "Un distanciómetro tradicional te obliga a apoyar la base contra una pared para medir hasta la opuesta, lo que se vuelve incómodo cuando hay muebles, radiadores, rodapiés gruesos o andamios estorbando en las esquinas. Los medidores bilaterales como el Mileseey DP20 Pro y el Cigman CD-60G disparan dos haces en direcciones opuestas (izquierda-derecha o arriba-abajo) desde el centro de la habitación.",
+        "Con un solo clic obtienes la distancia parcial a la izquierda, la parcial a la derecha y la suma total de hasta 120 metros. Es especialmente útil para medir alturas de techo sin agacharse, anchuras de pasillos llenos de material o centrar lámparas y muebles simétricos."
+      ],
+      "bullets": [
+        "Medición sin despejar esquinas: te colocas en medio de la estancia y disparas libre de obstáculos.",
+        "Cambio instantáneo a modo unidireccional: ambos permiten desactivar uno de los láseres para funcionar como un medidor convencional de 60 m."
+      ]
+    },
+    {
+      "id": "visibilidad-laser-verde-vs-pantalla-oled",
+      "heading": "Diodo verde del Cigman CD-60G frente a pantalla OLED del Mileseey DP20 Pro",
+      "level": 2,
+      "paragraphs": [
+        "Esta comparativa resume dos filosofías distintas de producto. El Cigman CD-60G prioriza lo que ves en la pared: su haz verde de ~520 nm destaca con mucha mayor fuerza sobre ladrillo, hormigón gris o paredes pintadas bajo luz natural intensa. No pierdes tiempo buscando el puntito láser en el otro extremo de una nave.",
+        "El Mileseey DP20 Pro prioriza lo que ves en la mano y la precisión del marcado: aunque su haz es rojo estándar, su pantalla OLED ofrece un negro puro y dígitos nítidos incluso mirando el aparato de lado cuando lo sujetas por encima de la cabeza para medir entre vigas."
+      ]
+    },
+    {
+      "id": "bluetooth-app-y-funciones-de-marcado",
+      "heading": "Bluetooth, app móvil y función de alineación central",
+      "level": 2,
+      "paragraphs": [
+        "Si haces levantamientos de planos con frecuencia, el Mileseey DP20 Pro aporta una ventaja clara gracias a su conexión Bluetooth compatible con la app Smart Life / Mileseey. Puedes guardar el historial de medidas directamente en croquis o fotos en el móvil.",
+        "Además, el DP20 Pro integra un pequeño emisor de línea transversal roja en su centro físico. Esto te permite saber exactamente sobre qué punto de la pared está dividiendo la medida el aparato cuando quieres colocar un soporte a una distancia exacta de ambos extremos. El Cigman CD-60G carece de app y de línea guía, limitándose a su memoria interna de 100 lecturas."
+      ],
+      "callout": {
+        "label": "Consejo de precisión bilateral",
+        "text": "Al medir en modo bilateral a mano alzada, cualquier inclinación del aparato aumenta la hipotenusa y falsea la suma total. Usa siempre el nivel digital integrado en pantalla para asegurarte de que estás a 0,0° antes de pulsar el disparo."
+      }
+    },
+    {
+      "id": "autonomia-y-resistencia-en-obra-real",
+      "heading": "Autonomía USB-C, ergonomía y comportamiento en obra real",
+      "level": 2,
+      "paragraphs": [
+        "Ambos equipos han dejado atrás las pilas desechables y montan baterías de litio recargables por USB-C. El Mileseey DP20 Pro cuenta con una celda de 1000 mAh que, combinada con el menor consumo energético de sus diodos rojos, aguanta varias jornadas intensivas de levantamiento de planos antes de pedir carga.",
+        "El Cigman CD-60G monta una batería de 850 mAh que alimenta dos diodos verdes más exigentes en corriente. Aunque la autonomía sigue siendo más que suficiente para un día entero de trabajo en obra, conviene llevar un cable USB-C en la furgoneta si trabajas con ambos haces encendidos de forma continua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu tipo de trabajo",
+    "paragraphs": [
+      "Elige el Mileseey DP20 Pro si eres arquitecto, interiorista, tasador o montador de mobiliario que valora una construcción metálica premium, pantalla OLED legible desde cualquier ángulo, línea de referencia central y exportación Bluetooth a la app.",
+      "Elige el Cigman CD-60G si trabajas en reformas, instalaciones eléctricas o pladur en entornos muy iluminados y prefieres pagar unos 20–25 € menos a cambio de tener doble haz láser verde mucho más visible en la distancia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los medidores bilaterales como el DP20 Pro y el CD-60G pueden medir hacia un solo lado?",
+      "answer": "Sí. Ambos modelos permiten conmutar con un botón entre medición bilateral (dos haces opuestos, hasta 120 m totales) y medición unidireccional clásica (un solo haz, hasta 60 m)."
+    },
+    {
+      "question": "¿Cuál tiene mejor batería, el Mileseey DP20 Pro o el Cigman CD-60G?",
+      "answer": "El Mileseey DP20 Pro monta una batería de 1000 mAh frente a los 850 mAh del Cigman CD-60G. En la práctica, el láser rojo del Mileseey consume algo menos que los diodos verdes del Cigman, por lo que ofrece mayor autonomía entre cargas USB-C."
+    },
+    {
+      "question": "¿Se pueden montar en un trípode fotográfico o de nivel láser?",
+      "answer": "Ninguno de estos dos modelos ultradelgados incorpora rosca metálica inferior de 1/4\" debido a su diseño de bolsillo pensado para apoyar en superficies planas o sujetar a mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

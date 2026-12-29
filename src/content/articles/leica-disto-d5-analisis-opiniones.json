@@ -1,0 +1,230 @@
+{
+  "id": 153,
+  "slug": "leica-disto-d5-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Leica DISTO D5: Análisis de Precisión ±1 mm y Disparo por Gestos",
+  "metaDescription": "Análisis del renovado Leica DISTO D5 (200 m, cámara Pointfinder 4x, batería USB-C y disparo sin contacto por gesto). Rendimiento en arquitectura.",
+  "primaryKeyword": "leica disto d5 analisis",
+  "secondaryKeywords": [
+    "leica disto d5 analisis amazon",
+    "leica disto d5 analisis precio",
+    "leica disto d5 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en leica disto d5 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DISTO D5",
+    "Leica DISTO X6",
+    "Bosch GLM 150-27 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Análisis · Distanciómetro con Cámara",
+    "range": "0,05 – 200 m",
+    "precision": "±1,0 mm (ISO 16331-1)",
+    "beamType": "Láser Rojo + Pointfinder 4×",
+    "powerSource": "Li-Ion integrada USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El renovado Leica DISTO D5 es el distanciómetro de referencia para arquitectos, ingenieros y tasadores que miden fachadas y cubiertas a pleno sol. Combina alcance certificado de 200 metros con precisión de ±1,0 mm, visor digital Pointfinder de 4 aumentos, batería Li-Ion con carga USB-C y disparo por gestos para evitar cualquier vibración en mediciones largas sobre trípode.",
+  "comparisonTable": {
+    "caption": "Comparativa del Leica DISTO D5 frente a otros distanciómetros con cámara de exterior",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Leica DISTO D5",
+        "200 m",
+        "±1,0 mm",
+        "Rojo + Cámara Pointfinder 4×",
+        "IP54 · Li-Ion USB-C · Gestos"
+      ],
+      [
+        "Leica DISTO X6",
+        "250 m",
+        "±1,0 mm",
+        "Rojo + Cámara Pointfinder 4×",
+        "IP65 · Li-Ion USB-C · Táctil"
+      ],
+      [
+        "Bosch GLM 150-27 C",
+        "150 m",
+        "±1,5 mm",
+        "Rojo + Cámara zoom 3 pasos",
+        "IP54 · Li-Ion USB / Bluetooth"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO D5",
+      "badge": "Modelo Analizado",
+      "bestFor": "Arquitectos, aparejadores, ingenieros de fachadas y levantamientos exteriores",
+      "rangeSpec": "200 m (ISO 16331-1)",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm + Pointfinder 4×",
+      "powerSpec": "Batería Li-Ion recargable por USB-C",
+      "priceRange": "520–620 €/$",
+      "keySpecs": [
+        "Disparo sin contacto por gesto",
+        "Sensor de inclinación 360°",
+        "Bluetooth 5.0 + DISTO Plan"
+      ],
+      "pros": [
+        "Precisión de ±1,0 mm certificada incluso en tramos largos gracias al disparo por gestos",
+        "Cámara Pointfinder 4× nítida para apuntar a cornisas o pilares a más de 100 m bajo sol intenso",
+        "Carga directa por USB-C y pantalla IPS de alto contraste con lectura limpia"
+      ],
+      "cons": [
+        "Protección IP54 inferior al IP65 del DISTO X6 en obras con lluvia intensa o barro",
+        "Precio elevado si solo realizas mediciones de interiores residenciales"
+      ],
+      "analysis": "La nueva generación del Leica DISTO D5 actualiza por completo un clásico de la arquitectura técnica añadiendo dos mejoras que se agradecen desde el primer levantamiento: puerto USB-C y disparo activado por gestos. Cuando apuntas a un remate de fachada a 120 metros montado sobre trípode, pulsar el botón físico suele introducir un micromovimiento capaz de sacar el punto láser fuera de la cornisa. Con el modo de disparo por gesto, basta pasar la mano frente al sensor para capturar la lectura sin tocar el cuerpo del equipo. Su cámara Pointfinder de 4 aumentos y pantalla IPS permiten ver exactamente dónde cae la cruceta aunque el punto rojo sea invisible a simple vista por el sol. Unido a la app DISTO Plan, genera croquis acotados y exporta en DXF directamente desde obra.",
+      "queryES": "Leica DISTO D5 medidor laser",
+      "queryUS": "Leica DISTO D5 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X6",
+      "badge": "Máxima Robustez Exterior",
+      "bestFor": "Obra civil pesada, topografía de campo y condiciones climáticas adversas",
+      "rangeSpec": "250 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Rojo + Pointfinder 4×",
+      "powerSpec": "Li-Ion USB-C",
+      "priceRange": "720–830 €/$",
+      "keySpecs": [
+        "Certificación IP65 y caídas de 2 m",
+        "Pantalla táctil resistente a guantes",
+        "Compatible con adaptador P2P DST 360-X"
+      ],
+      "pros": [
+        "Carcasa blindada IP65 que soporta lluvia directa, barro y caídas de 2 metros",
+        "Alcance superior de 250 m y compatibilidad con mediciones 3D punto a punto (P2P)",
+        "Botón de disparo lateral además del frontal"
+      ],
+      "cons": [
+        "Diferencia de precio de unos 200 €/$ respecto al DISTO D5",
+        "Más pesado y voluminoso en el bolsillo"
+      ],
+      "analysis": "El Leica DISTO X6 comparte la precisión de ±1,0 mm y la cámara Pointfinder 4× del D5, pero da un paso más en resistencia IP65 y en compatibilidad con el cabezal DST 360-X para mediciones 3D punto a punto. Si trabajas en obra civil dura bajo lluvia o necesitas medir distancias entre dos puntos remotos sin desplazarte, el X6 justifica el salto; para arquitectura y levantamientos habituales, el D5 ofrece una ergonomía más ligera.",
+      "queryES": "Leica DISTO X6",
+      "queryUS": "Leica DISTO X6 Laser Measure"
+    },
+    {
+      "name": "Bosch GLM 150-27 C",
+      "badge": "Alternativa Calidad-Precio",
+      "bestFor": "Instaladores, constructores y técnicos que buscan cámara exterior sin llegar a 500 €",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Rojo + Cámara digital 5 MP",
+      "powerSpec": "Li-Ion integrada USB",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "Cámara con zoom de 3 niveles",
+        "Bluetooth MeasureOn",
+        "Cristal protector resistente a rayaduras"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el Leica DISTO D5 manteniendo cámara buscadora exterior",
+        "Interfaz muy intuitiva y app gratuita MeasureOn bien resuelta",
+        "Buena autonomía y carcasa sólida IP54"
+      ],
+      "cons": [
+        "Precisión de ±1,5 mm frente a ±1,0 mm del Leica",
+        "Sin disparo por gestos ni alcance de 200 m"
+      ],
+      "analysis": "El Bosch GLM 150-27 C es el competidor más equilibrado por debajo de los 350 euros. Su cámara permite apuntar en exteriores hasta 100–120 metros con comodidad, aunque el Leica DISTO D5 lo supera en nitidez óptica a máxima distancia, precisión certificada (±1,0 mm) y funciones avanzadas como el disparo por gestos y la nivelación inteligente de perfiles.",
+      "queryES": "Bosch GLM 150-27 C",
+      "queryUS": "Bosch GLM165-27C Blaze Outdoor Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "disparo-por-gestos-y-precision-1-mm",
+      "heading": "Por qué el disparo por gestos importa a partir de 60 metros",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que haya medido la altura de un alero o la anchura de una nave desde la calle sabe que el momento crítico es pulsar el botón de disparo. Incluso montado en un trípode ligero, la presión del dedo desplaza la cruceta varios centímetros a 100 metros de distancia.",
+        "El Leica DISTO D5 resuelve este problema con un sensor de proximidad: activas el modo gesto, encuadras el objetivo en la pantalla con el trípode inmóvil y pasas la mano cerca del lateral. El equipo dispara limpiamente sin contacto físico, garantizando que su tolerancia de ±1,0 mm se mantenga real en campo."
+      ],
+      "bullets": [
+        "Elimina el desenfoque y el cabeceo en mediciones verticales de fachadas.",
+        "Muy práctico cuando trabajas con guantes gruesos en invierno.",
+        "Reduce repeticiones de disparo en cornisas estrechas o cables."
+      ]
+    },
+    {
+      "id": "camara-pointfinder-4x-a-pleno-sol",
+      "heading": "Rendimiento real del Pointfinder 4× bajo luz solar directa",
+      "level": 2,
+      "paragraphs": [
+        "A pleno sol de mediodía, ningún ojo humano distingue un punto láser rojo más allá de los 15 o 20 metros. La cámara digital Pointfinder integrada en el DISTO D5 ofrece hasta 4 aumentos y superpone una retícula precisa sobre la imagen en la pantalla IPS de 2,4 pulgadas.",
+        "En pruebas reales sobre fachadas claras a 140 metros, la pantalla mantiene un contraste suficiente para identificar carpinterías, bajantes y remates de cubierta sin necesidad de visera adicional, algo donde los modelos económicos con cámaras de menor resolución sufren reflejos."
+      ],
+      "callout": {
+        "label": "Consejo de levantamiento",
+        "text": "Para medir una fachada desde la acera sin obstrucciones, combina el Pointfinder 4× con la función Smart Horizontal: aunque dispares por encima de coches o árboles, el inclinómetro de 360° calcula la distancia horizontal real proyectada al plano."
+      }
+    },
+    {
+      "id": "funciones-inteligentes-disto-plan",
+      "heading": "Medición Smart Horizontal, perfiles de altura y app DISTO Plan",
+      "level": 2,
+      "paragraphs": [
+        "El inclinómetro de 360° integrado desbloquea cálculos automáticos imprescindibles en obra: Smart Horizontal (distancia real salvando obstáculos), seguimiento de alturas en puntos inaccesibles y medición de perfiles de terreno o cubierta.",
+        "A través de Bluetooth 5.0, cada lectura pasa directamente a la aplicación Leica DISTO Plan en tu móvil o tablet, permitiéndote acotar fotografías de fachada sobre el terreno o dibujar plantas completas exportables en CAD (DXF/DWG) sin transcribir números a mano."
+      ]
+    },
+    {
+      "id": "autonomia-usb-c-y-proteccion-ip54",
+      "heading": "Batería USB-C y resistencia IP54 en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Dejar atrás las pilas AA en favor de una batería de iones de litio con carga USB-C estándar simplifica la logística diaria: puedes recargarlo en el coche o con el mismo cargador del portátil. Su autonomía supera sin problemas las 2.000–3.000 mediciones por carga, aunque el uso intensivo de la cámara con brillo máximo reduce esa cifra.",
+        "La carcasa cuenta con protección IP54 frente a polvo y salpicaduras ligeras. Es más que suficiente para arquitectura y obra de reforma, aunque si trabajas habitualmente bajo lluvia intensa en obra civil te conviene valorar el sellado IP65 del DISTO X6."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Leica DISTO D5 vs DISTO X6 vs Bosch GLM 150-27 C: cuál comprar",
+    "paragraphs": [
+      "El Leica DISTO D5 es el punto dulce para arquitectos, ingenieros, peritos y empresas de fachadas que necesitan precisión de ±1,0 mm, 200 metros reales de alcance, cámara Pointfinder 4× y carga USB-C en un formato manejable.",
+      "Si tu presupuesto es más ajustado y no pasas de 120–150 metros, el Bosch GLM 150-27 C cumple con solvencia. Si por el contrario trabajas bajo lluvia constante o necesitas mediciones 3D punto a punto con adaptador DST 360-X, da el salto al Leica DISTO X6."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Leica DISTO D5 funciona bien en interiores además de en exteriores?",
+      "answer": "Sí. En interiores es igual de rápido y preciso (±1,0 mm) que un DISTO D2, con la ventaja de la pieza trasera desplegable automática para medir desde esquinas y ranuras."
+    },
+    {
+      "question": "¿Es compatible el Leica DISTO D5 con el adaptador 3D DST 360?",
+      "answer": "No, las mediciones 3D punto a punto (P2P) con el adaptador DST 360-X están reservadas para la serie X (como el DISTO X4 o el DISTO X6) y el S910."
+    },
+    {
+      "question": "¿La app Leica DISTO Plan es gratuita?",
+      "answer": "La descarga y las funciones básicas de acotado en foto y dibujo de planos son gratuitas, mientras que la exportación directa a archivos DXF/DWG profesionales requiere suscripción o licencia Pro dentro de la app."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

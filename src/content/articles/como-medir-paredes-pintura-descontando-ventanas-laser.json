@@ -1,0 +1,205 @@
+{
+  "id": 42,
+  "slug": "como-medir-paredes-pintura-descontando-ventanas-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Medir Paredes y Calcular Litros de Pintura con Láser",
+  "metaDescription": "Aprende a medir perímetros, restar puertas y ventanas con la función suma/resta de tu medidor láser y calcular los litros exactos de pintura.",
+  "primaryKeyword": "como calcular metros cuadrados paredes para pintar con laser",
+  "secondaryKeywords": [
+    "como calcular metros cuadrados paredes para pintar con laser guia",
+    "como calcular metros cuadrados paredes para pintar con laser trucos obra",
+    "como calcular metros cuadrados paredes para pintar con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como calcular metros cuadrados paredes para pintar con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch UniversalDistance 50C",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Medición · Pintura",
+    "range": "0,05 – 50 m",
+    "precision": "±1,5 – ±2,0 mm",
+    "beamType": "Distanciómetro Láser (Suma/Resta)",
+    "powerSource": "2× AAA / Li-Ion"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular los metros cuadrados de pintura con un medidor láser, usa el modo de superficie mural (o calcula ancho × alto de cada paño) sumando todas las paredes con el botón '+' y restando la superficie de puertas y ventanas con el botón '−'. Divide el total neto entre el rendimiento del bote (8–12 m²/L) y multiplícalo por el número de manos.",
+  "products": [
+    {
+      "name": "Bosch UniversalDistance 50C",
+      "badge": "Ideal para Reformas y Pintura",
+      "bestFor": "Propietarios y pintores que quieren sumar áreas y exportar croquis por Bluetooth",
+      "rangeSpec": "0,05 – 50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× pilas AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Suma y resta de áreas integrada",
+        "Bluetooth Bosch MeasureOn",
+        "Modo superficie mural"
+      ],
+      "pros": [
+        "Suma automáticamente el perímetro de las paredes multiplicando por una altura fija",
+        "Pantalla a color muy clara para no equivocarse entre '+' y '−'"
+      ],
+      "cons": [
+        "Carcasa menos protegida (IP54 no certificada para obra pesada) que la gama azul",
+        "Láser rojo pensado para interiores"
+      ],
+      "analysis": "El Bosch UniversalDistance 50C destaca en trabajos de pintura porque simplifica el cálculo de habitaciones completas sin papel ni calculadora. Permite medir las cuatro anchuras de un cuarto sumándolas, fijar la altura del techo una sola vez y restar al momento los huecos de puertas y ventanas mediante su función de resta de áreas, enviando el resultado a la app MeasureOn.",
+      "queryES": "Bosch UniversalDistance 50C medidor laser",
+      "queryUS": "Bosch UniversalDistance 50C Laser Measure"
+    },
+    {
+      "name": "Bosch GLM 40 Professional",
+      "badge": "Clásico Compacto de Obra",
+      "bestFor": "Pintores profesionales que necesitan rapidez, resistencia IP54 y bolsillo ligero",
+      "rangeSpec": "0,15 – 40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× pilas AAA",
+      "priceRange": "75–90 €/$",
+      "keySpecs": [
+        "Función superficie mural directa",
+        "Memoria de las últimas 10 mediciones",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Botón dedicado de suma/resta muy intuitivo con una mano",
+        "Resiste polvo de lijado y salpicaduras de pintura (IP54)"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth",
+        "Pantalla monocroma básica"
+      ],
+      "analysis": "El Bosch GLM 40 Professional es el caballo de batalla de miles de pintores. Su función de superficie mural calcula directamente el área total de paredes tras medir la altura y cada uno de los lados, y su memoria de 10 lecturas permite repasar cada paño antes de hacer el pedido de pintura.",
+      "queryES": "Bosch Professional GLM 40 medidor laser",
+      "queryUS": "Bosch GLM40 Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-paso-a-paso-paredes-y-huecos",
+      "heading": "Paso a paso: medir paredes y restar ventanas sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Medir una vivienda entera con cinta métrica para presupuestar pintura suele llevar al menos media hora y casi siempre acaba en errores de suma o techos mal medidos. Con un distanciómetro láser de bolsillo el proceso baja a tres minutos por estancia y la precisión queda en el entorno de ±1,5 a ±2 mm.",
+        "Antes de disparar el primer haz, verifica en la pantalla de tu medidor desde qué punto está tomando la referencia: la mayoría de equipos permiten elegir entre la base trasera (apoyando el aparato contra la pared) o el borde frontal. Para medir de pared a pared y de suelo a techo, selecciona siempre la base trasera."
+      ],
+      "bullets": [
+        "1. Selecciona el modo de área o el modo de superficie mural (icono de rectángulo con varias paredes).",
+        "2. Mide el ancho de la primera pared apoyando la base trasera en la esquina opuesta y dispara.",
+        "3. Mide la altura desde el rodapié hasta el techo (evita apuntar a molduras de escayola inclinadas).",
+        "4. Pulsa el botón '+' y repite la operación con el resto de paredes de la estancia (si el modo mural está activo, solo tendrás que medir los anchos sucesivos).",
+        "5. Para descontar puertas y ventanas, mide su ancho y alto en modo área y pulsa el botón '−' tras cada hueco; el equipo restará automáticamente esos m² del acumulado."
+      ],
+      "callout": {
+        "label": "Truco de pintor profesional",
+        "text": "Si las ventanas tienen jambas profundas o persianas que también vas a pintar, NO las restes del todo: descuenta solo el vidrio o deja ese hueco como margen de seguridad para cubrir recortes y absorción del yeso."
+      }
+    },
+    {
+      "id": "tabla-rendimiento-pintura-por-superficie",
+      "heading": "Cómo pasar de metros cuadrados netos a litros de pintura",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tienes la superficie neta en metros cuadrados (m²), toca traducirla a litros o kilogramos de pintura. El error más habitual de los aficionados es calcular para una sola capa o fiarse del rendimiento teórico máximo de la etiqueta, que suele medirse en laboratorio sobre cartón yeso imprimado.",
+        "La fórmula fiable en obra es: Litros necesarios = (m² netos × Número de manos) / Rendimiento real del producto. A ese resultado conviene sumarle un 10 % de margen si cambias de un color oscuro a blanco o si la pared tiene gotelé o enfoscado poroso."
+      ],
+      "table": {
+        "caption": "Rendimiento real estimado según tipo de pintura y soporte (por mano)",
+        "headers": [
+          "Tipo de pintura y soporte",
+          "Rendimiento real (m²/L)",
+          "Manos habituales",
+          "Margen extra recomendado"
+        ],
+        "rows": [
+          [
+            "Plástica mate sobre pladur / liso pintado",
+            "10 – 12 m²/L",
+            "2 manos",
+            "+5 % (recortes)"
+          ],
+          [
+            "Plástica sobre yeso nuevo sin imprimar",
+            "7 – 9 m²/L",
+            "1 imprimación + 2 manos",
+            "+10–15 % (absorción)"
+          ],
+          [
+            "Pintura sobre gotelé o textura media",
+            "6 – 8 m²/L",
+            "2 manos",
+            "+15 % (relieve)"
+          ],
+          [
+            "Revestimiento pétreo exterior / fachada",
+            "5 – 7 m²/L",
+            "2 manos",
+            "+15–20 % (rugosidad)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-tipicos-al-medir-cristales-y-techos",
+      "heading": "Errores frecuentes al medir huecos con láser (y cómo evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "El láser de un distanciómetro atraviesa el vidrio transparente o se refleja en ángulo sobre cristales limpios, devolviendo mediciones falsas si intentas medir una ventana disparando hacia el cristal o hacia el marco exterior. Para medir el ancho de una ventana con exactitud, apoya la base del medidor en el canto interior izquierdo del marco y apunta al canto derecho opaco (o coloca un trozo de cinta de carrocero como diana).",
+        "Otro fallo clásico ocurre al medir habitaciones con techos inclinados o falsos techos a dos alturas: no apliques una única altura media a todo el perímetro. Divide esa pared concreta en un rectángulo inferior y un triángulo superior (base × altura / 2), o usa la función de Pitágoras indirecto si el techo está muy alto."
+      ],
+      "bullets": [
+        "No te olvides de sumar el techo si también lo vas a pintar: mide largo × ancho y añádelo con '+' antes de calcular los litros.",
+        "Evita apuntar a interruptores metálicos o espejos en el baño; busca siempre una zona mate de la pared."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-salon-20m2",
+      "heading": "Ejemplo real: calcular la pintura de un salón de 5 × 4 metros",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos un salón rectangular de 5,00 m de largo por 4,00 m de ancho y una altura libre de 2,60 m. El perímetro total es de 18,00 m (5 + 4 + 5 + 4), que multiplicado por 2,60 m arroja 46,80 m² brutos de pared. Con el medidor láser en modo superficie mural habrás obtenido esos 46,80 m² en cuatro disparos.",
+        "Ahora descontamos una puerta estándar de 0,82 × 2,03 m (1,66 m²) y un ventanal de 2,00 × 1,40 m (2,80 m²). Pulsando '−' tras medir ambos huecos, la pantalla nos deja 42,34 m² netos de pared. Si además pintamos el techo de 5 × 4 m (20,00 m²), sumamos hasta 62,34 m². A dos manos son 124,68 m² totales; con una pintura plástica mate de 10 m²/L de rendimiento real necesitaremos 12,5 litros, por lo que un bote de 15 litros cubrirá la estancia completa con margen para retoques."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo se restan puertas y ventanas en un medidor láser Bosch o similar?",
+      "answer": "Primero calcula o acumula el área total de las paredes. Después, cambia a medición de área para la puerta o ventana (mide ancho × alto) y pulsa el botón '−' (resta). El distanciómetro restará automáticamente esa superficie del total acumulado."
+    },
+    {
+      "question": "¿Qué hago si el láser no mide bien el ancho de una ventana porque atraviesa el cristal?",
+      "answer": "Nunca apuntes al cristal ni hacia fuera. Apoya la base del medidor en el marco interior izquierdo de la ventana y dispara contra el marco opaco de madera, PVC o aluminio; si el marco es muy estrecho, pega un post-it o pon la palma de la mano como tope."
+    },
+    {
+      "question": "¿Conviene descontar los rodapiés y enchufes al calcular pintura?",
+      "answer": "No merece la pena. Un rodapié de 8 cm apenas supone un 3 % de la altura de la pared, y ese pequeño porcentaje actúa como margen natural para el desperdicio de cubeta, rodillo y recortes."
+    },
+    {
+      "question": "¿Sirve un medidor láser barato de 20 metros para pintar un piso?",
+      "answer": "Sí para habitaciones estándar, aunque los modelos de 40 o 50 metros como el Bosch GLM 40 o UniversalDistance 50C suelen incluir modo específico de superficie mural y memoria de lecturas, lo que ahorra tener que ir con libreta y boli."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

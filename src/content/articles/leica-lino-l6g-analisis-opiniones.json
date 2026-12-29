@@ -1,0 +1,234 @@
+{
+  "id": 227,
+  "slug": "leica-lino-l6g-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Leica Lino L6G: Análisis del Nivel 3×360° de Precisión Suiza",
+  "metaDescription": "Análisis del Leica Lino L6G con ajuste de potencia del diodo, eje excéntrico de precisión y triple alimentación Li-Ion/alcalinas/cargador.",
+  "primaryKeyword": "leica lino l6g analisis",
+  "secondaryKeywords": [
+    "leica lino l6g analisis amazon",
+    "leica lino l6g analisis precio",
+    "leica lino l6g analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en leica lino l6g analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica Lino L6G",
+    "Bosch GLL 3-80 CG",
+    "Makita SK700GD"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser 3×360° Profesional",
+    "range": "35 m (70 m receptor)",
+    "precision": "±0,2 mm/m",
+    "beamType": "3×360° Verde (1H + 2V)",
+    "powerSource": "Triple alimentación (Li-Ion / AA / Red)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Leica Lino L6G es un nivel láser multilínea 3×360° verde de gama profesional con precisión de ±0,2 mm/m, base excéntrica que gira los planos verticales sobre el punto de plomada sin desplazarlo, ajuste de potencia del haz en tres niveles y triple alimentación (batería Li-Ion, pilas alcalinas o conectado a corriente). Compite directamente con el Bosch GLL 3-80 CG y el Makita SK700GD.",
+  "comparisonTable": {
+    "caption": "Comparativa del Leica Lino L6G frente a los referentes 3×360° profesionales",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Leica Lino L6G",
+        "35 m (70 m receptor RGR200)",
+        "±0,2 mm/m",
+        "3×360° Verde + potencia regulable 100/75/50%",
+        "IP54 / Triple alimentación (Li-Ion, AA, Red)"
+      ],
+      [
+        "Bosch Professional GLL 3-80 CG",
+        "30 m (120 m receptor LR 7)",
+        "±0,2 mm/m",
+        "3×360° Verde + Bluetooth CAL Guard",
+        "IP54 / Li-Ion 12V o 4× AA (con adaptador)"
+      ],
+      [
+        "Makita SK700GD",
+        "35 m (70 m receptor)",
+        "±0,2 mm/m",
+        "3×360° Verde + base excéntrica",
+        "IP54 / Batería Makita 12V CXT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica Lino L6G",
+      "badge": "Precisión Suiza 3×360°",
+      "bestFor": "Pladuristas, carpinteros de alta gama, instaladores y jefes de obra que exigen precisión ±0,2 mm/m",
+      "rangeSpec": "35 m (70 m receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde (525 nm)",
+      "powerSpec": "Triple alimentación (Li-Ion 5200 mAh / 4× AA / Cargador)",
+      "priceRange": "520–620 €/$",
+      "keySpecs": [
+        "Eje vertical excéntrico (±10° ajuste fino)",
+        "Potencia láser regulable (100% / 75% / 50%)",
+        "Memoria automática de última configuración"
+      ],
+      "pros": [
+        "Base excéntrica que permite girar las líneas verticales manteniendo fijo el punto de plomada",
+        "Triple fuente de alimentación: nunca te quedas tirado aunque se agote la batería de litio",
+        "Selector de intensidad del diodo que extiende la autonomía hasta 36 horas al 50%"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas de marcas de bricolaje o gama media",
+        "Protección IP54 correcta para interior, pero inferior al IP65 de modelos de obra exterior"
+      ],
+      "analysis": "El Leica Lino L6G traslada la filosofía metrológica de Leica Geosystems al segmento de niveles 3×360° para interiores. A simple vista comparte la arquitectura clásica de tres torretas cónicas (un plano horizontal de 360° y dos planos verticales perpendiculares de 360°), pero es en los detalles mecánicos y ópticos donde justifica su posicionamiento. Su base integrada incorpora un mecanismo excéntrico con rueda de ajuste fino: al girar la carcasa para alinear una pared o un tabique de pladur a 15 metros, el punto de intersección vertical (plomada) permanece clavado sobre la marca del suelo en lugar de desplazarse lateralmente. A esto se suma una batería Li-Ion de alta capacidad (hasta 25–36 horas según el nivel de brillo seleccionado al 50%, 75% o 100%) y la tranquilidad de poder enchufarlo directamente a la red eléctrica o colocarle cuatro pilas AA con el portapilas incluido. La nitidez de sus líneas verdes de ±0,2 mm/m reduce el grosor del haz en distancia, evitando errores de lectura al marcar canales de acero.",
+      "queryES": "Leica Lino L6G nivel laser",
+      "queryUS": "Leica Lino L6G 3x360 Green Laser Level"
+    },
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Mejor Conectividad y Alcance Receptor",
+      "bestFor": "Equipos ya invertidos en baterías Bosch 12V que necesitan control remoto desde el móvil",
+      "rangeSpec": "30 m (120 m receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde",
+      "powerSpec": "Batería Bosch 12V Li-Ion / 4× AA",
+      "priceRange": "460–540 €/$",
+      "keySpecs": [
+        "Bluetooth Levelling Remote",
+        "Alerta de calibración CAL Guard",
+        "Alcance con receptor LR 7 hasta 120 m"
+      ],
+      "pros": [
+        "Control de encendido y apagado de planos desde el smartphone sin tocar el láser",
+        "Sistema CAL Guard que registra impactos o cambios térmicos bruscos",
+        "Compatible con receptor LR 7 hasta 120 metros de diámetro"
+      ],
+      "cons": [
+        "Sin eje excéntrico integrado en el cuerpo (depende del soporte BM 1 o RM 2)",
+        "Autonomía con batería 2.0 Ah menor que la del Leica Lino L6G"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es el rival directo más extendido en España y Latinoamérica. Igualando la precisión de ±0,2 mm/m del Leica, Bosch apuesta por la conectividad Bluetooth: puedes encender, apagar líneas o regular el brillo desde la app Levelling Remote sin riesgo de mover el trípode con la mano, además de recibir avisos de calibración CAL Guard si el equipo sufre un golpe fuerte. También alcanza hasta 120 metros con el receptor LR 7, superando los 70 metros del L6G. Sin embargo, en ergonomía pura de replanteo de pladur y particiones, el eje excéntrico integrado y la enorme autonomía de la batería del Leica L6G ofrecen una experiencia mecánica superior sin depender del móvil.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Connected Green-Beam Laser"
+    },
+    {
+      "name": "Makita SK700GD",
+      "badge": "Alternativa Plataforma 12V",
+      "bestFor": "Instaladores con herramientas Makita 12V CXT que buscan eje excéntrico",
+      "rangeSpec": "35 m (70 m receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde",
+      "powerSpec": "Batería Makita 12V CXT",
+      "priceRange": "460–530 €/$",
+      "keySpecs": [
+        "Mecanismo excéntrico 360°",
+        "3 modos de brillo",
+        "Precisión ±0,2 mm/m"
+      ],
+      "pros": [
+        "Incorpora el mismo concepto de rotación excéntrica sobre el punto de plomada que el Leica",
+        "Integración directa con baterías deslizantes Makita 12V CXT",
+        "Líneas muy finas y estables en interiores amplios"
+      ],
+      "cons": [
+        "No admite pilas AA de emergencia ni alimentación directa a red",
+        "Las versiones más económicas se venden sin batería ni cargador"
+      ],
+      "analysis": "El Makita SK700GD comparte sorprendentes similitudes técnicas con el Leica Lino L6G: ±0,2 mm/m de precisión, alcance de 35 metros (70 m con receptor), selector de brillo en tres pasos y base rotatoria excéntrica para alinear líneas verticales sin perder el punto de plomada inferior. La diferencia fundamental está en el ecosistema energético: mientras Leica incluye su concepto de triple alimentación universal, Makita depende exclusivamente de sus baterías deslizantes 12V CXT. Si ya tienes taladros o atornilladores CXT en la furgoneta, el Makita SK700GD te permite ahorrar comprando el cuerpo solo; si buscas autonomía autónoma récord y respaldo de pilas AA, el Leica L6G es más completo.",
+      "queryES": "Makita SK700GD nivel laser",
+      "queryUS": "Makita SK700GD 12V Max CXT 360 Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eje-excentrico-precision-leica-l6g",
+      "heading": "El eje excéntrico del Leica Lino L6G: por qué marca la diferencia en replanteos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas con un nivel láser convencional montado sobre un trípode y quieres girar el plano vertical para que coincida con una marca lejana, el punto de cruce vertical del suelo (la plomada) se desplaza en arco porque el eje de giro del trípode no coincide con el cruce de los prismas. Eso te obliga a corregir la posición del trípode una y otra vez.",
+        "El Leica Lino L6G resuelve este problema integrando una base con mecanismo excéntrico de ajuste fino (±10°). El centro de rotación física coincide exactamente con la intersección vertical de los haces. De este modo, colocas la plomada sobre el vértice de arranque de un tabique, giras la rueda lateral con suavidad y alineas el extremo opuesto a 20 metros sin mover un milímetro el origen."
+      ],
+      "bullets": [
+        "Ahorro real de tiempo en replanteos de tabiquería seca (pladur), mamparas de oficina y escuadras de pavimento.",
+        "Ajuste fino micrométrico que evita tener que golpear las patas del trípode para afinar.",
+        "Base magnética opcional Twist 360 y adaptador UAL 130 en los packs completos (L6G-1 / L6Gs-1)."
+      ]
+    },
+    {
+      "id": "potencia-regulable-triple-alimentacion",
+      "heading": "Potencia regulable del diodo y triple alimentación sin paradas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las estancias requieren la máxima intensidad de emisión. En una vivienda con persianas bajadas o al atardecer, un láser verde al 100 % puede incluso resultar algo grueso o deslumbrante a corta distancia. El L6G permite regular la potencia del diodo en tres pasos (100 %, 75 % y 50 %), afinando el grosor de la línea en distancias cortas y multiplicando la duración de la batería.",
+        "Con su paquete Li-Ion de 5.200 mAh, el equipo alcanza hasta 25 horas de trabajo continuo con los tres planos encendidos al 50 %, o alrededor de 11–14 horas al 100 %. Y si algún día olvidas cargarlo, el concepto de triple alimentación permite insertar el cartucho con 4 pilas alcalinas AA o conectarlo directamente al enchufe mediante su cargador."
+      ],
+      "callout": {
+        "label": "Dato técnico de autonomía",
+        "text": "Encender únicamente el plano horizontal o un solo plano vertical en modo 50 % estira la batería Li-Ion del Leica Lino L6G hasta 36 horas de uso real en obra."
+      }
+    },
+    {
+      "id": "optica-visibilidad-alcance-receptor",
+      "heading": "Calidad óptica, grosor de línea y alcance con receptor RGR 200",
+      "level": 2,
+      "paragraphs": [
+        "La precisión nominal de ±0,2 mm/m sitúa al Leica Lino L6G en la élite de los niveles de péndulo (frente a los ±0,3 o ±0,4 mm/m de la gama media). En una habitación de 10 metros, la desviación máxima teórica es de apenas 2 milímetros. Pero tan importante como la tolerancia del péndulo es la limpieza del cristal de las torretas cónicas: el haz verde de 525 nm proyecta una línea nítida, sin halos parásitos ni cortes marcados en las uniones de la ventana óptica.",
+        "En interiores alcanza sin dificultad los 35 metros de radio (70 metros de diámetro). Cuando necesitas salir a una terraza o trabajar en una nave muy soleada, el modo pulso integrado permite trabajar con el receptor Leica RGR 200 hasta 70 metros de radio."
+      ]
+    },
+    {
+      "id": "leica-lino-l6g-vs-bosch-gll-3-80-cg",
+      "heading": "Leica Lino L6G vs. Bosch GLL 3-80 CG: veredicto para profesionales",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre el Leica Lino L6G y el Bosch GLL 3-80 CG depende de tu flujo de trabajo. Si valoras el control por Bluetooth desde el móvil y ya tienes cargadores y baterías Bosch 12V en la furgoneta, el GLL 3-80 CG se integra de maravilla y llega más lejos con receptor (120 m).",
+        "En cambio, si buscas la mejor ergonomía mecánica sobre el terreno —eje excéntrico integrado, batería de altísima duración con potencia regulable, memoria de último estado al encender y triple alimentación para no parar nunca—, el Leica Lino L6G ofrece una construcción óptica y de manejo difícil de superar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pack del Leica Lino L6G conviene elegir",
+    "paragraphs": [
+      "Leica comercializa el Lino L6G en varias configuraciones de maletín. La versión básica (L6Gs-1) suele incluir el soporte magnético Twist 250/360 y pilas alcalinas o adaptador sencillo, mientras que el kit completo profesional (L6G-1) añade la batería Li-Ion, el cargador multipaís, la pinza de pared UAL 130 con ajuste en altura, placa diana y maletín rígido.",
+      "Para uso profesional diario en pladur, carpintería o instalaciones, merece la pena invertir directamente en el kit completo con batería Li-Ion y pinza UAL 130, ya que comprar la batería y el soporte por separado resulta bastante más caro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Leica Lino L6G resiste caídas y polvo de obra?",
+      "answer": "Cuenta con certificación IP54 contra polvo en suspensión y salpicaduras de agua, además de bloqueo automático del péndulo al apagarlo para proteger la mecánica durante el transporte."
+    },
+    {
+      "question": "¿Para qué sirve exactamente el ajuste de potencia del láser en el L6G?",
+      "answer": "Permite reducir el brillo al 75 % o 50 % en habitaciones oscuras o distancias cortas para evitar reflejos molestos, obtener una línea más fina y duplicar la autonomía de la batería."
+    },
+    {
+      "question": "¿Se puede usar conectado a la corriente mientras se carga?",
+      "answer": "Sí. Su sistema de triple alimentación permite trabajar enchufado a la red eléctrica mediante el adaptador de corriente incluido mientras se recarga la batería Li-Ion."
+    },
+    {
+      "question": "¿Es compatible con trípodes estándar?",
+      "answer": "Sí, dispone de rosca de 1/4\" en la base del propio nivel y rosca de 5/8\" en sus adaptadores magnéticos Twist para acoplarse tanto a trípodes fotográficos como a trípodes de obra pesados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

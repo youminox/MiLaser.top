@@ -1,0 +1,192 @@
+{
+  "id": 198,
+  "slug": "como-hacer-prueba-verticalidad-plomada-3-metros-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Prueba de la Plomada de 3 Metros: Verifica la Línea Vertical Láser",
+  "metaDescription": "Comprueba con un simple hilo y peso de plomada si el haz vertical de tu nivel láser 2D/3D está dentro de tolerancia profesional.",
+  "primaryKeyword": "como comprobar calibracion linea vertical nivel laser",
+  "secondaryKeywords": [
+    "como comprobar calibracion linea vertical nivel laser guia",
+    "como comprobar calibracion linea vertical nivel laser trucos obra",
+    "como comprobar calibracion linea vertical nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como comprobar calibracion linea vertical nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "DeWalt DW088CG-XJ"
+  ],
+  "laserSpecBadge": {
+    "category": "Calibración y Verificación de Obra",
+    "range": "Altura de prueba 2,5–3,0 m",
+    "precision": "Tolerancia típica ±0,3 mm/m",
+    "beamType": "Haz Vertical 2D / 3D",
+    "powerSource": "Pila AA / Batería 12V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar la calibración de la línea vertical de un nivel láser, cuelga una plomada tradicional con un hilo de unos 3 metros frente a una pared, espera a que deje de oscilar y proyecta el haz vertical del láser a unos 2 metros de distancia sobre la marca superior e inferior del cordel. Si la desviación entre el haz y el hilo supera la tolerancia del fabricante (habitualmente ±0,9 mm en 3 metros para ±0,3 mm/m), el equipo necesita calibración técnica.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 2-15 G",
+      "badge": "Fácil Verificación",
+      "bestFor": "Tabiquería, carpintería interior y montajes rápidos con alta visibilidad",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 500–540 nm",
+      "powerSpec": "4× AA (1,5 V)",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Soporte universal LB 10 con imanes extrafuertes",
+        "Carcasa engomada IP64 contra polvo y salpicaduras",
+        "Autonivelación en menos de 4 segundos hasta ±4°"
+      ],
+      "pros": [
+        "Haz verde fino y nítido que permite apreciar desviaciones submilimétricas frente al hilo de plomada",
+        "Péndulo con bloqueo robusto que reduce el riesgo de descalibración durante el transporte"
+      ],
+      "cons": [
+        "Sin batería recargable de serie (funciona con 4 pilas AA)",
+        "Alcance limitado a 15 metros sin receptor"
+      ],
+      "analysis": "El Bosch GLL 2-15 G declara una precisión de ±0,3 mm/m, lo que equivale a un margen máximo de 0,9 mm en una prueba de plomada de 3 metros. Gracias a la finura de su diodo verde y a la estabilidad de su péndulo amortiguado magnéticamente, es un equipo muy agradecido para verificar en obra antes de levantar un tabique de cartón yeso o aplomar premarcos de puertas.",
+      "queryES": "Bosch Professional GLL 2-15 G nivel laser",
+      "queryUS": "Bosch GLL 2-15 G Green Laser Level"
+    },
+    {
+      "name": "DeWalt DW088CG-XJ",
+      "badge": "Carcasa Sobremoldeada",
+      "bestFor": "Instaladores que sufren golpes frecuentes en obra",
+      "rangeSpec": "20 m (50 m con detector)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 510–530 nm",
+      "powerSpec": "3× AA (1,5 V)",
+      "priceRange": "175–210 €/$",
+      "keySpecs": [
+        "Carcasa recubierta de goma con resistencia a caídas de 1 m",
+        "Base magnética pivotante integrada con rosca 1/4\"",
+        "Modo pulso permanente para detector DE0892G"
+      ],
+      "pros": [
+        "Muy resistente a golpes cotidianos en escaleras y cajas de herramientas",
+        "Mantiene la calibración de fábrica con notable estabilidad tras uso intensivo"
+      ],
+      "cons": [
+        "Línea ligeramente más gruesa a partir de 10 metros que los diodos Osram de gama alta",
+        "No incluye receptor en el maletín básico"
+      ],
+      "analysis": "Tras una caída accidental desde el caballete o el trípode, realizar la prueba de la plomada de 3 metros en el DeWalt DW088CG-XJ lleva menos de cinco minutos. Su carcasa sobremoldeada absorbe bien impactos moderados sin dañar la suspensión del péndulo, pero conviene verificar la verticalidad si el golpe se produjo con el seguro de transporte abierto.",
+      "queryES": "DeWalt DW088CG-XJ nivel laser verde",
+      "queryUS": "DeWalt DW088CG Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-hacer-prueba-plomada",
+      "heading": "Cuándo es obligatorio comprobar la línea vertical del nivel láser",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios comprueban el nivel horizontal de su aparato haciendo la clásica prueba de las dos paredes enfrentadas, pero olvidan por completo verificar el eje vertical. Sin embargo, el péndulo de un nivel láser puede mantener una horizontal aceptable y presentar un desvío lateral en el diodo vertical o en la lente cilíndrica tras un golpe seco.",
+        "Una línea vertical descalibrada apenas se nota al colgar un cuadro, pero arruina por completo el aplomado de perfiles verticales de pladur, premarcos de puertas altas, mamparas de baño o columnas de alicatado de suelo a techo."
+      ],
+      "bullets": [
+        "Al estrenar el equipo antes de iniciar la primera obra de responsabilidad.",
+        "Inmediatamente después de cualquier caída o vuelco del trípode, incluso desde poca altura.",
+        "Si transportaste el nivel láser en la furgoneta sin activar el bloqueo del péndulo.",
+        "De forma preventiva cada 6 meses en equipos de uso diario."
+      ]
+    },
+    {
+      "id": "material-necesario-y-tolerancias",
+      "heading": "Material necesario y tabla de tolerancias admisibles a 3 metros",
+      "level": 2,
+      "paragraphs": [
+        "Para ejecutar esta verificación no necesitas ningún banco óptico ni herramientas caras: basta con una plomada de albañil tradicional (peso metálico cónico de 250–400 g y cordel fino trenzado), un clavo o alcayata cerca del techo, una regla milimetrada y cinta de carrocero.",
+        "El margen máximo permitido depende directamente de la ficha técnica de tu nivel láser. Multiplica la precisión nominal (en mm/m) por la altura total de tu hilo de plomada (3 metros) para conocer el límite exacto antes de dar el aparato por descalibrado."
+      ],
+      "table": {
+        "caption": "Desviación máxima admisible en prueba de plomada de 3 metros",
+        "headers": [
+          "Gama de nivel láser",
+          "Precisión nominal",
+          "Error máx. en 3 m",
+          "Veredicto práctico"
+        ],
+        "rows": [
+          ["Profesional alta precisión", "±0,2 mm/m", "±0,6 mm", "Apto para premarcos, muros cortina y pladur alto"],
+          ["Profesional estándar", "±0,3 mm/m", "±0,9 mm", "Apto para tabiquería, alicatado y carpintería"],
+          ["Semiprofesional / bricolaje avanzado", "±0,4 mm/m", "±1,2 mm", "Aceptable en reformas domésticas y muebles"],
+          ["Básico / gama entrada", "±0,5 mm/m", "±1,5 mm", "Solo válido para colgar cuadros o estanterías cortas"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-prueba-plomada-3-metros",
+      "heading": "Procedimiento paso a paso para la prueba de la plomada",
+      "level": 2,
+      "paragraphs": [
+        "Busca una pared interior de al menos 3 metros de altura libre, sin corrientes de aire de ventanas abiertas o climatización que puedan mover el hilo de la plomada. Si el techo mide 2,50 m o 2,70 m, la prueba sigue siendo válida aplicando el factor proporcional (por ejemplo, 2,6 m × 0,3 mm/m = 0,78 mm).",
+        "Para mayor comodidad, puedes sumergir parcialmente el peso de la plomada en un cubo con agua cerca del suelo: esto frena el péndulo del cordel en pocos segundos y evita que oscile durante varios minutos."
+      ],
+      "bullets": [
+        "1. Cuelga la plomada a unos 5–10 cm de la pared y a 3 metros de altura. Espera hasta que el peso quede completamente inmóvil.",
+        "2. Marca en la pared, exactamente detrás del hilo, dos puntos de referencia: uno superior (P1) cerca del techo y otro inferior (P2) cerca del rodapié, proyectando una sombra nítida o usando una escuadra de 90°.",
+        "3. Coloca el nivel láser en el suelo o sobre un trípode a unos 2 metros de distancia frente a la pared, desbloquea el péndulo y activa la línea vertical.",
+        "4. Alinea el borde o el centro del haz láser vertical con el punto superior P1. Sin tocar el láser, observa dónde cae el haz respecto al punto inferior P2.",
+        "5. Mide con una regla milimetrada la separación lateral entre el centro del haz y P2. Repite la lectura girando ligeramente la base para asegurarte de que la línea no hace abanico."
+      ],
+      "callout": {
+        "label": "Atención al grosor del haz",
+        "text": "Un haz verde a 2 metros tiene un grosor aproximado de 1,5 a 2 mm. Toma siempre la medición desde el centro exacto de la línea luminosa, no desde uno de sus bordes."
+      }
+    },
+    {
+      "id": "prueba-en-niveles-3d-multiples-caras",
+      "heading": "Cómo verificar los dos planos verticales en un láser 3D (3×360°)",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un nivel láser 3D de tres planos (un plano horizontal y dos planos verticales a 90° entre sí), no basta con comprobar una sola torre óptica. Cada diodo y cada cono reflector es independiente, por lo que uno puede estar perfectamente aplomado y el otro desviado.",
+        "Realiza la prueba de la plomada primero con la torre vertical frontal y, a continuación, gira el equipo 90° para repetir la comprobación con la torre vertical lateral sobre los mismos puntos P1 y P2. Si ambas pasan la tolerancia, solo te faltará verificar que la intersección superior en el techo forma un ángulo recto real de 90° mediante la regla del triángulo 3-4-5."
+      ]
+    },
+    {
+      "id": "que-hacer-si-supera-tolerancia",
+      "heading": "Qué hacer si el haz vertical supera la tolerancia",
+      "level": 2,
+      "paragraphs": [
+        "Si la desviación medida supera claramente el límite de tu ficha técnica (por ejemplo, ves 2,5 mm de desvío en 3 metros cuando el máximo es 0,9 mm), detén el replanteo de tabiques o carpintería inmediatamente. No intentes compensar el error calzando una pata del trípode: un láser autonivelante corregirá la inclinación hasta el límite de su péndulo y seguirá proyectando el mismo ángulo viciado.",
+        "Algunos niveles láser profesionales permiten el recalibrado en servicio técnico oficial mediante tornillos de ajuste fino sobre el bloque óptico. Abrir la carcasa por cuenta propia anula la garantía, rompe el sellado IP contra el polvo y suele empeorar la alineación si no se dispone de colimadores ópticos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un hilo normal con una tuerca pesada como plomada para esta prueba?",
+      "answer": "Sí, cualquier peso simétrico (como una tuerca grande o un plomo de pesca) colgado de un hilo fino y sin torsión marca la vertical gravitatoria real con precisión absoluta. Lo importante es que no haya corrientes de aire y que el hilo esté completamente quieto."
+    },
+    {
+      "question": "¿Por qué no puedo comprobar la línea vertical usando el marco de una puerta?",
+      "answer": "Porque los marcos de puertas, las esquinas de yeso y los pilares de hormigón rara vez están perfectamente a plomo (es frecuente encontrar desplomes de 3 a 8 mm). La única referencia física infalible es la gravedad mediante una plomada."
+    },
+    {
+      "question": "¿Cuánto cuesta recalibrar un nivel láser fuera de garantía?",
+      "answer": "En servicios técnicos oficiales de marcas como Bosch, DeWalt, Makita o Leica, la revisión y recalibración de un nivel de líneas suele oscilar entre 50 y 110 €/$ más portes. Si es un modelo económico por debajo de 100 €/$, rara vez compensa repararlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

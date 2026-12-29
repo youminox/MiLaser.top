@@ -1,0 +1,189 @@
+{
+  "id": 120,
+  "slug": "escuadra-laser-suelo-90-grados-como-usarla-alicatado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Cómo Usar una Escuadra Láser de Suelo 90°/45° en Alicatados",
+  "metaDescription": "Replantea el arranque perfecto en diagonal o recto de pasillos y salones sin tiralíneas de polvo azul que se borran con el mortero.",
+  "primaryKeyword": "como usar escuadra laser de suelo 90 grados",
+  "secondaryKeywords": [
+    "como usar escuadra laser de suelo 90 grados guia",
+    "como usar escuadra laser de suelo 90 grados trucos obra",
+    "como usar escuadra laser de suelo 90 grados paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como usar escuadra laser de suelo 90 grados con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GTL 3",
+    "Huepar FL360G"
+  ],
+  "laserSpecBadge": {
+    "category": "Escuadra Láser de Suelo",
+    "range": "15–20 m (rasante en pavimento)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "2 líneas 90° + 1 línea 45°",
+    "powerSource": "4× AA / Batería Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar una escuadra láser de suelo de 90° y 45° en alicatado o solado, limpia primero la solera en la esquina de arranque, apoya la base metálica sobre el punto de origen y alinea una de las dos líneas perpendiculares con tu pared maestra o eje de pasillo. Al proyectar los haces a ras de suelo, el cemento cola y el mortero nunca tapan ni borran la guía, permitiéndote colocar piezas rectas o a cartabón (45°) sin marcas de tiralíneas.",
+  "products": [
+    {
+      "name": "Bosch Professional GTL 3",
+      "badge": "Referencia Clásica en Obra",
+      "bestFor": "Soladores y alicatadores que buscan líneas nítidas de 90° y 45° en interiores",
+      "rangeSpec": "20 m",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Rojo 635 nm (0°, 45°, 90°)",
+      "powerSpec": "4× AA (hasta 18 h)",
+      "priceRange": "115–140 €/$",
+      "keySpecs": [
+        "Base metálica con imanes",
+        "IP54 polvo y salpicaduras",
+        "Botón único de encendido"
+      ],
+      "pros": [
+        "Precisión sobresaliente de ±0,2 mm/m en todo el recorrido",
+        "Placa de alineación metálica muy estable sobre cemento"
+      ],
+      "cons": [
+        "Haz rojo menos visible bajo luz solar directa junto a ventanales",
+        "No incluye autonivelación pendular (trabaja por apoyo plano)"
+      ],
+      "analysis": "La Bosch GTL 3 es el estándar de referencia para replanteo rápido de pavimentos. Proyecta dos haces a 90° y una bisectriz exacta a 45° rasante al suelo, lo que elimina el uso de tiralíneas de polvo azul que desaparecen en cuanto extiendes el adhesivo cementoso con la llana dentada.",
+      "queryES": "Bosch Professional GTL 3 escuadra laser",
+      "queryUS": "Bosch GTL3 Tile Laser"
+    },
+    {
+      "name": "Huepar FL360G",
+      "badge": "Alternativa Verde de Alta Visibilidad",
+      "bestFor": "Reformas con mucha luz natural y pasillos largos donde el haz rojo pierde contraste",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 515 nm (360° suelo + 90°)",
+      "powerSpec": "Batería Li-Ion recargable USB-C",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Diodo verde de alta visibilidad",
+        "Proyección rasante bajo 8 mm",
+        "Incluye diana reflectante"
+      ],
+      "pros": [
+        "Línea verde hasta cuatro veces más legible sobre gres claro",
+        "Batería de litio recargable sin depender de pilas alcalinas"
+      ],
+      "cons": [
+        "Cuerpo ligeramente más voluminoso que una escuadra compacta",
+        "Autonomía inferior si se mantienen todos los diodos activos"
+      ],
+      "analysis": "El Huepar FL360G adapta la tecnología de diodo verde 515 nm al replanteo de suelos. Su plano rasante permite comprobar no solo la escuadra de las juntas, sino también la planimetría previa de la solera antes de verter pasta autonivelante o extender el mortero cola.",
+      "queryES": "Huepar FL360G laser suelo verde",
+      "queryUS": "Huepar FL360G Green Floor Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sustituye-al-tiralineas",
+      "heading": "Por qué la escuadra láser supera al tiralíneas tradicional",
+      "level": 2,
+      "paragraphs": [
+        "En cualquier obra de solado con gres porcelánico o cerámica de gran formato, el primer enemigo del replanteo es el propio mortero cola. Cuando marcas el suelo con un tiralíneas de polvo azul o rojo, la línea desaparece en el instante en que peinas el adhesivo con la llana dentada. Si dejas la marca fuera de la zona encolada, pierdes la referencia a los pocos metros de avanzar.",
+        "Una escuadra láser de suelo proyecta el haz de forma rasante, a pocos milímetros por encima de la superficie. Aunque cubras la solera con cemento cola, el rayo láser sigue dibujándose sobre el propio adhesivo fresco y sobre el lomo de la baldosa recién colocada. Esto permite verificar en tiempo real que cada junta sigue perfectamente alineada sin parar a tensar cuerdas ni limpiar polvo de tiza."
+      ],
+      "bullets": [
+        "Visibilidad continua encima del cemento cola húmedo y de las cuñas de nivelación.",
+        "Ahorro de tiempo en pasillos largos al evitar medir y marcar diagonales con cinta métrica.",
+        "Posibilidad de alternar entre replanteo ortogonal (90°) y diagonal (45°) sin mover la base."
+      ]
+    },
+    {
+      "id": "preparacion-y-arranque-en-obra",
+      "heading": "Preparación de la solera y elección del punto de arranque",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encender la escuadra láser, barre a conciencia la esquina o el eje central donde vas a apoyarla. Estas herramientas suelen carecer de péndulo autonivelante porque están pensadas para trabajar rasantes; si queda un grano de arena o un pegote de yeso bajo las patas de apoyo, el plano del láser se inclinará ligeramente y la línea se abrirá o desviará al recorrer diez metros.",
+        "Nunca des por sentado que las paredes de una vivienda están a 90° exactos. En reformas y obra nueva es habitual encontrar falsas escuadras de 1 a 3 centímetros en habitaciones de cuatro metros. Mide el ancho del cuarto en ambos extremos y toma como referencia el eje visual principal (por ejemplo, la pared donde va la puerta de entrada o el frente visible del pasillo) para esconder los cortes irregulares bajo el rodapié de la pared opuesta."
+      ],
+      "callout": {
+        "label": "Consejo de obra",
+        "text": "Si arrancas desde el centro de un salón amplio para repartir los recortes perimetrales por igual, coloca la escuadra sobre una baldosa maestra ya fijada o marca una cruz pequeña con lápiz bajo el centro óptico del aparato para poder recolocarlo si alguien lo golpea accidentalmente."
+      }
+    },
+    {
+      "id": "paso-a-paso-arranque-recto-y-diagonal",
+      "heading": "Paso a paso para replanteo recto (90°) y a cartabón (45°)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez definido tu eje principal, apoya la escuadra láser sobre la placa metálica de alineación o directamente sobre la solera limpia. Si trabajas con piezas de gran formato (60×60 cm o 120×60 cm), sitúa el láser paralelo a la línea de junta deseada dejando una separación fija igual al grosor de la cruceta o simplemente alineando la arista exterior de la primera hilada con el haz.",
+        "Para instalaciones en diagonal o a cartabón (45°), la tercera línea intermedia que incorporan modelos como la Bosch GTL 3 te ahorra cálculos trigonométricos. Solo tienes que orientar los haces de 0° y 90° paralelos a las dos paredes principales de la estancia; automáticamente, el tercer haz dividirá el ángulo por la mitad exacta para guiar la primera fila de baldosas en rombo."
+      ],
+      "bullets": [
+        "Paso 1: Marca la línea de arranque paralela al muro principal respetando el ancho mínimo de corte en los remates.",
+        "Paso 2: Alinea uno de los dos haces de 90° sobre dos puntos marcados previamente en esa línea.",
+        "Paso 3: Comprueba con la placa diana en el extremo opuesto dónde incide el haz perpendicular para verificar el reparto de piezas.",
+        "Paso 4: Extiende el adhesivo sin cubrir la base del láser y coloca la primera L maestra guiándote por ambos rayos."
+      ]
+    },
+    {
+      "id": "comparativa-errores-y-tolerancias",
+      "heading": "Errores habituales y tolerancias según el formato de baldosa",
+      "level": 2,
+      "paragraphs": [
+        "No todas las piezas toleran el mismo margen de desvío. Un gres rústico con junta de 4 mm disimula pequeñas imprecisiones, mientras que un porcelánico rectificado con junta de 1,5 mm delata cualquier milímetro de desviación en cuanto avanzas tres metros de pasillo.",
+        "La siguiente tabla resume cómo ajustar tu método de replanteo con la escuadra láser según el tipo de pavimento y la iluminación del recinto:"
+      ],
+      "table": {
+        "caption": "Ajuste práctico de la escuadra láser según el tipo de alicatado",
+        "headers": ["Formato de baldosa", "Junta habitual", "Precisión mínima recomendada", "Clave de replanteo"],
+        "rows": [
+          ["Cerámica estándar (30×30 / 45×45 cm)", "3–4 mm", "±0,5 mm/m", "Alinear arista exterior al haz y revisar cada 4 filas"],
+          ["Porcelánico rectificado (60×60 / 90×90 cm)", "1,5–2 mm", "±0,2 mm/m", "Controlar ambos haces 90° y usar placa diana al fondo"],
+          ["Imitación madera (20×120 cm)", "2 mm", "±0,2 mm/m", "Línea larga de 90° como eje longitudinal del pasillo"],
+          ["Colocación en diagonal (45°)", "2–3 mm", "±0,2–0,3 mm/m", "Usar bisectriz 45° solo tras comprobar falsa escuadra"]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-comprobacion-en-obra",
+      "heading": "Comprobación rápida de calibración y limpieza tras la jornada",
+      "level": 2,
+      "paragraphs": [
+        "Antes de iniciar un salón grande, conviene verificar en dos minutos que el ángulo de 90° de tu escuadra sigue fiel. Proyecta el haz sobre una pared a 5 metros, marca el punto, gira la escuadra 90° sobre su propio eje óptico para proyectar el segundo haz sobre esa misma marca y comprueba que coincide dentro de ±1 mm.",
+        "Al terminar la jornada, retira cualquier resto seco de cemento cola de la base metálica con un paño húmedo antes de que fragüe por completo. Si el adhesivo queda pegado en los apoyos inferiores, la herramienta perderá su asiento plano y proyectará líneas ligeramente alabeadas en la siguiente obra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una escuadra láser de suelo para comprobar si una pared está a plomo?",
+      "answer": "No es su función principal. Las escuadras de suelo trabajan apoyadas en plano horizontal sin péndulo autonivelante, por lo que proyectan sus líneas paralelas al pavimento. Si el suelo tiene pendiente hacia un desagüe, la línea subirá por la pared siguiendo esa misma inclinación."
+    },
+    {
+      "question": "¿Se ve bien el láser rojo sobre baldosas blancas o en exteriores?",
+      "answer": "En interiores con luz artificial o ventanas normales se distingue bien hasta 15-20 metros, aunque sobre gres blanco brillante bajo sol directo pierde contraste. En esos casos conviene usar gafas de realce o elegir un modelo de láser verde como el Huepar FL360G."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una escuadra láser de suelo y un nivel láser 360° 3D?",
+      "answer": "Un nivel 360° 3D autonivelante también saca escuadras de 90° mediante sus dos planos verticales y sirve además para techos y paredes, pero su haz horizontal suele quedar a varios centímetros del suelo (salvo modelos 4D con prisma inferior). La escuadra de suelo proyecta a ras de pavimento y es más rápida y económica para soladores."
+    },
+    {
+      "question": "¿Puedo usar la escuadra láser si el suelo tiene algo de caída?",
+      "answer": "Sí, en baños o terrazas con pendiente hacia el sumidero, la escuadra sigue el plano del suelo y te permite alinear las juntas a 90° respecto al eje del cuarto, algo que un nivel autonivelante proyectaría ligeramente desviado al cortar la pendiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

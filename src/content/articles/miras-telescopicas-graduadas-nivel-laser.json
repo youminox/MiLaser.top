@@ -1,0 +1,240 @@
+{
+  "id": 199,
+  "slug": "miras-telescopicas-graduadas-nivel-laser",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Miras Telescópicas de Aluminio (2,4 m a 5 m) para Láser",
+  "metaDescription": "Comparativa de miras estadimétricas y reglas de nivelación Bosch GR 240, GR 500 y Huepar compatibles con receptores láser.",
+  "primaryKeyword": "miras telescopicas para nivel laser",
+  "secondaryKeywords": [
+    "miras telescopicas para nivel laser amazon",
+    "miras telescopicas para nivel laser precio",
+    "miras telescopicas para nivel laser comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en miras telescopicas para nivel laser con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GR 240",
+    "Bosch GR 500",
+    "Huepar Mira 5m",
+    "Stabila NL"
+  ],
+  "laserSpecBadge": {
+    "category": "Accesorios de Nivelación Exterior",
+    "range": "2,4 m a 5,0 m desplegada",
+    "precision": "Graduación mm / cm / E-topográfica",
+    "beamType": "Compatible con Receptores Láser y Ópticos",
+    "powerSource": "Mecánica (Aluminio anodizado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las miras telescópicas de aluminio permiten trasladar cotas de nivelación en exteriores combinando un nivel láser rotativo o de líneas con receptor electrónico. Para obra interior y soleras planas, una mira específica de láser de 2,4 m como la Bosch GR 240 ofrece lectura directa de desniveles positivos y negativos (±50 cm); para excavación, zanjas y movimiento de tierras, conviene una mira telescópica de 5 m como la Bosch GR 500 o la Huepar 5m.",
+  "comparisonTable": {
+    "caption": "Comparativa de miras telescópicas y reglas de nivelación para láser",
+    "headers": [
+      "Modelo",
+      "Altura máx. / plegada",
+      "Tramos y material",
+      "Escala de lectura",
+      "Uso principal"
+    ],
+    "rows": [
+      ["Bosch Professional GR 240", "2,40 m / 1,22 m", "2 tramos (aluminio anodizado)", "Milímetros + escala ±0 / ±50 cm", "Soleras, encofrados, interior y obra plana"],
+      ["Bosch Professional GR 500", "5,00 m / 1,22 m", "5 tramos (aluminio robusto)", "Milímetros (reverso) + E-topográfica (anverso)", "Excavación, zanjas, cimentación y topografía"],
+      ["Huepar Mira Telescópica 5m", "5,00 m / 1,22 m", "5 tramos (aluminio ligero)", "Milímetros + escala E", "Movimiento de tierras y presupuestos ajustados"],
+      ["Stabila NL (5 m)", "5,00 m / 1,22 m", "5 tramos (perfil reforzado)", "Milímetros + escala E + nivel burbuja", "Obra civil intensa, nivel óptico y rotativo"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GR 240",
+      "badge": "Mejor para Soleras y Láser",
+      "bestFor": "Soleras de hormigón, replanteo de cimentaciones poco profundas y albañilería",
+      "rangeSpec": "1,22 m – 2,40 m",
+      "precisionSpec": "Lectura directa mm / escala ±",
+      "beamSpec": "Carril integrado para receptor",
+      "powerSpec": "Burbuja esférica opcional / aluminio",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Escala de lectura directa con cero central (±50 cm) para evitar restas mentales",
+        "Perfil específico con riel para deslizar la mordaza del receptor láser",
+        "Solo 2 secciones: máxima rigidez sin holguras"
+      ],
+      "pros": [
+        "La escala de desviación (+/-) permite saber al instante cuántos centímetros hay que rellenar o rebajar sin hacer cuentas",
+        "Al tener solo 2 tramos es mucho más rígida y rápida de ajustar que una mira de 5 metros",
+        "Cabe sin problemas en el maletero de cualquier furgoneta o turismo"
+      ],
+      "cons": [
+        "Limitada a 2,40 metros de altura total: insuficiente para zanjas profundas o taludes",
+        "No incluye escala en E topográfica para nivel óptico tradicional"
+      ],
+      "analysis": "La Bosch GR 240 no es una simple mira topográfica reciclada, sino una regla de nivelación pensada desde cero para trabajar con niveles láser rotativos y receptores. Su gran ventaja operativa es el cabezal deslizante con cero relativo: ajustas la cota de referencia del proyecto en el cero central de la regleta y, a partir de ese momento, cada lectura en la losa indica directamente +12 mm o -8 mm respecto al nivel terminado. Con solo dos tramos de aluminio anodizado, no sufre el cabeceo típico de las miras de cinco tramos cuando sopla viento en obra.",
+      "queryES": "Bosch Professional GR 240 mira telescopica",
+      "queryUS": "Bosch GR 240 8-Foot Aluminum Grade Rod"
+    },
+    {
+      "name": "Bosch Professional GR 500",
+      "badge": "Referencia 5 Metros",
+      "bestFor": "Movimiento de tierras, zanjas de saneamiento y trabajos mixtos óptico/láser",
+      "rangeSpec": "1,22 m – 5,00 m",
+      "precisionSpec": "Escala E (cm) + reverso en mm",
+      "beamSpec": "Compatible con soporte de receptor",
+      "powerSpec": "Incluye funda y nivel esférico",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Doble graduación: escala E frontal para nivel óptico y milímetros en el reverso",
+        "Botones de bloqueo metálicos con resorte resistente al polvo",
+        "Incluye nivel de burbuja acoplable y funda de transporte"
+      ],
+      "pros": [
+        "Alcanza hasta 5 metros reales para controlar excavaciones profundas sin mover el trípode",
+        "Incluye funda acolchada y burbuja esférica de serie en la mayoría de kits",
+        "Escala bien serigrafiada que resiste el roce con barro y grava"
+      ],
+      "cons": [
+        "Con los 5 tramos extendidos vibra ligeramente con rachas de viento fuerte",
+        "Más pesada y aparatosa que una GR 240 si solo nivelas soleras planas"
+      ],
+      "analysis": "La Bosch GR 500 es el estándar habitual en cuadrillas de obra civil y excavación porque resuelve tanto el trabajo con nivel óptico clásico (mediante la cara frontal en escala E) como el trabajo con receptor láser rotativo (fijando la mordaza sobre la cara trasera milimetrada). Sus botones de enclavamiento mantienen los tramos firmes sin deslizarse hacia abajo cuando aprietas la mordaza del receptor, un fallo muy molesto en miras sin marca conocida. A 5 metros exige sujetarla con firmeza para mantener la burbuja centrada, pero su versatilidad compensa con creces.",
+      "queryES": "Bosch Professional GR 500 mira telescopica",
+      "queryUS": "Bosch GR 500 16-Foot Aluminum Grade Rod"
+    },
+    {
+      "name": "Huepar Mira Telescópica 5m",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Autoconstructores, jardinería, paisajismo y uso ocasional en exterior",
+      "rangeSpec": "1,22 m – 5,00 m",
+      "precisionSpec": "Escala E + milímetros traseros",
+      "beamSpec": "Compatible con mordazas universales",
+      "powerSpec": "Aluminio ligero con burbuja",
+      "priceRange": "50–68 €/$",
+      "keySpecs": [
+        "5 secciones telescópicas con bloqueo por pulsador",
+        "Doble cara: lectura en centímetros (E) y milímetros",
+        "Incluye bolsa de transporte con correa y nivel esférico"
+      ],
+      "pros": [
+        "Precio muy competitivo para disponer de 5 metros de alcance con funda y burbuja",
+        "Ligera de transportar durante jornadas largas en parcelas amplias",
+        "Graduación legible y compatible con cualquier pinza de receptor estándar"
+      ],
+      "cons": [
+        "Paredes de aluminio ligeramente más finas que en Stabila o Bosch: sensible a golpes laterales",
+        "Los botones de bloqueo requieren limpieza frecuente si entra arena húmeda"
+      ],
+      "analysis": "Para paisajistas, instaladores de piscinas o propietarios que necesitan replantear un drenaje o una terraza una docena de veces al año, la mira telescópica de 5 metros de Huepar cumple con nota por menos de 70 euros. Ofrece la misma lógica de doble cara que las marcas alemanas —escala E delante y lectura continua en milímetros detrás— y trae su propio nivel esférico para asegurar la verticalidad de la medición. Su aluminio es algo más delgado, por lo que conviene no apoyarla contra aristas metálicas ni dejarla caer sobre hormigón.",
+      "queryES": "Huepar mira telescopica 5 metros aluminio",
+      "queryUS": "Huepar Aluminum Grade Rod 5m"
+    },
+    {
+      "name": "Stabila NL (5 m)",
+      "badge": "Máxima Robustez",
+      "bestFor": "Topógrafos de obra, contratistas de hormigón y uso diario intensivo",
+      "rangeSpec": "1,22 m – 5,00 m",
+      "precisionSpec": "Graduación cm (E) + mm con revestimiento antiabrasión",
+      "beamSpec": "Compatible con receptores Stabila y universales",
+      "powerSpec": "Aluminio de perfil reforzado",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Perfil de aluminio de mayor espesor y rigidez torsional",
+        "Guías de deslizamiento diseñadas para evitar atascos por polvo",
+        "Serigrafía protegida frente a rayos UV y abrasión mecánica"
+      ],
+      "pros": [
+        "Mínima flexión incluso al trabajar con cuatro o cinco tramos extendidos",
+        "Pulsadores de bloqueo sobredimensionados y fáciles de accionar con guantes de obra",
+        "Pintura y números extremadamente duraderos tras años en furgoneta"
+      ],
+      "cons": [
+        "Precio superior al de la competencia directa",
+        "Peso algo mayor al final de la jornada"
+      ],
+      "analysis": "Stabila traslada a su mira NL la misma obsesión por la rigidez estructural que aplica en sus niveles de burbuja. Cuando trabajas en una zanja profunda o en un talud con viento, la diferencia entre un perfil fino y el perfil reforzado de la Stabila NL se traduce en lecturas repetibles sin cabeceos. Los bloqueos de tramo aguantan perfectamente la presión de las mordazas pesadas de receptores profesionales y las escalas mantienen su contraste bajo sol intenso sin amarillear.",
+      "queryES": "Stabila NL mira telescopica 5m",
+      "queryUS": "Stabila Aluminum Leveling Staff 5m"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-mira-laser-vs-topografica",
+      "heading": "Diferencia entre una mira de láser (2,4 m) y una mira topográfica (5 m)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera parecen barras de aluminio similares, una regla de nivelación láser (como la Bosch GR 240) y una mira estadimétrica clásica de 5 metros responden a necesidades distintas en obra. La mira de 2,4 m suele tener un cero móvil o una escala positiva/negativa pensada para leer directamente cuánto material sobra o falta respecto a la cota terminada.",
+        "La mira topográfica de 5 m tiene el cero fijo en la base (el tacón inferior que apoya en el suelo) y crece de forma continua hacia arriba hasta los 5.000 mm. Es imprescindible cuando necesitas medir diferencias de altura de más de 2 metros —por ejemplo, desde la rasante de la calle hasta el fondo de una zapata o una arqueta de saneamiento."
+      ],
+      "bullets": [
+        "Si nivelas soleras, pavimentos, bordillos o losas con menos de 1,5 m de desnivel: una mira láser de 2,4 m ahorra tiempo y cálculos.",
+        "Si trabajas en excavaciones, taludes, pozos o combinas el láser con un nivel óptico de anteojo: necesitas obligatoriamente una mira de 5 m con escala en E y milímetros."
+      ]
+    },
+    {
+      "id": "como-leer-escala-e-y-milimetros",
+      "heading": "Cómo interpretar las escalas de una mira graduada",
+      "level": 2,
+      "paragraphs": [
+        "Las miras de doble cara muestran dos sistemas de lectura completamente distintos. La cara frontal presenta bloques alternos rojos y negros con forma de letra «E» estilizada: cada diente o espacio blanco de la «E» equivale exactamente a 10 mm (1 cm), y cada bloque completo de «E» mide 5 cm. Esta cara se usa cuando miras a través de la retícula de un nivel óptico a 30 o 60 metros.",
+        "Para trabajar con un nivel láser y un receptor electrónico, la cara que importa es el reverso continuo en milímetros. Sobre esa escala deslizas la mordaza del receptor hasta que el aparato emite el pitido continuo de cero; entonces lees el número exacto justo en la muesca o línea de referencia de la mordaza."
+      ],
+      "callout": {
+        "label": "Truco para evitar errores de lectura",
+        "text": "Comprueba siempre si la mordaza de tu receptor tiene la muesca de lectura alineada con el centro de la ventana de detección láser o desplazada unos centímetros. Algunas pinzas traen una flecha específica en el lateral para leer directo sobre la mira."
+      }
+    },
+    {
+      "id": "importancia-burbuja-esferica-y-tacon",
+      "heading": "Por qué la burbuja esférica y el tacón base deciden la precisión",
+      "level": 2,
+      "paragraphs": [
+        "Una mira telescópica extendida a 4 metros que esté inclinada apenas 5° respecto a la vertical introduce un error geométrico de más de 15 mm en la lectura de cota, multiplicando por cinco el error propio del nivel láser. Por ese motivo, sujetar la mira «a ojo» invalida cualquier equipo de precisión.",
+        "Exige siempre que la mira incluya —o permita acoplar— un nivel esférico de ojo de buey en el lateral. Apoya firmemente el tacón metálico inferior sobre una superficie estable (o sobre un sapo topográfico en tierra blanda) y centra la burbuja antes de tomar el pitido del receptor."
+      ]
+    },
+    {
+      "id": "mantenimiento-aluminio-obra",
+      "heading": "Mantenimiento básico para que los tramos no se atasquen",
+      "level": 2,
+      "paragraphs": [
+        "El enemigo número uno de cualquier mira telescópica no es la lluvia, sino el polvo de cemento y la arena fina mezclados con humedad. Al recoger los tramos sucios, los granos de arena rayan la serigrafía interior y acaban bloqueando los botones de resorte.",
+        "Al terminar la jornada, pasa un trapo seco por cada sección antes de retraerla y evita lubricar las guías con aceites o grasas líquidas (como WD-40), ya que el aceite atrapa el polvo en obra y forma una pasta abrasiva. Si un tramo se atasca, límpialo únicamente con agua limpia y sécalo por completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu mira telescópica según el tipo de proyecto",
+    "paragraphs": [
+      "Antes de comprar, confirma dos compatibilidades físicas: el ancho máximo de apertura de la mordaza de tu receptor láser (la mayoría admiten perfiles de 40 a 55 mm de ancho) y la altura máxima de trabajo de tu obra. Si el 90 % de tus trabajos son soleras de naves o viviendas, la rigidez y escala ± de una mira de 2,4 m supera en comodidad a cualquier barra de 5 m.",
+      "Si en cambio haces zanjas, drenajes o topografía de parcelas, invierte en una mira de 5 metros con botones metálicos robustos, tacón reforzado y burbuja esférica incluida. Ahorrar 20 euros en un perfil demasiado blando suele pagarse con tramos abollados al primer golpe en la caja de la furgoneta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una mira telescópica para un nivel láser de líneas interior sin receptor?",
+      "answer": "En interiores oscuros puedes proyectar la línea directamente sobre la escala milimetrada de la mira sin receptor, aunque en ese caso suele ser más cómodo usar una simple regla de madera o un flexómetro. La mira telescópica está pensada principalmente para exterior junto con un receptor láser."
+    },
+    {
+      "question": "¿Qué significa que una mira tenga escala «E»?",
+      "answer": "Es la graduación topográfica internacional donde cada barra o espacio de la letra E mide 1 centímetro (10 mm). Permite leer cotas a decenas de metros usando un nivel óptico de aumento, mientras que la cara trasera en milímetros se usa para lectura directa con receptor láser."
+    },
+    {
+      "question": "¿Cualquier receptor láser encaja en la Bosch GR 240 o GR 500?",
+      "answer": "En la Bosch GR 500 (y en cualquier mira rectangular estándar de 5 m) encaja prácticamente cualquier receptor con pinza universal. En la Bosch GR 240, los receptores Bosch (LR 1, LR 2, LR 6, LR 7, LR 60) deslizan por su carril integrado, y otras marcas pueden sujetarse abrazando el cuerpo con su mordaza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos"
+  ]
+}

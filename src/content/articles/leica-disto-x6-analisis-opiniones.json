@@ -1,0 +1,234 @@
+{
+  "id": 161,
+  "slug": "leica-disto-x6-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Leica DISTO X6: Análisis Pantalla Táctil 250 m y P2P",
+  "metaDescription": "Review técnica del Leica DISTO X6 con pantalla táctil IPS, IP65, alcance 250 m y compatibilidad con DST 360-X para levantamientos profesionales.",
+  "primaryKeyword": "leica disto x6 analisis",
+  "secondaryKeywords": [
+    "leica disto x6 analisis amazon",
+    "leica disto x6 analisis precio",
+    "leica disto x6 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en leica disto x6 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DISTO X6",
+    "Leica DISTO D5",
+    "Leica DISTO S910"
+  ],
+  "laserSpecBadge": {
+    "category": "Distanciómetro Láser Exterior con Cámara",
+    "range": "0,05 a 250 m (ISO 16331-1)",
+    "precision": "±1,0 mm",
+    "beamType": "Láser Rojo 635 nm + Visor Digital 4×",
+    "powerSource": "Batería Li-Ion integrada USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Leica DISTO X6 es el distanciómetro de exterior más avanzado de bolsillo de Leica Geosystems: alcanza 250 metros reales con ±1,0 mm de precisión, integra visor digital con zoom 4×, pantalla táctil IPS resistente a guantes y protección IP65. Frente al D5, suma medición por gestos sin contacto y compatibilidad con el adaptador Leica DST 360-X para levantamientos punto a punto (P2P) en 3D.",
+  "comparisonTable": {
+    "caption": "Comparativa del Leica DISTO X6 frente al D5 y al S910",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Visor / Pantalla",
+      "Protección / P2P"
+    ],
+    "rows": [
+      [
+        "Leica DISTO X6",
+        "250 m (ISO 16331-1)",
+        "±1,0 mm",
+        "Táctil IPS 2,8\" + Cámara 4×",
+        "IP65 · P2P con DST 360-X · USB-C"
+      ],
+      [
+        "Leica DISTO D5",
+        "200 m (ISO 16331-1)",
+        "±1,0 mm",
+        "IPS 2,4\" (no táctil) + Cámara 4×",
+        "IP54 · Sin soporte P2P 3D · USB-C"
+      ],
+      [
+        "Leica DISTO S910",
+        "300 m (ISO 16331-1)",
+        "±1,0 mm",
+        "Táctil + Cámara 4×",
+        "IP54 · Base P2P integrada · DXF directo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO X6",
+      "badge": "Modelo Analizado",
+      "bestFor": "Arquitectos, topógrafos de edificación, instaladores de fachadas y carpintería metálica",
+      "rangeSpec": "250 m (ISO 16331-1)",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm + Visor cámara 4×",
+      "powerSpec": "Batería Li-Ion recargable USB-C (~4.000 mediciones)",
+      "priceRange": "780–890 €/$",
+      "keySpecs": [
+        "Pantalla táctil IPS antirreflejos de 2,8\"",
+        "Resistencia IP65 y caídas desde 2 metros",
+        "Disparo por gestos de mano",
+        "Compatible con adaptador DST 360-X para P2P"
+      ],
+      "pros": [
+        "Visor digital con zoom 4× imprescindible para apuntar fachadas a plena luz del sol",
+        "Pantalla táctil ágil incluso con guantes de obra o lluvia ligera",
+        "Actualizable a estación de medición 3D punto a punto (P2P) añadiendo el DST 360-X"
+      ],
+      "cons": [
+        "Precio elevado si solo realizas mediciones lineales simples en interiores",
+        "El adaptador DST 360-X y el trípode TRI 120 se venden aparte en los packs estándar"
+      ],
+      "analysis": "El Leica DISTO X6 hereda la filosofía indestructible de la extinta serie X (X3/X4) pero la lleva al terreno de los 250 metros y la medición 3D modular. Su chasis sellado IP65 soporta polvo de obra, chorros de agua y caídas de hasta 2 metros sobre hormigón, algo que se agradece cuando trabajas en cubiertas o andamios. El punto fuerte sigue siendo su visor digital con cámara de zoom 4× en la pantalla táctil IPS de 2,8 pulgadas: a 120 metros bajo sol directo es imposible ver el punto rojo a simple vista, pero en la pantalla apuntas con retícula de precisión al borde exacto de un alero o ventana. Además, incorpora sensor de gestos para disparar la medición pasando la mano delante del sensor sin tocar el botón y evitar vibraciones. Y cuando el proyecto exige levantar una fachada compleja o medir la distancia entre dos puntos inaccesibles (P2P), se acopla al nuevo adaptador DST 360-X para exportar nubes de puntos y archivos DXF mediante la app DISTO Plan.",
+      "queryES": "Leica DISTO X6",
+      "queryUS": "Leica DISTO X6 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO D5",
+      "badge": "Alternativa 200 m Sin Táctil",
+      "bestFor": "Profesionales que necesitan cámara 4× en exterior sin funciones P2P 3D",
+      "rangeSpec": "200 m (ISO 16331-1)",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm + Cámara 4×",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "540–630 €/$",
+      "keySpecs": [
+        "Puntero digital 4× para exteriores",
+        "Inclinómetro 360° de alta precisión",
+        "Disparo por gestos integrado",
+        "Bluetooth 5.0 para DISTO Plan"
+      ],
+      "pros": [
+        "Ahorro de más de 200 €/$ frente al X6 manteniendo el mismo visor 4× y ±1,0 mm",
+        "Muy ligero y rápido de manejar con botones físicos"
+      ],
+      "cons": [
+        "Protección IP54 inferior al IP65 del X6",
+        "No es compatible con el sistema P2P DST 360-X"
+      ],
+      "analysis": "El Leica DISTO D5 de nueva generación comparte con el X6 el visor digital de 4× aumentos, el puerto USB-C y el disparo por gestos, pero recorta el alcance de 250 a 200 metros, prescinde de la pantalla táctil y no admite el adaptador DST 360-X para mediciones punto a punto en 3D. Si solo mides longitudes, alturas de fachadas e inclinaciones sin hacer levantamientos P2P, el D5 ofrece prácticamente la misma experiencia óptica por bastante menos dinero.",
+      "queryES": "Leica DISTO D5",
+      "queryUS": "Leica DISTO D5 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO S910",
+      "badge": "Estación P2P Integrada",
+      "bestFor": "Levantamientos CAD/BIM frecuentes con exportación DXF directa sin móvil",
+      "rangeSpec": "300 m (ISO 16331-1)",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm + Cámara 4×",
+      "powerSpec": "Batería Li-Ion integrada",
+      "priceRange": "1.350–1.550 €/$",
+      "keySpecs": [
+        "Base inteligente P2P integrada en el cuerpo",
+        "Exporta archivos DXF directamente en memoria",
+        "Alcance líder de 300 metros",
+        "Inclinómetro 360°"
+      ],
+      "pros": [
+        "No requiere adaptador externo adicional para medir punto a punto",
+        "Genera archivos CAD DXF directamente en el dispositivo"
+      ],
+      "cons": [
+        "Casi el doble de precio y mayor tamaño/peso que el X6",
+        "Interfaz y conectividad más veteranas que la serie X6/D5"
+      ],
+      "analysis": "El Leica DISTO S910 sigue siendo el buque insignia para levantamientos CAD directos sin depender de una tablet o teléfono, gracias a su base inteligente P2P integrada y su alcance de 300 metros. Sin embargo, para quien busca un equipo de bolsillo diario con opción puntual de trípode 3D mediante el DST 360-X, el X6 resulta mucho más manejable y moderno.",
+      "queryES": "Leica DISTO S910",
+      "queryUS": "Leica DISTO S910 Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pantalla-tactil-ips-y-visor-4x",
+      "heading": "Pantalla táctil IPS y visor digital 4× bajo sol directo",
+      "level": 2,
+      "paragraphs": [
+        "A plena luz del mediodía en una cubierta o fachada, intentar localizar un punto láser rojo a más de 25 metros es prácticamente imposible. El Leica DISTO X6 resuelve este cuello de botella con una cámara digital integrada con zoom de hasta 4× que proyecta la imagen en vivo sobre una pantalla táctil IPS de 2,8 pulgadas protegida por cristal resistente a arañazos.",
+        "La interfaz táctil permite deslizar entre funciones, ampliar el zoom con un toque y ajustar la exposición para distinguir perfectamente la retícula sobre ladrillo oscuro, hormigón visto o chapa metálica. Funciona correctamente con los dedos húmedos o con guantes finos de trabajo, aunque también conserva botones físicos laterales y frontales para los disparos principales."
+      ],
+      "bullets": [
+        "Zoom 1×, 2× y 4× con retícula de cruz fina en pantalla.",
+        "Disparo por gestos: pasa la mano frente al sensor para medir sin mover el equipo.",
+        "Certificación ISO 16331-1 garantizada: ±1,0 mm de precisión hasta los 250 metros."
+      ]
+    },
+    {
+      "id": "tecnologia-p2p-con-dst-360-x",
+      "heading": "Qué aporta la compatibilidad con el adaptador DST 360-X (P2P)",
+      "level": 2,
+      "paragraphs": [
+        "La gran baza estratégica del DISTO X6 frente al DISTO D5 es su capacidad para convertirse en un sistema de medición 3D punto a punto (P2P) cuando se monta sobre el adaptador giratorio Leica DST 360-X y un trípode estable.",
+        "Con este conjunto puedes estacionar el equipo en un solo punto de la calle o de un patio interior y medir la distancia directa entre dos ventanas de una tercera planta, calcular superficies de tejados inclinados desde el suelo o levantar el contorno completo de una fachada irregular y enviarlo en formato DXF o CSV a la aplicación Leica DISTO Plan."
+      ],
+      "callout": {
+        "label": "Nota sobre el kit P2P",
+        "text": "Si ya tienes claro que vas a realizar levantamientos de fachadas o cubiertas en 3D, suele salir bastante más rentable comprar el paquete Leica DISTO X6 P2P (que incluye maletín, DST 360-X y trípode TRI 120) que adquirir los accesorios por separado."
+      }
+    },
+    {
+      "id": "robustez-ip65-y-bateria-usbc",
+      "heading": "Construcción IP65, prueba de caída de 2 metros y batería USB-C",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otros equipos ópticos delicados, el DISTO X6 está sellado bajo norma IP65: es estanco al polvo fino y resiste chorros de agua, por lo que puedes lavarlo bajo el grifo tras una jornada de barro o yeso. Leica certifica además su resistencia a caídas desde 2 metros de altura.",
+        "La batería interna de iones de litio se carga mediante un puerto USB-C protegido por tapa estanca y ofrece hasta 4.000 mediciones por carga (aproximadamente 8 horas de uso intenso con pantalla activa), eliminando la dependencia de pilas alcalinas."
+      ]
+    },
+    {
+      "id": "app-disto-plan-y-flujo-cad",
+      "heading": "Conectividad Bluetooth y flujo de trabajo con DISTO Plan",
+      "level": 2,
+      "paragraphs": [
+        "Mediante Bluetooth 5.0, cada cota medida se transfiere instantáneamente a la aplicación Leica DISTO Plan en iOS o Android. Puedes dibujar croquis a mano alzada sobre la pantalla de la tablet, sacar fotos de la fachada y colocar las cotas reales encima para generar informes PDF o exportar planos en DWG/DXF listos para AutoCAD o Revit."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo compensa invertir en el Leica DISTO X6",
+    "paragraphs": [
+      "El Leica DISTO X6 está pensado para profesionales de la arquitectura técnica, cerramientos de aluminio, fachadas ventiladas, cubiertas y tasaciones que trabajan en exteriores a diario y necesitan la máxima fiabilidad bajo sol y lluvia. Si prevés dar el salto a mediciones 3D punto a punto con el DST 360-X, es la opción más equilibrada y moderna de Leica.",
+      "Por el contrario, si nunca vas a utilizar el adaptador P2P y tu prioridad es simplemente medir distancias largas en exterior con cámara 4× gastando menos, el Leica DISTO D5 te ofrecerá la misma precisión de ±1,0 mm ahorrando más de 200 €/$."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Leica DISTO X6 incluye el adaptador DST 360-X en la caja?",
+      "answer": "No en la versión estándar (solo incluye el medidor, funda, correa y cable USB-C). Para tener el adaptador P2P y el trípode debes elegir el pack 'Leica DISTO X6 P2P Package'."
+    },
+    {
+      "question": "¿Cuál es la diferencia principal entre el Leica DISTO X6 y el antiguo X4?",
+      "answer": "El X6 sustituye la gama X4 ampliando el alcance de 150 m a 250 m, incorporando pantalla táctil IPS más grande, batería Li-Ion con USB-C (en lugar de pilas AA), disparo por gestos y compatibilidad con el nuevo DST 360-X."
+    },
+    {
+      "question": "¿Necesita tarjeta reflectante para llegar a 250 metros?",
+      "answer": "Según la norma ISO 16331-1, alcanza los 250 metros sobre superficies claras en condiciones favorables; a pleno sol sobre fachadas oscuras o rugosas más allá de 100–120 metros, usar una placa reflectante mejora la velocidad de lectura."
+    },
+    {
+      "question": "¿Es compatible con los antiguos adaptadores DST 360 de la serie X3/X4?",
+      "answer": "Leica lanzó el nuevo DST 360-X específicamente calibrado para la electrónica y el cuerpo del DISTO X6, por lo que es el adaptador oficial recomendado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

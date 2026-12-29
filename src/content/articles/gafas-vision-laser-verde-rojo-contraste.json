@@ -1,0 +1,269 @@
+{
+  "id": 183,
+  "slug": "gafas-vision-laser-verde-rojo-contraste",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Gafas de Visión para Láser Verde y Rojo: Cuáles Comprar",
+  "metaDescription": "Comparativa de gafas de contraste óptico Bosch, Huepar y DeWalt para localizar haces láser en estancias luminosas (y su diferencia con gafas EPI).",
+  "primaryKeyword": "gafas para ver laser verde y rojo",
+  "secondaryKeywords": [
+    "gafas para ver laser verde y rojo amazon",
+    "gafas para ver laser verde y rojo precio",
+    "gafas para ver laser verde y rojo comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en gafas para ver laser verde y rojo con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch Gafas Láser Verde",
+    "Huepar GL02G",
+    "Bosch Gafas Láser Rojo",
+    "DeWalt Gafas Láser"
+  ],
+  "laserSpecBadge": {
+    "category": "Accesorios de Contraste Óptico",
+    "range": "Mejora visibilidad +5 a +10 m en interior",
+    "precision": "Filtro selectivo 515–532 nm / 635–650 nm",
+    "beamType": "Láser Verde y Rojo (NO son EPI)",
+    "powerSource": "Óptica pasiva sin baterías"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las gafas de visión para láser no amplifican el haz, sino que filtran el resto del espectro de luz ambiental para que tus ojos distingan la línea roja o verde con mucho mayor contraste en naves luminosas o habitaciones con grandes ventanales. Elige gafas con lente verde para haces verdes (como las Bosch Verde o Huepar GL02G) y lente roja para láseres rojos (como Bosch Rojo o DeWalt DW0714). Recuerda que son gafas de contraste, no de protección EPI contra haces de alta potencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de gafas de contraste para niveles y medidores láser",
+    "headers": [
+      "Modelo",
+      "Láser compatible",
+      "Longitud de onda",
+      "Ergonomía / Patillas",
+      "Uso sobre gafas graduadas"
+    ],
+    "rows": [
+      [
+        "Bosch Gafas Láser Verde (1608M0005J)",
+        "Solo láser verde",
+        "515–532 nm",
+        "Patillas ajustables + puente suave",
+        "Ajuste medio (montura envolvente)"
+      ],
+      [
+        "Huepar GL02G",
+        "Solo láser verde",
+        "505–535 nm",
+        "Patillas telescópicas y puente blando",
+        "Sí, diseño amplio compatible"
+      ],
+      [
+        "Bosch Gafas Láser Rojo (1608M0005B)",
+        "Solo láser rojo",
+        "635–650 nm",
+        "Ligeras con protección lateral",
+        "Ajuste medio"
+      ],
+      [
+        "DeWalt Gafas Láser Rojo (DW0714)",
+        "Solo láser rojo",
+        "635 nm",
+        "Montura robusta antideslizante",
+        "Limitado (perfil ceñido)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Gafas Láser Verde",
+      "badge": "Referencia Contraste Verde",
+      "bestFor": "Instaladores que trabajan con niveles verdes Bosch, Makita o DeWalt en interiores muy iluminados",
+      "rangeSpec": "+5 a +10 m visibilidad percibida",
+      "precisionSpec": "Filtro verde selectivo",
+      "beamSpec": "Láser Verde (515–532 nm)",
+      "powerSpec": "Óptica pasiva",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Tratamiento antivaho y antirrayaduras",
+        "Patillas regulables en longitud",
+        "Incluye funda blanda de microfibra"
+      ],
+      "pros": [
+        "Lente de policarbonato de alta claridad sin distorsión óptica al mirar planos o cintas",
+        "Mejora claramente el contraste del punto y línea verde frente a paredes blancas iluminadas",
+        "Muy ligeras (apenas se notan tras varias horas en obra)"
+      ],
+      "cons": [
+        "No sirven para láseres rojos (los bloquean casi por completo)",
+        "No sustituyen a unas gafas de seguridad certificadas para corte o amoladora"
+      ],
+      "analysis": "Las gafas verdes oficiales de Bosch (referencia 1608M0005J) están calibradas específicamente para dejar pasar la banda de los 515 a 532 nanómetros de los diodos verdes modernos mientras atenúan los tonos amarillos y azules de la luz natural o fluorescente. En naves industriales con lucernarios o pisos con grandes ventanales donde la línea verde empieza a difuminarse a partir de los 12 metros, ponértelas recupera la nitidez del borde del haz sin fatigar la vista. Además, su policarbonato ofrece una transparencia limpia para leer el flexómetro sin quitártelas continuamente.",
+      "queryES": "Bosch gafas laser verde",
+      "queryUS": "Bosch green laser glasses"
+    },
+    {
+      "name": "Huepar GL02G",
+      "badge": "Mejor Calidad-Precio y Sobre Gafas",
+      "bestFor": "Quienes llevan gafas graduadas y buscan contraste verde económico",
+      "rangeSpec": "+5 a +10 m visibilidad percibida",
+      "precisionSpec": "Filtro verde 505–535 nm",
+      "beamSpec": "Láser Verde",
+      "powerSpec": "Óptica pasiva",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Diseño amplio compatible sobre gafas graduadas",
+        "Patillas ajustables en 4 posiciones",
+        "Puente nasal de goma suave"
+      ],
+      "pros": [
+        "Espacio interior generoso para colocarlas encima de gafas de vista estándar",
+        "Precio muy accesible con funda semirrígida incluida en muchos packs",
+        "Patillas regulables que evitan que resbalen al agacharse"
+      ],
+      "cons": [
+        "Acabado plástico algo más sencillo que Bosch o DeWalt",
+        "Si trabajas bajo sol directo exterior, siguen sin reemplazar al receptor electrónico"
+      ],
+      "analysis": "Uno de los problemas más habituales en obra es tener que elegir entre ver bien de cerca con tus gafas graduadas o ponerte las gafas de contraste láser. El modelo Huepar GL02G resuelve ese inconveniente con una montura sobredimensionada y patillas telescópicas ajustables que encajan cómodamente sobre monturas graduadas finas o medias. Su filtro verde recorta el brillo ambiental de focos LED de obra y permite distinguir tanto líneas de niveles 3D como el punto de un distanciómetro en distancias medias.",
+      "queryES": "Huepar GL02G gafas laser verde",
+      "queryUS": "Huepar GL02G green laser glasses"
+    },
+    {
+      "name": "Bosch Gafas Láser Rojo",
+      "badge": "Estándar para Láser Rojo",
+      "bestFor": "Usuarios de niveles y medidores clásicos de diodo rojo (635 nm)",
+      "rangeSpec": "+5 a +8 m visibilidad percibida",
+      "precisionSpec": "Filtro rojo selectivo",
+      "beamSpec": "Láser Rojo (635–650 nm)",
+      "powerSpec": "Óptica pasiva",
+      "priceRange": "14–20 €/$",
+      "keySpecs": [
+        "Lente roja de policarbonato resistente",
+        "Patillas ajustables",
+        "Peso pluma para uso prolongado"
+      ],
+      "pros": [
+        "Multiplica la visibilidad de los haces rojos, que sufren mucho más que los verdes con luz diurna",
+        "Construcción cómoda con buen campo de visión periférica",
+        "Compatibles con cualquier marca de láser rojo (Leica, Makita, Stanley, Bosch)"
+      ],
+      "cons": [
+        "Tinte rojo intenso que altera la percepción natural de los colores de la estancia",
+        "Incompatibles con haces verdes"
+      ],
+      "analysis": "Si trabajas con un nivel láser rojo tradicional o un distanciómetro rojo en estancias luminosas, sabes lo rápido que desaparece el haz en cuanto entra algo de sol por la ventana. Las gafas rojas de Bosch (1608M0005B) filtran eficazmente los verdes y azules del ambiente para que el ojo solo reciba la frecuencia roja del diodo. Aunque el tinte rojo resulta más fatigoso que el verde si las llevas puestas ocho horas seguidas, son una ayuda inmediata y barata para localizar puntos de plomada o líneas horizontales en reformas.",
+      "queryES": "Bosch gafas laser rojo",
+      "queryUS": "Bosch red laser glasses"
+    },
+    {
+      "name": "DeWalt Gafas Láser",
+      "badge": "Montura Robusta de Obra",
+      "bestFor": "Entornos exigentes de construcción con niveles rotativos o de líneas rojas",
+      "rangeSpec": "+5 a +8 m visibilidad percibida",
+      "precisionSpec": "Filtro rojo de alto contraste",
+      "beamSpec": "Láser Rojo",
+      "powerSpec": "Óptica pasiva",
+      "priceRange": "18–25 €/$",
+      "keySpecs": [
+        "Lente de policarbonato con recubrimiento antirrayaduras",
+        "Patillas con inserciones antideslizantes",
+        "Cumple normativa básica de impacto mecánico leve"
+      ],
+      "pros": [
+        "Montura más rígida y duradera frente a golpes en la caja de herramientas",
+        "Buen ajuste facial que evita reflejos laterales molestos",
+        "Excelente contraste en haces rojos sobre ladrillo y yeso"
+      ],
+      "cons": [
+        "Diseño ceñido poco cómodo para usar sobre gafas graduadas",
+        "Disponibilidad más frecuente en versión roja que verde en algunos mercados"
+      ],
+      "analysis": "Las gafas láser de DeWalt (habitualmente comercializadas bajo la referencia DW0714 para láser rojo) destacan frente a opciones genéricas por la solidez de su montura y la calidad del recubrimiento antirrayaduras de la lente. Pensadas para sobrevivir sueltas en la bolsa de herramientas de albañiles y montadores de pladur, ofrecen un ajuste ceñido con goma antideslizante en el puente nasal que impide que se caigan cuando miras hacia el techo para replantear perfilería.",
+      "queryES": "DeWalt DW0714 gafas laser",
+      "queryUS": "DeWalt DW0714 laser enhancement glasses"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-gafas-contraste-laser",
+      "heading": "Cómo funcionan realmente las gafas de visión láser (y qué no hacen)",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito extendido de que estas gafas 'amplifican' el rayo láser o permiten verlo a 50 metros bajo el sol de mediodía. En realidad, son filtros ópticos pasivos: bloquean gran parte de la luz blanca ambiental (especialmente las longitudes de onda opuestas) y dejan pasar casi íntegra la longitud de onda del diodo de tu nivel.",
+        "Al oscurecer el fondo de la pared y mantener brillante únicamente el color del haz, el contraste percibido por la retina aumenta de forma notable. Esto te permite localizar la línea o el punto entre 5 y 10 metros más lejos en interiores muy iluminados o en sombra exterior, pero a pleno sol directo en campo abierto seguirás necesitando un receptor láser electrónico."
+      ],
+      "bullets": [
+        "Gafas verdes: dejan pasar ~515–532 nm; oscurecen rojos, azules y luz cálida.",
+        "Gafas rojas: dejan pasar ~635–650 nm; bloquean verdes y azules del entorno.",
+        "Regla de oro: nunca uses gafas rojas para ver un láser verde, porque lo volverán prácticamente invisible."
+      ]
+    },
+    {
+      "id": "diferencia-critica-gafas-contraste-vs-gafas-epi-proteccion",
+      "heading": "Diferencia crítica: gafas de contraste frente a gafas EPI de protección láser",
+      "level": 2,
+      "paragraphs": [
+        "No confundas nunca unas gafas de realce de contraste de 15 euros con unas gafas de protección láser certificadas (EPI bajo normativa EN 207). Funcionan justo al revés: las gafas de contraste de obra están diseñadas para dejar pasar el máximo porcentaje posible de la luz del láser y ayudarte a verlo mejor.",
+        "Por el contrario, las gafas de seguridad EPI para láseres industriales de Clase 3B o Clase 4 bloquean y atenúan esa longitud de onda específica (con densidad óptica OD4+ o superior) para evitar quemaduras en la retina, haciendo que el haz casi desaparezca. Los niveles láser de construcción son de Clase 2 (<1 mW), seguros por el reflejo natural de parpadeo del ojo, por lo que en obra se usan gafas de contraste, nunca mirando directamente al emisor."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad",
+        "text": "Si trabajas con máquinas de grabado, corte o punteros láser de alta potencia (Clase 3B/4), jamás uses gafas de contraste de obra: no protegen la retina frente a haces de alta energía."
+      }
+    },
+    {
+      "id": "cuando-merece-la-pena-comprarlas-y-cuando-usar-tarjeta",
+      "heading": "Cuándo merecen la pena y cuándo basta una tarjeta reflectante",
+      "level": 2,
+      "paragraphs": [
+        "Las gafas de contraste brillan especialmente cuando trabajas en naves industriales con claraboyas, oficinas con grandes ventanales o pasillos largos donde necesitas buscar la línea con la vista en distintos puntos a la vez sin cargar con accesorios en la mano.",
+        "En cambio, si solo necesitas marcar cotas puntuales a 15 o 20 metros en un porche o fachada a la sombra, una simple tarjeta de puntería reflectante magnética (muchas veces incluida en la caja del nivel) ofrece un contraste igual o superior sin tener que llevar gafas tintadas puestas."
+      ]
+    },
+    {
+      "id": "compatibilidad-gafas-graduadas-y-cuidado-lentes",
+      "heading": "Ergonomía sobre gafas graduadas y cuidado de las lentes en obra",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con gafas graduadas a diario, el ajuste de las patillas y el puente nasal marca la diferencia entre usar las gafas de contraste o dejarlas olvidadas en el maletín. Las monturas ceñidas pensadas para llevar directamente sobre el rostro presionan las sienes cuando se colocan encima de otra gafa; en ese caso conviene elegir modelos envolventes anchos con patillas telescópicas ajustables.",
+        "En obra con polvo de yeso, mortero o serrín, las lentes de policarbonato se rayan con facilidad si las limpias con el guante o la camiseta. Lleva siempre la funda de microfibra en el bolsillo y sopla o aclara con agua las partículas abrasivas antes de pasar el paño."
+      ],
+      "bullets": [
+        "Verifica que la montura cubra bien los laterales para evitar reflejos parásitos de ventanas.",
+        "Evita dejar las gafas sueltas junto a destornilladores o cúteres en la bolsa de herramientas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir las gafas adecuadas para tu equipo",
+    "paragraphs": [
+      "Comprueba primero el color del haz de tu herramienta: para la gran mayoría de niveles modernos de diodo verde (Bosch CG, Huepar, DeWalt Green, Makita CXT Green), necesitas lente verde como las Bosch Gafas Láser Verde o las Huepar GL02G. Si usas gafas graduadas a diario, el diseño amplio de las Huepar GL02G te ahorrará incomodidades.",
+      "Si tu equipo es de diodo rojo (niveles clásicos, plomadas de puntos o distanciómetros económicos), elige lente roja como las Bosch Láser Rojo o las DeWalt DW0714. En cualquier caso, recuerda guardarlas en su funda de microfibra: un cristal rayado dispersa la luz y arruina el efecto de contraste."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con estas gafas puedo ver la línea del láser al aire libre bajo el sol?",
+      "answer": "En sombra abierta o días muy nublados ayudan a ganar unos metros, pero bajo luz solar directa sobre hormigón o madera ninguna gafa de contraste hace visible el haz a larga distancia. Para exteriores soleados necesitas un receptor láser electrónico con modo pulso."
+    },
+    {
+      "question": "¿Existen gafas que sirvan tanto para láser rojo como para láser verde?",
+      "answer": "No de forma eficaz. Cada tinte actúa como un filtro pasabanda opuesto: el filtro rojo bloquea el verde y el filtro verde bloquea el rojo. Si tienes herramientas de ambos colores, necesitarás un par de cada tipo."
+    },
+    {
+      "question": "¿Las gafas verdes cansan la vista si se llevan todo el día?",
+      "answer": "Mucho menos que las gafas rojas, ya que el ojo humano tiene su pico de sensibilidad en el espectro verde-amarillo. Aun así, conviene quitárselas al realizar tareas de corte o lectura de planos donde no necesites localizar el haz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos"
+  ]
+}

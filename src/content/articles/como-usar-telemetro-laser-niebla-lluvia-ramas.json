@@ -1,0 +1,189 @@
+{
+  "id": 78,
+  "slug": "como-usar-telemetro-laser-niebla-lluvia-ramas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Cómo Usar un Telémetro Láser con Niebla, Lluvia o Ramas",
+  "metaDescription": "Por qué la humedad atenúa el pulso infrarrojo de 905 nm y cómo funciona el modo niebla (Fog Mode) que ignora ecos menores a 25 metros.",
+  "primaryKeyword": "usar telemetro laser con niebla o lluvia",
+  "secondaryKeywords": [
+    "usar telemetro laser con niebla o lluvia guia",
+    "usar telemetro laser con niebla o lluvia trucos obra",
+    "usar telemetro laser con niebla o lluvia paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver usar telemetro laser con niebla o lluvia con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Aofar HX-1200T",
+    "Nikon Forestry Pro II"
+  ],
+  "laserSpecBadge": {
+    "category": "Telémetros Ópticos en Clima Adverso",
+    "range": "25 – 1.600 m",
+    "precision": "±0,3 – 1 m",
+    "beamType": "Pulso Infrarrojo 905 nm",
+    "powerSource": "CR2 (3 V)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las gotas de lluvia, la niebla densa y el follaje dispersan el pulso infrarrojo de 905 nm de un telémetro láser y devuelven ecos falsos a pocos metros. Para medir el objetivo real, activa el Modo Niebla (Fog Mode) —que filtra retornos inferiores a 25–30 metros— o selecciona la prioridad al segundo blanco (Distant Target Priority) mientras apuntas en modo barrido continuo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Nikon Forestry Pro II",
+      "badge": "Mejor Prioridad de Blanco Forestal",
+      "bestFor": "Topografía forestal, medición de altura de copas entre ramas y trabajos con clima variable",
+      "rangeSpec": "1.600 m",
+      "precisionSpec": "±0,3 m (< 700 m)",
+      "beamSpec": "905 nm + Hyper Read",
+      "powerSpec": "1× CR2",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Conmutación Primer / Segundo Blanco",
+        "Sellado impermeable con nitrógeno",
+        "Lectura en 0,3 s"
+      ],
+      "pros": [
+        "El modo Segundo Blanco (Distant Target) ignora ramas intermedias con gran fiabilidad",
+        "Óptica sellada antivaho que no se empaña con cambios bruscos de humedad"
+      ],
+      "cons": [
+        "Precio elevado orientado a uso técnico profesional"
+      ],
+      "analysis": "El Nikon Forestry Pro II resuelve el problema clásico de medir árboles o postes a través de maleza gracias a su conmutador físico entre prioridad al primer blanco y prioridad al objetivo lejano, manteniendo una respuesta de 0,3 segundos.",
+      "queryES": "Nikon Forestry Pro II telemetro",
+      "queryUS": "Nikon Forestry Pro II laser rangefinder"
+    },
+    {
+      "name": "Aofar HX-1200T",
+      "badge": "Económico con Modo Niebla",
+      "bestFor": "Usuarios que necesitan modo niebla dedicado y medición horizontal/angular con presupuesto contenido",
+      "rangeSpec": "1.200 m",
+      "precisionSpec": "±1 m",
+      "beamSpec": "905 nm",
+      "powerSpec": "1× CR2",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "Modo Niebla / Lluvia integrado",
+        "Resistente a salpicaduras IPX4",
+        "Compensación de ángulo"
+      ],
+      "pros": [
+        "Incluye filtro específico de niebla para descartar ecos cercanos",
+        "Muy accesible para caza, senderismo y mediciones de campo"
+      ],
+      "cons": [
+        "Menor alcance efectivo en niebla espesa que ópticas de gama alta"
+      ],
+      "analysis": "El Aofar HX-1200T incorpora un modo específico para lluvia y bruma que eleva el umbral mínimo de detección, evitando que las primeras gotas frente a la lente bloqueen la lectura de distancia.",
+      "queryES": "Aofar HX-1200T telemetro",
+      "queryUS": "Aofar HX-1200T rangefinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-pulso-905-nm-niebla-lluvia",
+      "heading": "Por qué la niebla, la lluvia y las ramas bloquean el pulso de 905 nm",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de telémetros láser ópticos portátiles (forestales, de caza o topográficos ligeros) operan en la banda del infrarrojo cercano de 905 nanómetros. Cuando el cielo está despejado, el fotodiodo emite un tren de pulsos que viaja hasta el objetivo sólido y regresa al receptor con suficiente energía para calcular el tiempo de vuelo. Sin embargo, las partículas de agua suspendidas en la niebla o las gotas de lluvia tienen un tamaño comparable al que dispersa eficazmente esa longitud de onda.",
+        "Esto provoca un doble problema: por un lado, parte de la energía del haz se atenúa en el trayecto de ida y vuelta (reduciendo el alcance máximo nominal a la mitad o menos); por otro, las gotas o las hojas situadas a 5, 10 o 15 metros de la lente devuelven un eco temprano muy intenso. Si el procesador del telémetro trabaja en modo estándar (prioridad al primer retorno), te mostrará en pantalla '12 m' cuando en realidad estás apuntando a un talud a 240 metros."
+      ],
+      "bullets": [
+        "La niebla densa atenúa mucho más que la lluvia ligera porque la concentración de microgotas por metro cúbico es muy superior.",
+        "Una simple ramita desenfocada en el primer plano del visor puede interceptar parte del cono de divergencia del láser y falsear la lectura.",
+        "Los cristales de ventanilla de coche o cabinas de maquinaria también generan reflejos tempranos que confunden al sensor."
+      ]
+    },
+    {
+      "id": "como-funciona-modo-niebla-segundo-blanco",
+      "heading": "Cómo funciona el Modo Niebla (Fog Mode) y la prioridad al segundo blanco",
+      "level": 2,
+      "paragraphs": [
+        "Para contrarrestar los retornos falsos a corta distancia, muchos telémetros incorporan dos algoritmos distintos que conviene no confundir. El primero es el Modo Niebla (Fog Mode), que establece una puerta temporal electrónica: el receptor ignora cualquier eco recibido antes del tiempo equivalente a unos 25 o 30 metros. De este modo, la lluvia que cae delante de ti o la bruma cercana quedan anuladas, permitiendo que el sistema espere el retorno más débil pero válido del objeto lejano.",
+        "El segundo algoritmo es la prioridad al objetivo lejano o segundo blanco (Distant Target Priority), habitual en equipos forestales como el Nikon Forestry Pro II. En lugar de cortar por distancia fija, el procesador analiza todos los pulsos devueltos por un mismo disparo y descarta el primero (por ejemplo, una rama a 40 metros) para mostrar en pantalla la distancia del eco posterior más alejado (el tronco o poste situado a 180 metros)."
+      ],
+      "table": {
+        "caption": "Qué modo activar según el obstáculo entre el telémetro y el objetivo",
+        "headers": [
+          "Escenario en campo",
+          "Modo recomendado",
+          "Distancia mínima efectiva"
+        ],
+        "rows": [
+          [
+            "Lluvia moderada o niebla ligera",
+            "Modo Niebla (Fog Mode)",
+            "Ignora ecos < 25–30 m"
+          ],
+          [
+            "Medición entre ramas, vallas o maleza",
+            "Prioridad Segundo Blanco (Distant)",
+            "Funciona desde ~10–15 m tras el obstáculo"
+          ],
+          [
+            "Niebla cerrada (< 50 m de visibilidad)",
+            "Sin solución fiable con 905 nm",
+            "El haz se extingue antes de volver"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-practica-medir-clima-adverso",
+      "heading": "Técnica paso a paso para lograr lecturas estables bajo lluvia o entre árboles",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del botón de modo que elijas, la técnica de sujeción y puntería determina si consigues una lectura válida en el primer intento. A 300 metros, el haz de un telémetro estándar tiene una divergencia que genera una huella de unos 50 a 80 centímetros de diámetro; si tu pulso tiembla, el haz barrerá las copas de los árboles o el aire vacío alrededor del objetivo.",
+        "Mantén pulsado el botón de medición para activar el modo barrido continuo (Scan) y apoya los codos sobre un vehículo, un tronco o un monopié. Desplaza la retícula ligeramente hacia la zona de mayor reflectividad del objetivo —una piedra clara, un poste pintado o la corteza seca de un árbol— evitando superficies negras mate o muy húmedas que absorben el infrarrojo."
+      ],
+      "bullets": [
+        "Limpia el objetivo y el emisor con un paño de microfibra antes de medir: una sola gota de agua sobre la lente frontal dispersa todo el pulso.",
+        "Guarda el telémetro en un bolsillo interior si hace frío y llueve para evitar que la condensación interna empañe los prismas.",
+        "Realiza 3 disparos seguidos o usa el modo Scan para confirmar que la cifra se repite con una variación inferior a 1 metro."
+      ],
+      "callout": {
+        "label": "Truco topográfico rápido",
+        "text": "Si necesitas medir la distancia hasta un punto oscuro bajo lluvia intensa y el telémetro no devuelve lectura, apunta a una superficie clara situada a la misma profundidad (un cartel, un muro o un chaleco reflectante colocado junto al punto)."
+      }
+    },
+    {
+      "id": "limites-fisicos-cuando-no-funcionara",
+      "heading": "Límites físicos: cuándo ningún telémetro de 905 nm podrá medir",
+      "level": 2,
+      "paragraphs": [
+        "Ningún ajuste de software puede crear fotones donde la atmósfera los ha absorbido por completo. Cuando la niebla es tan espesa que la visibilidad visual cae por debajo de los 50 metros, o bajo un aguacero torrencial, la atenuación exponencial impide que el pulso regrese con intensidad suficiente al fotodiodo, apareciendo guiones ('---') en el visor.",
+        "Asimismo, ten en cuenta que el Modo Niebla suele deshabilitar las mediciones cortas por debajo de los 25 metros: recuerda desactivarlo cuando termines de trabajar bajo lluvia o creerás que el aparato está averiado al intentar medir objetos cercanos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi telémetro láser marca 8 o 12 metros cuando llueve?",
+      "answer": "Porque el pulso infrarrojo de 905 nm rebota en las gotas de lluvia más cercanas a la lente y el equipo, en modo estándar, muestra el primer eco recibido. Activa el Modo Niebla (Fog Mode) o la prioridad al segundo blanco para ignorar esos retornos tempranos."
+    },
+    {
+      "question": "¿Se puede medir a través de un cristal con un telémetro láser?",
+      "answer": "No es fiable. El vidrio refleja parte del pulso infrarrojo directamente hacia el receptor y desvía el resto según el ángulo de incidencia, provocando lecturas falsas de 1 metro o fallos de medición."
+    },
+    {
+      "question": "¿Cuánto alcance se pierde con niebla o lluvia?",
+      "answer": "Depende de la densidad de la humedad, pero en lluvia moderada o bruma es habitual perder entre un 40 % y un 70 % del alcance máximo nominal anunciado por el fabricante para días despejados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

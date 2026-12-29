@@ -1,0 +1,196 @@
+{
+  "id": 226,
+  "slug": "como-montar-listones-madera-palilleria-pared-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Instalar Listones de Madera (Palillería Acústica) con Láser",
+  "metaDescription": "Asegura verticalidad perfecta y alineación de cortes superiores en paneles acústicos de listones combinando láser en cruz y separador.",
+  "primaryKeyword": "como instalar listones madera palilleria con nivel laser",
+  "secondaryKeywords": [
+    "como instalar listones madera palilleria con nivel laser guia",
+    "como instalar listones madera palilleria con nivel laser trucos obra",
+    "como instalar listones madera palilleria con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como instalar listones madera palilleria con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "Huepar 9011G"
+  ],
+  "laserSpecBadge": {
+    "category": "Carpintería y Decoración",
+    "range": "15 m – 25 m interior",
+    "precision": "±0,3 – 0,4 mm/m",
+    "beamType": "Líneas en Cruz Verde",
+    "powerSource": "Pilas AA / Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar listones de madera o paneles de palillería acústica con nivel láser, proyecta una línea vertical autonivelada como guía del primer listón (sin fiarte de la esquina de la pared) y una línea horizontal continua cerca del techo para mantener todos los remates superiores alineados. Combina el láser con dos tacos separadores para no desplazar el trípode en cada pieza.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 2-15 G",
+      "badge": "Favorito en Carpintería",
+      "bestFor": "Instaladores y aficionados exigentes que montan palillería y revestimientos en interior",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde 515 nm",
+      "powerSpec": "4× AA alcalinas",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Soporte universal LB 10",
+        "Haz verde alta visibilidad",
+        "Bloqueo de péndulo"
+      ],
+      "pros": [
+        "Línea verde fina y nítida que se distingue perfectamente sobre madera de roble o nogal",
+        "Soporte LB 10 con pinza y rosca para fijarlo rápido a una puerta o estantería"
+      ],
+      "cons": [
+        "Sin modo pulso para receptor exterior (no necesario en interior)",
+        "Alcance limitado a 15 m, aunque sobrado para cualquier salón"
+      ],
+      "analysis": "El Bosch GLL 2-15 G es el compañero ideal para revestimientos de pared con listones. Su línea vertical fina permite alinear el canto del primer listón con precisión milimétrica sin que el grosor del haz te haga dudar, mientras la línea horizontal asegura que el encuentro superior con la moldura o el falso techo quede completamente recto incluso si el techo real tiene caída.",
+      "queryES": "Bosch Professional GLL 2-15 G",
+      "queryUS": "Bosch GLL30-40G Green Cross-Line Laser"
+    },
+    {
+      "name": "Huepar 9011G",
+      "badge": "Mejor Económico Hogar",
+      "bestFor": "Proyectos de bricolaje doméstico, cabeceros y paredes de salón",
+      "rangeSpec": "25 m",
+      "precisionSpec": "±0,4 mm/m",
+      "beamSpec": "Cruz Verde Osram",
+      "powerSpec": "2× AA alcalinas",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Ultra compacto (cabe en una mano)",
+        "Incluye soporte magnético en L",
+        "Control con un solo botón"
+      ],
+      "pros": [
+        "Precio muy accesible para un proyecto puntual o uso ocasional en casa",
+        "Diodo verde brillante que se ve sin problemas a 5 metros en un salón iluminado"
+      ],
+      "cons": [
+        "No incluye trípode de serie (usa rosca estándar de 1/4\" compatible con trípode de cámara)",
+        "Sin modo manual inclinado en algunas versiones antiguas"
+      ],
+      "analysis": "Si vas a montar una pared de palillería acústica en el salón o el cabecero del dormitorio, el Huepar 9011G te ofrece la misma verticalidad fiable que equipos mucho más caros por unos 50 euros. Su tamaño diminuto y la rosca de 1/4\" permiten montarlo en cualquier trípode fotográfico doméstico que ya tengas en casa.",
+      "queryES": "Huepar 9011G nivel laser verde",
+      "queryUS": "Huepar 9011G Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-fiarse-pared-esquina-palilleria",
+      "heading": "Por qué nunca debes arrancar la palillería apoyándote en la esquina",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al colocar listones individuales o paneles acústicos sobre fieltro es pegar el primer módulo directamente contra el rincón de la habitación o paralelo al marco de una puerta. En la mayoría de viviendas, las esquinas tienen desplomes de entre 5 y 15 mm entre el suelo y el techo debido al espesor del yeso o a tabiques antiguos.",
+        "Si arrancas inclinado siguiendo la pared, ese pequeño ángulo se multiplicará visualmente al llegar al centro del muro y obligará a cortar en cuña los listones cercanos a la ventana o al televisor. Usar un nivel láser autonivelante te garantiza un arranque a plomo estricto de 90° respecto a la gravedad, absorbiendo el descuadre en el primer o último listón con un cepillado o corte limpio."
+      ],
+      "bullets": [
+        "Comprueba antes el desplome: proyecta la línea vertical junto a la esquina y mide con metro la separación arriba y abajo.",
+        "Verifica el nivel del techo: proyecta la línea horizontal a 10 cm del techo y mide la distancia hasta la escayola en ambos extremos.",
+        "Decide el corte: si el techo cae más de 8 mm, corta cada listón a su medida exacta o coloca un perfil remate superior."
+      ]
+    },
+    {
+      "id": "paso-a-paso-listones-sueltos-vs-paneles-fieltro",
+      "heading": "Paso a paso para montar listones individuales o paneles con fieltro",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el nivel láser en un trípode frente a la pared a unos 2 o 3 metros de distancia, centrado aproximadamente respecto al tramo que vas a revestir. Activa las líneas en cruz (vertical y horizontal) y asegúrate de que el péndulo esté desbloqueado y estable.",
+        "En el caso de listones macizos o chapados independientes pegados con polímero MS o clavados, el primer listón actúa como regla maestra para todos los demás. En paneles modulares de fieltro acústico (habitualmente de 60 × 240 cm), la línea vertical controla la junta entre el fieltro y la madera del primer módulo."
+      ],
+      "bullets": [
+        "1. Traza la línea maestra vertical: coloca el láser vertical exactamente donde irá el canto del primer listón completo (o a 15 mm de la esquina si vas a ajustar el remate).",
+        "2. Fija la cota superior o de zócalo: sitúa la línea horizontal a la altura de arranque (encima del rodapié) o a la altura máxima de corte.",
+        "3. Instala el primer listón siguiendo la luz verde: aplica adhesivo de montaje en cordón sinuoso, presiona sobre el muro y haz coincidir todo el canto vertical con el haz láser antes de clavar o apuntalar.",
+        "4. Usa dos tacos separadores calibrados: para los siguientes listones, apoya dos piezas de madera o PVC del grosor exacto de la calle (por ejemplo, 15 mm o 20 mm) arriba y abajo entre listón y listón.",
+        "5. Revisa el plomo cada 5 o 6 listones: mueve ligeramente el trípode hacia un lado para proyectar el láser sobre el sexto listón y corregir cualquier décima acumulada."
+      ],
+      "table": {
+        "caption": "Guía rápida de tolerancias y separadores en montaje de palillería",
+        "headers": [
+          "Sistema de palillería",
+          "Uso del láser",
+          "Control de separación",
+          "Desviación máxima admisible"
+        ],
+        "rows": [
+          [
+            "Listones independientes pegados",
+            "Arranque + verificación cada 5 piezas",
+            "2 tacos separadores (arriba y abajo)",
+            "≤1 mm en 2,5 m de altura"
+          ],
+          [
+            "Paneles acústicos de fieltro (60 cm)",
+            "Alineación vertical de cada junta",
+            "Fieltro integrado (solape de junta)",
+            "≤1,5 mm por paño completo"
+          ],
+          [
+            "Palillería con tiras LED integradas",
+            "Vertical + horizontal para cajas y cables",
+            "Perfil aluminio empotrado",
+            "≤1 mm para evitar escalones en difusor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-salvar-enchufes-interruptores-televisor",
+      "heading": "Cómo replantear cajas de enchufes y soportes de TV entre listones",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la pared lleva mecanismos eléctricos o un soporte de televisor, el láser ahorra errores irreversibles de corte. Antes de pegar los listones en esa zona, proyecta la línea vertical sobre el borde de la caja de mecanismos y la línea horizontal por su centro.",
+        "Si trabajas con paneles de fieltro, traslada esas dos cotas láser directamente sobre la cara trasera del panel usando una escuadra y recorta el hueco con sierra de calar (hoja de diente fino hacia abajo) o multiusos para el fieltro. Si colocas listones sueltos, planifica el ancho de la calle para que los mecanismos queden centrados o enrasados con un listón completo."
+      ],
+      "callout": {
+        "label": "Truco de limpieza visual",
+        "text": "Si vas a instalar tiras LED verticales entre los listones, utiliza el plano vertical del láser para fresar o pegar el perfil de aluminio exactamente paralelo al listón contiguo; cualquier desvío de 2 mm se nota muchísimo cuando la tira se enciende."
+      }
+    },
+    {
+      "id": "errores-comunes-iluminacion-adhesivo",
+      "heading": "Errores comunes al alinear palillería y cómo corregirlos a tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual en listones largos de 2,40 o 2,70 metros es que la propia madera venga ligeramente arqueada (alabeada) de fábrica. Si solo miras el extremo superior e inferior con el láser, el centro del listón puede quedar curvado cerrando la calle intermedia. Usa siempre el haz láser continuo de arriba a abajo para forzar la curvatura mientras fija el adhesivo o dispara dos puntas de clavadora sin cabeza en el tercio medio.",
+        "Por último, nunca dejes el adhesivo de montaje sin presión uniforme en paredes con gotelé o yeso irregular: comprueba con el haz vertical paralelo a la cara frontal del listón que no haya panzas salientes que rompan la sombra uniforme de la palillería."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un láser 360° para poner listones en una sola pared?",
+      "answer": "No es obligatorio. Un nivel láser de líneas en cruz verde (1 vertical + 1 horizontal) colocado en un trípode frente a la pared cubre perfectamente todo el paño."
+    },
+    {
+      "question": "¿Es mejor alinear cada listón con el láser o usar tacos separadores?",
+      "answer": "Es mucho más rápido y exacto combinar ambos: usa el láser vertical en el primer listón y vuelve a comprobar el plomo cada 5 o 6 piezas, utilizando dos tacos separadores rígidos entre listones contiguos."
+    },
+    {
+      "question": "¿Por qué se recomienda haz verde para trabajar con madera?",
+      "answer": "Sobre maderas cálidas (roble, nogal, pino) o fieltros antracita, el haz verde de 515 nm ofrece mayor contraste que el rojo, especialmente si entra luz lateral por una ventana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

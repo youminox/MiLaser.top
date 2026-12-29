@@ -1,0 +1,232 @@
+{
+  "id": 16,
+  "slug": "bosch-grl-400-h-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Bosch GRL 400 H: Análisis del Nivel Láser Rotativo 400 m",
+  "metaDescription": "Review en obra del Bosch Professional GRL 400 H (IP56, alcance 400 m con receptor LR 1, manejo con un botón y kit con trípode BT 170 HD y mira GR 240).",
+  "primaryKeyword": "bosch grl 400 h analisis",
+  "secondaryKeywords": [
+    "bosch grl 400 h analisis amazon",
+    "bosch grl 400 h analisis precio",
+    "bosch grl 400 h analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch grl 400 h analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GRL 400 H",
+    "Topcon RL-H5A",
+    "Leica Rugby 610"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser Rotativo Horizontal",
+    "range": "400 m diámetro (receptor LR 1)",
+    "precision": "±0,08 mm/m (±2,4 mm / 30 m)",
+    "beamType": "Láser Rojo 635 nm (600 rpm)",
+    "powerSource": "2×D LR20 o NiMH recargable"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": true,
+  "image": "/images/articles/bosch-grl-400-h-analisis-opiniones.webp",
+  "imageAlt": "Nivel láser rotativo Bosch Professional GRL 400 H azul sobre trípode de obra junto a cimentación y receptor manual LR 1",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Bosch Professional GRL 400 H es el nivel láser rotativo de referencia para construcción residencial, cimentaciones, soleras y jardinería técnica gracias a su manejo con un solo botón, protección IP56 y alcance de 400 metros de diámetro con el receptor LR 1. Ofrece una precisión de ±0,08 mm/m (±2,4 mm a 30 m), sistema de aviso ante golpes ADS y packs listos para trabajar con trípode BT 170 HD y mira GR 240.",
+  "comparisonTable": {
+    "caption": "Comparativa del Bosch GRL 400 H frente a Topcon RL-H5A y Leica Rugby 610",
+    "headers": [
+      "Modelo",
+      "Diámetro con Receptor",
+      "Precisión a 30 m",
+      "Autonivelación y Funciones",
+      "Protección y Autonomía"
+    ],
+    "rows": [
+      [
+        "Bosch GRL 400 H",
+        "400 m (LR 1)",
+        "±2,4 mm (±0,08 mm/m)",
+        "Horizontal ±5° · 1 botón + ADS",
+        "IP56 · 2×D / NiMH (30–50 h)"
+      ],
+      [
+        "Topcon RL-H5A",
+        "800 m (LS-80L)",
+        "±1,5 mm (±10\")",
+        "Horizontal ±5° + pendiente manual",
+        "IP66 · 4×D / NiMH (100 h)"
+      ],
+      [
+        "Leica Rugby 610",
+        "800 m (Rod Eye)",
+        "±2,2 mm",
+        "Horizontal ±5° · 1 botón",
+        "IP67 · Li-Ion / Alcalinas (40–60 h)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GRL 400 H",
+      "badge": "Modelo Analizado · Kit Obra",
+      "bestFor": "Constructores, albañiles, instaladores de piscinas y obras residenciales",
+      "rangeSpec": "400 m diámetro (LR 1)",
+      "precisionSpec": "±2,4 mm / 30 m",
+      "beamSpec": "Rojo 635 nm · 600 rpm",
+      "powerSpec": "2×D (50 h) o NiMH (30 h)",
+      "priceRange": "460–650 €/$",
+      "keySpecs": [
+        "Manejo simplificado de un botón",
+        "Sistema ADS anti-deriva por golpes o viento",
+        "Pack disponible con trípode BT 170 HD y mira GR 240"
+      ],
+      "pros": [
+        "Muy fácil de usar por cualquier operario sin formación topográfica",
+        "Excelente relación precio-equipamiento en el set completo con trípode y mira",
+        "Receptor LR 1 preciso con pantalla LCD retroiluminada por ambas caras"
+      ],
+      "cons": [
+        "Solo trabaja en plano horizontal (no hace pendientes ni plano vertical)",
+        "Protección IP56 adecuada para lluvia ligera, pero inferior al IP67 de Leica"
+      ],
+      "analysis": "El Bosch GRL 400 H triunfa en la obra real porque va directo al grano. Al encenderlo con su único botón principal, los servomotores electrónicos nivelan el cabezal en un rango de ±8 % (±5°) en cuestión de segundos y ponen a girar el prisma a 600 rpm. No hay menús complejos ni modos de escaneo que puedan confundir a un peón en plena descarga de hormigón. Su precisión de ±0,08 mm/m se traduce en ±2,4 mm a 30 metros y ±4 mm a 50 metros, margen idóneo para zapatas, losas de cimentación, encintados de bordillos y soleras. Además, el receptor LR 1 incluido en la mayoría de kits cuenta con imanes superiores para fijarlo a reglas metálicas, pitido acústico regulable y doble pantalla LCD para leer la flecha de cota desde cualquier ángulo.",
+      "queryES": "Bosch Professional GRL 400 H",
+      "queryUS": "Bosch GRL400H Rotary Laser Level"
+    },
+    {
+      "name": "Topcon RL-H5A",
+      "badge": "Más Alcance y Pendiente",
+      "bestFor": "Excavaciones extensas, carreteras y naves industriales de gran tamaño",
+      "rangeSpec": "800 m diámetro",
+      "precisionSpec": "±1,5 mm / 30 m",
+      "beamSpec": "Rojo 635 nm · 600 rpm",
+      "powerSpec": "4×D (100 h) o NiMH",
+      "priceRange": "750–920 €/$",
+      "keySpecs": [
+        "Doble de alcance (800 m diámetro)",
+        "Pendiente manual en un eje hasta ±5°",
+        "Estanqueidad IP66 y 100 h de uso"
+      ],
+      "pros": [
+        "Mayor precisión topográfica (±1,5 mm a 30 m)",
+        "Permite inclinar un eje manualmente para pendientes de drenaje"
+      ],
+      "cons": [
+        "Precio notablemente superior al del Bosch GRL 400 H",
+        "A menudo se vende sin trípode ni mira en el kit base"
+      ],
+      "analysis": "Si tus obras superan con frecuencia los 150 metros de longitud o necesitas dar caída controlada a tuberías y explanadas, el Topcon RL-H5A justifica el salto económico respecto al Bosch GRL 400 H. Duplica el diámetro operativo hasta los 800 metros, mejora la exactitud hasta ±1,5 mm cada 30 metros y añade regulación manual de pendiente en un eje. Para parcelas residenciales o naves pequeñas, sin embargo, ese alcance extra no se aprovecha y el Bosch sigue siendo más rápido de amortizar.",
+      "queryES": "Topcon RL-H5A nivel laser rotativo",
+      "queryUS": "Topcon RL-H5A Horizontal Self-Leveling Rotary Laser"
+    },
+    {
+      "name": "Leica Rugby 610",
+      "badge": "Alternativa IP67 Ultra Robusta",
+      "bestFor": "Contratistas de obra civil y alquiler de maquinaria",
+      "rangeSpec": "800 m diámetro",
+      "precisionSpec": "±2,2 mm / 30 m",
+      "beamSpec": "Rojo 635 nm · 600 rpm",
+      "powerSpec": "Li-Ion o Alcalinas",
+      "priceRange": "790–980 €/$",
+      "keySpecs": [
+        "Sellado IP67 contra polvo e inmersión",
+        "Operación con un botón equivalente al Bosch",
+        "Compatible con receptores Rod Eye"
+      ],
+      "pros": [
+        "Resistencia extrema a caídas, barro y lluvia torrencial",
+        "800 m de diámetro útil con receptores Rod Eye"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Bosch GRL 400 H en kit básico",
+        "Tampoco ofrece ajuste de pendientes ni modo vertical"
+      ],
+      "analysis": "El Leica Rugby 610 comparte exactamente la misma filosofía minimalista de un solo botón que el Bosch GRL 400 H, pero llevada al terreno de la obra pública más exigente. Su carcasa IP67 resiste condiciones climáticas donde el IP56 del Bosch requeriría resguardo, y dobla el alcance hasta los 800 metros de diámetro. Es la alternativa lógica si tu equipo trabaja a diario a la intemperie en grandes constructoras.",
+      "queryES": "Leica Rugby 610 nivel laser rotativo",
+      "queryUS": "Leica Rugby 610 Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "manejo-un-boton-y-sistema-ads",
+      "heading": "Manejo con un solo botón y seguridad anti-deriva ADS",
+      "level": 2,
+      "paragraphs": [
+        "En una obra con varios albañiles y maquinistas rotando por el tajo, la simplicidad operativa vale oro. El Bosch Professional GRL 400 H reduce la interfaz superior a un botón de encendido/apagado y un botón dedicado para la función ADS (Anti-Drift System). Una vez colocado en el trípode, se autonivela automáticamente dentro de un margen de ±5° (±8 %).",
+        "Al activar el sistema ADS aproximadamente 30 segundos después de la puesta en marcha, el equipo memoriza su posición de referencia. Si una carretilla roza el trípode, un camión provoca vibraciones fuertes o el viento desplaza la pata de aluminio, el GRL 400 H detiene el giro del cabezal y parpadea para avisarte antes de que marques una cota falsa."
+      ],
+      "bullets": [
+        "Autonivelación electrónica rápida por servomotores sin péndulos frágiles.",
+        "Rosca inferior estándar de 5/8\" compatible con cualquier trípode topográfico.",
+        "Jaula superior protectora de plástico reforzado alrededor del prisma giratorio."
+      ]
+    },
+    {
+      "id": "receptor-lr1-alcance-400m",
+      "heading": "El receptor LR 1 Professional y el alcance real de 400 metros",
+      "level": 2,
+      "paragraphs": [
+        "Sin receptor, el haz rojo de 635 nm del Bosch GRL 400 H es visible a unos 20 metros en interiores sombreados, pero resulta prácticamente invisible a plena luz del día en exteriores. Para eso está el receptor Bosch LR 1 Professional incluido en el set, que capta el barrido del láser hasta a 200 metros de radio (400 metros de diámetro total).",
+        "El LR 1 permite elegir entre dos niveles de sensibilidad (fino de ±1 mm para replanteos de acabado y grueso de ±3 mm para excavación rápida) y emite señales acústicas diferenciadas según esté por encima o por debajo del plano. Su soporte de pinza rápida se acopla en segundos a la mira telescópica GR 240."
+      ],
+      "callout": {
+        "label": "Consejo al comprar en Amazon",
+        "text": "Comprueba siempre si la ficha corresponde al Bosch GRL 400 H solo (con receptor LR 1 y maletín) o al Set Completo con trípode BT 170 HD y mira GR 240. El pack completo suele ahorrar entre 80 y 110 € frente a comprar los accesorios por separado."
+      }
+    },
+    {
+      "id": "alimentacion-proteccion-ip56",
+      "heading": "Alimentación dual (pilas D o NiMH) y protección IP56",
+      "level": 2,
+      "paragraphs": [
+        "El Bosch GRL 400 H ofrece flexibilidad energética: puede funcionar con dos pilas alcalinas grandes tipo D (LR20) que proporcionan hasta 50 horas de autonomía, o con el paquete de baterías recargables NiMH y cargador incluido en las versiones completas, con una duración de unas 30 horas por carga.",
+        "Su carcasa cuenta con certificación IP56, lo que garantiza protección frente a polvo abundante de obra y chorros de agua intensos o lluvia moderada. No está pensado para sumergirse en un charco como un equipo IP67, pero aguanta sin problemas chaparrones imprevistos mientras terminas de enrasar una losa."
+      ]
+    },
+    {
+      "id": "limitaciones-honestas-del-grl-400-h",
+      "heading": "Qué NO puede hacer el Bosch GRL 400 H (limitaciones)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene tener claro el enfoque específico de este modelo antes de pasar por caja. La letra 'H' de su nombre indica que es un nivel estrictamente horizontal: no dispone de cabezal orientable a 90° para proyectar planos verticales ni de botón para inclinar el plano y hacer pendientes.",
+        "Si necesitas trazar escuadras verticales en fachadas o dar pendientes automáticas en dos ejes para drenajes de grandes superficies, tendrás que subir al Bosch GRL 300 HVG o al DeWalt DCE079D1G. Si tu necesidad es nivelar horizontalmente cimentaciones, soleras, piscinas, muros y jardines, el GRL 400 H cumple con creces."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién es el Bosch Professional GRL 400 H",
+    "paragraphs": [
+      "El Bosch GRL 400 H es la compra más equilibrada para constructores de vivienda unifamiliar, cuadrillas de albañilería, instaladores de piscinas y paisajistas que buscan un rotativo de marca reconocida, fácil de operar por cualquier miembro del equipo y con un alcance real de 400 metros.",
+      "Si necesitas 800 metros de alcance, pendiente manual en un eje y mayor precisión topográfica, da el salto al Topcon RL-H5A; y si buscas la máxima estanqueidad IP67 para obra civil dura, valora el Leica Rugby 610."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Bosch GRL 400 H y el GRL 300 HV?",
+      "answer": "El GRL 400 H alcanza 400 metros de diámetro y solo trabaja en horizontal. El GRL 300 HV tiene menor alcance (300 m), pero añade modo vertical para escuadras y función de escaneo en interiores."
+    },
+    {
+      "question": "¿Incluye el receptor LR 1 el Bosch GRL 400 H?",
+      "answer": "Sí, la inmensa mayoría de kits comerciales del GRL 400 H incluyen el receptor LR 1 Professional con soporte, gafas rojas, placa objetivo y maletín rígido. Los sets superiores añaden además el trípode BT 170 HD y la mira GR 240."
+    },
+    {
+      "question": "¿Se puede usar el Bosch GRL 400 H para hacer pendientes?",
+      "answer": "No de forma electrónica. Al encenderse busca siempre el plano horizontal exacto (±5° de margen). Para pendientes regulares de desagüe es necesario un modelo con función de inclinación manual o digital."
+    },
+    {
+      "question": "¿Qué pilas utiliza el receptor LR 1?",
+      "answer": "El receptor Bosch LR 1 funciona con una pila estándar de 9 V (6LR61), que suele ofrecer varias semanas de uso intermitente en obra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "diferencia-nivel-laser-lineas-360-vs-nivel-rotativo",
+    "como-usar-nivel-laser-rotativo-tripode-receptor-mira"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": 73,
+  "slug": "bosch-glm-50-22-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "Bosch GLM 50-22: Análisis del Medidor IP65 sin Bluetooth",
+  "metaDescription": "Review del Bosch GLM 50-22 para obra dura: 50 m, carcasa antichoque IP65, botón favorito personalizable y pruebas frente al GLM 40 y GLM 50-25 G.",
+  "primaryKeyword": "bosch glm 50-22 analisis",
+  "secondaryKeywords": [
+    "bosch glm 50-22 analisis amazon",
+    "bosch glm 50-22 analisis precio",
+    "bosch glm 50-22 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch glm 50-22 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-22",
+    "Bosch GLM 50-25 G",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor Láser Obra",
+    "range": "0,05–50 m",
+    "precision": "±1,5 mm",
+    "beamType": "Láser Rojo 635 nm",
+    "powerSource": "2× AA (o Li-Ion BA 3.7V)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GLM 50-22 es un medidor láser de 50 metros diseñado específicamente para obra dura: prescinde del Bluetooth para ofrecer un precio más ajustado que el GLM 50-27 C, pero conserva la misma carcasa blindada IP65 resistente a caídas de 1,5 metros, inclinómetro de 360°, botón favorito personalizable y compatibilidad con batería recargable BA 3.7V. Es la compra más sensata si anotas las cotas en papel o libreta de obra.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Bosch GLM 50-22 frente a sus hermanos de gama",
+    "headers": [
+      "Modelo",
+      "Alcance / Precisión",
+      "Color del haz",
+      "Protección / Caídas",
+      "Conectividad y Extras"
+    ],
+    "rows": [
+      [
+        "Bosch GLM 50-22",
+        "50 m / ±1,5 mm",
+        "Rojo (635 nm)",
+        "IP65 / caídas 1,5 m",
+        "Sin Bluetooth, inclinómetro 360°, botón favorito"
+      ],
+      [
+        "Bosch GLM 50-25 G",
+        "50 m / ±1,5 mm",
+        "Verde (515 nm)",
+        "IP65 / caídas 1,5 m",
+        "Sin Bluetooth, inclinómetro 360°, mejor visibilidad diurna"
+      ],
+      [
+        "Bosch GLM 40",
+        "40 m / ±1,5 mm",
+        "Rojo (635 nm)",
+        "IP54 / uso ligero",
+        "Sin inclinómetro, sin botón favorito ni entrada de trípode"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-22",
+      "badge": "Modelo Analizado · Mejor Relación Dureza-Precio",
+      "bestFor": "Albañiles, carpinteros, instaladores de clima y jefes de obra que no usan apps",
+      "rangeSpec": "0,05 a 50 m",
+      "precisionSpec": "±1,5 mm (ISO 16331-1)",
+      "beamSpec": "Láser Rojo 635 nm (<1 mW, Clase 2)",
+      "powerSpec": "2× AA (opcional batería Li-Ion BA 3.7V USB-C)",
+      "priceRange": "115–140 €/$",
+      "keySpecs": [
+        "Certificación IP65 contra polvo y chorros de agua",
+        "Sensor de inclinación 360° integrado",
+        "Botón Favorito programable + rosca trípode 1/4\""
+      ],
+      "pros": [
+        "Carcasa engomada que soporta caídas de 1,5 m sobre hormigón sin descalibrarse",
+        "Interfaz en pantalla IPS en color con texto grande y modo Big Numbers",
+        "Botón de medición lateral adicional muy cómodo en posturas forzadas"
+      ],
+      "cons": [
+        "Sin Bluetooth para exportar planos a MeasureOn",
+        "El haz rojo pierde visibilidad a más de 15 m junto a ventanales soleados"
+      ],
+      "analysis": "El Bosch GLM 50-22 ocupa un lugar estratégico dentro del catálogo azul de Bosch: hereda íntegramente el chasis ultrarresistente de la serie 50-27 pero elimina el módulo Bluetooth, ahorrando unos 40 a 50 euros en la compra. En el día a día de obra, su protección IP65 permite trabajar bajo llovizna, limpiar el polvo de yeso bajo el grifo y sobrevivir a caídas desde un andamio bajo sobre cemento. Su inclinómetro integrado de 360 grados no solo convierte el equipo en un nivel digital para pendientes de desagüe o cubiertas, sino que habilita la medición indirecta de alturas y distancias horizontales salvando obstáculos. El botón lateral de disparo y la tecla de acceso rápido configurable agilizan enormemente las mediciones repetitivas de replanteo.",
+      "queryES": "Bosch Professional GLM 50-22",
+      "queryUS": "Bosch GLM165-22 Blaze Laser Measure"
+    },
+    {
+      "name": "Bosch Professional GLM 50-25 G",
+      "badge": "Alternativa de Haz Verde",
+      "bestFor": "Electricistas, instaladores en naves muy iluminadas y carpintería metálica",
+      "rangeSpec": "0,05 a 50 m",
+      "precisionSpec": "±1,5 mm (ISO 16331-1)",
+      "beamSpec": "Láser Verde 515 nm (Clase 2)",
+      "powerSpec": "2× AA (compatible BA 3.7V)",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Punto verde hasta 4× más visible",
+        "Misma carcasa IP65 antichoque",
+        "Inclinómetro y alerta por vibración"
+      ],
+      "pros": [
+        "Localizas el punto al instante en naves industriales con lucernarios",
+        "Comparte exactamente la misma ergonomía y resistencia IP65 del 50-22",
+        "Confirmación por vibración en entornos ruidosos"
+      ],
+      "cons": [
+        "Consume algo más de pila que el diodo rojo",
+        "Cuesta entre 35 y 45 euros más solo por el diodo verde"
+      ],
+      "analysis": "El Bosch GLM 50-25 G es literalmente el hermano gemelo del GLM 50-22 equipado con un diodo verde de 515 nm. La carcasa, la pantalla IPS, el inclinómetro y la ausencia de Bluetooth son idénticos. Solo merece pagar la diferencia de precio si mides con frecuencia a más de 15–20 metros en estancias con mucha luz natural o techos altos de naves donde el punto rojo cuesta de encontrar.",
+      "queryES": "Bosch Professional GLM 50-25 G",
+      "queryUS": "Bosch GLM165-25G Green Laser Measure"
+    },
+    {
+      "name": "Bosch Professional GLM 40",
+      "badge": "Alternativa Económica Básica",
+      "bestFor": "Mediciones puntuales en reformas de pisos y presupuestos ajustados",
+      "rangeSpec": "0,15 a 40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Diseño ultracompacto de bolsillo",
+        "Suma/resta, áreas, volúmenes y Pitágoras simple",
+        "Protección IP54 básica"
+      ],
+      "pros": [
+        "Muy ligero y cabe en cualquier bolsillo del pantalón",
+        "Manejo elemental con cinco botones directos",
+        "Precio más contenido dentro de Bosch Professional"
+      ],
+      "cons": [
+        "Sin inclinómetro para pendientes o distancias horizontales indirectas",
+        "Carcasa menos protegida frente a caídas y sin rosca de trípode"
+      ],
+      "analysis": "El Bosch GLM 40 sigue siendo un superventas para presupuestos ajustados, pero frente al GLM 50-22 se nota de una generación anterior: su pantalla monocroma básica es más difícil de leer a contraluz, carece de inclinómetro de 360 grados, no tiene rosca para trípode y su protección IP54 no tolera lavados ni barro. Si trabajas en obra nueva o reformas exigentes, el salto al GLM 50-22 se amortiza rápido.",
+      "queryES": "Bosch Professional GLM 40",
+      "queryUS": "Bosch GLM 40 Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ip65-ergonomia-obra-dura",
+      "heading": "Construcción IP65, resistencia a caídas y ergonomía real en obra",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al empuñar el Bosch GLM 50-22 es su envolvente gruesa de caucho que absorbe impactos en las cuatro esquinas y protege la lente receptora frente a golpes frontales. Bosch certifica este chasis para soportar caídas de hasta 1,5 metros directamente sobre hormigón, una cifra que marca la diferencia frente a medidores domésticos que se descalibran al primer resbalón de una escalera.",
+        "La certificación IP65 garantiza estanqueidad total frente al polvo fino de corte de ladrillo o lijado de pladur, además de resistencia a chorros de agua desde cualquier ángulo. En la práctica, si cae cemento fresco o barro sobre los botones de silicona sellados, puedes enjuagarlo bajo un grifo sin miedo a filtrar humedad a la placa base."
+      ],
+      "bullets": [
+        "Botón de disparo dual: frontal principal y lateral izquierdo para medir cómodamente pegado a esquinas.",
+        "Rosca metálica de 1/4\" en la base para montarlo en trípode en mediciones largas.",
+        "Modo 'Big Numbers' en pantalla IPS que amplía las cifras para leerlas sin gafas."
+      ]
+    },
+    {
+      "id": "funciones-medicion-inclinometro-boton-favorito",
+      "heading": "Funciones clave: inclinómetro 360°, botón favorito y cálculo de pintura",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de las mediciones básicas de longitud, superficie, volumen y Pitágoras, el GLM 50-22 incluye un sensor de inclinación de 360 grados con precisión angular de ±0,2°. Esto permite apoyar el medidor sobre una tubería o viga como nivel digital y, sobre todo, utilizar el modo de medición indirecta de altura o distancia horizontal con un solo disparo en diagonal cuando hay muebles o puntales en medio.",
+        "Otro acierto ergonómico es el botón Favorito configurable situado junto a la tecla de funciones. Puedes asignarle tu cálculo más repetido —por ejemplo, el modo de superficie mural continua para cubicar paredes de pintura o pladur sumando tramos sin descontar manualmente— y lanzarlo con una sola pulsación sin navegar por menús."
+      ],
+      "callout": {
+        "label": "Detalle práctico de software",
+        "text": "La pantalla gira automáticamente al colocar el medidor en horizontal (como un smartphone), pero puedes bloquear la rotación si mides techos o fosos donde el giro automático resulta molesto."
+      }
+    },
+    {
+      "id": "alimentacion-pilas-aa-vs-bateria-litio",
+      "heading": "Autonomía flexible: pilas AA de serie o batería Bosch BA 3.7V",
+      "level": 2,
+      "paragraphs": [
+        "Bosch ha resuelto muy bien el eterno dilema entre pilas desechables y batería integrada. El GLM 50-22 funciona de serie con dos pilas alcalinas AA incluidas en la caja (con autonomía para unas 10.000 mediciones puntuales), lo que te permite seguir trabajando en segundos comprando pilas en cualquier ferretería si te quedas sin carga a mitad de jornada.",
+        "Si prefieres recargar por USB-C, el compartimento es compatible con la batería opcional Bosch BA 3.7V 1.0Ah (que se vende aparte). Esa flexibilidad híbrida alarga la vida útil del equipo durante años, ya que nunca quedará inutilizado cuando una batería interna pierda capacidad."
+      ],
+      "bullets": [
+        "Con 2× AA alcalinas: hasta 10.000 mediciones individuales o unas 2,5 horas en modo continuo.",
+        "Indicador de carga visible en todo momento en la esquina superior de la pantalla IPS.",
+        "Apagado automático configurable para evitar descargas accidentales en la bolsa."
+      ]
+    },
+    {
+      "id": "comparativa-vs-glm-50-27-c-y-glm-50-25-g",
+      "heading": "GLM 50-22 vs GLM 50-25 G vs GLM 50-27 C: ¿qué pierdes y qué ahorras?",
+      "level": 2,
+      "paragraphs": [
+        "La familia GLM 50 de nueva generación comparte exactamente la misma plataforma física, precisión ISO 16331-1 de ±1,5 mm y funciones de cálculo. La diferencia entre los tres modelos radica únicamente en dos variables: el color del diodo láser (rojo o verde) y la presencia de conectividad Bluetooth.",
+        "Si ya trabajas con planos en papel o dictas medidas a un compañero, pagar el sobrecoste del GLM 50-27 C por el Bluetooth no te aportará valor real. En cambio, entre el 50-22 (rojo) y el 50-25 G (verde), la decisión depende de cuánta luz natural haya en tus obras habituales."
+      ]
+    },
+    {
+      "id": "para-quien-es-y-para-quien-no",
+      "heading": "Veredicto: para quién es el Bosch GLM 50-22 y cuándo mirar otra opción",
+      "level": 2,
+      "paragraphs": [
+        "El Bosch GLM 50-22 es el medidor de 50 metros más equilibrado para profesionales de obra gris, fontanería, albañilería y carpintería que buscan un aparato indestructible, rápido y directo sin depender del teléfono móvil. Su memoria interna de 30 valores resulta más que suficiente para anotar estancias completas antes de pasarlas al presupuesto.",
+        "Deberías descartarlo únicamente en dos casos: si necesitas generar croquis digitales en PDF directamente sobre el móvil en obra (en ese caso ve al Bosch GLM 50-27 C o al Leica DISTO D2), o si mides fachadas exteriores a plena luz del día por encima de 25 metros, donde hace falta un distanciometro con cámara visor como el GLM 150-27 C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Bosch GLM 50-22",
+    "paragraphs": [
+      "Revisa si la oferta que eliges en Amazon incluye solo el medidor con funda textil y pilas AA (formato estándar en caja de cartón o L-Boxx) o si viene en pack con la batería recargable BA 3.7V. Si lo vas a usar a diario de forma intensiva, añadir la batería recargable USB-C te ahorrará bastantes pilas al cabo del año.",
+      "Ten en cuenta también la equivalencia de nombres si compras en Estados Unidos o Latinoamérica: el modelo europeo Bosch GLM 50-22 se comercializa en Norteamérica bajo la referencia Bosch Blaze GLM165-22 (165 pies = 50 metros), compartiendo exactamente las mismas prestaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia exacta entre el Bosch GLM 50-22 y el GLM 50-27 C?",
+      "answer": "La única diferencia práctica es que el GLM 50-22 no tiene Bluetooth para conectarse a la app Bosch MeasureOn y el GLM 50-27 C sí. Ambos comparten carcasa IP65, alcance de 50 m, precisión de ±1,5 mm, haz rojo, inclinómetro de 360° y compatibilidad con la batería BA 3.7V."
+    },
+    {
+      "question": "¿Se ve bien el láser rojo del GLM 50-22 en exteriores?",
+      "answer": "A la sombra o al atardecer se distingue hasta unos 15–20 metros, pero a pleno sol directo de mediodía resulta muy difícil localizar el punto rojo a partir de 6–8 metros. Si trabajas mucho en exteriores soleados, es preferible el Bosch GLM 50-25 G (haz verde) o un modelo con cámara visor."
+    },
+    {
+      "question": "¿Incluye batería recargable de litio en la caja?",
+      "answer": "La versión estándar del Bosch GLM 50-22 incluye 2 pilas alcalinas AA, funda protectora y correa de mano. La batería de litio Bosch BA 3.7V con cable USB-C es compatible con el mismo hueco, pero se vende como accesorio aparte salvo en kits promocionales concretos."
+    },
+    {
+      "question": "¿Tiene función para medir desde la parte trasera y delantera?",
+      "answer": "Sí, permite seleccionar tres puntos de referencia: borde trasero (la opción por defecto), borde delantero y centro de la rosca de 1/4\" para trípode."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 58,
+  "slug": "que-es-compensacion-angulo-slope-telemetro-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Qué Es el Modo Slope (Compensación de Pendiente) en Telémetros",
+  "metaDescription": "Cómo calcula el clinómetro interno la distancia horizontal equivalente en cuestas arriba o abajo y cuándo debes desactivarlo en torneo.",
+  "primaryKeyword": "que es modo slope telemetro laser",
+  "secondaryKeywords": [
+    "que es modo slope telemetro laser guia",
+    "que es modo slope telemetro laser trucos obra",
+    "que es modo slope telemetro laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver que es modo slope telemetro laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bushnell Tour V6 Shift",
+    "Mileseey PF260 Tour"
+  ],
+  "laserSpecBadge": {
+    "category": "Tecnología Slope y Clinometría",
+    "range": "5 a 1.300 m (compensación ±45°)",
+    "precision": "±0,5 m / ±0,1° a ±0,5°",
+    "beamType": "Láser Infrarrojo 905 nm + Inclinómetro",
+    "powerSource": "CR2 3V / USB-C Litio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo Slope (compensación de pendiente) combina la distancia en línea recta medida por el láser con el ángulo de inclinación que registra el clinómetro interno para calcular la distancia efectiva equivalente en terreno llano. En cuestas arriba muestra una distancia mayor y en bajadas una menor, permitiendo elegir el palo o ajustar el cálculo topográfico real.",
+  "products": [
+    {
+      "name": "Bushnell Tour V6 Shift",
+      "badge": "Referencia con Interruptor Legal",
+      "bestFor": "Golfistas competitivos y técnicos que alternan uso con Slope y torneo legal",
+      "rangeSpec": "5 – 1.200 m (450 m a bandera)",
+      "precisionSpec": "±0,9 m (±1 yarda)",
+      "beamSpec": "Láser 905 nm + PinSeeker Visual JOLT",
+      "powerSpec": "1× CR2 Litio 3V",
+      "priceRange": "360–420 €/$",
+      "keySpecs": [
+        "Interruptor físico lateral Slope-Switch visible desde el exterior",
+        "Algoritmo Slope calibrado con trayectoria balística real",
+        "Protección IPX6 frente a lluvia intensa y carcasa magnética BITE"
+      ],
+      "pros": [
+        "Permite desactivar Slope en 1 segundo para cumplir las reglas USGA/R&A",
+        "Vibración y anillo rojo JOLT al bloquear el objetivo",
+        "Lectura muy rápida y estable en banderas a más de 300 m"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas asiáticas",
+        "No incluye rutina forestal de 3 puntos"
+      ],
+      "analysis": "El Bushnell Tour V6 Shift es el ejemplo más claro de cómo funciona un sistema Slope maduro. Su clinómetro interno no se limita a aplicar el coseno básico, sino que ajusta la distancia compensada según el ángulo de elevación o descenso para reflejar cómo afecta la gravedad a la trayectoria. Además, su interruptor deslizante externo (Slope-Switch) deja a la vista de cualquier árbitro o compañero si la compensación de pendiente está desactivada durante una competición oficial.",
+      "queryES": "Bushnell Tour V6 Shift telemetro",
+      "queryUS": "Bushnell Tour V6 Shift Golf Rangefinder"
+    },
+    {
+      "name": "Mileseey PF260 Tour",
+      "badge": "Mejor Calidad-Precio con Slope",
+      "bestFor": "Aficionados al golf y usuarios de exterior que buscan Slope con bloqueo físico",
+      "rangeSpec": "5 – 600 m",
+      "precisionSpec": "±0,5 m / ±0,5°",
+      "beamSpec": "Láser 905 nm + óptica 6x",
+      "powerSpec": "CR2 3V / Batería recargable",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "Botón deslizante físico externo para activar o anular Slope",
+        "Muestra simultáneamente distancia real, ángulo y distancia compensada",
+        "Modo de escaneo continuo y bloqueo de mástil con vibración"
+      ],
+      "pros": [
+        "Desglosa en pantalla la distancia real y la ajustada por pendiente",
+        "Interruptor mecánico apto para torneos amateurs",
+        "Excelente relación prestaciones-precio"
+      ],
+      "cons": [
+        "Alcance efectivo a bandera algo menor que Bushnell o Nikon",
+        "Óptica sin estabilización óptica activa"
+      ],
+      "analysis": "El Mileseey PF260 Tour democratiza la medición con clinómetro en un formato ligero y fácil de leer. Al activar su pestaña lateral de Slope, el visor muestra tanto la distancia en línea de vista como el ángulo exacto en grados y la distancia compensada resultante. Es una opción muy práctica tanto para entrenar en campos con mucho desnivel como para valorar pendientes aproximadas en taludes y parcelas.",
+      "queryES": "Mileseey PF260 Tour telemetro",
+      "queryUS": "Mileseey PF260 Tour Golf Rangefinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-slope-fisica",
+      "heading": "Cómo calcula el telémetro la distancia compensada por pendiente",
+      "level": 2,
+      "paragraphs": [
+        "Cuando apuntas con un telémetro láser estándar hacia un objetivo situado en lo alto de una colina o en el fondo de un valle, el haz infrarrojo mide la distancia geométrica en línea recta (la hipotenusa del triángulo). Sin embargo, en la práctica esa distancia en línea recta no equivale al esfuerzo ni a la distancia horizontal real sobre el plano.",
+        "Para resolverlo, los telémetros con modo Slope integran un acelerómetro o clinómetro electrónico que mide el ángulo de inclinación vertical (en grados positivos o negativos) en el instante mismo en que pulsas el botón de disparo. A partir de la distancia medida (D) y el ángulo (α), el procesador interno realiza dos tipos distintos de compensación según la disciplina para la que fue diseñado el equipo:"
+      ],
+      "bullets": [
+        "Compensación horizontal topográfica/forestal (Hd = D × cos α): calcula la distancia horizontal plana proyectada sobre el mapa, siempre igual o menor que la distancia inclinada tanto cuesta arriba como cuesta abajo.",
+        "Compensación balística / de golf (Slope): calcula la distancia equivalente de tiro en llano. Cuesta arriba suma metros porque la gravedad frena antes la trayectoria y el descenso es más corto; cuesta abajo resta metros porque el objeto planea más tiempo antes de tocar el suelo."
+      ],
+      "callout": {
+        "label": "Matiz técnico importante",
+        "text": "No confundas «distancia horizontal (Hd)» con «distancia Slope de golf». En una subida de +6° a 150 metros, la distancia horizontal es 149,2 m, pero el modo Slope de golf te mostrará aproximadamente 162–165 m para que elijas un palo más largo."
+      }
+    },
+    {
+      "id": "ejemplo-numerico-subida-bajada",
+      "heading": "Qué distancia ves en pantalla cuesta arriba y cuesta abajo",
+      "level": 2,
+      "paragraphs": [
+        "Para entender el impacto real de la pendiente, conviene comparar las lecturas que arroja un telémetro con Slope activado frente a un equipo topográfico estándar a una misma distancia en línea recta de 150 metros. Incluso pendientes aparentemente suaves de 4° o 6° alteran de forma notable el resultado final."
+      ],
+      "table": {
+        "caption": "Comparativa de lecturas a 150 m en línea recta según la inclinación",
+        "headers": [
+          "Inclinación del disparo",
+          "Distancia línea recta",
+          "Distancia Horizontal (Hd)",
+          "Distancia Slope (Golf)"
+        ],
+        "rows": [
+          [
+            "Terreno llano (0°)",
+            "150 m",
+            "150,0 m",
+            "150 m"
+          ],
+          [
+            "Subida moderada (+5°)",
+            "150 m",
+            "149,4 m",
+            "~162 m (juega más largo)"
+          ],
+          [
+            "Subida fuerte (+8°)",
+            "150 m",
+            "148,5 m",
+            "~171 m (juega mucho más largo)"
+          ],
+          [
+            "Bajada moderada (-5°)",
+            "150 m",
+            "149,4 m",
+            "~138 m (juega más corto)"
+          ],
+          [
+            "Bajada fuerte (-8°)",
+            "150 m",
+            "148,5 m",
+            "~130 m (juega mucho más corto)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-desactivar-slope-torneos",
+      "heading": "Normativa de competición: cuándo debes desactivar el modo Slope",
+      "level": 2,
+      "paragraphs": [
+        "Según la Regla 4.3a de la R&A y la USGA, en competiciones oficiales de golf está permitido el uso de dispositivos medidores de distancia (DMD) siempre que únicamente midan distancia lineal. Cualquier función que interprete la elevación, calcule distancia compensada por pendiente o recomiende el palo a utilizar está estrictamente prohibida en torneo bajo pena de penalización o descalificación.",
+        "Por este motivo, los fabricantes incorporan un interruptor físico externo (como el Slope-Switch de Bushnell o las pestañas laterales en Mileseey y Nikon) o un LED de estado visible desde el exterior. Si tu telémetro tiene Slope integrado pero no dispone de un mecanismo claro para desactivarlo y demostrar ante un comité que está apagado, no podrás usarlo en vueltas oficiales ni para entregar tarjetas de hándicap."
+      ]
+    },
+    {
+      "id": "usos-fuera-del-golf",
+      "heading": "Utilidad de la compensación de ángulo en topografía, caza y obra",
+      "level": 2,
+      "paragraphs": [
+        "Fuera de los campos de golf, la medición de ángulo con telémetro láser es fundamental en tres ámbitos. En ingeniería forestal y topografía expeditiva, conocer la distancia horizontal real (Hd) y la diferencia de altura (Vd = D × sen α) permite levantar perfiles rápidos de taludes, calcular desniveles de zanjas o estimar longitudes de cables y tuberías proyectadas en plano.",
+        "En tiro deportivo y caza en montaña, la compensación de ángulo (conocida como «Rifleman's Rule» o TBR) aplica la distancia horizontal equivalente porque la gravedad solo actúa perpendicularmente al plano horizontal del suelo, de modo que un disparo con 30° de inclinación (arriba o abajo) cae como si estuviera a la distancia horizontal reducida, no a la distancia inclinada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un telémetro con Slope según tu uso real",
+    "paragraphs": [
+      "Si juegas al golf y participas en torneos sociales o federados, exige siempre un modelo con interruptor físico externo que apague por completo el modo Slope y muestre un indicador visual claro de «Modo Torneo».",
+      "Si en cambio buscas el telémetro para topografía rápida, bosques, fincas o inspección de infraestructuras, no compres un telémetro de golf puro con compensación balística: elige un modelo técnico con clinómetro que entregue Distancia Horizontal (Hd), Diferencia de Altura (Vd) y Altura de 3 puntos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El modo Slope gasta mucha más batería?",
+      "answer": "El consumo adicional del acelerómetro interno es mínimo. La batería CR2 suele durar entre 3.000 y 5.000 mediciones independientemente de si tienes el modo Slope activado o apagado."
+    },
+    {
+      "question": "¿Puedo usar un telémetro con Slope para medir la pendiente de una rampa de obra?",
+      "answer": "Solo de forma orientativa (±0,5°). Para certificar pendientes de rampas de garaje, accesibilidad o tuberías de saneamiento al 1 % o 2 % necesitas un inclinómetro digital de contacto o un nivel láser de pendiente."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Slope y distancia horizontal Hd?",
+      "answer": "La distancia horizontal (Hd) es la proyección geométrica pura (D × cos α) y siempre es menor que la distancia medida. El Slope de golf ajusta además por la caída balística de la bola, sumando distancia cuesta arriba y restándola cuesta abajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

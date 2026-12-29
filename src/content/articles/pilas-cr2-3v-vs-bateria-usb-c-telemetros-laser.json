@@ -1,0 +1,169 @@
+{
+  "id": 256,
+  "slug": "pilas-cr2-3v-vs-bateria-usb-c-telemetros-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Pila CR2 de 3V vs Batería Recargable USB-C en Telémetros",
+  "metaDescription": "Autonomía en frío extremo, disponibilidad en campo y vida útil de celdas integradas frente a pilas de litio desechables CR2.",
+  "primaryKeyword": "bateria usb-c vs pila cr2 telemetro laser",
+  "secondaryKeywords": [
+    "bateria usb-c vs pila cr2 telemetro laser guia",
+    "bateria usb-c vs pila cr2 telemetro laser trucos obra",
+    "bateria usb-c vs pila cr2 telemetro laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver bateria usb-c vs pila cr2 telemetro laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Mileseey PF260 Tour",
+    "Bushnell Tour V6 Shift"
+  ],
+  "laserSpecBadge": {
+    "category": "Alimentación en Telémetros",
+    "range": "600 m a 1.600 m",
+    "precision": "±0,5 m a ±1 m",
+    "beamType": "Infrarrojo 905 nm Clase 1",
+    "powerSource": "CR2 3V Litio vs Li-Ion USB-C 3.7V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pila CR2 de 3V ofrece mejor rendimiento bajo cero (hasta -20 °C), cero autodescarga en almacenamiento prolongado y reemplazo inmediato en campo llevando un repuesto en el bolsillo. La batería interna recargable por USB-C resulta más económica y cómoda para uso semanal frecuente en climas templados, aunque reduce la vida útil del telémetro cuando la celda se degrada tras 300-500 ciclos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bushnell Tour V6 Shift",
+      "badge": "Estándar CR2 3V",
+      "bestFor": "Usuarios de campo intensivo y climas fríos sin acceso a enchufes",
+      "rangeSpec": "1.180 m (bandera 450+ m)",
+      "precisionSpec": "±0,9 m (±1 yd)",
+      "beamSpec": "Infrarrojo 905 nm + óptica 6x",
+      "powerSpec": "1× Pila CR2 3V de litio",
+      "priceRange": "360–420 €/$",
+      "keySpecs": ["Sellado IPX6", "Slope con interruptor físico", "Imán BITE integrado"],
+      "pros": [
+        "La pila CR2 mantiene voltaje estable en heladas matutinas sin caídas bruscas",
+        "Cambio en 15 segundos con una pila de reserva en la mochila o funda"
+      ],
+      "cons": [
+        "Requiere comprar pilas CR2 específicas que no venden en cualquier gasolinera"
+      ],
+      "analysis": "Bushnell mantiene la pila CR2 de 3V en la serie Tour V6 Shift porque garantiza estanqueidad IPX6 mediante una tapa roscada con junta tórica y evita la degradación térmica de las celdas integradas. Con una sola CR2 de calidad supera las 2.500 mediciones antes de pedir recambio.",
+      "queryES": "Bushnell Tour V6 Shift",
+      "queryUS": "Bushnell Tour V6 Shift Golf Rangefinder"
+    },
+    {
+      "name": "Mileseey PF260 Tour",
+      "badge": "Recargable USB-C",
+      "bestFor": "Uso habitual semanal con carga cómoda desde powerbank o coche",
+      "rangeSpec": "600–1.000 m",
+      "precisionSpec": "±0,5 m",
+      "beamSpec": "Infrarrojo 905 nm + óptica 6x",
+      "powerSpec": "Batería Li-Ion integrada USB-C",
+      "priceRange": "110–145 €/$",
+      "keySpecs": ["Carga rápida USB-C", "Vibración de objetivo", "Modo Slope desconectable"],
+      "pros": [
+        "Olvidas gastar dinero en pilas CR2 desechables durante años",
+        "Se recarga con el mismo cable USB-C del teléfono o desde una batería externa"
+      ],
+      "cons": [
+        "La tapa de goma del puerto USB-C exige cerrarla bien para evitar humedad"
+      ],
+      "analysis": "El Mileseey PF260 Tour demuestra por qué los telémetros modernos están migrando al puerto USB-C: ofrece cientos de mediciones por carga completa y permite recuperar autonomía en el coche camino del monte o del campo sin depender de repuestos propietarios.",
+      "queryES": "Mileseey PF260 telemetro laser",
+      "queryUS": "Mileseey PF260 Laser Rangefinder USB-C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-de-litio-cr2-vs-ion-litio",
+      "heading": "Diferencia química: litio primario CR2 (3V) frente a ion-litio recargable (3,7V)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas tecnologías utilizan litio, su comportamiento eléctrico es muy distinto. Una pila CR2 desechable emplea química de litio-dióxido de manganeso (Li-MnO2) con tensión nominal de 3,0 voltios y una capacidad aproximada de 750 a 850 mAh. Su electrolito orgánico no se congela con facilidad y presenta una tasa de autodescarga inferior al 1 % anual, lo que significa que un telémetro guardado en un cajón durante seis meses encenderá al primer toque.",
+        "En cambio, los telémetros con puerto USB-C integran una celda recargable de ion-litio o polímero de litio (Li-Po) de 3,7 voltios nominales y entre 600 y 1.000 mAh. Estas celdas ofrecen una excelente densidad energética y admiten cientos de recargas, pero sufren mayor resistencia interna cuando la temperatura baja de 0 °C y pierden entre un 2 % y un 5 % de carga mensual incluso con el equipo apagado."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre alimentación por pila CR2 3V y batería USB-C",
+        "headers": ["Parámetro técnico", "Pila CR2 3V (Litio primario)", "Batería Li-Ion USB-C (Integrada)"],
+        "rows": [
+          ["Rango térmico operativo", "-20 °C a +60 °C sin caída brusca", "0 °C a +45 °C (pierde capacidad bajo cero)"],
+          ["Autodescarga en reposo", "<1 % anual (dura años guardada)", "2–5 % mensual (exige carga periódica)"],
+          ["Reemplazo en campo", "Inmediato (15 s llevando repuesto)", "Depende de powerbank y cable USB-C"],
+          ["Estanqueidad del chasis", "Tapa roscada con junta tórica (IPX6/IP67)", "Tapón de goma USB (IP54/IPX4 habitual)"],
+          ["Vida útil del equipo", "Ilimitada respecto a la alimentación", "3–5 años hasta degradación de celda"]
+        ]
+      }
+    },
+    {
+      "id": "rendimiento-en-frio-extremo-y-montana",
+      "heading": "Comportamiento en frío extremo, alta montaña e inventario invernal",
+      "level": 2,
+      "paragraphs": [
+        "Si realizas levantamientos forestales, trabajos topográficos de invierno o salidas de montaña con temperaturas cercanas o inferiores a cero grados, la química CR2 sigue teniendo una ventaja clara. A -10 °C, una celda recargable USB-C puede reducir su capacidad utilizable entre un 25 % y un 40 %, provocando que el indicador de batería marque lleno al salir de casa y caiga a reserva tras veinte disparos.",
+        "La pila CR2 de 3V mantiene una curva de descarga plana incluso en heladas severas. Por eso fabricantes orientados a uso profesional y cinegético como Nikon Forestry, Leica Rangemaster o Bushnell conservan el compartimento CR2 en sus gamas altas, asegurando que el equipo responda cuando estás a varios kilómetros de cualquier toma de corriente."
+      ],
+      "callout": {
+        "label": "Truco de campo bajo cero",
+        "text": "Si usas un telémetro USB-C en invierno, llévalo en un bolsillo interior junto al cuerpo entre mediciones y nunca lo cargues si la batería interna está por debajo de 0 °C, ya que dañarías irreversiblemente el ánodo de grafito."
+      }
+    },
+    {
+      "id": "disponibilidad-y-riesgo-de-bateria-muerta",
+      "heading": "Disponibilidad en campo y obsolescencia de la celda integrada",
+      "level": 2,
+      "paragraphs": [
+        "El principal inconveniente práctico de la pila CR2 es su disponibilidad local: no es una pila AA que encuentres en cualquier tienda de barrio o gasolinera rural. Si olvidas llevar una de repuesto en la funda y se agota en mitad de una jornada, te quedas sin medición. No obstante, comprar un paquete de cuatro o seis pilas CR2 de marca fiable (Panasonic, Duracell o Energizer) cuesta poco y cubre fácilmente dos años de uso normal.",
+        "Por su parte, el puerto USB-C gana por comodidad cotidiana porque compartes el mismo cargador del móvil y puedes darle un empujón de diez minutos desde una batería portátil mientras almuerzas. El talón de Aquiles aparece a medio plazo: casi ningún telémetro compacto permite sustituir la batería interna sin abrir el chasis sellado, de modo que cuando esa celda supere sus ciclos de vida al cabo de cuatro o cinco años, el telémetro perderá autonomía de forma irreversible."
+      ],
+      "bullets": [
+        "Una CR2 de litio de 3V suele rendir entre 2.000 y 4.000 mediciones según el brillo de la pantalla OLED o LCD.",
+        "Nunca uses pilas recargables RCR2 de 3,7V en un telémetro diseñado exclusivamente para CR2 de 3,0V sin consultar el manual: ese 0,7V extra puede quemar el circuito emisor.",
+        "En modelos USB-C, comprueba siempre que el tapón de silicona queda perfectamente encajado antes de trabajar bajo lluvia fina."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-frecuencia-de-uso",
+      "heading": "Qué sistema de alimentación te conviene según tu frecuencia de uso",
+      "level": 2,
+      "paragraphs": [
+        "La decisión correcta depende del equilibrio entre frecuencia de uso y entorno climático. Para usuarios esporádicos que sacan el telémetro diez o doce veces al año, la pila CR2 resulta mucho más fiable porque no te obliga a recordar cargas de mantenimiento cada dos meses para evitar que la batería de litio caiga por debajo de su umbral de seguridad.",
+        "En cambio, si mides cada semana en campo abierto, golf o inspecciones urbanas en clima templado, un telémetro con batería USB-C amortiza rápidamente su coste al eliminar residuos de pilas desechables y simplificar la logística diaria con un único cable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla rápida de decisión antes de comprar",
+    "paragraphs": [
+      "Elige pila CR2 de 3V si trabajas en invierno, realizas rutas de varios días sin electricidad, buscas la máxima estanqueidad IPX6/IP67 o quieres conservar el telémetro operativo durante más de cinco años sin degradación de batería.",
+      "Elige batería recargable USB-C si priorizas el ahorro en consumibles, usas el equipo todas las semanas en temperaturas moderadas y ya llevas una powerbank o cargador USB-C en tu mochila o vehículo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila recargable RCR2 (15270) en un telémetro que usa CR2?",
+      "answer": "Solo si el fabricante lo autoriza expresamente. Una pila CR2 primaria entrega 3,0 V nominales (3,2 V recién sacada), mientras que una RCR2 recargable alcanza 4,2 V a carga completa, lo que puede dañar la electrónica interna o provocar lecturas erróneas del indicador de batería."
+    },
+    {
+      "question": "¿Cuántas mediciones dura una pila CR2 de 3V en un telémetro láser?",
+      "answer": "En equipos con pantalla LCD monocroma estándar suele rendir entre 2.500 y 4.000 disparos. En telémetros con retícula OLED roja iluminada o estabilizador óptico activo (como los Nikon Stabilized), la autonomía baja a unas 1.200–2.000 mediciones."
+    },
+    {
+      "question": "¿Cada cuánto debo recargar un telémetro USB-C si no lo uso?",
+      "answer": "Conviene dejarlo cargado entre el 50 % y el 70 % y revisarlo cada 3 o 4 meses. Dejar una batería Li-Ion completamente descargada durante todo un invierno puede provocar una descarga profunda irreversible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 130,
+  "slug": "como-verificar-desplome-fachadas-muros-contencion-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Medir el Desplome de Fachadas y Muros de Contención",
+  "metaDescription": "Mide inclinaciones y abombamientos estructurales en muros antiguos combinando plomada láser vertical y distanciómetro digital.",
+  "primaryKeyword": "como medir desplome de una pared o fachada con laser",
+  "secondaryKeywords": [
+    "como medir desplome de una pared o fachada con laser guia",
+    "como medir desplome de una pared o fachada con laser trucos obra",
+    "como medir desplome de una pared o fachada con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir desplome de una pared o fachada con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO X4",
+    "Bosch GCL 2-50 G"
+  ],
+  "laserSpecBadge": {
+    "category": "Metrología estructural y control de verticalidad",
+    "range": "Hasta 150 m (con cámara) / 30–50 m plano vertical",
+    "precision": "±1,0 mm distancia / ±0,2 mm/m verticalidad",
+    "beamType": "Láser verde vertical + punto láser rojo con cámara",
+    "powerSource": "Baterías AA / Li-Ion 3.7V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir el desplome de una fachada o muro de contención con precisión, proyecta un plano láser vertical paralelo a la base del muro separado exactamente 50 cm o 100 cm como referencia fija. Mide con un distanciómetro digital o regla milimetrada la distancia desde ese plano hasta el paramento en coronación, zona intermedia y pie. La diferencia directa entre lecturas revela el desplome acumulado en milímetros y su dirección.",
+  "products": [
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Referencia en Exteriores",
+      "bestFor": "Inspección de fachadas a plena luz solar y cálculo indirecto de altura/inclinación",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser rojo 635 nm + Visor digital 4x",
+      "powerSpec": "2× AA",
+      "priceRange": "390–440 €/$",
+      "keySpecs": [
+        "Visor de punto con cámara 4x",
+        "Sensor de inclinación 360°",
+        "Certificación IP65"
+      ],
+      "pros": [
+        "Localiza el punto láser en fachadas soleadas sin necesidad de diana",
+        "Sensor angular de ±0,2° para calcular desplomes por trigonometría",
+        "Resiste polvo, lluvia y caídas de hasta 2 metros en obra"
+      ],
+      "cons": [
+        "Inversión elevada frente a medidores sin cámara",
+        "Requiere trípode con adaptador FTA 360 para máxima repetibilidad"
+      ],
+      "analysis": "El Leica DISTO X4 destaca en patología de la edificación porque su visor digital con zoom de cuatro aumentos permite apuntar con exactitud milimétrica a cornisas, aleros y juntas de sillares a más de 40 metros bajo sol directo. Gracias a su inclinómetro integrado de 360 grados y al seguimiento de altura por Pitágoras avanzado, puedes obtener coordenadas horizontales y verticales desde un único estacionamiento seguro en la acera opuesta, evitando montar andamios solo para una toma previa de datos.",
+      "queryES": "Leica DISTO X4 medidor laser exteriores",
+      "queryUS": "Leica DISTO X4 Outdoor Laser Distance Meter"
+    },
+    {
+      "name": "Bosch GCL 2-50 G",
+      "badge": "Mejor Plano Vertical",
+      "bestFor": "Trazado de plano de referencia vertical paralelo a muros de contención",
+      "rangeSpec": "15 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser verde 500–540 nm + 2 puntos plomada",
+      "powerSpec": "4× AA",
+      "priceRange": "195–235 €/$",
+      "keySpecs": [
+        "Líneas cruzadas + plomada superior e inferior",
+        "Modo receptor para exteriores",
+        "Soporte giratorio RM 10 magnético"
+      ],
+      "pros": [
+        "Diodo verde cuatro veces más visible que el rojo en muros de hormigón",
+        "Puntos de plomada centrados para alinear el eje base rápidamente",
+        "Carcasa engomada IP64 apta para ambientes húmedos"
+      ],
+      "cons": [
+        "A plena luz del día en fachada exterior exige receptor LR 7",
+        "No mide distancias por sí solo; complementa al flexómetro o distanciómetro"
+      ],
+      "analysis": "Cuando necesitas comprobar el abombamiento de un muro de contención de tierras o la verticalidad de un pilar en rehabilitación, el Bosch GCL 2-50 G crea un plano vertical autonivelado con una tolerancia de ±0,3 mm por metro. Su soporte magnético RM 10 facilita un ajuste fino lateral para situar la línea exactamente a una distancia constante de la base y detectar al instante pandeos o giros del paramento.",
+      "queryES": "Bosch Professional GCL 2-50 G",
+      "queryUS": "Bosch GCL 2-50 G Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-plomada-tradicional-en-fachadas",
+      "heading": "Por qué la plomada de cuerda falla en fachadas y muros altos",
+      "level": 2,
+      "paragraphs": [
+        "La plomada gravitatoria de hilo sigue siendo fiable en interiores de una sola planta, pero en fachadas de más de seis metros o muros de contención en talud presenta dos enemigos inevitables: el viento y la necesidad de acceder a la coronación. Una brisa moderada de 15 km/h desvía el plomo varios centímetros, invalidando cualquier dictamen estructural sobre si un muro está cediendo por empuje hidrostático.",
+        "Al sustituir el hilo físico por un plano láser vertical autonivelado o por lecturas angulares desde un distanciómetro con inclinómetro, eliminas el efecto vela y trabajas desde cota de calle. Además, puedes tomar diez puntos de control en la misma vertical en menos de dos minutos para trazar la curva real de deformación del paramento, distinguiendo un desplome rígido de base de un abombamiento localizado en el tercio medio."
+      ],
+      "bullets": [
+        "Cero oscilaciones por corrientes de aire en alturas superiores a 4 metros.",
+        "Posibilidad de documentar perfiles completos cada metro de altura para informes periciales.",
+        "Seguridad laboral: evitas asomarte a petos o subir a escaleras sin línea de vida."
+      ],
+      "callout": {
+        "label": "Dato técnico de tolerancia",
+        "text": "Según criterios habituales de control de ejecución (CTE y normas Eurocódigo), un desplome en muros de hormigón o fábrica superior a H/300 (por ejemplo, más de 10 mm en un muro de 3 m) requiere revisión de estabilidad."
+      }
+    },
+    {
+      "id": "metodo-1-plano-vertical-paralelo-referencia",
+      "heading": "Método 1: Plano láser vertical paralelo (muros de contención y naves)",
+      "level": 2,
+      "paragraphs": [
+        "Este procedimiento es el más exacto cuando puedes situar el nivel láser a pie de muro, ya sea en sombra, al amanecer o utilizando un receptor electrónico acoplado a una regla. Consiste en proyectar una línea vertical perfectamente aplomada y paralela al eje longitudinal del muro, desplazada hacia fuera una distancia fija de seguridad (por ejemplo, 500 mm).",
+        "Coloca el nivel láser en un extremo del muro, gira la base hasta que el haz vertical discurra paralelo a la arista inferior y mide en la base del extremo opuesto para confirmar que el plano mantiene exactamente los 500 mm de separación en todo el arranque. Si la distancia en ambos extremos de la base coincide, el plano vertical es tu referencia absoluta de plomo."
+      ],
+      "bullets": [
+        "Sitúa una mira o flexómetro rígido perpendicular al muro a 1 m, 2 m, 3 m y en coronación.",
+        "Lee dónde incide la línea láser verde (o dónde pita el receptor en línea cero).",
+        "Calcula el desvío: Lectura en cota - 500 mm. Un valor menor indica desplome hacia fuera (vuelco); un valor mayor indica desplome hacia el trasdós."
+      ]
+    },
+    {
+      "id": "metodo-2-trigonometria-distanciometro-inclinometro",
+      "heading": "Método 2: Medición sin contacto desde la acera con distanciómetro y cámara",
+      "level": 2,
+      "paragraphs": [
+        "En fachadas urbanas con tráfico, arbolado o balcones salientes donde no puedes proyectar un plano continuo pegado al muro, la solución más limpia es emplear un distanciómetro láser con sensor de inclinación de 360 grados y visor con cámara. Al estacionar el equipo sobre un trípode estable frente a la fachada, cada disparo registra simultáneamente la distancia inclinada (D) y el ángulo respecto a la horizontal (α).",
+        "La distancia horizontal proyectada desde el eje del trípode hasta el punto apuntado se obtiene mediante la fórmula H = D × cos(α). Repitiendo el disparo en el zócalo, en cada forjado y bajo la cornisa sobre la misma vertical, cualquier variación en el valor horizontal H revela de inmediato el desplome neto entre plantas sin haber tocado el edificio."
+      ],
+      "table": {
+        "caption": "Ejemplo práctico de registro de desplome en fachada de 12 metros (estacionamiento fijo)",
+        "headers": [
+          "Cota de medición",
+          "Altura desde zócalo",
+          "Distancia horizontal (H)",
+          "Desviación vs base",
+          "Interpretación técnica"
+        ],
+        "rows": [
+          [
+            "Base / Zócalo",
+            "0,50 m",
+            "14,200 m",
+            "0 mm (Ref.)",
+            "Plano de referencia inicial"
+          ],
+          [
+            "Forjado 1ª Planta",
+            "3,80 m",
+            "14,194 m",
+            "-6 mm",
+            "Ligero avance hacia calle (dentro de tolerancia)"
+          ],
+          [
+            "Forjado 2ª Planta",
+            "7,10 m",
+            "14,179 m",
+            "-21 mm",
+            "Tendencia progresiva a vuelco exterior"
+          ],
+          [
+            "Bajo Cornisa",
+            "11,40 m",
+            "14,158 m",
+            "-42 mm",
+            "Desplome severo (3,7 mm/m); requiere apeo/estudio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-criticos-lectura-fachadas",
+      "heading": "Errores críticos al verificar desplomes y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en obra consiste en disparar el láser sobre acabados irregulares como revocos tiroleses, ladrillo rústico o alfeizares salientes y confundir la textura del revestimiento con un giro estructural. Para evitar falsos positivos, apunta siempre a elementos estructurales continuos: aristas de pilares, juntas de sillares o planos de ladrillo visto limpios.",
+        "También debes vigilar la calibración del nivel o del inclinómetro antes de firmar un informe técnico. Una desviación de apenas 0,1 grados en el sensor angular a 20 metros de distancia introduce un error trigonométrico cercano a 35 mm en la proyección. Realiza siempre dos series de disparos invirtiendo o reestacionando el trípode si las cifras superan el límite admisible."
+      ],
+      "bullets": [
+        "Usa trípode con rótula de ajuste fino: sujetar el medidor a mano alzada genera errores de puntería de ±15 mm a 15 metros.",
+        "Descuenta grosores de enfoscado o cambios de plano arquitectónico en zócalos de piedra.",
+        "Evita medir a través de cristales o en ángulos muy rasantes (>65°) donde el haz pierde retorno."
+      ],
+      "callout": {
+        "label": "Truco de perito en obra",
+        "text": "Si el muro tiene poca reflectancia o está húmedo, pega temporalmente una tarjeta diana magnética o cinta de carrocero blanca en la zona baja accesible para fijar el eje de referencia con retorno limpio."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir el desplome de una fachada de día con un nivel láser de líneas normal?",
+      "answer": "Sin receptor láser es prácticamente imposible ver la línea más allá de 5 metros bajo luz solar directa. Para trabajar a pleno día con un nivel vertical debes activar el modo pulso y usar un receptor compatible, o bien recurrir a un distanciómetro con cámara digital integrada."
+    },
+    {
+      "question": "¿Qué precisión mínima necesita el distanciómetro para informes de patología?",
+      "answer": "Lo recomendable es un equipo con precisión de ±1,0 mm o ±1,5 mm conforme a la norma ISO 16331-1 y un sensor de inclinación con resolución de 0,1°. Los modelos básicos sin nivelación sobre trípode no garantizan repetibilidad suficiente entre plantas."
+    },
+    {
+      "question": "¿Cómo distingo un desplome de todo el muro frente a un abombamiento local?",
+      "answer": "Toma al menos cuatro lecturas en la misma línea vertical (base, 1/3, 2/3 y coronación). Si las desviaciones crecen de forma lineal con la altura, el muro gira desde su cimentación; si el máximo desplazamiento aparece en el tercio central y vuelve hacia dentro arriba, existe pandeo o abombamiento por empuje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

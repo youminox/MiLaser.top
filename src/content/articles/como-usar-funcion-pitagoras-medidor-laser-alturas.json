@@ -1,0 +1,183 @@
+{
+  "id": 44,
+  "slug": "como-usar-funcion-pitagoras-medidor-laser-alturas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Usar la Función Pitágoras del Medidor Láser Sin Errores",
+  "metaDescription": "Aprende la diferencia entre Pitágoras simple (2 puntos) y doble (3 puntos) y por qué el trípode reduce el error de altura un 80%.",
+  "primaryKeyword": "como usar funcion pitagoras medidor laser",
+  "secondaryKeywords": [
+    "como usar funcion pitagoras medidor laser guia",
+    "como usar funcion pitagoras medidor laser trucos obra",
+    "como usar funcion pitagoras medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como usar funcion pitagoras medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 150-27 C",
+    "Leica TRI 100"
+  ],
+  "laserSpecBadge": {
+    "category": "Medición Indirecta",
+    "range": "Hasta 150 m",
+    "precision": "±1,5 mm (directa)",
+    "beamType": "Rojo / Verde + Inclinómetro",
+    "powerSource": "Li-Ion / AA + Trípode 1/4\""
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar la función Pitágoras en un medidor láser, selecciona el icono del triángulo rectángulo, apoya la base del equipo en un punto fijo (idealmente sobre trípode) y dispara primero la hipotenusa hasta la parte superior del objetivo y después el cateto horizontal perpendicular a la base. El distanciómetro calcula automáticamente la altura vertical aplicando el teorema de Pitágoras.",
+  "products": [
+    {
+      "name": "Bosch Professional GLM 150-27 C",
+      "badge": "Más Preciso en Indirectas",
+      "bestFor": "Cálculos de altura en fachada y naves industriales",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 650 nm + Cámara 5 MP",
+      "powerSpec": "Batería Li-Ion 3,6 V integrada",
+      "priceRange": "240–280 €/$",
+      "keySpecs": [
+        "Inclinómetro 360°",
+        "Rosca de trípode 1/4\"",
+        "Visor digital con zoom"
+      ],
+      "pros": [
+        "Sustituye Pitágoras manual por cálculo directo con inclinómetro",
+        "Cámara integrada para apuntar a cornisas a plena luz"
+      ],
+      "cons": [
+        "Inversión elevada para uso esporádico en interiores"
+      ],
+      "analysis": "Aunque cualquier distanciómetro básico incluye Pitágoras de 2 o 3 puntos, en exteriores el verdadero salto de fiabilidad llega con el Bosch GLM 150-27 C. Su inclinómetro de 360° integrado permite calcular alturas con un único disparo a la parte superior, eliminando el clásico error de perpendicularidad en la segunda lectura.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM165-27CBL Laser Measure"
+    },
+    {
+      "name": "Leica TRI 100 Trípode Profesional",
+      "badge": "Accesorio Imprescindible",
+      "bestFor": "Estabilizar cualquier medidor láser en mediciones Pitágoras",
+      "rangeSpec": "70–172 cm altura",
+      "precisionSpec": "Burbuja niveladora integrada",
+      "beamSpec": "Rosca universal 1/4\"",
+      "powerSpec": "Aluminio ligero (2,4 kg)",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Cabezal basculante 3D",
+        "Nivel de burbuja integrado",
+        "Pies de goma antideslizantes"
+      ],
+      "pros": [
+        "Mantiene el eje de giro fijo entre el primer y segundo disparo",
+        "Reduce drásticamente la desviación angular a más de 15 metros"
+      ],
+      "cons": [
+        "Aumenta el volumen de equipo a transportar en obra"
+      ],
+      "analysis": "El 80 % de los fallos al usar Pitágoras no provienen de la óptica del láser, sino de mover la muñeca un par de centímetros entre el disparo inclinado y el disparo horizontal. Montar el distanciómetro en el Leica TRI 100 fija el punto de pivote trasero y garantiza que todas las lecturas nazcan exactamente del mismo vértice.",
+      "queryES": "Leica TRI 100 tripode",
+      "queryUS": "Leica TRI 100 Tripod"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-funcion-pitagoras-cuando-usarla",
+      "heading": "Qué es la función Pitágoras y cuándo conviene usarla en obra",
+      "level": 2,
+      "paragraphs": [
+        "La función de medición indirecta o Pitágoras permite calcular una altura o tramo vertical inaccesible sin necesidad de subir a una escalera ni colocar una diana en el punto más alto. Resulta muy habitual para cubicaciones rápidas de naves industriales, comprobación de altura de techos abuhardillados, aleros de tejados o medición de postes y árboles cuando no hay un plano horizontal donde apoyar el láser en vertical.",
+        "El principio matemático es elemental: el medidor convierte el espacio entre tú y el edificio en un triángulo rectángulo. Tú conoces la distancia diagonal hasta la cornisa (hipotenusa) y la distancia horizontal hasta la pared (cateto base). Con esos dos datos, el procesador interno resuelve la raíz cuadrada de la diferencia de cuadrados y muestra en pantalla la altura vertical resultante."
+      ],
+      "bullets": [
+        "Pitágoras simple (2 puntos): requiere que el segundo disparo sea estrictamente horizontal (90° respecto a la pared).",
+        "Pitágoras doble (3 puntos): permite medir la altura total de un tramo que queda por encima y por debajo de la altura de tus ojos.",
+        "Pitágoras parcial (3 puntos combinados): calcula la altura de una ventana o un rótulo en mitad de una fachada sin empezar desde el suelo."
+      ]
+    },
+    {
+      "id": "pitagoras-simple-vs-doble-diferencias",
+      "heading": "Pitágoras simple (2 puntos) vs. doble (3 puntos): paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente en obra consiste en elegir el modo equivocado según nuestra posición respecto al objeto. Si estás midiendo una pared vertical que arranca desde el mismo plano horizontal donde apoyas el medidor, el modo simple de dos disparos es el más rápido. En cambio, si estás de pie sosteniendo el aparato a 1,5 metros del suelo o sobre una acera con pendiente, necesitas el modo de tres disparos.",
+        "En el modo simple, el primer disparo apunta al extremo superior del objeto y el segundo debe formar un ángulo exacto de 90° con la superficie vertical. Para lograr esa perpendicular sin inclinómetro, busca el modo de medición continua (tracking) si tu equipo lo permite y barre despacio arriba y abajo hasta que la pantalla registre la distancia mínima; esa distancia mínima corresponde geométricamente a la perpendicular exacta."
+      ],
+      "table": {
+        "caption": "Comparativa de modos de Pitágoras en medidores láser",
+        "headers": ["Modo Pitágoras", "Número de disparos", "Cuándo utilizarlo", "Margen de error típico a 20 m"],
+        "rows": [
+          ["Simple (2 puntos)", "2 (diagonal + horizontal)", "Pared vertical con base accesible al mismo nivel", "±15 a ±40 mm sin trípode"],
+          ["Doble (3 puntos)", "3 (arriba + horizontal + abajo)", "Medición desde altura de ojos hasta suelo y techo", "±20 a ±60 mm a mano alzada"],
+          ["Parcial (3 puntos)", "3 (techo ventana + base ventana + horizontal)", "Calcular altura de huecos o carteles en altura", "±25 a ±70 mm a mano alzada"],
+          ["Inclinómetro 360° (1 punto)", "1 único disparo con ángulo", "Modelos avanzados con sensor de inclinación", "±3 a ±8 mm sobre trípode"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-tripode-reduce-error-80-por-ciento",
+      "heading": "Por qué el trípode reduce el error de altura hasta un 80 %",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el fabricante indique una precisión de ±1,5 mm en la ficha técnica, esa cifra solo aplica a la medición directa de la longitud del haz, nunca al cálculo trigonométrico final. En Pitágoras, un desplazamiento de apenas 2 centímetros en tu mano entre el primer y el segundo disparo cambia el vértice del triángulo y puede traducirse en un error de 10 o 15 centímetros en la altura calculada.",
+        "Además, los medidores láser tienen un punto de referencia configurable (parte trasera, parte delantera o rosca de trípode). Al trabajar a mano alzada, tendemos a pivotar el aparato sobre la muñeca en lugar de hacerlo sobre la base trasera, alterando el origen del triángulo en cada inclinación. Al roscar el distanciómetro en un trípode con cabezal basculante y seleccionar la rosca como punto de referencia en el menú, el eje óptico gira sobre un punto fijo real, reduciendo la desviación en más de un 80 %."
+      ],
+      "callout": {
+        "label": "Truco de obra sin trípode",
+        "text": "Si no llevas trípode encima, apoya la base trasera del medidor contra el borde de una valla, un pilar o el capó de la furgoneta. Usa ese canto rígido como bisagra fija para inclinar el equipo hacia arriba y hacia abajo sin desplazar el punto de origen."
+      }
+    },
+    {
+      "id": "errores-tipicos-al-medir-alturas-con-pitagoras",
+      "heading": "Los 4 errores que arruinan una medición indirecta",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con buen pulso, hay factores geométricos y de superficie que distorsionan el resultado final. Revisarlos antes de anotar una cota en el presupuesto te ahorrará rectificaciones costosas en obra.",
+        "El primer fallo habitual es medir fachadas con retranqueos o cornisas voladas: si la cornisa sobresale 40 cm respecto al paño donde disparaste la línea horizontal, tu triángulo ya no es rectángulo y la altura calculada será mayor que la real. El segundo fallo es apuntar a canalones oscuros o cristales reflectantes que devuelven la señal de un plano distinto."
+      ],
+      "bullets": [
+        "Olvidar cambiar la referencia de medición: si usas trípode, activa el icono de rosca; si apoyas en el suelo o una mesa, activa la base trasera.",
+        "Disparar con ángulos demasiado agudos (menos de 15°) o demasiado abiertos (más de 75°), donde la sensibilidad trigonométrica multiplica cualquier milímetro de desviación.",
+        "No comprobar que la pared es realmente vertical: en muros en talud o estructuras inclinadas, el teorema de Pitágoras estándar deja de ser válido.",
+        "Mover el cuerpo al pulsar el botón de disparo: utiliza el temporizador de 5 segundos si tu distanciómetro lo incorpora."
+      ]
+    },
+    {
+      "id": "alternativa-moderna-inclinometro-360",
+      "heading": "Cuándo olvidar Pitágoras y usar un inclinómetro integrado",
+      "level": 2,
+      "paragraphs": [
+        "Si realizas mediciones de altura de forma semanal, depender del Pitágoras clásico de 2 o 3 disparos resulta lento y propenso a errores humanos. Los distanciómetros de gama media-alta incorporan sensores de inclinación de 360° que miden simultáneamente la distancia diagonal y el ángulo exacto respecto a la horizontal.",
+        "Con esta tecnología (presente en equipos como el Bosch GLM 150-27 C o los Leica DISTO con Smart Horizontal Mode), basta con un único disparo hacia la parte superior de la estructura. El procesador multiplica la distancia por el seno del ángulo en milisegundos, ofreciendo una precisión muy superior sin necesidad de hacer un segundo disparo perpendicular a la pared."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me sale un error o 'Err' al usar la función Pitágoras?",
+      "answer": "Suele ocurrir cuando la hipotenusa (primer disparo inclinado) resulta más corta que el cateto horizontal (segundo disparo), algo matemáticamente imposible en un triángulo rectángulo. Repite la secuencia asegurándote de no moverte hacia atrás entre disparos y verifica que el punto superior no esté más cerca que la base."
+    },
+    {
+      "question": "¿Qué distancia es la ideal para alejarse de la pared al usar Pitágoras?",
+      "answer": "La regla práctica en obra es situarse a una distancia horizontal aproximada a la altura que quieres medir (formando un ángulo cercano a 45°). Por ejemplo, para medir una nave de 10 metros de alto, colócate a unos 8 o 12 metros de la fachada para minimizar el error trigonométrico."
+    },
+    {
+      "question": "¿Sirve la función Pitágoras para medir fachadas con mucho sol?",
+      "answer": "La función matemática funciona igual, pero si no ves el punto rojo del láser sobre la cornisa superior no sabrás dónde estás disparando. En exteriores soleados necesitarás un distanciómetro con cámara visor digital (Pointfinder) o medir al amanecer o al atardecer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

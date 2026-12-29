@@ -1,0 +1,202 @@
+{
+  "id": 74,
+  "slug": "que-es-medicion-laser-punto-a-punto-p2p-3d",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Qué Es la Medición Láser Punto a Punto (P2P 3D) y Cómo Funciona",
+  "metaDescription": "Cómo medir el ancho de una ventana en un cuarto piso o un tejado entero desde un solo trípode sin subir a andamios ni escaleras.",
+  "primaryKeyword": "que es medicion punto a punto p2p laser",
+  "secondaryKeywords": [
+    "que es medicion punto a punto p2p laser guia",
+    "que es medicion punto a punto p2p laser trucos obra",
+    "que es medicion punto a punto p2p laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver que es medicion punto a punto p2p laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO S910",
+    "Leica DST 360"
+  ],
+  "laserSpecBadge": {
+    "category": "Tecnología P2P 3D",
+    "range": "Hasta 300 m",
+    "precision": "±1 mm (distancia) / ±10 mm a 10 m (P2P)",
+    "beamType": "Láser Rojo + Smart Base",
+    "powerSource": "Batería Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La medición láser punto a punto (P2P) permite calcular la distancia exacta en 3D entre dos puntos cualesquiera situados en el espacio —como las dos esquinas de una ventana en un cuarto piso o la cumbrera de un tejado— disparando consecutivamente desde un único trípode fijo en el suelo, sin necesidad de acercarse ni usar andamios ni escaleras.",
+  "products": [
+    {
+      "name": "Leica DISTO S910",
+      "badge": "Estándar Integrado P2P",
+      "bestFor": "Arquitectos, fachadistas, instaladores de cubiertas y peritos de seguros",
+      "rangeSpec": "0,05 a 300 m",
+      "precisionSpec": "±1,0 mm (distancia) / ±0,1° angular",
+      "beamSpec": "Láser Rojo + Visor Cámara 4× + Smart Base",
+      "powerSpec": "Batería Li-Ion integrada",
+      "priceRange": "1.650–1.950 €/$",
+      "keySpecs": [
+        "Smart Base P2P integrada en la base",
+        "Exportación directa en DXF (CAD 3D)",
+        "Cámara visor digital con zoom 4×"
+      ],
+      "pros": [
+        "No requiere adaptadores externos para medir en 3D ni exportar archivos DXF",
+        "Alcance real de hasta 300 metros con tecnología X-Range Power",
+        "Calcula áreas complejas de fachadas y tejados con múltiples vértices"
+      ],
+      "cons": [
+        "Inversión elevada frente a distanciómetros convencionales",
+        "Requiere trípode estable obligatoriamente para aprovechar el modo P2P"
+      ],
+      "analysis": "El Leica DISTO S910 fue el primer medidor láser portátil en integrar la base inteligente Smart Base directamente en su cuerpo, convirtiéndolo en una mini estación total de bolsillo. Desde un solo estacionamiento en la acera permite capturar todos los huecos de una fachada y guardar el levantamiento directamente en formato DXF para abrirlo en AutoCAD o BricsCAD sin errores de transcripción.",
+      "queryES": "Leica DISTO S910",
+      "queryUS": "Leica DISTO S910 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DST 360 (Adaptador para X3 / X4)",
+      "badge": "Kit P2P Modular",
+      "bestFor": "Usuarios de Leica DISTO X3 o X4 que necesitan medición P2P ocasional",
+      "rangeSpec": "Según DISTO (hasta 150 m con X4)",
+      "precisionSpec": "±10 mm a 10 m en P2P",
+      "beamSpec": "Adaptador motorizado manual 360°",
+      "powerSpec": "Alimentado desde el propio DISTO",
+      "priceRange": "550–680 €/$",
+      "keySpecs": [
+        "Convierte los DISTO X3 y X4 en equipos P2P 3D",
+        "Incluye trípode TRI 120 y maletín robusto",
+        "Ajuste fino micrométrico horizontal y vertical"
+      ],
+      "pros": [
+        "Permite escalar un DISTO X4 de obra sin comprar un S910 completo",
+        "Mandos de ajuste fino muy suaves para apuntar a esquinas lejanas",
+        "Se integra directamente con la app DISTO Plan para exportar DXF"
+      ],
+      "cons": [
+        "El ajuste sigue siendo manual y depende de la estabilidad del trípode TRI 120",
+        "Sin visor de cámara en el DISTO X3 es difícil apuntar a exteriores soleados"
+      ],
+      "analysis": "El adaptador Leica DST 360 añade los codificadores angulares horizontales y verticales que les faltan a los modelos Leica DISTO X3 y X4. Al acoplar el medidor sobre su base metálica, la comunicación interna transmite los ángulos exactos de cada disparo, habilitando mediciones punto a punto, áreas inclinadas de cubiertas y exportación a plano 3D a través del teléfono móvil.",
+      "queryES": "Leica DST 360 adaptador P2P",
+      "queryUS": "Leica DST 360 P2P Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-pitagoras-clasico-vs-p2p-3d",
+      "heading": "Por qué el Pitágoras clásico falla y qué resuelve la tecnología P2P",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los medidores láser de obra de gama media incluyen una función de Pitágoras indirecto para calcular la altura de una fachada desde el suelo. Sin embargo, el Pitágoras tradicional tiene una restricción geométrica severa: exige que los dos o tres disparos se realicen estrictamente en un plano vertical perpendicular a la pared y asumiendo que la pared forma un ángulo recto exacto con el suelo.",
+        "La medición Punto a Punto (P2P) elimina esa limitación por completo. Al incorporar un codificador angular de 360° en el eje horizontal (azimut) y otro en el eje vertical (elevación) dentro de una base fija sobre trípode, el equipo conoce las coordenadas esféricas exactas (r, θ, φ) de cada punto donde impacta el láser. Con dos coordenadas 3D en memoria, el procesador aplica trigonometría espacial pura para calcular la distancia real entre el punto A y el punto B sin importar su inclinación o profundidad."
+      ],
+      "bullets": [
+        "Pitágoras 2D: solo funciona en vertical perpendicular; un giro lateral de 5° arruina la medida.",
+        "Medición P2P 3D: funciona en cualquier ángulo, plano inclinado, diagonal o fachada oblicua.",
+        "Permite medir el ancho de un ventanal en altura, la longitud de una limatesa de tejado o la distancia entre dos pilares desde la acera de enfrente."
+      ]
+    },
+    {
+      "id": "como-funciona-matematicamente-sistema-p2p",
+      "heading": "Cómo funciona internamente un medidor con base P2P (Smart Base)",
+      "level": 2,
+      "paragraphs": [
+        "Para que un distanciómetro ejecute mediciones P2P necesita tres sensores trabajando sincronizados sobre un punto de giro invariable: el módulo láser de distancia, el sensor de inclinación vertical y un codificador rotatorio horizontal alojado en la base o adaptador (como la Smart Base del Leica DISTO S910 o el adaptador DST 360).",
+        "Cada vez que apuntas y disparas, el equipo registra el vector tridimensional desde el centro de giro hasta el blanco. Si el trípode se mueve un solo milímetro entre el primer disparo y el segundo, el origen de coordenadas cambia y la medición P2P pierde validez. Por eso todos los sistemas P2P exigen montaje sobre trípode estable y mandos de ajuste fino para no empujar el aparato con el dedo."
+      ],
+      "table": {
+        "caption": "Comparativa entre medición directa, Pitágoras 2D y P2P 3D",
+        "headers": [
+          "Método de medición",
+          "Sensores implicados",
+          "Restricción geométrica",
+          "Aplicación típica en obra"
+        ],
+        "rows": [
+          [
+            "Directa (1 disparo)",
+            "Solo módulo láser",
+            "Necesitas acceso físico a ambos extremos",
+            "Ancho de habitación, altura de techo interior"
+          ],
+          [
+            "Pitágoras 2D (2–3 disparos)",
+            "Láser + inclinómetro vertical",
+            "Plano vertical estricto a 90° de la fachada",
+            "Altura aproximada de muro desde el suelo"
+          ],
+          [
+            "Punto a Punto P2P (3D)",
+            "Láser + inclinómetro + encoder horizontal 360°",
+            "Ninguna (solo trípode fijo inmóvil)",
+            "Ancho de ventanas en altura, tejados, planos DXF"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-medir-fachada-o-tejado-con-p2p",
+      "heading": "Paso a paso para medir un hueco o cubierta en 3D sin subir al andamio",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que debes presupuestar la sustitución de un ventanal en una cuarta planta o medir la pendiente y superficie de un faldón de cubierta desde el patio interior. Con un equipo P2P el flujo de trabajo completo lleva menos de dos minutos.",
+        "Lo más crítico al trabajar a más de 15–20 metros en exteriores es disponer de un visor digital con cámara y zoom (como el del DISTO S910 o el DISTO X4), ya que a plena luz del día es físicamente imposible ver el punto láser rojo a simple vista sobre la carpintería metálica o las tejas."
+      ],
+      "bullets": [
+        "Paso 1: Planta el trípode sobre suelo firme, nivela la burbuja de la base y activa el modo P2P en el medidor.",
+        "Paso 2: Si el equipo lo solicita, realiza la calibración inicial rápida (normalmente una lectura de referencia horizontal).",
+        "Paso 3: Apunta con la cruceta de la cámara visor a la esquina superior izquierda de la ventana y dispara (Punto 1).",
+        "Paso 4: Gira suavemente los mandos de ajuste fino hasta la esquina superior derecha y dispara (Punto 2). La pantalla muestra al instante la anchura exacta en metros.",
+        "Paso 5: Para calcular el área completa del tejado o fachada, selecciona el modo Área P2P y dispara sucesivamente a todos los vértices del polígono."
+      ],
+      "callout": {
+        "label": "Precisión real en campo",
+        "text": "Aunque el láser mide con ±1 mm de precisión, los errores angulares se multiplican con la distancia. A 10 metros la precisión P2P ronda los ±10 mm; a 30 metros puede situarse en ±25–30 mm, más que suficiente para cubiertas, fachadas y presupuestos sin andamio."
+      }
+    },
+    {
+      "id": "exportacion-dxf-y-alternativas-en-el-mercado",
+      "heading": "Del campo al CAD: exportación a DXF y cuándo elegir estación total",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero potencial del P2P en arquitectura y reformas no es solo leer una cota aislada en pantalla, sino capturar nubes dispersas de puntos clave (esquinas de pilares, alféizares, cumbreras) y exportarlas en un archivo DXF compatible con AutoCAD, Revit o SketchUp. Así dibujas el alzado real de un edificio histórico o una nave industrial con un único operario.",
+        "No obstante, conviene conocer el límite profesional de esta tecnología: un distanciómetro P2P no sustituye a una estación total topográfica cuando necesitas precisión milimétrica a 80–150 metros o replantear coordenadas georreferenciadas por prismas. Su terreno natural son los levantamientos rápidos entre 5 y 50 metros donde montar una estación total sería lento o desproporcionado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar la medición P2P a mano alzada sin trípode?",
+      "answer": "No. Cualquier desplazamiento de la mano entre el disparo al punto A y el disparo al punto B altera el origen de coordenadas y falsea el resultado por completo. Es obligatorio usar un trípode estable."
+    },
+    {
+      "question": "¿Qué precisión tiene la medición punto a punto a 20 o 30 metros?",
+      "answer": "La incertidumbre típica de un sistema P2P como Leica DISTO S910 o X4+DST360 es de unos ±10 mm a 10 metros de distancia y alrededor de ±20 a ±30 mm a 30 metros, dependiendo de la rigidez del trípode y la puntería sobre el vértice."
+    },
+    {
+      "question": "¿Qué medidores láser baratos tienen función P2P real?",
+      "answer": "Ninguno de gama económica. Los medidores de 50 a 150 euros solo ofrecen Pitágoras 2D mediante inclinómetro vertical, pero carecen de codificador angular horizontal de 360°. Para P2P real necesitas equipos específicos como Leica DISTO S910 o el kit Leica DISTO X3/X4 con adaptador DST 360."
+    },
+    {
+      "question": "¿Sirve el P2P para medir la longitud de un cable o tubería inclinada en altura?",
+      "answer": "Sí. Basta con disparar desde el trípode al punto de inicio del conducto y luego al punto final, incluso si ambos están a distinta altura y profundidad respecto a ti. El sistema calcula la distancia real en 3D entre ambos extremos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

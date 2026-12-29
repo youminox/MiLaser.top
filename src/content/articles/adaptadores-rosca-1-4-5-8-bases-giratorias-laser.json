@@ -1,0 +1,223 @@
+{
+  "id": 127,
+  "slug": "adaptadores-rosca-1-4-5-8-bases-giratorias-laser",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Adaptadores de Rosca 1/4\" a 5/8\" y Bases Giratorias 360°",
+  "metaDescription": "Accesorios de fijación, bases niveladoras de 3 tornillos y plataformas elevadoras de tijera para ajustar niveles láser al milímetro.",
+  "primaryKeyword": "adaptadores rosca 1/4 a 5/8 nivel laser",
+  "secondaryKeywords": [
+    "adaptadores rosca 1/4 a 5/8 nivel laser amazon",
+    "adaptadores rosca 1/4 a 5/8 nivel laser precio",
+    "adaptadores rosca 1/4 a 5/8 nivel laser comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en adaptadores rosca 1/4 a 5/8 nivel laser con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Huepar AT2",
+    "Huepar PV10+",
+    "Bosch RM 10",
+    "Huepar Adaptador 1/4 a 5/8"
+  ],
+  "laserSpecBadge": {
+    "category": "Fijación y Ajuste Fino",
+    "range": "Giro 360° / Ajuste ±10 mm",
+    "precision": "Ajuste micrométrico sin holgura",
+    "beamType": "Compatible con láser 2D y 360°",
+    "powerSource": "Mecánico (Aluminio / Acero / ABS)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acoplar un nivel láser con rosca fotográfica de 1/4\" a un trípode topográfico de 5/8\" necesitas un reductor metálico mecanizado o una base giratoria universal. Si buscas ajustar la línea vertical al milímetro en replanteos de tabiquería o carpintería, la base niveladora Huepar AT2 y el soporte magnético con ajuste fino Bosch RM 10 eliminan los cabeceos manuales; para trabajar con perfiles y techos, el Huepar PV10+ combina imanes, pinza y microajuste en altura.",
+  "comparisonTable": {
+    "caption": "Comparativa de bases giratorias, soportes y adaptadores 1/4\" a 5/8\"",
+    "headers": ["Modelo", "Rosca Entrada / Salida", "Tipo de Ajuste", "Fijación", "Material y Carga"],
+    "rows": [
+      ["Huepar AT2", "Hembra 5/8\" / Macho 1/4\" (incl. adapt.)", "Giro 360° + 3 patas niveladoras X/Y", "Trípode o suelo", "Aluminio anodizado / hasta 3 kg"],
+      ["Huepar PV10+", "1/4\"-20 y 5/8\"-11", "Microajuste vertical, profundidad y giro", "Imanes neodimio + pinza techo", "ABS reforzado + metal / 2,5 kg"],
+      ["Bosch RM 10", "Macho 1/4\" / Base 5/8\"", "Tornillo de ajuste fino lateral", "Imanes fuertes + ranura tornillo", "Poliamida + acero / 1,5 kg"],
+      ["Huepar Adaptador 1/4 a 5/8", "Hembra 5/8\" a Macho 1/4\" (o inv.)", "Acoplamiento directo rígido", "Rosca estándar obra", "Latón / Aluminio mecanizado"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar AT2",
+      "badge": "Mejor Base Giratoria 360°",
+      "bestFor": "Instaladores de pladur, alicatadores y replanteos en suelo o trípode",
+      "rangeSpec": "Giro continuo 360° + X/Y",
+      "precisionSpec": "Burbuja circular integrada",
+      "beamSpec": "Universal (niveles 2D, 3D y 4D)",
+      "powerSpec": "Manual con perillas moleteadas",
+      "priceRange": "28–38 €/$",
+      "keySpecs": ["Aluminio anodizado CNC", "Rueda de ajuste fino 360°", "Patas niveladoras independientes", "Rosca 1/4\" y 5/8\""],
+      "pros": [
+        "Permite girar la línea vertical milímetro a milímetro sin mover el trípode ni perder el punto",
+        "Tres tornillos de nivelación en las patas para compensar suelos irregulares antes de abrir el péndulo",
+        "Construcción sólida en aluminio que no flexa con niveles láser 4D pesados"
+      ],
+      "cons": [
+        "Añade unos 8 cm de altura sobre el cabezal del trípode",
+        "No incluye fijación magnética para perfilería vertical"
+      ],
+      "analysis": "La base Huepar AT2 resuelve el mayor dolor de cabeza al usar niveles láser de líneas verticales o 360° sobre trípodes sencillos: cuando giras el láser a mano para alinear la línea con una marca en la pared distante, el propio rozamiento del tornillo provoca saltos de varios centímetros. Gracias a su tornillo sin fin lateral, el Huepar AT2 ofrece un desplazamiento suave y continuo de 360 grados sin holguras. Además, incorpora dos mandos de traslación lateral en ejes X e Y para clavar el haz sobre un punto de plomada exacto sin desplazar las patas del trípode. Sus tres patas roscadas con nivel de burbuja permiten estacionar la base directamente sobre baldosas desniveladas o terrazo, y su rosca inferior de 5/8\" junto al adaptador incluido a 1/4\" la hacen compatible con cualquier trípode de obra o fotográfico.",
+      "queryES": "Huepar AT2 base giratoria nivel laser",
+      "queryUS": "Huepar AT2 360 Fine Tuning Base"
+    },
+    {
+      "name": "Huepar PV10+",
+      "badge": "Soporte Multifunción más Completo",
+      "bestFor": "Montadores de falsos techos registrables, carpinteros y electricistas",
+      "rangeSpec": "Ajuste altura 9 cm / Giro 360°",
+      "precisionSpec": "Microajuste en 4 ejes",
+      "beamSpec": "Compatible con rosca 1/4\" y adaptador 5/8\"",
+      "powerSpec": "Imanes traseros + pinza auxiliar",
+      "priceRange": "32–42 €/$",
+      "keySpecs": ["Pinza dedicada para perfiles de techo", "Imanes de neodimio", "Regulación en altura, inclinación y giro"],
+      "pros": [
+        "Incluye pinza trasera específica para sujetarse en perfilería perimetral de techos falsos",
+        "Cuatro diales independientes para subir, bajar, adelantar o girar el láser con una mano",
+        "Incorpora rosca inferior de 1/4\" y 5/8\" para montarlo también sobre puntal o trípode"
+      ],
+      "cons": [
+        "Cuerpo principal en plástico técnico ABS que requiere cuidado ante golpes muy secos",
+        "En niveles 4D muy voluminosos conviene asegurar la pinza de techo con el tornillo de bloqueo"
+      ],
+      "analysis": "El Huepar PV10+ es un soporte magnético de pared y techo pensado para trabajar en altura sin depender de un trípode en medio de la habitación. Su ventaja diferencial frente a soportes básicos es la pinza desmontable trasera con mordaza regulable: se fija directamente al angular metálico de un falso techo de escayola o pladur, permitiendo subir o bajar el nivel láser 9 centímetros mediante cremallera de precisión para enrasar la línea horizontal con la cota deseada. Sus cuatro imanes de tierras raras agarran con firmeza sobre pilares HEB, marcos de puertas metálicos o montantes de 48 mm. Cuenta con rosca macho de 1/4\" para el láser (con adaptador para distintos chasis) y doble entrada hembra de 1/4\" y 5/8\" en su base.",
+      "queryES": "Huepar PV10+ soporte magnetico laser",
+      "queryUS": "Huepar PV10+ Magnetic Bracket"
+    },
+    {
+      "name": "Bosch RM 10",
+      "badge": "Mejor Soporte Magnético de Marca Pro",
+      "bestFor": "Usuarios de Bosch GLL 2-15 G, GLL 3-80 y niveles compactos de 1/4\"",
+      "rangeSpec": "Giro fino ±10° sobre eje",
+      "precisionSpec": "Tornillo de ajuste milimétrico",
+      "beamSpec": "Rosca 1/4\" estándar",
+      "powerSpec": "Imanes extra fuertes + orificio para clavo",
+      "priceRange": "35–48 €/$",
+      "keySpecs": ["Imanes de alta retención", "Pies desplegables integrados", "Compatible con pinza de techo DK 10"],
+      "pros": [
+        "Imanes extremadamente potentes que no deslizan por perfiles metálicos pintados",
+        "Rueda de ajuste fino muy suave para alinear la línea vertical a 15 metros sin cabeceos",
+        "Pies plegables que convierten el soporte en una pequeña base autónoma para mesas o suelos"
+      ],
+      "cons": [
+        "No incluye ajuste de elevación vertical por cremallera como el Huepar PV10+",
+        "Diseñado principalmente para niveles ligeros con rosca de 1/4\""
+      ],
+      "analysis": "El Bosch RM 10 es el complemento oficial de la gama Bosch Professional para niveles compactos y de tres planos con rosca de 1/4 de pulgada. Destaca por la calidad de sus imanes posteriores, capaces de sostener un nivel GLL 3-80 con batería de 12V sobre un montante vertical sin ir resbalando poco a poco por el peso. Su mecanismo de ajuste fino mediante tornillo lateral permite pivotar la base alrededor del punto de plomada inferior, evitando que la cruz se desplace de su eje de referencia al corregir la dirección en una pared lejana. Además, incorpora ranuras superiores para colgarlo de un tornillo en tabiques de ladrillo o madera y patas abatibles en la base para apoyarlo directamente sobre encimeras.",
+      "queryES": "Bosch RM 10 soporte giratorio",
+      "queryUS": "Bosch RM 10 Rotating Mount"
+    },
+    {
+      "name": "Huepar Adaptador 1/4 a 5/8",
+      "badge": "Imprescindible en la Caja de Herramientas",
+      "bestFor": "Conectar cualquier nivel 1/4\" a trípodes de obra 5/8\" o viceversa",
+      "rangeSpec": "Conversión rígida sin holgura",
+      "precisionSpec": "Rosca mecanizada CNC",
+      "beamSpec": "Universal 1/4\"-20 y 5/8\"-11",
+      "powerSpec": "Aluminio / Latón macizo",
+      "priceRange": "7–14 €/$",
+      "keySpecs": ["Superficie moleteada antideslizante", "Paso de rosca estándar americano/obra", "Pack compacto"],
+      "pros": [
+        "Solución económica e indestructible para aprovechar trípodes de obra 5/8\" con niveles compactos",
+        "Moleteado exterior profundo para apretar y aflojar con guantes sin necesidad de alicates",
+        "Evita dañar las roscas internas del láser gracias a un paso de rosca limpio sin rebabas"
+      ],
+      "cons": [
+        "No aporta giro independiente ni ajuste fino por sí solo",
+        "Al ser una pieza pequeña conviene guardarla roscada en el trípode para no perderla en obra"
+      ],
+      "analysis": "Un adaptador de rosca 1/4\" a 5/8\" mecanizado en aluminio o latón macizo es el accesorio más barato y salvavidas de cualquier equipo láser. En obra es habitual llegar con un nivel compacto de rosca fotográfica 1/4\"-20 y encontrar únicamente un trípode robusto de aluminio de 5/8\"-11, o bien intentar montar un receptor o un nivel rotativo 5/8\" sobre un puntal telescópico ligero de 1/4\". Los adaptadores económicos de plástico suelen pasarse de rosca al apretar bajo frío o polvo; en cambio, los casquillos metálicos de Huepar ofrecen un paso de rosca limpio y un borde moleteado que garantiza un asiento plano y firme sin vibraciones del péndulo.",
+      "queryES": "Huepar adaptador rosca 1/4 a 5/8 nivel laser",
+      "queryUS": "Huepar 1/4 to 5/8 Thread Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-roscas-1-4-y-5-8-obra",
+      "heading": "Por qué existen roscas de 1/4\" y 5/8\" en los niveles láser",
+      "level": 2,
+      "paragraphs": [
+        "El mercado de la nivelación láser hereda dos estándares de rosca distintos según el origen del instrumento. La rosca de 1/4\"-20 (un cuarto de pulgada de diámetro y 20 hilos por pulgada) proviene del estándar fotográfico internacional y se utiliza en casi todos los niveles de líneas cruzadas compactos, distanciómetros y trípodes ligeros de interior.",
+        "Por su parte, la rosca de 5/8\"-11 (cinco octavos de pulgada y 11 hilos por pulgada) es el estándar histórico de la topografía y la construcción pesada. Se encuentra en trípodes elevadores de aluminio, niveles rotativos, teodolitos y en la base inferior de muchos niveles 3D y 4D profesionales que necesitan una superficie de apoyo ancha para no vibrar con las corrientes de aire o el paso de maquinaria."
+      ],
+      "bullets": [
+        "Rosca 1/4\"-20: habitual en Bosch GLL 2-15, DeWalt compactos, Huepar 2D y trípodes de cámara.",
+        "Rosca 5/8\"-11: habitual en niveles rotativos Stabila/Bosch/Leica, trípodes de obra y bases giratorias grandes.",
+        "Nunca fuerces una rosca métrica M6 o M16 sobre un nivel láser: aunque parezcan similares, el paso en pulgadas es distinto y destruirás el inserto."
+      ]
+    },
+    {
+      "id": "cuando-necesitas-base-giratoria-con-ajuste-fino",
+      "heading": "Cuándo es imprescindible una base giratoria con tornillo sin fin",
+      "level": 2,
+      "paragraphs": [
+        "Si únicamente utilizas líneas horizontales de 360° para marcar alturas de enchufes o falsos techos, un adaptador simple sobre trípode es suficiente. Sin embargo, en cuanto necesitas proyectar un plano vertical entre dos puntos separados más de 6 metros —por ejemplo, para alinear una partición de pladur o una hilera de pilares—, mover el cabezal del trípode con la mano se vuelve frustrante.",
+        "Un desplazamiento de apenas 1 milímetro en el cabezal del trípode se amplifica a varios centímetros en una pared situada a 12 metros. Las bases giratorias con tornillo sin fin como la Huepar AT2 permiten desacoplar el giro fino de la fricción del trípode, logrando un ajuste suave y progresivo con dos dedos."
+      ],
+      "callout": {
+        "label": "Truco de replanteo vertical",
+        "text": "Sitúa siempre el centro óptico del láser (o el punto de plomada inferior) exactamente sobre la marca de origen antes de girar la base fina hacia la marca distante; así evitarás que el origen se desplace al rotar."
+      }
+    },
+    {
+      "id": "plataformas-elevadoras-tijera-suelos",
+      "heading": "Plataformas elevadoras de tijera para alicatado y rodapiés",
+      "level": 2,
+      "paragraphs": [
+        "Además de los adaptadores de rosca y bases giratorias, en trabajos de solado y alicatado resulta muy práctica una plataforma elevadora de tijera en aluminio (normalmente con rango de 25 a 90 mm). Muchos niveles 360° proyectan su línea horizontal inferior a 15 o 20 mm del suelo, pero si estás colocando un rodapié o la primera fila de azulejos sobre un recrecido irregular necesitas elevar el plano de referencia unos milímetros exactos.",
+        "Colocar una base giratoria como la Huepar AT2 encima de una mesa elevadora de tijera te da control absoluto en altura, nivelación inicial y orientación angular sin tener que calzar el nivel con cuñas de plástico inestables."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-acoplar-accesorios",
+      "heading": "Errores frecuentes al elegir adaptadores y soportes magnéticos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es comprar un adaptador macho-macho cuando realmente necesitas un casquillo reductor hembra-macho. Antes de hacer el pedido, comprueba siempre la rosca inferior de tu nivel láser y la rosca superior del trípode o puntal donde vas a fijarlo.",
+        "Otro fallo frecuente es colgar un nivel 4D de 1 kg con batería de gran capacidad en un soporte magnético barato de dos imanes pequeños sobre un perfil metálico pintado o sucio de polvo de yeso. La pintura gruesa reduce drásticamente la fuerza de atracción del neodimio; limpia siempre la zona de contacto y, si trabajas sobre cabezas de compañeros, utiliza la ranura superior del soporte para asegurarlo con un tornillo o brida de seguridad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué accesorio comprar según tu tipo de nivel láser",
+    "paragraphs": [
+      "Si tienes un nivel láser 3D o 4D pesado y trabajas en suelos, tabiquería o alicatado, la Huepar AT2 es la compra más rentable porque reúne en una sola pieza la conversión de rosca 1/4\" y 5/8\", nivelación independiente y giro micrométrico 360°.",
+      "Si montas falsos techos, luminarias o instalaciones eléctricas sobre perfilería metálica, elige un soporte magnético con ajuste vertical como el Huepar PV10+ (o el Bosch RM 10 si buscas máxima retención magnética para equipos compactos) y añade a tu maletín un par de adaptadores metálicos Huepar de 1/4\" a 5/8\" para no quedarte bloqueado en ninguna obra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un adaptador de 1/4\" a 5/8\" hace que el nivel láser pierda precisión?",
+      "answer": "No, siempre que sea un adaptador metálico bien mecanizado y quede apretado sin holgura. El péndulo autonivelante del láser compensa pequeñas inclinaciones de hasta ±3° o ±4° de forma interna."
+    },
+    {
+      "question": "¿Qué diferencia hay entre rosca 1/4\"-20 y 3/8\"-16 en trípodes?",
+      "answer": "La de 1/4\"-20 es el estándar en niveles láser compactos y cámaras; la de 3/8\"-16 aparece en cabezales de vídeo y algunos trípodes fotográficos pesados. En niveles láser de obra se usa casi exclusivamente 1/4\"-20 y 5/8\"-11."
+    },
+    {
+      "question": "¿Puedo usar el soporte magnético Bosch RM 10 con niveles de otras marcas como Huepar o DeWalt?",
+      "answer": "Sí, mientras tu nivel láser tenga rosca hembra estándar de 1/4\" en la base y su peso no supere 1,5 kg, acoplará sin problemas en el Bosch RM 10."
+    },
+    {
+      "question": "¿Cómo evito que la base giratoria se mueva al tocar los botones del nivel láser?",
+      "answer": "Aprieta suavemente el freno de rotación si la base dispone de él o utiliza un nivel láser con mando a distancia o Bluetooth para cambiar de plano sin tocar el instrumento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "diferencia-roscas-1-4-y-5-8-niveles-tripodes-laser",
+    "como-fijar-puntal-telescopico-sin-danar-techo-pladur"
+  ]
+}

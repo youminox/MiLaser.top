@@ -1,0 +1,209 @@
+{
+  "id": 203,
+  "slug": "makita-sk700gd-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Makita SK700GD: Análisis del Nivel 3×360° Verde 12V CXT",
+  "metaDescription": "Review del Makita SK700GD con ajuste rotatorio excéntrico sin perder el punto de plomada, tecnología XPT y tres niveles de brillo del haz verde.",
+  "primaryKeyword": "makita sk700gd analisis",
+  "secondaryKeywords": [
+    "makita sk700gd analisis amazon",
+    "makita sk700gd analisis precio",
+    "makita sk700gd analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en makita sk700gd analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Makita SK700GD",
+    "DeWalt DCE089D1G",
+    "Bosch GLL 3-80 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser 3×360° Profesional",
+    "range": "35 m (70 m con receptor)",
+    "precision": "±0,2 mm/m (±2 mm / 10 m)",
+    "beamType": "3×360° Verde 515 nm (3 niveles brillo)",
+    "powerSource": "Batería Makita 12V max CXT"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Makita SK700GD es un nivel láser multilínea 3×360° verde alimentado por baterías 12V CXT que sobresale por su mecanismo de rotación excéntrica: permite girar la base con ajuste fino sin desplazar el punto de plomada inferior. Con ±0,2 mm/m de precisión, protección XPT (IP54) y tres modos de intensidad del haz, compite de tú a tú con el Bosch GLL 3-80 CG y el DeWalt DCE089D1G.",
+  "comparisonTable": {
+    "caption": "Makita SK700GD frente a sus rivales 3×360° verdes profesionales",
+    "headers": [
+      "Modelo",
+      "Alcance (sin / con receptor)",
+      "Precisión",
+      "Alimentación",
+      "Ventaja diferencial"
+    ],
+    "rows": [
+      ["Makita SK700GD", "35 m / 70 m", "±0,2 mm/m", "12V max CXT (hasta 14 h / 4.0Ah)", "Rotación excéntrica sin perder plomada + 3 brillos"],
+      ["Bosch GLL 3-80 CG", "30 m / 120 m", "±0,2 mm/m", "12V Li-Ion / 4× AA (adaptador)", "Bluetooth Levelling Remote + 120 m con LR 7"],
+      ["DeWalt DCE089D1G", "30 m / 50 m", "±0,3 mm/m", "12V XR (10,8V)", "Carcasa IP65 muy robusta y ajuste fino lateral"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita SK700GD",
+      "badge": "Análisis Principal",
+      "bestFor": "Instaladores de pladur, carpintería metálica, falsos techos y usuarios de plataforma Makita CXT",
+      "rangeSpec": "35 m (70 m con detector LE00855702)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde 515 nm",
+      "powerSpec": "Batería Makita 12V max CXT (2.0Ah o 4.0Ah)",
+      "priceRange": "460–560 €/$ (solo cuerpo) / 620+ kit",
+      "keySpecs": [
+        "Base giratoria excéntrica con ajuste fino alrededor del punto de plomada",
+        "Selector de 3 niveles de brillo (Eco / Normal / Brillante) para optimizar autonomía",
+        "Tecnología XPT (eXtreme Protection Technology) con certificación IP54"
+      ],
+      "pros": [
+        "El ajuste fino excéntrico evita tener que mover la cruz de referencia del suelo al alinear una pared lejana",
+        "Los 3 modos de potencia lumínica permiten ahorrar batería en interiores oscuros y subir al máximo con sol",
+        "Precisión excelente de ±0,2 mm/m en todo el rango de 360°"
+      ],
+      "cons": [
+        "La versión básica (SK700GDZ) suele venderse sin batería ni cargador CXT",
+        "Alcance con receptor limitado a 70 m frente a los 120 m del Bosch GLL 3-80 CG"
+      ],
+      "analysis": "El Makita SK700GD resuelve uno de los quebraderos de cabeza diarios de los montadores de tabiquería seca y carpintería: cuando apoyas el láser sobre una marca en el suelo (cruce de líneas verticales) y necesitas girar el plano vertical unos grados para hacerlo coincidir con una esquina a 12 metros, los niveles convencionales desplazan ligeramente el cruce inferior respecto al centro físico de la base. El SK700GD monta un mecanismo rotatorio excéntrico que pivota exactamente sobre el punto de intersección vertical inferior, manteniendo el plomo clavado mientras afinas la escuadra con su rueda micrométrica. A esto se suma una óptica verde muy limpia regulable en tres intensidades: en modo Eco con una batería CXT de 4,0 Ah supera holgadamente la jornada completa con las tres líneas encendidas.",
+      "queryES": "Makita SK700GD nivel laser 360",
+      "queryUS": "Makita SK700GD 12V max CXT Green 360 Laser"
+    },
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Rival con Mayor Alcance",
+      "bestFor": "Quienes necesitan hasta 120 m con receptor y control por app móvil",
+      "rangeSpec": "30 m (120 m con LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde",
+      "powerSpec": "12V Bosch GBA o 4× AA",
+      "priceRange": "510–620 €/$",
+      "keySpecs": [
+        "Dual Power: funciona con batería 12V y con adaptador de pilas AA",
+        "Control remoto Bluetooth y alerta CAL Guard de descalibración",
+        "Alcance de hasta 120 m con receptor LR 7"
+      ],
+      "pros": [
+        "Dual Power con pilas AA que te salva si olvidas cargar la batería",
+        "Cobertura con receptor muy superior (120 m frente a 70 m del Makita)"
+      ],
+      "cons": [
+        "No incluye base giratoria excéntrica integrada en el propio chasis del láser",
+        "Precio ligeramente más alto en kits equivalentes"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG iguala los ±0,2 mm/m del Makita y le gana la partida en versatilidad energética gracias al adaptador de pilas AA y en alcance exterior con receptor (120 m). Sin embargo, en trabajo puro de tabiquería interior sobre marcas de suelo, el ajuste fino excéntrico integrado del Makita SK700GD resulta más rápido y preciso.",
+      "queryES": "Bosch Professional GLL 3-80 CG nivel laser",
+      "queryUS": "Bosch GLL3-330CG 360 Connected Green Laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Rival Más Robusto",
+      "bestFor": "Obra gruesa con polvo intenso y riesgo elevado de golpes",
+      "rangeSpec": "30 m (50 m con DE0892G)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Verde",
+      "powerSpec": "12V XR Li-Ion (incluida en kit D1G)",
+      "priceRange": "480–570 €/$",
+      "keySpecs": [
+        "Protección IP65 superior contra agua y polvo de obra",
+        "Carcasa sobremoldeada resistente a caídas",
+        "Base magnética integrada con roscas 1/4\" y 5/8\""
+      ],
+      "pros": [
+        "Sellado IP65 frente al IP54 del Makita y Bosch",
+        "El kit D1G suele incluir batería, cargador y maletín TSTAK a buen precio"
+      ],
+      "cons": [
+        "Precisión nominal algo inferior (±0,3 mm/m frente a ±0,2 mm/m)",
+        "Alcance con detector limitado a 50 m"
+      ],
+      "analysis": "Si tu entorno es obra civil sucia, polvo de rozas y humedad constante, el DeWalt DCE089D1G ofrece una coraza IP65 más resistente que el Makita SK700GD. A cambio, el Makita ofrece mayor precisión (±0,2 mm/m), un haz regulable en tres brillos y una ergonomía superior para carpintería y pladur fino.",
+      "queryES": "DeWalt DCE089D1G nivel laser 360",
+      "queryUS": "DeWalt DW089LG 12V MAX Green 3x360 Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-rotatorio-excentrico",
+      "heading": "Rotación excéntrica sin perder la plomada: cómo funciona en obra",
+      "level": 2,
+      "paragraphs": [
+        "La característica estrella del Makita SK700GD es su base giratoria excéntrica integrada. En un nivel 3×360° tradicional, las dos líneas verticales se cruzan en el suelo unos centímetros por delante o al lado del eje de giro del trípode (la rosca de 5/8\" o 1/4\"). Cuando giras el aparato para alinear la línea con una pared a 10 metros, el punto de plomada en el suelo describe un arco y se sale de tu marca inicial.",
+        "Makita ha diseñado el cuerpo del SK700GD para que pivote tomando como centro exacto el cruce de las dos líneas verticales bajo la base. Puedes colocar el cruce sobre una cruz de tiza en el suelo y girar suavemente el tornillo de ajuste fino lateral para apuntar a un montante lejano sin que el punto de partida se mueva un solo milímetro."
+      ],
+      "callout": {
+        "label": "Ahorro real en pladur",
+        "text": "Al replantear tabiques en L o particiones en ángulo, la rotación excéntrica elimina el típico tanteo de mover el láser tres veces hasta que coinciden tanto el origen como el destino."
+      }
+    },
+    {
+      "id": "tres-niveles-brillo-y-autonomia-cxt",
+      "heading": "Tres niveles de brillo y autonomía con baterías Makita 12V CXT",
+      "level": 2,
+      "paragraphs": [
+        "El diodo verde de 515 nm del SK700GD permite alternar entre tres modos de intensidad: Eco, Normal y Brillante. En estancias interiores con luz artificial o persianas bajadas, el modo Eco proyecta una línea más fina —lo que facilita marcar con lápiz afilado— y reduce drásticamente el consumo energético.",
+        "Con una batería Makita 12V max CXT de 4,0 Ah (BL1041B), el equipo ronda las 11 a 14 horas de trabajo continuo dependiendo de cuántas torres de 360° mantengas encendidas y del nivel de brillo. Además, incluye toma USB o adaptador según kit en algunas regiones, aunque su gran baza es compartir batería con atornilladores y sierras ligeras CXT."
+      ]
+    },
+    {
+      "id": "proteccion-xpt-y-visibilidad-real",
+      "heading": "Protección XPT, visibilidad interior y modo pulso exterior",
+      "level": 2,
+      "paragraphs": [
+        "Makita aplica su arquitectura XPT (eXtreme Protection Technology) con certificación IP54 para sellar las juntas contra el polvo de yeso en suspensión y salpicaduras ligeras de agua. Las tres torretas ópticas quedan protegidas por jaulas engomadas que amortiguan pequeños roces al pasar por puertas o guardar el equipo en la caja Makpac.",
+        "En interiores, sus 35 metros de alcance visual real permiten cubrir naves pequeñas y pisos completos desde una sola posición central. Si necesitas trabajar en terrazas o fachadas, el modo receptor (pulso) amplía el rango hasta 70 metros utilizando el detector compatible de Makita."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Para quién merece la pena el Makita SK700GD",
+      "level": 2,
+      "paragraphs": [
+        "El SK700GD es una compra sobresaliente para montadores de tabiquería seca, instaladores de cocinas, carpinteros de aluminio y electricistas que ya disponen de baterías Makita 12V CXT y valoran la precisión de ±0,2 mm/m junto al ajuste fino sobre el punto de plomada.",
+        "Si por el contrario trabajas con baterías de 18V LXT (y no quieres cargar con un cargador de 12V distinto) o necesitas más de 80 metros de alcance en exterior con receptor, te convendrá valorar el SK700GD con adaptador o mirar directamente el Bosch GLL 3-80 CG."
+      ],
+      "bullets": [
+        "Ideal si: haces pladur, falsos techos, escuadras de tabiques y ya usas plataforma Makita 12V CXT.",
+        "No es la mejor opción si: buscas un equipo económico por debajo de 250 € o necesitas protección IP65 para lluvia intensa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión de Makita SK700GD elegir al comprar",
+    "paragraphs": [
+      "Presta mucha atención al sufijo del modelo antes de hacer clic en comprar: el código SK700GDZ corresponde únicamente al cuerpo del láser en caja de cartón o maletín, sin batería ni cargador CXT. Si no tienes herramientas Makita 12V, busca el kit completo con batería BL1021B/BL1041B y cargador DC10SB.",
+      "Verifica también si el paquete incluye la placa magnética L-bracket o la pinza de techo, ya que para instalar falsos techos suspendidos sobre perfil perimetral te resultará imprescindible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Makita SK700GD funciona con baterías Makita de 18V LXT?",
+      "answer": "Directamente no encajan porque el chasis utiliza el carril deslizante de 12V max CXT. Sin embargo, Makita comercializa el adaptador ADP05/USB o cables adaptadores específicos en algunos mercados, aunque lo más cómodo es usar una batería CXT de 2,0 Ah o 4,0 Ah para mantener el centro de gravedad estable."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Makita SK700D y el SK700GD?",
+      "answer": "La letra G indica láser verde (Green). El SK700D proyecta líneas rojas (algo más económico y con mayor autonomía básica), mientras que el SK700GD proyecta haces verdes de 515 nm mucho más visibles en estancias luminosas."
+    },
+    {
+      "question": "¿Sirve un receptor láser genérico con el Makita SK700GD?",
+      "answer": "Solo si trabaja en la frecuencia de pulso adecuada para diodos verdes (habitualmente 10 kHz). Para evitar incompatibilidades de lectura, se recomienda utilizar el receptor oficial Makita LE00855702 o un detector multimarca verde confirmado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

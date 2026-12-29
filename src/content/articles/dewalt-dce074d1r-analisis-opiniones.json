@@ -1,0 +1,258 @@
+{
+  "id": 77,
+  "slug": "dewalt-dce074d1r-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "DeWalt DCE074D1R: Análisis del Rotativo Rojo 18V 450 m",
+  "metaDescription": "Review del kit rotativo DeWalt DCE074D1R con batería 18V/20V, IP54, detector y maletín TSTAK para nivelación de soleras y cimentaciones.",
+  "primaryKeyword": "dewalt dce074d1r analisis",
+  "secondaryKeywords": [
+    "dewalt dce074d1r analisis amazon",
+    "dewalt dce074d1r analisis precio",
+    "dewalt dce074d1r analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dewalt dce074d1r analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DeWalt DCE074D1R",
+    "DeWalt DCE079D1G",
+    "Bosch GRL 400 H"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser Rotativo Horizontal/Vertical",
+    "range": "457 m (diámetro con detector)",
+    "precision": "±3 mm / 30 m (±0,1 mm/m)",
+    "beamType": "Rotativo Rojo 630–680 nm",
+    "powerSource": "Batería DeWalt XR 18V / 20V MAX (2,0 Ah)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DCE074D1R es un nivel láser rotativo de haz rojo con alcance de hasta 457 metros de diámetro (con el detector DW0742 incluido), precisión de ±3 mm a 30 metros y alimentación mediante baterías XR 18V / 20V MAX. Destaca por incluir maletín TSTAK, soporte de pared y capacidad de trabajo horizontal y vertical, aunque su sellado IP54 exige precaución bajo lluvia intensa frente a rivales IP66.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DeWalt DCE074D1R frente a rotativos profesionales equivalentes",
+    "headers": [
+      "Modelo",
+      "Alcance (diámetro)",
+      "Precisión",
+      "Haz / Funciones",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "DeWalt DCE074D1R",
+        "457 m (con receptor)",
+        "±3 mm / 30 m",
+        "Rotativo rojo H/V + modo escaneo",
+        "IP54 / Batería XR 18V 2,0 Ah"
+      ],
+      [
+        "DeWalt DCE079D1G",
+        "600 m (con receptor)",
+        "±1,5 mm / 30 m",
+        "Rotativo verde H/V + pendiente doble eje",
+        "IP67 / Batería XR 18V 2,0 Ah"
+      ],
+      [
+        "Bosch GRL 400 H",
+        "400 m (con receptor)",
+        "±2,4 mm / 30 m",
+        "Rotativo rojo solo horizontal + ADS",
+        "IP56 / 2× D o pack NiMH"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCE074D1R",
+      "badge": "Mejor Kit Todo-en-Uno 18V",
+      "bestFor": "Constructores, albañiles y paisajistas ya integrados en la plataforma DeWalt 18V/20V",
+      "rangeSpec": "457 m",
+      "precisionSpec": "±3 mm / 30 m",
+      "beamSpec": "Rotativo Rojo 630–680 nm",
+      "powerSpec": "XR 18V / 20V MAX 2,0 Ah",
+      "priceRange": "520–680 €/$",
+      "keySpecs": [
+        "Velocidades 150 / 300 / 600 / 1200 rpm",
+        "Modo escaneo 15° / 45° / 90°",
+        "Maletín TSTAK + detector DW0742"
+      ],
+      "pros": [
+        "Compatible con todas las baterías deslizantes DeWalt XR 18V / 20V MAX",
+        "Funciona tanto en horizontal como en vertical para alinear vallas o fachadas",
+        "Kit muy completo listo para obra con gafas, tarjeta diana, soporte y detector"
+      ],
+      "cons": [
+        "Protección IP54 inferior al IP66/IP67 de rotativos puramente de obra civil",
+        "Sin ajuste de pendiente digital de doble eje para drenajes complejos"
+      ],
+      "analysis": "El DeWalt DCE074D1R (equivalente al DW074LR en mercados norteamericanos con batería 20V MAX) está pensado para cuadrillas que ya utilizan taladros o amoladoras XR 18V en obra y no quieren depender de pilas alcalinas tipo D. Monta una jaula superior engomada que protege la cabeza giratoria frente a caídas de hasta 1 metro sobre hormigón, y ofrece cuatro velocidades de rotación (150, 300, 600 y 1200 rpm) más un modo de escaneo sectorial (15°, 45° y 90°) muy útil cuando se trabaja en interiores para concentrar la luz roja en una sola pared. Con el receptor DW0742 incluido alcanza un diámetro de 457 metros (unos 228 metros de radio desde el trípode), suficiente para naves industriales, cimentaciones residenciales, soleras de hormigón y nivelación de parcelas. Su precisión de ±3 mm a 30 metros cumple de sobra en albañilería y movimiento de tierras, aunque si buscas pendiente digital programable o inmersión IP67 tendrás que dar el salto al DCE079D1G.",
+      "queryES": "DeWalt DCE074D1R",
+      "queryUS": "DeWalt DW074LR 20V rotary laser"
+    },
+    {
+      "name": "DeWalt DCE079D1G",
+      "badge": "Gama Alta IP67",
+      "bestFor": "Obra civil exigente, excavación con pendientes y trabajo bajo lluvia o polvo intenso",
+      "rangeSpec": "600 m",
+      "precisionSpec": "±1,5 mm / 30 m",
+      "beamSpec": "Rotativo Verde H/V + doble pendiente",
+      "powerSpec": "XR 18V / 20V MAX 2,0 Ah",
+      "priceRange": "950–1.250 €/$",
+      "keySpecs": [
+        "Certificación IP67 sumergible",
+        "Doble precisión (±1,5 mm / 30 m)",
+        "Pendiente manual hasta ±10%"
+      ],
+      "pros": [
+        "Duplica la precisión del DCE074D1R y amplía el diámetro a 600 m",
+        "Sellado IP67 y resistencia a caídas de 2 m sobre hormigón",
+        "Haz verde mucho más visible en naves e interiores sin receptor"
+      ],
+      "cons": [
+        "Precio casi el doble que el DCE074D1R"
+      ],
+      "analysis": "El DeWalt DCE079D1G es el hermano mayor de la serie rotativa 18V. Mantiene la misma compatibilidad de baterías y maletín TSTAK, pero eleva la precisión hasta ±1,5 mm a 30 metros, sustituye el diodo rojo por uno verde de alta visibilidad interior y sella el cuerpo con certificación IP67. Es la opción lógica cuando el presupuesto lo permite o cuando el equipo trabaja a la intemperie todo el año.",
+      "queryES": "DeWalt DCE079D1G",
+      "queryUS": "DeWalt DCE079D1G rotary laser"
+    },
+    {
+      "name": "Bosch GRL 400 H",
+      "badge": "Alternativa Sencilla Solo Horizontal",
+      "bestFor": "Soleras, cimentaciones y nivelación de terrenos donde solo se usa el plano horizontal",
+      "rangeSpec": "400 m",
+      "precisionSpec": "±2,4 mm / 30 m",
+      "beamSpec": "Rotativo Rojo solo horizontal",
+      "powerSpec": "2× D (1,5 V) o batería NiMH",
+      "priceRange": "480–600 €/$",
+      "keySpecs": [
+        "Un único botón de encendido",
+        "Sistema antirrobo/golpe ADS",
+        "Protección IP56 contra lluvia fuerte"
+      ],
+      "pros": [
+        "Manejo elemental a prueba de errores de operario",
+        "Sistema ADS que detiene la rotación si alguien mueve el trípode",
+        "Sellado IP56 superior al del DCE074D1R"
+      ],
+      "cons": [
+        "No trabaja en plano vertical ni dispone de modo escaneo",
+        "Depende de pilas tipo D o cargador específico en lugar de batería de herramienta"
+      ],
+      "analysis": "El Bosch GRL 400 H compite directamente en precio con el DCE074D1R, pero apuesta por la máxima simplicidad: solo proyecta plano horizontal y se maneja con un único botón. A cambio ofrece una precisión ligeramente superior (±0,08 mm/m) y protección IP56 con sistema de advertencia de impacto ADS.",
+      "queryES": "Bosch GRL 400 H",
+      "queryUS": "Bosch GRL400H rotary laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ecosistema-bateria-18v-tstak",
+      "heading": "Ecosistema de batería XR 18V / 20V MAX y maletín TSTAK",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores quebraderos de cabeza en obra con niveles rotativos tradicionales es quedarse sin pilas tipo D un viernes por la tarde o descubrir que el cargador propietario NiMH se ha quedado en la furgoneta. El DeWalt DCE074D1R elimina ese problema al compartir exactamente la misma bahía deslizante de baterías XR 18V (20V MAX en América) que los taladros, sierras y atornilladores de la marca.",
+        "El kit incluye una batería DCB183 de 2,0 Ah y cargador multi-voltaje dentro de un maletín rígido TSTAK apilable. Con esa batería de 2,0 Ah el rotativo supera holgadamente las 20 horas de funcionamiento continuo, por lo que una sola carga cubre casi toda una semana de replanteos y hormigonado. Si en obra ya llevas baterías de 4,0 Ah o 5,0 Ah, también encajan perfectamente en la base."
+      ],
+      "bullets": [
+        "El maletín TSTAK organiza el rotativo, el receptor DW0742 con su pinza para mira, el soporte de pared, las gafas rojas y la tarjeta diana.",
+        "Permite anclarse en columna junto al resto de cajas TSTAK de la cuadrilla.",
+        "Doble rosca de 5/8\"-11 en la base y el lateral para montarlo en trípode de obra tanto en horizontal como en vertical."
+      ]
+    },
+    {
+      "id": "alcance-receptor-modos-escaneo",
+      "heading": "Rendimiento en exteriores: 457 m de diámetro, modos de giro y escaneo",
+      "level": 2,
+      "paragraphs": [
+        "El haz rojo de 630–680 nm del DCE074D1R está limitado a Clase 2 por normativa de seguridad ocular, lo que significa que en exteriores soleados no verás la línea proyectada sobre el hormigón o la tierra a más de 15–20 metros. Para eso incorpora el detector electrónico DW0742, que amplía el diámetro operativo hasta 457 metros (más de 220 metros en cualquier dirección desde el centro del trípode).",
+        "Cuando trabajas en el interior de una nave o vivienda en construcción, las cuatro velocidades de rotación (150, 300, 600 y 1200 rpm) permiten adaptar la visibilidad: a 150 rpm el punto recorre la pared más despacio y resulta más intenso para el ojo, mientras que a 1200 rpm la línea parece continua y responde más rápido ante el receptor móvil. Además, el modo escaneo concentra el barrido en sectores de 15°, 45° o 90°, multiplicando el brillo en la zona concreta donde estás midiendo."
+      ],
+      "callout": {
+        "label": "Consejo de uso con receptor",
+        "text": "Cuando utilices el detector DW0742 en exteriores, fija la velocidad del rotativo a 600 o 1200 rpm; a 150 rpm la lectura sobre la mira telescópica se vuelve más lenta al desplazar el receptor verticalmente."
+      }
+    },
+    {
+      "id": "precision-proteccion-ip54-limites",
+      "heading": "Precisión de ±3 mm a 30 m y límites reales del sellado IP54",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de nivelación de soleras, encofrados de zapatas y replanteo de bordillos, una tolerancia de ±3 mm cada 30 metros (±0,1 mm/m) es más que suficiente para cumplir con las tolerancias de albañilería y movimiento de tierras. Su autonivelación electrónica actúa hasta ±5°; si un golpe accidental desnivela el trípode fuera de ese margen, el cabezal detiene el giro y emite un aviso visual para evitar marcar cotas erróneas.",
+        "El punto donde DeWalt ha recortado costes respecto al modelo superior DCE079D1G es en el grado de estanqueidad: el DCE074D1R cuenta con certificación IP54. Protege sin problemas contra polvo en suspensión y salpicaduras ligeras, pero no está diseñado para trabajar bajo aguaceros continuos sin funda o paraguas de obra, ni soporta inmersiones accidentales en charcos profundos."
+      ],
+      "table": {
+        "caption": "Evaluación por aplicación en obra del DeWalt DCE074D1R",
+        "headers": [
+          "Aplicación en obra",
+          "Idoneidad",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Soleras, cimentaciones y excavación",
+            "Muy alta",
+            "457 m de diámetro y ±3 mm / 30 m cubren parcelas grandes"
+          ],
+          [
+            "Alineación de vallas, pilares y fachadas",
+            "Alta",
+            "Permite giro vertical 90° y rosca lateral 5/8\""
+          ],
+          [
+            "Obra civil bajo lluvia intensa",
+            "Media-Baja",
+            "IP54 exige protección; mejor IP66/IP67"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "veredicto-cuando-comprarlo",
+      "heading": "Veredicto: cuándo merece la pena el DeWalt DCE074D1R",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes herramientas DeWalt XR 18V y buscas un primer rotativo polivalente que sirva tanto para sacar niveles de hormigón en exterior como para aplomar paredes o falsos techos en naves industriales, el DCE074D1R ofrece una relación prestaciones-precio muy equilibrada. Llega en un maletín TSTAK completo sin obligarte a comprar el detector o las pilas aparte.",
+        "En cambio, si tu trabajo diario consiste en nivelación de terrenos bajo cualquier clima o necesitas pendientes de doble eje calibradas en porcentaje, merece la pena invertir en un modelo IP66/IP67 como el DeWalt DCE079D1G o el Bosch GRL 600 CHV."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el kit DeWalt DCE074D1R",
+    "paragraphs": [
+      "Asegúrate de que la referencia incluya las siglas D1R (kit con 1 batería de 2,0 Ah, cargador y receptor DW0742 en maletín TSTAK), ya que en algunos distribuidores aparece la versión solo herramienta sin batería. Además, recuerda que ningún kit rotativo de esta gama incluye trípode de aluminio de 5/8\" ni mira telescópica en la caja: deberás añadirlos si aún no dispones de ellos.",
+      "Si compras desde Estados Unidos o Latinoamérica, encontrarás exactamente la misma máquina bajo el código DeWalt DW074LR (rotulada como 20V MAX en lugar de 18V XR, aunque eléctricamente idéntica)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el DeWalt DCE074D1R y el DW074LR?",
+      "answer": "Son la misma herramienta. DCE074D1R es la nomenclatura comercial en Europa (donde las baterías se etiquetan como 18V XR) y DW074LR es la referencia equivalente en Estados Unidos (etiquetada como 20V MAX)."
+    },
+    {
+      "question": "¿Se puede usar el DeWalt DCE074D1R en modo vertical?",
+      "answer": "Sí. Incluye una rosca adicional de 5/8\" en el lateral y un soporte de pared regulable para proyectar un plano vertical de 360°, útil para alinear tabiques largos, cercados o fachadas."
+    },
+    {
+      "question": "¿Incluye trípode y regla de aluminio (mira) en la caja?",
+      "answer": "No. El kit DCE074D1R incluye el láser rotativo, batería 18V 2,0 Ah, cargador, detector DW0742 con pinza, gafas, tarjeta diana, soporte de pared y maletín TSTAK. El trípode de rosca 5/8\" y la mira graduada se adquieren por separado."
+    },
+    {
+      "question": "¿Sirven las baterías DeWalt de 4,0 Ah o 5,0 Ah en este nivel?",
+      "answer": "Sí, admite cualquier batería deslizante de la serie DeWalt XR 18V / 20V MAX, ampliando aún más la autonomía por carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "diferencia-nivel-laser-lineas-360-vs-nivel-rotativo",
+    "como-usar-nivel-laser-rotativo-tripode-receptor-mira"
+  ]
+}

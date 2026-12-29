@@ -1,0 +1,167 @@
+{
+  "id": 308,
+  "slug": "codigos-error-leica-disto-info-204-255-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Códigos Info de Error en Leica DISTO (204, 252, 255, 256)",
+  "metaDescription": "Guía práctica para resolver errores de señal débil, temperatura excesiva o rebote saturado en toda la gama Leica DISTO.",
+  "primaryKeyword": "codigos de error leica disto info 204 255",
+  "secondaryKeywords": [
+    "codigos de error leica disto info 204 255 guia",
+    "codigos de error leica disto info 204 255 trucos obra",
+    "codigos de error leica disto info 204 255 paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver codigos de error leica disto info 204 255 con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Leica DISTO X4"
+  ],
+  "laserSpecBadge": {
+    "category": "Diagnóstico Leica DISTO",
+    "range": "Modelos D1, D2, X3, X4, D510, D810, S910",
+    "precision": "Mensajes Info 204–301",
+    "beamType": "Láser Rojo 635 nm",
+    "powerSource": "Pilas AAA/AA o Li-Ion interna"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En los medidores Leica DISTO los avisos aparecen precedidos de la palabra 'Info' (como Info 204, 252, 255 o 256) o 'Err'. Casi todos son avisos operativos reversibles: Info 255 significa señal de retorno insuficiente (objetivo lejano, oscuro o sol fuerte) e Info 256 indica señal saturada por un reflejo directo en vidrio, espejo o metal pulido.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Estándar Arquitectura",
+      "bestFor": "Mediciones de interior rápidas hasta 100 m con precisión ±1,5 mm",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "175–215 €/$",
+      "keySpecs": ["ISO 16331-1", "Pieza final automática", "Bluetooth Smart", "100 m"],
+      "pros": [
+        "Cumple norma ISO 16331-1 con repetibilidad constante hasta 100 metros",
+        "Pieza abatible inteligente que detecta automáticamente si mides desde esquina"
+      ],
+      "cons": [
+        "Sin visor con cámara: en exteriores soleados requiere tablilla Leica GZM26"
+      ],
+      "analysis": "El Leica DISTO D2 sigue siendo el estándar de arquitectos, interioristas y aparejadores para levantamientos en interiores. Su óptica suiza reduce drásticamente los falsos Info 255 frente a medidores genéricos cuando apuntas a paredes de yeso o madera oscura, y su pieza trasera plegable evita errores de referencia en esquinas.",
+      "queryES": "Leica DISTO D2",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Exteriores con Mira",
+      "bestFor": "Fachadas a pleno sol y obras con polvo o lluvia (IP65)",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo + Visor 4×",
+      "powerSpec": "2× AA",
+      "priceRange": "390–460 €/$",
+      "keySpecs": ["Visor digital 4×", "IP65 + caída 2 m", "Sensor inclinación 360°", "150 m"],
+      "pros": [
+        "Mira digital en pantalla a color para apuntar hasta 150 m bajo sol directo sin errores 255",
+        "Carcasa reforzada IP65 lavable bajo el grifo"
+      ],
+      "cons": [
+        "Precio muy superior al D2 si solo trabajas dentro de viviendas"
+      ],
+      "analysis": "Si los códigos Info 255 te frenan cada vez que sales a medir cubiertas, parcelas o fachadas con sol, el Leica DISTO X4 resuelve el problema combinando una óptica de mayor ganancia con un visor de cámara digital 4× que te muestra exactamente dónde cae el punto aunque no lo veas a simple vista.",
+      "queryES": "Leica DISTO X4",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-codigos-info-leica-disto",
+      "heading": "Listado completo de códigos Info en Leica DISTO y cómo solucionarlos",
+      "level": 2,
+      "paragraphs": [
+        "Leica Geosystems utiliza una numeración estandarizada en toda su familia DISTO (D1, D2, X3, X4, D510, D810 touch y S910). Cuando aparece un mensaje 'Info' en pantalla, el equipo protege la fiabilidad del dato evitando mostrar una cifra contaminada por rebote múltiple o deriva térmica.",
+        "Consulta esta tabla para diagnosticar cualquier aviso en cuestión de segundos:"
+      ],
+      "table": {
+        "caption": "Códigos Info y Err en Leica DISTO: causa y solución inmediata",
+        "headers": ["Código Leica", "Qué está pasando", "Acción recomendada"],
+        "rows": [
+          ["Info 204", "Error de cálculo matemático (ej. Pitágoras con datos incoherentes)", "Repite las mediciones manteniendo el punto de apoyo fijo; la hipotenusa debe superar al cateto"],
+          ["Info 220", "Batería agotada o voltaje inestable", "Cambia las pilas AAA/AA o conecta el cargador USB en modelos Li-Ion"],
+          ["Info 240", "Error de transferencia Bluetooth", "Reinicia el Bluetooth del móvil y vuelve a vincular desde la app Leica DISTO Plan"],
+          ["Info 252", "Temperatura fuera del rango operativo (-10 °C a +50 °C)", "Retira el equipo del sol directo o del frío extremo 10 minutos antes de volver a medir"],
+          ["Info 253 / 254", "Error de referencia o movimiento durante la medición", "Apoya el DISTO firme sobre pared o trípode y evita mover la mano al pulsar"],
+          ["Info 255", "Señal recibida demasiado débil (objetivo oscuro, muy lejano o sol intenso)", "Coloca una placa reflectante Leica GZM26, papel blanco o acorta la distancia"],
+          ["Info 256", "Señal recibida demasiado alta (rebote en espejo, cristal o chapa brillante)", "Apunta ligeramente en diagonal o pega un trozo de cinta mate en el objetivo"],
+          ["Info 257", "Medición fuera de rango (muy cerca de la lente o más allá del alcance)", "Separa el medidor al menos 5–10 cm de la superficie"],
+          ["Info 260 / Err", "Fallo interno de hardware o calibración tras golpe fuerte", "Quita las pilas 2 minutos. Si persiste, requiere SAT oficial Leica"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-sale-info-255-y-256-en-leica",
+      "heading": "Por qué aparecen Info 255 e Info 256 y trucos para evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El aviso Info 255 es el más común cuando trabajas en obra abierta. Aunque Leica certifica sus equipos bajo la norma ISO 16331-1 (que mide alcance real incluso en condiciones desfavorables, no solo en laboratorio), ningún láser de mano puede recibir un eco limpio si el haz incide sobre asfalto negro, terciopelo oscuro o una fachada bañada por sol de mediodía a 60 metros.",
+        "La solución profesional es llevar siempre en la funda una placa objetivo Leica GZM26 o, en su defecto, una carpeta blanca mate. También ayuda limpiar con regularidad las dos lentes frontales: una pequeña película de grasa de los dedos o polvo de cemento dispersa el haz y provoca Info 255 incluso en pasillos cortos.",
+        "En sentido contrario, el Info 256 salta cuando mides hacia espejos de ascensor, mamparas de vidrio o carpintería lacada brillante. El fotodiodo se satura para no quemarse ni dar un dato erróneo por doble rebote. Basta con desviar el punto hacia el marco de aluminio mate o poner un trozo de cinta de pintor."
+      ],
+      "bullets": [
+        "En mediciones hacia el cielo o lucernarios de cristal, el láser atraviesa el vidrio y devuelve Info 255: coloca un cartón bajo el cristal para tomar la cota.",
+        "Si mides en días de lluvia ligera o niebla densa, las gotas en suspensión pueden provocar lecturas cortas o Info 255."
+      ]
+    },
+    {
+      "id": "cuidado-de-la-pieza-final-y-sensor-inclinacion",
+      "heading": "Comprobación rápida tras un golpe: pieza final e inclinómetro",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos como el Leica DISTO D2, X3 y X4 llevan un microinterruptor magnético dentro de la pieza trasera desplegable para saber automáticamente si mides desde la base o desde la punta desplegada en una esquina.",
+        "Si tras una caída notas que todas tus medidas tienen un desfase fijo de unos 20–30 mm, comprueba que la pieza final no esté doblada ni tenga suciedad impidiendo que el imán active el sensor interno. Si aparece Info 253 o Info 260 de forma permanente al encender, retira las pilas un par de minutos; si el error regresa sin apuntar a ningún sitio, toca enviar el equipo al servicio técnico de Leica Geosystems."
+      ],
+      "callout": {
+        "label": "Dato de precisión Leica",
+        "text": "Nunca calibres ni abras la carcasa de un DISTO por tu cuenta: la óptica va alineada en fábrica y perderías la estanqueidad IP54/IP65 y la certificación ISO 16331-1."
+      }
+    },
+    {
+      "id": "errores-bluetooth-y-bateria-en-obra",
+      "heading": "Fallos de Bluetooth (Info 240) y gestión de pilas en Leica DISTO",
+      "level": 2,
+      "paragraphs": [
+        "El código Info 240 aparece exclusivamente en modelos con conectividad inalámbrica (como D2, X3, X4, D510 o D810) cuando se interrumpe el envío de datos hacia la tablet o el smartphone. Suele ocurrir tras cambiar de aplicación en el móvil o cuando el teléfono entra en suspensión en mitad de un levantamiento de plano.",
+        "Para restablecer el enlace sin perder las medidas guardadas en la memoria interna del DISTO, desactiva el Bluetooth del móvil durante diez segundos, vuelve a activarlo y reconecta desde dentro de la propia aplicación Leica DISTO Plan en lugar de hacerlo desde los ajustes generales del sistema operativo.",
+        "Por su parte, el aviso Info 220 no siempre implica que las pilas estén totalmente muertas. En invierno, unas pilas alcalinas a punto de agotarse sufren caídas de tensión momentáneas al activar el diodo láser. Llevar un juego de pilas de litio AA/AAA o recargables de baja autodescarga evita bloqueos inesperados en obra fría."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué significa Info 255 en un Leica DISTO D2?",
+      "answer": "Significa que la señal láser que rebota desde la pared objetivo vuelve demasiado débil para calcular una distancia fiable. Suele ocurrir por exceso de luz solar, superficies negras o muy porosas, o por superar el alcance útil sin placa reflectante."
+    },
+    {
+      "question": "¿Cómo se soluciona el Info 252 en un medidor Leica?",
+      "answer": "Info 252 es una protección térmica que aparece cuando el medidor supera los +50 °C (por ejemplo, dejado al sol en el salpicadero de la furgoneta) o baja de -10 °C. Déjalo reposar 10 minutos a temperatura ambiente y volverá a medir sin daños."
+    },
+    {
+      "question": "¿Merece la pena reparar un Leica DISTO si muestra Info 260 fijo?",
+      "answer": "En modelos de gama media-alta como X3, X4, D510 o S910 suele compensar pedir presupuesto en el SAT oficial de Leica. En modelos básicos como el D1 con varios años de uso, el coste de calibración óptica puede acercarse al precio de un D2 nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

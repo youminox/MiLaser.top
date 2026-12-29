@@ -1,0 +1,192 @@
+{
+  "id": 182,
+  "slug": "como-transportar-niveles-medidores-laser-sin-descalibrarlos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "Cómo Transportar y Guardar tu Láser sin Descalibrar el Péndulo",
+  "metaDescription": "Bloqueo obligatorio del interruptor, espuma EVA precortada, sobres de gel de sílice y normativa de baterías Li-Ion en furgonetas y aviones.",
+  "primaryKeyword": "como transportar nivel laser sin descalibrar pendulo",
+  "secondaryKeywords": [
+    "como transportar nivel laser sin descalibrar pendulo guia",
+    "como transportar nivel laser sin descalibrar pendulo trucos obra",
+    "como transportar nivel laser sin descalibrar pendulo paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como transportar nivel laser sin descalibrar pendulo con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Huepar S04CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Mantenimiento y Transporte",
+    "range": "Niveles de péndulo y electrónicos",
+    "precision": "Conservación ±0,2 a ±0,3 mm/m",
+    "beamType": "Péndulo magnético y diodos",
+    "powerSource": "Baterías Li-Ion / Pilas alcalinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para transportar un nivel láser sin descalibrar el péndulo, desliza siempre el interruptor principal a la posición de bloqueo antes de apagarlo y moverlo; esto inmoviliza la suspensión magnética contra los topes internos. Guárdalo en un maletín rígido con espuma EVA ajustada, retira las pilas alcalinas si no lo usarás en semanas y nunca lo dejes suelto en el suelo de la furgoneta.",
+  "sections": [
+    {
+      "id": "como-funciona-pendulo-y-por-que-se-descalibra",
+      "heading": "Qué ocurre dentro del nivel láser cuando viaja sin bloqueo",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de los niveles láser de líneas cruzadas y 360° utilizan un sistema de autonivelación mecánica por péndulo suspendido sobre rodamientos de baja fricción y amortiguado por imanes. Cuando el equipo está encendido o desbloqueado, ese péndulo oscila libremente para buscar la vertical por gravedad, exactamente igual que una plomada de precisión.",
+        "Si coges el láser de la estantería o lo metes en la furgoneta con el interruptor en posición de encendido o en modo manual sin bloquear el mecanismo, cada bache, frenazo o escalón hace que el conjunto óptico golpee violentamente contra las paredes internas de la carcasa. Un par de viajes así bastan para doblar ligeramente el soporte del diodo o descentrar los rodamientos, provocando desvíos de 3 a 5 milímetros cada 10 metros que arruinan cualquier alicatado o tabique de pladur."
+      ],
+      "bullets": [
+        "El bloqueo físico (posición OFF/candado cerrado) presiona una leva mecánica que sujeta el péndulo.",
+        "Algunos niveles permiten proyectar líneas inclinadas bloqueando el péndulo: asegúrate de que realmente esté inmovilizado antes de guardarlo.",
+        "Los niveles rotativos con servomotores electrónicos también sufren si reciben impactos secos sin su maletín acolchado."
+      ]
+    },
+    {
+      "id": "reglas-maletin-espuma-y-humedad",
+      "heading": "Maletines rígidos, espuma EVA y control de la condensación",
+      "level": 2,
+      "paragraphs": [
+        "Las fundas blandas de nailon que incluyen los niveles básicos protegen del polvo superficial, pero no absorben un golpe lateral si cae encima un martillo o una caja de tornillos. Para uso profesional diario en obra, resulta imprescindible usar un maletín rígido (como los sistemas L-BOXX, TSTAK o cajas estancas con espuma EVA precortada) donde el cuerpo del láser quede encajado sin holguras.",
+        "La humedad es el enemigo silencioso de las lentes y los circuitos. Cuando sacas el láser de una furgoneta fría a primera hora de la mañana y entras en una obra húmeda con yeso fresco o calefacción, se produce condensación interna en los cristales emisores. Guardar dos o tres sobres pequeños de gel de sílice dentro del maletín absorbe esa humedad residual y evita hongos o empañamientos en los prismas cónicos."
+      ],
+      "callout": {
+        "label": "Dato técnico de obra",
+        "text": "Si tu nivel láser se moja bajo lluvia ligera, sécalo con un paño limpio y déjalo abierto en un lugar seco durante 12 horas antes de cerrar el maletín hermético. Encerrar humedad dentro acelera la corrosión de los contactos."
+      }
+    },
+    {
+      "id": "baterias-furgoneta-y-transporte-en-avion",
+      "heading": "Cuidado de baterías Li-Ion, temperaturas extremas y viajes en avión",
+      "level": 2,
+      "paragraphs": [
+        "Dejar el maletín del láser en el salpicadero de la furgoneta en agosto o bajo heladas nocturnas en invierno degrada rápidamente las celdas de litio y puede dilatar los adhesivos que sujetan las lentes internas. Lo ideal es mantener la herramienta por encima de -10 °C y por debajo de 45 °C durante el almacenamiento.",
+        "Si utilizas niveles alimentados por pilas AA alcalinas y vas a guardar el equipo más de un mes, extrae las pilas sin falta: una pila sulfatada dentro del compartimento puede inutilizar la placa base. En viajes en avión, las baterías de ion-litio sueltas o instaladas en el láser deben viajar siempre en el equipaje de mano en cabina (nunca facturadas en bodega) y con los bornes protegidos frente a cortocircuitos."
+      ],
+      "table": {
+        "caption": "Lista de verificación rápida antes y después de transportar tu láser",
+        "headers": [
+          "Situación",
+          "Acción obligatoria",
+          "Qué evitar siempre"
+        ],
+        "rows": [
+          [
+            "Fin de jornada en obra",
+            "Bloquear péndulo y limpiar ventanas con aire o gamuza",
+            "Pasar un trapo seco con polvo abrasivo sobre los cristales"
+          ],
+          [
+            "Trayecto en furgoneta",
+            "Maletín rígido sujeto o en estantería con espuma EVA",
+            "Llevarlo en la bolsa de tela junto a herramientas pesadas"
+          ],
+          [
+            "Almacenamiento > 30 días",
+            "Retirar pilas AA; dejar Li-Ion al 50% de carga + gel sílice",
+            "Guardar batería de litio al 0% o al 100% en lugar húmedo"
+          ],
+          [
+            "Vuelo comercial",
+            "Llevar baterías Li-Ion en cabina (máx. 100 Wh) en funda ignífuga",
+            "Facturar baterías de litio sueltas en la maleta de bodega"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-rapida-calibracion-despues-de-golpe",
+      "heading": "Cómo comprobar en 2 minutos si un golpe lo ha descalibrado",
+      "level": 2,
+      "paragraphs": [
+        "Si el nivel se cae del trípode o sufre un golpe fuerte en el maletín, no confíes ciegamente en su luz verde o roja aunque siga encendiendo. Haz la prueba de comprobación en un pasillo o habitación de al menos 5 metros entre dos paredes paralelas: coloca el láser a medio metro de la pared A, marca el centro del haz horizontal en A y en la pared opuesta B.",
+        "Después, traslada el nivel a medio metro de la pared B, ajusta su altura para que el haz vuelva a coincidir con la marca de B y proyecta hacia la pared A. Si la nueva línea en A se separa de tu marca original más del doble de la tolerancia del fabricante (por ejemplo, más de 3 o 4 mm en total a 5 metros), el péndulo se ha descalibrado y requiere ajuste en servicio técnico."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Protección Profesional L-BOXX",
+      "bestFor": "Instaladores que transportan el láser a diario entre obras en furgoneta",
+      "rangeSpec": "30 m (120 m con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3 planos 360° Láser Verde",
+      "powerSpec": "Batería Bosch 12V Li-Ion / 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Sistema CAL Guard de aviso de golpes",
+        "Maletín L-BOXX apilable con bandeja",
+        "Protección IP54"
+      ],
+      "pros": [
+        "El sistema CAL Guard registra impactos y temperaturas fuera de rango mediante app",
+        "Bandeja L-BOXX que inmoviliza el equipo y accesorios sin golpes",
+        "Cuerpo recubierto de goma gruesa resistente a rozaduras"
+      ],
+      "cons": [
+        "Precio elevado frente a modelos semiprofesionales",
+        "Las baterías 12V ocupan algo más de espacio en el maletín"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG destaca precisamente por cuidar su calibración en el día a día de obra. Además de venir con un robusto sistema L-BOXX compatible con estanterías de furgoneta, integra la tecnología CAL Guard: unos sensores internos detectan si el equipo ha sufrido una caída o exposición térmica severa mientras estaba apagado y te avisan mediante un LED rojo y la app móvil antes de que empieces a replantear tabiques con un péndulo tocado.",
+      "queryES": "Bosch GLL 3-80 CG L-BOXX",
+      "queryUS": "Bosch GLL3-330CG laser level"
+    },
+    {
+      "name": "Huepar S04CG",
+      "badge": "Maletín Rígido Completo",
+      "bestFor": "Autónomos que buscan nivel 4D con maletín de espuma de serie",
+      "rangeSpec": "20–40 m (60 m con receptor)",
+      "precisionSpec": "±2 mm a 10 m",
+      "beamSpec": "4 planos 360° (16 líneas verdes)",
+      "powerSpec": "Batería Li-Ion 7.4V + 4× AA",
+      "priceRange": "190–240 €/$",
+      "keySpecs": [
+        "Maletín rígido con espuma precortada incluido",
+        "Bloqueo mecánico firme del péndulo",
+        "Ventanas láser reemplazables"
+      ],
+      "pros": [
+        "Incluye maletín duro bien compartimentado para soporte magnético y base elevadora",
+        "Interruptor de bloqueo claro que fija el péndulo con firmeza",
+        "Repuestos de cristales protectores económicos en caso de golpe"
+      ],
+      "cons": [
+        "El maletín ocupa bastante espacio comparado con un nivel 2D",
+        "No cuenta con sensor electrónico de historial de impactos"
+      ],
+      "analysis": "A diferencia de otros niveles económicos que llegan en bolsas de tela vulnerables, el Huepar S04CG se entrega de serie en un maletín rígido con espuma de alta densidad moldeada a medida para el cuerpo del láser, la batería, el soporte magnético y la plataforma elevadora. Su interruptor lateral de bloqueo inmoviliza los cuatro prismas cónicos con claridad para viajar seguro en el maletero.",
+      "queryES": "Huepar S04CG nivel laser 4D",
+      "queryUS": "Huepar S04CG 4D laser level"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se descalibra un nivel láser si lo uso con el péndulo bloqueado para hacer diagonales?",
+      "answer": "No, usar el modo manual (péndulo bloqueado) para proyectar líneas inclinadas en escaleras o barandillas está previsto por el fabricante. Justamente porque el péndulo queda sujeto por el tope mecánico, no sufre vibraciones dañinas en esa posición."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene revisar la calibración de un nivel láser?",
+      "answer": "Para uso profesional intenso en obra, conviene hacer la prueba rápida de comprobación entre dos paredes una vez cada tres meses y siempre inmediatamente después de cualquier caída o golpe fuerte."
+    },
+    {
+      "question": "¿Puedo calibrar yo mismo un nivel láser descalibrado?",
+      "answer": "No es recomendable abrir la carcasa salvo que tengas experiencia y banco óptico: mover los tornillos de ajuste sin precisión suele empeorar el desvío en el eje perpendicular y anula la garantía oficial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

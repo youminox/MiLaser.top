@@ -1,0 +1,230 @@
+{
+  "id": 177,
+  "slug": "leica-dst-360-adaptador-p2p-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Leica DST 360: Análisis del Adaptador P2P para DISTO X3 y X4",
+  "metaDescription": "Cómo funciona el cabezal metálico Leica DST 360 + trípode TRI 120 para medir distancias entre dos puntos inaccesibles desde una sola posición.",
+  "primaryKeyword": "leica dst 360 adaptador p2p",
+  "secondaryKeywords": [
+    "leica dst 360 adaptador p2p amazon",
+    "leica dst 360 adaptador p2p precio",
+    "leica dst 360 adaptador p2p comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en leica dst 360 adaptador p2p con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DST 360",
+    "Leica DISTO X4",
+    "Leica DISTO X3"
+  ],
+  "laserSpecBadge": {
+    "category": "Adaptador P2P 3D de Precisión",
+    "range": "Según DISTO (hasta 150 m)",
+    "precision": "±2 mm a 2 m / ±5 mm a 5 m / ±10 mm a 10 m",
+    "beamType": "Cabezal electrónico X/Y + Rotación 360°",
+    "powerSource": "Alimentado por el propio DISTO X3/X4"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Leica DST 360 es un adaptador metálico inteligente que convierte los medidores Leica DISTO X3 y DISTO X4 en estaciones de medición Punto a Punto (P2P). Al encajar el distanciómetro en su cuna electrónica y montarlo sobre el trípode TRI 120, permite medir la distancia real entre dos puntos cualesquiera en el espacio —como el ancho de un tejado, una ventana alta o una viga inclinada— sin moverse del sitio.",
+  "comparisonTable": {
+    "caption": "Ecosistema P2P Leica: adaptador DST 360 y los dos medidores compatibles",
+    "headers": [
+      "Componente / Modelo",
+      "Función en el sistema P2P",
+      "Alcance / Precisión",
+      "Visor / Puntería",
+      "Protección"
+    ],
+    "rows": [
+      [
+        "Leica DST 360 (+ TRI 120)",
+        "Cabezal rotatorio con sensores de ángulo horizontal y vertical",
+        "Rotación 360° / ±10 mm a 10 m (P2P)",
+        "Ajuste fino X/Y con ruedecillas",
+        "Chasis metálico IP65"
+      ],
+      [
+        "Leica DISTO X4",
+        "Medidor exterior con cámara + cálculo P2P",
+        "150 m / ±1,0 mm",
+        "Visor digital cámara 4×",
+        "IP65 (caídas 2 m)"
+      ],
+      [
+        "Leica DISTO X3",
+        "Medidor interior robusto + cálculo P2P",
+        "150 m / ±1,0 mm",
+        "Punto láser rojo directo",
+        "IP65 (caídas 2 m)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DST 360",
+      "badge": "Adaptador P2P Oficial",
+      "bestFor": "Arquitectos, instaladores de cubiertas, fachadas, toldos y cocinas complejas que necesitan mediciones 3D sin escalera",
+      "rangeSpec": "Rotación 360° / Inclinación -64° a +90°",
+      "precisionSpec": "P2P: ±10 mm a 10 m",
+      "beamSpec": "Interfaz electrónica Smart Base",
+      "powerSpec": "Sin pilas extra (toma energía del DISTO)",
+      "priceRange": "460–540 €/$ (pack con TRI 120 y maletín)",
+      "keySpecs": [
+        "Medición Punto a Punto (P2P)",
+        "Ajuste fino micrométrico X/Y",
+        "Incluye trípode TRI 120 y maletín",
+        "Exportación CAD/DXF vía app"
+      ],
+      "pros": [
+        "Mide distancias horizontales, verticales e inclinadas entre dos puntos lejanos desde un solo estacionamiento",
+        "Construcción íntegramente metálica con ajuste fino suave para apuntar con exactitud milimétrica",
+        "No requiere baterías propias ni emparejamiento Bluetooth: se conecta por pines físicos al DISTO"
+      ],
+      "cons": [
+        "Compatible exclusivamente con Leica DISTO X3 y DISTO X4 (no sirve para D2, D510 ni X6)",
+        "Inversión elevada si ya sumas el precio del medidor"
+      ],
+      "analysis": "Un medidor láser tradicional solo sabe medir desde su propia base hasta un punto. Incluso la función Pitágoras clásica falla en cuanto la fachada está inclinada o los dos puntos no forman un plano perpendicular perfecto respecto a ti. El Leica DST 360 elimina esa limitación geométrica añadiendo dos encoders angulares de alta resolución (horizontal 360° y vertical) dentro de un cabezal metálico con ajuste fino en ambos ejes. Al acoplar un DISTO X3 o X4 en el soporte, el medidor reconoce automáticamente el adaptador por sus pines de contacto y desbloquea los modos P2P, áreas inclinadas P2L y exportación de nubes de puntos básicas a DXF mediante la app DISTO Plan. El pack oficial suele incluir el trípode compacto Leica TRI 120 y un maletín rígido donde caben el trípode, el cabezal y el propio medidor.",
+      "queryES": "Leica DST 360 Adaptador P2P",
+      "queryUS": "Leica Geosystems DST 360 Adapter TRI 120"
+    },
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Pareja Perfecta Exterior",
+      "bestFor": "Mediciones P2P al aire libre, cubiertas, fachadas y naves a pleno sol",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo + Visor cámara 4×",
+      "powerSpec": "2× AA",
+      "priceRange": "450–520 €/$",
+      "keySpecs": [
+        "Cámara digital Pointfinder 4×",
+        "Alcance 150 m",
+        "IP65",
+        "Bluetooth Smart"
+      ],
+      "pros": [
+        "Imprescindible para P2P en exteriores porque ves el objetivo en la pantalla aunque no veas el punto rojo",
+        "Precisión base de ±1,0 mm hasta 150 metros",
+        "Resistente a caídas de 2 metros y lavado bajo el grifo (IP65)"
+      ],
+      "cons": [
+        "Precio del conjunto X4 + DST 360 cercano a los 950–1.000 €"
+      ],
+      "analysis": "Si compras el adaptador DST 360 para medir fachadas, aleros o tejados desde la calle, el Leica DISTO X4 es prácticamente obligatorio frente al X3. ¿La razón? A 30 metros bajo luz solar diurna es imposible distinguir el punto rojo a simple vista; con la cámara digital de 4 aumentos y retícula en pantalla del X4 apuntas con precisión quirúrgica usando las ruedas finas del DST 360.",
+      "queryES": "Leica DISTO X4 Medidor Laser",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO X3",
+      "badge": "Opción Interior P2P",
+      "bestFor": "Levantamiento de interiores complejos, escaleras, techos altos y carpintería",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AA",
+      "priceRange": "320–380 €/$",
+      "keySpecs": [
+        "Compatible DST 360",
+        "IP65",
+        "Pantalla rotatoria",
+        "Bluetooth Smart"
+      ],
+      "pros": [
+        "Misma precisión (±1,0 mm) y alcance (150 m) que el X4 a un precio más contenido",
+        "Desbloquea exactamente las mismas funciones P2P y Smart Room en el DST 360"
+      ],
+      "cons": [
+        "Sin visor con cámara: limitado a distancias donde el punto láser rojo sea visible"
+      ],
+      "analysis": "El Leica DISTO X3 comparte el mismo chasis IP65, sensor de inclinación 360° y conector inferior para el DST 360 que su hermano mayor X4, prescindiendo únicamente de la cámara digital. Para mediciones en el interior de naves, iglesias, huecos de escalera o viviendas diáfanas, el punto rojo se ve con claridad y permite ahorrar más de 120 euros en el equipo completo.",
+      "queryES": "Leica DISTO X3 Medidor Laser",
+      "queryUS": "Leica DISTO X3 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-medicion-p2p-como-funciona",
+      "heading": "¿Qué es la tecnología Punto a Punto (P2P) y qué problemas resuelve?",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que necesitas medir la longitud exacta de una cumbrera de tejado a 18 metros de altura, la anchura de un ventanal en una segunda planta sin andamio, o la superficie de una pared trapezoidal abuhardillada. Con un distanciómetro normal tendrías que subirte a una plataforma elevadora para apoyar el medidor en uno de los extremos.",
+        "Con el sistema Leica DST 360 colocas el trípode en un punto cómodo del suelo. Disparas al Punto 1 (por ejemplo, la esquina izquierda del alero) y luego giras suavemente el cabezal con las ruedecillas de ajuste fino para disparar al Punto 2 (la esquina derecha). El sistema conoce la distancia a cada punto y los ángulos exactos horizontal y vertical que ha girado entre ambos disparos, resolviendo el triángulo en 3D al instante."
+      ],
+      "bullets": [
+        "Distancia P2P directa: distancia real entre dos puntos cualesquiera (horizontal, vertical o diagonal).",
+        "Área P2P (P2A): midiendo tres o más vértices de una fachada o cubierta inclinada, calcula los m² reales sin estar frente a ella.",
+        "Nivelación inteligente: permite comprobar desniveles entre puntos distantes sin usar un nivel óptico."
+      ]
+    },
+    {
+      "id": "precision-real-y-uso-tripode-tri-120",
+      "heading": "Precisión real a 2, 5 y 10 metros y papel del trípode TRI 120",
+      "level": 2,
+      "paragraphs": [
+        "En las mediciones P2P la precisión depende tanto del error lineal del láser (±1,0 mm) como de la precisión angular del cabezal metálico. Según las especificaciones oficiales de Leica Geosystems, la tolerancia típica del conjunto DST 360 es de ±2 mm cuando el objetivo está a 2 metros, ±5 mm a 5 metros y ±10 mm a 10 metros de distancia.",
+        "Para mantener esa tolerancia es fundamental que el trípode no ceda ni un milímetro entre el primer y el segundo disparo. Por eso el kit incluye el Leica TRI 120, un trípode de aluminio compacto y muy rígido con patas extensibles y nivel de burbuja integrado. Cualquier movimiento accidental de una pata del trípode invalida el origen de coordenadas y obliga a repetir la serie."
+      ],
+      "callout": {
+        "label": "Consejo de campo",
+        "text": "En exteriores con viento o sobre suelos de grava, no extiendas la columna central del trípode al máximo; mantenla recogida para minimizar vibraciones al girar las ruedecillas de ajuste fino."
+      }
+    },
+    {
+      "id": "integracion-con-disto-plan-y-cad",
+      "heading": "Flujo de trabajo con la app Leica DISTO Plan y exportación a CAD",
+      "level": 2,
+      "paragraphs": [
+        "Donde el DST 360 brilla especialmente es al trabajar conectado por Bluetooth con la aplicación Leica DISTO Plan en tablet o móvil. En lugar de apuntar cifras sueltas en un cuaderno, puedes usar el modo 'Medición de Fachada' o 'Planta 3D': cada disparo que realizas con el DST 360 dibuja un vértice real en el plano digital.",
+        "Al finalizar el levantamiento de una habitación compleja o una cubierta, la app exporta directamente el resultado en formatos DXF o DWG listos para abrir en AutoCAD, Revit o programas de carpintería metálica, ahorrando horas de delineación en oficina."
+      ]
+    },
+    {
+      "id": "calibracion-y-cuidado-de-pines",
+      "heading": "Mantenimiento de los contactos electrónicos y calibración angular",
+      "level": 2,
+      "paragraphs": [
+        "Dado que la comunicación entre el DISTO X3/X4 y el cabezal DST 360 se realiza mediante pines metálicos expuestos en la base, conviene mantenerlos limpios de polvo de yeso o humedad con un paño seco antes de acoplar el medidor.",
+        "Si el equipo ha sufrido un golpe fuerte en el maletín, puedes verificar la calibración del cabezal midiendo una barra o hueco de longitud conocida desde dos ángulos distintos; en caso de deriva, la propia app DISTO Plan y el menú del dispositivo permiten recalibrar el punto cero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Merece la pena el Leica DST 360 frente a una estación total?",
+    "paragraphs": [
+      "Una estación total robotizada de topografía cuesta entre 6.000 y 15.000 euros y requiere formación topográfica específica. El conjunto Leica DISTO X4 + DST 360 ronda los 950–1.050 euros en total, cabe en un maletín de mano de menos de 2 kilos y se domina en quince minutos.",
+      "Si te dedicas a medir carpintería de aluminio exterior, toldos, pérgolas, cubiertas, rehabilitaciones de fachadas o reformas integrales donde una tolerancia de ±5 a 10 mm a 10 metros es perfectamente asumible, el DST 360 se amortiza en muy pocos presupuestos al evitar alquileres de elevadores y errores de replanteo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el Leica DST 360 con el DISTO D2 o el DISTO D510?",
+      "answer": "No. El adaptador DST 360 tiene pines de comunicación electrónica específicos que solo existen en los modelos Leica DISTO X3 y Leica DISTO X4."
+    },
+    {
+      "question": "¿Necesita pilas independientes el cabezal DST 360?",
+      "answer": "No, toma la alimentación eléctrica directamente desde el medidor DISTO X3 o X4 a través de la base de contacto."
+    },
+    {
+      "question": "¿Qué incluye el paquete estándar del Leica DST 360?",
+      "answer": "Habitualmente se vende como juego completo que incluye el adaptador metálico DST 360, el trípode compacto Leica TRI 120 y un maletín rígido de transporte con hueco específico para el DISTO X3/X4."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

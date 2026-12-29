@@ -1,0 +1,190 @@
+{
+  "id": 208,
+  "slug": "como-trasladar-niveles-entre-habitaciones-pasillos-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Trasladar Niveles entre Habitaciones sin Acumular Error",
+  "metaDescription": "Posiciona el láser 360° en el umbral de puertas y pasillos para compartir la misma cota maestra en toda la vivienda de una vez.",
+  "primaryKeyword": "como pasar nivel de una habitacion a otra con laser",
+  "secondaryKeywords": [
+    "como pasar nivel de una habitacion a otra con laser guia",
+    "como pasar nivel de una habitacion a otra con laser trucos obra",
+    "como pasar nivel de una habitacion a otra con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como pasar nivel de una habitacion a otra con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "DeWalt DCE089D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Replanteo 360°",
+    "range": "25 – 35 m diámetro",
+    "precision": "±2,0 a ±3,0 mm / 10 m",
+    "beamType": "Plano Horizontal 360° Verde",
+    "powerSource": "Batería Li-Ion 12V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para trasladar un nivel de una habitación a otra sin acumular error, coloca un nivel láser 360° en el pasillo o en el umbral de la puerta a 1,00 metro exacto del suelo (cota maestra) de modo que el plano horizontal atraviese varias estancias simultáneamente. Marca siempre desde esa única referencia fija en todas las paredes visibles antes de mover el trípode, y si debes cambiarlo de sitio, recalibra la nueva altura apoyándote sobre una marca maestra ya trazada.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Estándar de Replanteo 360°",
+      "bestFor": "Reformas integrales, soladores y montadores de falso techo en viviendas completas",
+      "rangeSpec": "30 m (120 m receptor)",
+      "precisionSpec": "±2,0 mm / 10 m",
+      "beamSpec": "3 planos 360° Verde",
+      "powerSpec": "Batería GBA 12V / 4× AA",
+      "priceRange": "440–520 €/$",
+      "keySpecs": [
+        "Precisión ±0,2 mm/m",
+        "CAL Guard anti-descalibración",
+        "Diodo verde alta nitidez",
+        "Bluetooth"
+      ],
+      "pros": [
+        "Su precisión de ±2 mm a 10 m reduce al mínimo la deriva al saltar de un extremo a otro del piso",
+        "Tres planos 360° permiten alinear suelos, techos y escuadras de pasillos a la vez"
+      ],
+      "cons": [
+        "Inversión elevada para uso esporádico de bricolaje",
+        "Los conos protectores proyectan ligeras sombras si se apoya muy pegado a una jamba"
+      ],
+      "analysis": "Al trasladar cotas a lo largo de un pasillo de 12 o 15 metros hacia dormitorios y baños, cada décima de milímetro por metro cuenta. El Bosch GLL 3-80 CG ofrece ±0,2 mm/m de tolerancia y aviso CAL Guard ante golpes, garantizando que el plano horizontal que entra por la puerta del baño coincida con el del salón sin sorpresas al colocar el rodapié o el pavimento continuo.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Connected Green-Beam Laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Robusto para Obra",
+      "bestFor": "Equipos de pladur y reformas que buscan batería 12V XR y carcasa blindada",
+      "rangeSpec": "30 m (50 m receptor)",
+      "precisionSpec": "±3,0 mm / 10 m",
+      "beamSpec": "3 planos 360° Verde",
+      "powerSpec": "Batería 12V XR 2.0Ah",
+      "priceRange": "380–450 €/$",
+      "keySpecs": [
+        "IP65",
+        "Rueda ajuste fino magnético",
+        "Modo pulso continuo",
+        "Batería 12V XR"
+      ],
+      "pros": [
+        "Carcasa engomada IP65 muy resistente a tropiezos en pasillos estrechos",
+        "Soporte magnético con ajuste fino muy práctico para igualar una marca maestra previa"
+      ],
+      "cons": [
+        "Ligeramente más pesado en trípodes ligeros",
+        "Precisión de ±3 mm/10 m frente a ±2 mm/10 m del Bosch"
+      ],
+      "analysis": "En obras con mucho tránsito por pasillos, un roce al trípode puede echar a perder el replanteo. El DeWalt DCE089D1G soporta golpes cotidianos gracias a su chasis IP65 y facilita reubicar el nivel en otra habitación gracias a la micro-elevación de su soporte magnético cuando necesitas empatar exactamente con una raya previa.",
+      "queryES": "DeWalt DCE089D1G nivel laser",
+      "queryUS": "DEWALT DW089LG 12V MAX 3x360 Green Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-acumula-error-al-mover-laser",
+      "heading": "Por qué se acumula error al pasar niveles habitación por habitación",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas un nivel láser de líneas cruzadas convencional en el centro del salón, marcas las paredes, luego recoges el trípode, lo llevas al dormitorio y tratas de igualar la altura midiendo con un flexómetro desde el suelo, estás sumando dos errores graves: las irregularidades propias del forjado o solera sin nivelar y el error de lectura manual al posicionar el nuevo plano.",
+        "Incluso si empatas el nuevo disparo sobre una marca anterior, hacerlo en cuatro estancias seguidas multiplica la tolerancia del instrumento (por ejemplo, ±3 mm cada 10 metros) y añade el grosor del trazo de lápiz en cada salto. El resultado se nota al final de la obra cuando los suelos laminados o los techos continuos muestran escalones en los pasos de puerta."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para trasladar cotas en una vivienda de 90 m²",
+        "headers": [
+          "Método utilizado",
+          "Número de estaciones",
+          "Error típico acumulado",
+          "Fiabilidad recomendada"
+        ],
+        "rows": [
+          [
+            "Láser 360° en nudo de pasillo / distribuidor",
+            "1 o 2 estaciones",
+            "1 a 2 mm en todo el piso",
+            "Óptima (método profesional)"
+          ],
+          [
+            "Láser de cruz convencional + marcas en jambas",
+            "4 a 6 estaciones",
+            "4 a 8 mm acumulados",
+            "Media (requiere mucho cuidado)"
+          ],
+          [
+            "Medición desde el suelo existente en cada cuarto",
+            "1 por habitación",
+            "10 a 35 mm (desnivel de forjado)",
+            "Inaceptable para nivelación"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "posicion-estrategica-umbral-pasillo",
+      "heading": "Posición estratégica en pasillos y umbrales de puerta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir el trípode, recorre la vivienda con todas las puertas abiertas de par en par y busca el punto desde el cual tengas línea de visión directa hacia el mayor número de estancias posible. Normalmente ese punto es el distribuidor central, el cruce del pasillo con el salón o el propio umbral de una puerta.",
+        "Coloca el trípode con columna elevadora (o un soporte telescópico suelo-techo) a una altura cómoda de trabajo, habitualmente a +1,00 m sobre la cota de suelo terminado prevista, lo que en obra se conoce como 'metro de nivel' o cota maestra. Desde el pasillo, el plano horizontal de 360° entrará por los huecos de las puertas proyectando exactamente la misma línea en el baño, la cocina y los dormitorios sin mover el instrumento."
+      ],
+      "bullets": [
+        "Retira hojas de puerta o cálzalas completamente abiertas para no crear sombras innecesarias.",
+        "Usa una altura de +1,00 m o +1,20 m para evitar que pilas de materiales o caballetes corten el haz.",
+        "Marca siempre dos puntos por pared (cerca de cada esquina) para poder tirar línea con bota de trazar."
+      ]
+    },
+    {
+      "id": "como-reubicar-laser-sin-perder-cota",
+      "heading": "Cómo reubicar el láser cuando hay habitaciones ciegas sin perder la cota",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con giros en L o estancias sin visión directa desde el distribuidor, inevitablemente tendrás que mover el láser una segunda vez. Para hacerlo sin introducir errores, sigue una regla de oro: nunca midas desde el suelo para recolocar el trípode.",
+        "En su lugar, proyecta el haz desde la primera estación hasta un punto bien visible en la pared del fondo del pasillo o en la jamba de la última puerta que sí alcanza el láser, y traza una marca fina con lápiz afilado o coloca una tarjeta magnética de referencia. Lleva el láser a la segunda estación, enciende el plano horizontal y sube o baja la cremallera del trípode hasta que el centro exacto del haz vuelva a coincidir con esa marca maestra."
+      ],
+      "callout": {
+        "label": "Consejo de precisión",
+        "text": "Para centrar el haz en la marca maestra al cambiar de estación, gira el trípode o usa una plataforma de elevación micrométrica en lugar de aflojar las patas. Un milímetro arriba o abajo se ajusta mucho más rápido con manivela."
+      }
+    },
+    {
+      "id": "verificacion-cierre-circuito",
+      "heading": "Comprobación final de cierre antes de empezar a montar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando termines de trasladar la cota a todas las habitaciones en obras grandes (por ejemplo, dando la vuelta completa a un patio interior o pasillo circular), haz una prueba de cierre volviendo al primer tabique marcado. Si la diferencia entre la marca inicial y la línea de retorno es inferior a 2 o 3 milímetros, el replanteo es válido para solados, carpintería y techos continuos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura conviene marcar la línea maestra en una reforma integral?",
+      "answer": "La convención más práctica en obra es situar el plano a +1,00 m respecto a la cota de suelo terminado (CST). Así cualquier gremio (fontanero, electricista, pladurista) puede calcular rápido la altura de cajas, desagües o techos sumando o restando desde el metro."
+    },
+    {
+      "question": "¿Sirve un nivel láser de líneas cruzadas normal para pasar niveles entre habitaciones?",
+      "answer": "Sirve, pero resulta mucho más lento y propenso a errores porque solo proyecta hacia delante (~110°). Cada vez que giras el cuerpo del láser para apuntar a otra puerta debes asegurarte de que la altura de giro no cambia y de que no golpeas el trípode."
+    },
+    {
+      "question": "¿Qué hago si el haz llega muy ancho a la habitación más lejana?",
+      "answer": "A 15 o 20 metros la línea láser puede medir 3 o 4 mm de grosor. Marca siempre justo en el centro geométrico del haz (la parte más intensa de la línea) o utiliza un receptor láser con lectura milimétrica para fijar la cota."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones"
+  ]
+}

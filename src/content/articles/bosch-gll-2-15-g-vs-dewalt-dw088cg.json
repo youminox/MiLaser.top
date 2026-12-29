@@ -1,0 +1,164 @@
+{
+  "id": 303,
+  "slug": "bosch-gll-2-15-g-vs-dewalt-dw088cg",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Bosch GLL 2-15 G vs DeWalt DW088CG: Duelo Cruz Verde",
+  "metaDescription": "Comparativa de los dos niveles láser de líneas cruzadas verdes más profesionales: visibilidad, modo pulso exterior, soporte y resistencia.",
+  "primaryKeyword": "bosch gll 2-15 g vs dewalt dw088cg",
+  "secondaryKeywords": [
+    "bosch gll 2-15 g vs dewalt dw088cg amazon",
+    "bosch gll 2-15 g vs dewalt dw088cg precio",
+    "bosch gll 2-15 g vs dewalt dw088cg comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en bosch gll 2-15 g vs dewalt dw088cg con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "DeWalt DW088CG-XJ"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa Cruz Verde",
+    "range": "15 m (Bosch) vs 30 m (DeWalt)",
+    "precision": "±0,3 mm/m en ambos",
+    "beamType": "Láser Verde 500–540 nm",
+    "powerSource": "4× AA (Bosch) / 3× AA (DeWalt)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GLL 2-15 G y el DeWalt DW088CG comparten una precisión idéntica de ±0,3 mm/m, pero se diferencian en alcance, resistencia y uso exterior: el DeWalt DW088CG gana en alcance visual (hasta 30 m frente a 15 m del Bosch), incorpora modo pulso para receptor exterior hasta 50 m y soporta caídas de 2 m con protección IP65; el Bosch GLL 2-15 G es más compacto, suele costar menos e incluye el práctico soporte LB 10 con imanes muy potentes para interiores.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Bosch Professional GLL 2-15 G frente a DeWalt DW088CG",
+    "headers": ["Especificación", "Bosch Professional GLL 2-15 G", "DeWalt DW088CG-XJ"],
+    "rows": [
+      ["Alcance visual interior", "15 m", "30 m (20–30 m reales según luz)"],
+      ["Modo pulso / Receptor exterior", "No (solo uso visual interior)", "Sí (hasta 50 m con detector DE0892G)"],
+      ["Precisión de nivelación", "±0,3 mm/m", "±0,3 mm/m"],
+      ["Protección polvo y agua", "IP64", "IP65 (resistente a caídas de 2 m)"],
+      ["Alimentación", "4× AA (1,5 V)", "3× AA (1,5 V)"],
+      ["Soporte incluido", "Soporte universal LB 10 + pinza DK 10 (según kit)", "Soporte magnético integrado + pinza pared/techo"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLL 2-15 G",
+      "badge": "Más Compacto y Económico",
+      "bestFor": "Reformas interiores, montaje de cocinas, alicatado de baños y carpintería en estancias medianas",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 500–540 nm (Cruz 1H + 1V)",
+      "powerSpec": "4× AA (hasta 6–8 h)",
+      "priceRange": "135–175 €/$",
+      "keySpecs": ["Protección IP64", "Soporte magnético LB 10", "Bloqueo de péndulo para pendientes"],
+      "pros": ["Muy ligero y compacto para trabajar en espacios reducidos", "Soporte LB 10 con imanes fuertes y manejo intuitivo de un solo botón", "Precio habitualmente más bajo que el DeWalt"],
+      "cons": ["Alcance limitado a 15 m", "Sin modo pulso: no es compatible con receptores exteriores"],
+      "analysis": "El Bosch Professional GLL 2-15 G es la puerta de entrada profesional de Bosch al láser verde de líneas cruzadas. Su diseño ha sido simplificado al máximo: un interruptor deslizante lateral bloquea y desbloquea el péndulo (permitiendo proyectar líneas inclinadas para barandillas o escaleras) y un único botón superior alterna entre línea horizontal, vertical o cruz completa. Aunque su alcance oficial se sitúa en 15 metros y carece de modo pulso para trabajar con detector en exteriores, en habitaciones, cocinas y baños ofrece una línea verde muy nítida, fina y estable. El soporte magnético LB 10 que suele acompañar al kit se fija con gran firmeza sobre perfilería metálica y cuenta con orificios para colgar de un tornillo.",
+      "queryES": "Bosch Professional GLL 2-15 G",
+      "queryUS": "Bosch GLL 2-15 G Green Cross Line Laser"
+    },
+    {
+      "name": "DeWalt DW088CG-XJ",
+      "badge": "Ganador en Obra Bruta",
+      "bestFor": "Instaladores de pladur, naves industriales, fachadas puntuales y obra exigente",
+      "rangeSpec": "30 m (50 m con detector DE0892G)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 515 nm (Cruz 1H + 1V)",
+      "powerSpec": "3× AA (hasta 12–16 h)",
+      "priceRange": "185–235 €/$",
+      "keySpecs": ["Modo pulso integrado", "Carcasa sobremoldeada IP65", "Resistencia a caídas de 2 m"],
+      "pros": ["Duplica el alcance visual del Bosch (hasta 30 m)", "Compatible con detector láser DE0892G para exteriores", "Construcción IP65 sumamente robusta con goma gruesa anti-impactos"],
+      "cons": ["Soporte magnético fijo algo menos versátil que el LB 10 desmontable", "Precio entre un 25 % y 35 % superior al Bosch"],
+      "analysis": "El DeWalt DW088CG-XJ (versión europea del clásico DW088LG/CG) juega en la liga de la resistencia extrema y el mayor alcance. Su carcasa recubierta de elastómero amarillo y negro está certificada con IP65 y probada frente a caídas de hasta 2 metros sobre hormigón, algo que se agradece en obras con andamios y paso constante de operarios. A nivel óptico, proyecta un haz verde más potente capaz de llegar a 25-30 metros en interior, e incorpora el modo pulso necesario para acoplar el receptor DeWalt DE0892G y estirar el trabajo hasta 50 metros en terrazas o patios soleados. Su soporte magnético integrado en la parte trasera pivota 180° y encaja directamente en canales metálicos.",
+      "queryES": "DeWalt DW088CG-XJ",
+      "queryUS": "DeWalt DW088CG Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alcance-y-visibilidad-15m-vs-30m",
+      "heading": "Alcance y visibilidad real: 15 m frente a 30 m en obra",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, ambos equipos utilizan diodos verdes en la banda de 510–540 nm y comparten la misma precisión de ±0,3 mm/m (±3 mm cada 10 metros). Sin embargo, en el momento en que sales de un baño o una cocina y entras en un local comercial diáfano o una nave, la diferencia de potencia óptica se nota.",
+        "El Bosch GLL 2-15 G rinde de maravilla hasta los 12-15 metros. A partir de esa distancia, especialmente si entra luz solar por un ventanal, el trazo empieza a perder contraste. El DeWalt DW088CG mantiene una línea legible hasta los 25-30 metros en interiores estándar.",
+        "Además, el DeWalt incluye modo pulso electrónico. Si alguna vez tienes que sacar un nivel en un jardín, una terraza o una fachada con sol, el Bosch no sirve porque no puede comunicarse con un receptor; el DeWalt, en cambio, funciona con el detector DE0892G hasta los 50 metros."
+      ],
+      "bullets": [
+        "Para pisos, cocinas y baños (< 12 m): ambos se ven con claridad excelente.",
+        "Para locales comerciales, naves y exteriores puntuales: clara ventaja del DeWalt DW088CG."
+      ]
+    },
+    {
+      "id": "resistencia-ip64-vs-ip65-y-ergonomia",
+      "heading": "Construcción, resistencia a golpes (IP64 vs IP65) y ergonomía",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de estos dos niveles es un juguete de plástico frágil, pero sus filosofías de diseño son distintas. El Bosch GLL 2-15 G apuesta por un cuerpo muy compacto (apenas 0,57 kg) con certificación IP64 (protegido contra polvo y salpicaduras de agua). Cabe en cualquier caja de mano y es comodísimo para llevar en una bolsa ligera de montador.",
+        "El DeWalt DW088CG sube el listón a IP65 (chorros de agua a baja presión y estanqueidad total al polvo fino de yeso o cemento) y envuelve todo el chasis en una armadura de goma gruesa certificada para resistir caídas de 2 metros. Si trabajas en obra nueva con cuadrillas de albañiles o fontaneros alrededor, ese extra de blindaje prolonga la vida útil del péndulo."
+      ],
+      "callout": {
+        "label": "Detalle sobre las pilas",
+        "text": "Curiosamente, aunque el DeWalt es más potente, funciona con solo 3 pilas AA frente a las 4 pilas AA del Bosch GLL 2-15 G, y ofrece una gestión energética muy eficiente gracias a sus botones independientes para la línea horizontal y vertical."
+      }
+    },
+    {
+      "id": "soportes-magneticos-lb10-vs-soporte-integrado",
+      "heading": "Soportes magnéticos y fijación en perfiles de pladur",
+      "level": 2,
+      "paragraphs": [
+        "En el día a día, un buen soporte vale tanto como el propio láser. El Bosch GLL 2-15 G suele venderse con el soporte universal LB 10 (y en algunos kits con la pinza de techo DK 10). El LB 10 es independiente del nivel, se acopla mediante rosca de 1/4\" y tiene dos imanes de neodimio muy potentes con pies de goma que evitan que resbale por montantes verticales.",
+        "El DeWalt DW088CG lleva el soporte magnético integrado directamente en la parte trasera de la carcasa mediante un brazo articulado. La ventaja es que nunca te lo dejas olvidado en casa y tiene roscas de 1/4\" y 5/8\" en la base; la desventaja es que hace el conjunto ligeramente más voluminoso cuando quieres colocar el nivel pegado al suelo o en una repisa estrecha."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-perfil",
+      "heading": "Veredicto final: cuál elegir entre Bosch GLL 2-15 G y DeWalt DW088CG",
+      "level": 2,
+      "paragraphs": [
+        "Ambos son compras seguras dentro de la gama profesional de líneas cruzadas verdes, pero se dirigen a perfiles distintos:",
+        "Elige el Bosch GLL 2-15 G si trabajas principalmente en reformas interiores de viviendas, montaje de muebles de cocina, alicatado de baños o carpintería, y valoras un tamaño compacto, un soporte modular excelente y un precio más ajustado.",
+        "Elige el DeWalt DW088CG-XJ si trabajas en estancias de más de 15 metros, necesitas usar receptor en exteriores de forma ocasional o buscas la máxima resistencia IP65 frente a golpes y caídas en obra bruta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en Amazon antes de elegir tu kit",
+    "paragraphs": [
+      "Tanto en Bosch como en DeWalt existen distintas variantes de paquete en Amazon. En el Bosch GLL 2-15 G, comprueba si el anuncio incluye el soporte LB 10 y la pinza DK 10 en maletín L-BOXX o bolsa textil, ya que la versión básica sin soporte pierde mucha versatilidad en obra.",
+      "En el DeWalt DW088CG-XJ, confirma que incluye su maletín rígido TSTAK/estuche de transporte y el adaptador de pinza para techos, y ten en cuenta que el detector exterior DE0892G se adquiere por separado si lo necesitas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de los dos niveles láser tiene mejor precisión?",
+      "answer": "Empate técnico: tanto el Bosch GLL 2-15 G como el DeWalt DW088CG ofrecen una precisión de ±0,3 mm/m (±3 mm a 10 metros)."
+    },
+    {
+      "question": "¿Se puede usar el Bosch GLL 2-15 G con el receptor Bosch LR 7?",
+      "answer": "No. El Bosch GLL 2-15 G no dispone de modo pulso, por lo que no es compatible con receptores electrónicos como el LR 7. Si necesitas modo pulso en Bosch verde, debes dar el salto al GLL 2-20 G o al GLL 3-80 CG."
+    },
+    {
+      "question": "¿Los dos permiten bloquear el péndulo para hacer líneas inclinadas?",
+      "answer": "Sí. Tanto el Bosch GLL 2-15 G como el DeWalt DW088CG permiten proyectar líneas en diagonal con el péndulo bloqueado para instalar barandillas, rampas o escaleras."
+    },
+    {
+      "question": "¿Tienen rosca para trípode fotográfico estándar?",
+      "answer": "Sí, ambos cuentan con rosca estándar de 1/4\" en la base para cualquier trípode ligero, y el soporte del DeWalt añade además rosca de 5/8\" para trípodes de obra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "diferencia-laser-verde-vs-laser-rojo-visibilidad",
+    "como-usar-nivel-laser-autonivelante-desde-cero"
+  ]
+}

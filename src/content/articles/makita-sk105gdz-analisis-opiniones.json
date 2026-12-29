@@ -1,0 +1,239 @@
+{
+  "id": 131,
+  "slug": "makita-sk105gdz-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Makita SK105GDZ: Análisis Nivel Láser Verde 12V CXT",
+  "metaDescription": "Review del Makita SK105GDZ compatible con baterías Makita CXT 12V max, protección XPT y visibilidad del haz verde en reformas y carpintería.",
+  "primaryKeyword": "makita sk105gdz analisis",
+  "secondaryKeywords": [
+    "makita sk105gdz analisis amazon",
+    "makita sk105gdz analisis precio",
+    "makita sk105gdz analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en makita sk105gdz analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Makita SK105GDZ",
+    "Makita SK106GDZ",
+    "DeWalt DCE088D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel láser de líneas cruzadas 12V CXT",
+    "range": "35 m (80 m con receptor LE00855702)",
+    "precision": "±3 mm a 10 m (±0,3 mm/m)",
+    "beamType": "Láser verde 525 nm (1H + 1V)",
+    "powerSource": "Batería Makita CXT 10.8V / 12V max Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Makita SK105GDZ es un nivel láser de cruz verde pensado para instaladores que ya trabajan en la plataforma CXT 12V max de Makita. Ofrece 35 metros de alcance visible, ±3 mm de precisión a 10 metros, protección XPT (IP54) y hasta 20 horas de autonomía con batería de 4.0 Ah. Su versión Z se vende sin batería ni cargador, lo que reduce el coste si ya dispones de acumuladores CXT.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Makita SK105GDZ frente a sus rivales directos de 12V",
+    "headers": [
+      "Modelo",
+      "Alcance (sin / con receptor)",
+      "Precisión a 10 m",
+      "Configuración de haz",
+      "Alimentación y Protección"
+    ],
+    "rows": [
+      [
+        "Makita SK105GDZ",
+        "35 m / 80 m",
+        "±3 mm",
+        "1 Horizontal + 1 Vertical (Verde)",
+        "CXT 12V max / IP54 XPT"
+      ],
+      [
+        "Makita SK106GDZ",
+        "35 m / 80 m",
+        "±3 mm",
+        "1H + 1V + 4 Puntos (Verde)",
+        "CXT 12V max / IP54 XPT"
+      ],
+      [
+        "DeWalt DCE088D1G",
+        "30 m / 50 m",
+        "±3 mm",
+        "1 Horizontal + 1 Vertical (Verde)",
+        "XR 10.8V–12V / IP65"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita SK105GDZ",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Carpinteros, electricistas y reformistas con ecosistema Makita CXT 12V",
+      "rangeSpec": "35 m (80 m receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser verde 525 nm (1H + 1V)",
+      "powerSpec": "Batería CXT 12V max (no incluida en versión Z)",
+      "priceRange": "240–295 €/$ (solo cuerpo)",
+      "keySpecs": [
+        "Tecnología XPT resistente a polvo y salpicaduras (IP54)",
+        "Doble modo de brillo (Eco / Normal)",
+        "Bloqueo de péndulo para pendientes manuales"
+      ],
+      "pros": [
+        "Hasta 20 horas continuas con batería CXT 4.0 Ah (BL1041B)",
+        "Compatible con alimentación USB mediante adaptador ADP05 / cable opcional según kit",
+        "Soporte magnético en L incluido con roscas 1/4\" y 5/8\""
+      ],
+      "cons": [
+        "La referencia GDZ viene sin batería ni cargador",
+        "No proyecta plano completo de 360° ni puntos de plomada"
+      ],
+      "analysis": "El Makita SK105GDZ destaca por aprovechar una plataforma de baterías real de herramienta eléctrica en lugar de depender de pilas alcalinas AA desechables. Su diodo verde de 525 nm ofrece un trazo nítido y estable hasta los 35 metros en interiores bien iluminados, con un ángulo de apertura amplio (180° en horizontal y 160° en vertical) que cubre paredes enteras desde poca distancia. La carcasa incorpora recubrimiento elastomérico grueso y sellado XPT contra polvo fino de yeso y salpicaduras de obra, manteniendo el péndulo protegido mediante un selector lateral de tres posiciones muy claro. Frente a alternativas de 360°, resulta más compacto y ligero sobre soportes magnéticos en perfiles de pladur, aunque su enfoque de líneas cruzadas clásicas lo orienta sobre todo a muebles de cocina, mecanismos eléctricos, carpintería y alicatado parcial.",
+      "queryES": "Makita SK105GDZ nivel laser",
+      "queryUS": "Makita SK105GDZ 12V CXT Green Cross Line Laser"
+    },
+    {
+      "name": "Makita SK106GDZ",
+      "badge": "Alternativa con Plomada",
+      "bestFor": "Montadores de tabiquería seca que necesitan trasladar ejes suelo-techo",
+      "rangeSpec": "35 m (80 m receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "1H + 1V + 4 Puntos verdes",
+      "powerSpec": "Batería CXT 12V max",
+      "priceRange": "310–370 €/$",
+      "keySpecs": [
+        "4 puntos de plomada y escuadra",
+        "Misma base CXT 12V y IP54",
+        "Alcance de 80 m con detector"
+      ],
+      "pros": [
+        "Añade puntos de plomada muy visibles para replanteo de canales",
+        "Mantiene la autonomía y robustez del SK105GDZ",
+        "Incluye bolsa acolchada y placa objetivo verde"
+      ],
+      "cons": [
+        "Precio entre 60 y 80 € superior por los cuatro diodos de punto",
+        "También se comercializa habitualmente sin batería en sufijo Z"
+      ],
+      "analysis": "El Makita SK106GDZ comparte exactamente la misma arquitectura óptica, carcasa XPT y compatibilidad con baterías CXT 12V que el SK105GDZ, pero suma cuatro puntos láser (arriba, abajo, izquierda y derecha). Si tu trabajo diario incluye levantar tabiques de cartón yeso o trasladar ejes de pilares del suelo al forjado superior, esos cuatro puntos ahorran mucho tiempo frente a cruzar manualmente las líneas. En cambio, para mobiliario o fontanería doméstica, pagar el extra del SK106GDZ no aporta ventajas decisivas.",
+      "queryES": "Makita SK106GDZ nivel laser",
+      "queryUS": "Makita SK106GDZ 12V CXT Cross Line Laser with Points"
+    },
+    {
+      "name": "DeWalt DCE088D1G",
+      "badge": "Rival Directo en Kit",
+      "bestFor": "Quienes no tienen baterías Makita y buscan maletín completo IP65",
+      "rangeSpec": "30 m (50 m receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser verde (1H + 1V)",
+      "powerSpec": "Batería DeWalt 10.8V/12V 2.0 Ah incluida",
+      "priceRange": "290–350 €/$ (con batería)",
+      "keySpecs": [
+        "Grado de protección IP65",
+        "Carcasa sobremoldeada resistente a caídas de 2 m",
+        "Incluye batería 2.0 Ah, cargador y maletín TSTAK"
+      ],
+      "pros": [
+        "Listo para trabajar nada más abrir el maletín",
+        "Sellado IP65 superior al IP54 del Makita en polvo extremo",
+        "Base pivotante magnética integrada en el propio cuerpo"
+      ],
+      "cons": [
+        "Menor alcance con receptor (50 m frente a 80 m del Makita)",
+        "Más voluminoso al transportar por la base integrada"
+      ],
+      "analysis": "El DeWalt DCE088D1G es el competidor natural del Makita SK105GDZ en obra. A igual precisión (±3 mm a 10 m) y configuración de líneas cruzadas verdes, DeWalt aporta una protección IP65 más estricta frente a lluvia o barro y entrega el paquete completo con batería, cargador y maletín rígido. Sin embargo, el Makita alcanza hasta 80 metros con receptor y ofrece mayor autonomía cuando se le monta una batería CXT de 4.0 Ah.",
+      "queryES": "DeWalt DCE088D1G nivel laser",
+      "queryUS": "DeWalt DCE088D1G 12V Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ergonomia-proteccion-xpt",
+      "heading": "Construcción, ergonomía y protección XPT en obra real",
+      "level": 2,
+      "paragraphs": [
+        "Al coger el Makita SK105GDZ se nota de inmediato que no es un nivel de plástico ligero pensado para colgar cuadros ocasionalmente. Su chasis combina goma antichoque de alto espesor en todas las aristas con ventanas ópticas ligeramente rehundidas para que un golpe lateral contra un marco metálico no astille el cristal protector.",
+        "La certificación IP54 junto con la tecnología XPT (Extreme Protection Technology) de Makita sella las juntas internas frente a polvo de corte de ladrillo, serrín fino y salpicaduras accidentales. El interruptor lateral de encendido bloquea mecánicamente el péndulo cuando está en posición OFF, evitando desajustes durante el transporte en la furgoneta."
+      ],
+      "bullets": [
+        "Peso de aproximadamente 0,67 kg sin batería y 0,84 kg con batería BL1021B de 2.0 Ah.",
+        "Base plana estable que permite apoyarlo directamente sobre el suelo o encimeras.",
+        "Soporte magnético en L incluido con imanes de neodimio potentes para perfiles de acero."
+      ]
+    },
+    {
+      "id": "visibilidad-haz-verde-autonomia-cxt",
+      "heading": "Visibilidad del haz verde 525 nm y autonomía real con baterías CXT",
+      "level": 2,
+      "paragraphs": [
+        "El diodo verde de 525 nm proyecta una línea fina y limpia incluso en estancias con grandes ventanales donde un láser rojo estándar de 635 nm desaparecería a los 8 metros. Dispone de dos niveles de intensidad: el modo Normal entrega el máximo contraste para habitaciones luminosas, mientras que el modo Eco reduce ligeramente el brillo para evitar deslumbramientos en acabados blancos cercanos y alargar la jornada.",
+        "La gran baza del SK105GDZ frente a rivales de pilas AA reside en su autonomía. Con una batería CXT de 2.0 Ah supera sin problemas una jornada completa de 10 horas con ambas líneas encendidas, y con la de 4.0 Ah alcanza alrededor de 20 horas reales. Además, si la batería se agota a media tarde, el equipo admite carga o funcionamiento continuo mediante adaptador USB en emergencias según versión."
+      ],
+      "callout": {
+        "label": "Nota importante sobre la referencia GDZ",
+        "text": "En la nomenclatura de Makita, la terminación 'Z' significa 'solo herramienta'. Si no tienes atornilladores ni cargador CXT 12V max en tu taller, deberás sumar una batería BL1021B o BL1041B y cargador DC10SB."
+      }
+    },
+    {
+      "id": "precision-calibracion-modo-pulso",
+      "heading": "Precisión en campo, autonivelación y uso con receptor a 80 m",
+      "level": 2,
+      "paragraphs": [
+        "La tolerancia declarada de ±3 mm a 10 metros (±0,3 mm/m) sitúa al Makita SK105GDZ en el estándar profesional para carpintería, montaje de muebles altos, nivelación de cajas de mecanismos, colocación de rieles de cortina y alicatado de baños. El péndulo compensa desniveles de hasta ±4 grados en menos de 3 segundos y hace parpadear el haz si el trípode supera ese límite.",
+        "Cuando necesitas trabajar en exteriores o naves de gran longitud, el botón de modo pulso modula la frecuencia del haz para que sea captado por el receptor Makita LE00855702 (opcional) hasta un radio de 80 metros. También incluye función de bloqueo de péndulo para proyectar líneas inclinadas en barandillas de escalera o cubiertas abuhardilladas."
+      ],
+      "bullets": [
+        "Ángulo de abanico amplio: 180° en horizontal y 160° en vertical para cubrir techo y suelo cercanos.",
+        "Tiempo de estabilización del péndulo inferior a 3 segundos tras mover el trípode.",
+        "Rosca estándar de 1/4\" en el cuerpo y adaptador a 5/8\" en el soporte incluido."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-sk105gdz",
+      "heading": "Veredicto práctico: ¿Para quién sí y para quién no es el Makita SK105GDZ?",
+      "level": 2,
+      "paragraphs": [
+        "El Makita SK105GDZ es una compra muy inteligente si ya trabajas con taladros o sierras Makita de 12V CXT, porque aprovechas tus baterías actuales para tener un nivel láser robusto, con diodo verde potente y un alcance con receptor de 80 metros difícil de igualar en su categoría.",
+        "Por el contrario, si realizas levantamientos completos de tabiquería en habitaciones grandes donde necesitas proyectar un plano horizontal continuo en las cuatro paredes a la vez sin girar el aparato, te resultará más productivo dar el salto a un modelo de 360° como el Makita SK700GD o un Huepar 3D. Tampoco es la opción más económica si partes desde cero sin baterías CXT."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el Makita SK105GDZ en Amazon",
+    "paragraphs": [
+      "Comprueba siempre el código completo del anuncio: 'SK105GDZ' incluye únicamente el nivel láser, el soporte magnético en L, la placa objetivo y la bolsa de transporte. Si buscas el kit con batería y cargador, verifica que el vendedor especifique 'SK105GDWAJ' o un pack con batería BL1021B incluida.",
+      "Ten en cuenta también que las baterías Makita LXT de 18V NO encajan en este nivel láser; el SK105GDZ utiliza exclusivamente la serie compacta CXT de 10.8V / 12V max con carril deslizante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las baterías Makita de 18V LXT en el SK105GDZ?",
+      "answer": "No directamente. El SK105GDZ pertenece al sistema CXT de 10.8V / 12V max. Si quieres usar baterías de 18V LXT necesitas el modelo superior Makita SK105GDZ con adaptador específico o directamente los modelos compatibles con LXT mediante adaptador ADP05/USB."
+    },
+    {
+      "question": "¿Trae batería y cargador el Makita SK105GDZ?",
+      "answer": "No. La letra 'Z' al final de la referencia Makita indica versión 'solo máquina' (bare tool). Incluye el soporte magnético y la funda, pero no incluye batería ni cargador."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Makita SK105GDZ y el SK106GDZ?",
+      "answer": "Ambos proyectan una línea horizontal y una vertical verdes con idéntico alcance (35 m / 80 m) y precisión (±3 mm a 10 m). La única diferencia es que el SK106GDZ añade cuatro puntos láser de plomada y escuadra."
+    },
+    {
+      "question": "¿Se puede usar en exterior bajo luz solar?",
+      "answer": "A simple vista el haz verde pierde visibilidad bajo sol directo a partir de pocos metros, como cualquier nivel de líneas. Sin embargo, activando el modo receptor y usando el detector Makita LE00855702 puedes trabajar hasta a 80 metros en exteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "diferencia-laser-verde-vs-laser-rojo-visibilidad",
+    "como-usar-nivel-laser-autonivelante-desde-cero"
+  ]
+}

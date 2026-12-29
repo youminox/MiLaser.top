@@ -1,0 +1,208 @@
+{
+  "id": 192,
+  "slug": "como-medir-huecos-ventanas-puertas-carpinteria-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Medir Huecos de Ventanas y Puertas de Obra con Láser",
+  "metaDescription": "Protocolo de 6 medidas (ancho superior, medio e inferior, alturas y diagonales) para encargar ventanas de PVC o aluminio sin fallos.",
+  "primaryKeyword": "como medir huecos ventanas puertas con medidor laser",
+  "secondaryKeywords": [
+    "como medir huecos ventanas puertas con medidor laser guia",
+    "como medir huecos ventanas puertas con medidor laser trucos obra",
+    "como medir huecos ventanas puertas con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir huecos ventanas puertas con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Carpintería y Cerramientos",
+    "range": "0,05–100 m",
+    "precision": "±1,5 mm",
+    "beamType": "Láser Rojo 635 nm",
+    "powerSource": "2× AAA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir un hueco de ventana o puerta con medidor láser sin errores de fabricación, toma siempre seis medidas obligatorias: tres anchos (superior, medio e inferior), dos o tres alturas (izquierda, centro y derecha) y las dos diagonales para comprobar la escuadra. El tamaño de fabricación se calcula restando la holgura de montaje (5–10 mm por lado) a la medida mínima obtenida, nunca a la media.",
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Estándar en Carpintería",
+      "bestFor": "Instaladores de ventanas PVC/aluminio y carpinteros que miden diagonales y esquinas",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser rojo de punto fino",
+      "powerSpec": "2× AAA",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Pieza final abatible automática (90° y 180°)",
+        "Bluetooth Smart para app DISTO Plan",
+        "Memoria de 10 mediciones",
+        "IP54"
+      ],
+      "pros": [
+        "La patilla trasera desplegable detecta automáticamente el cero en diagonales",
+        "Punto láser muy nítido para apuntar a jambas estrechas"
+      ],
+      "cons": [
+        "Sin inclinómetro digital para comprobar plomo"
+      ],
+      "analysis": "El Leica DISTO D2 es el favorito de los montadores de cerramientos gracias a su pieza final abatible con sensor magnético: al desplegarla 180° y encajarla en la esquina interior del hueco, el aparato descuenta automáticamente su longitud para medir diagonales reales sin margen de error.",
+      "queryES": "Leica DISTO D2 medidor laser",
+      "queryUS": "Leica DISTO D2 laser distance measure"
+    },
+    {
+      "name": "Bosch GLM 40",
+      "badge": "Compacto y Económico",
+      "bestFor": "Carpinteros de madera y reformas que buscan rapidez hasta 40 m",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Carcasa compacta IP54",
+        "Suma y resta directa de medidas",
+        "Pantalla retroiluminada de 3 líneas",
+        "Protección frente a caídas de 1 m"
+      ],
+      "pros": [
+        "Cabe en el bolsillo del pantalón de trabajo",
+        "Manejo intuitivo de tres botones incluso con polvo de obra"
+      ],
+      "cons": [
+        "No tiene patilla desplegable trasera para diagonales desde vértices"
+      ],
+      "analysis": "Para medir huecos de puertas de paso y ventanas estándar en vivienda, el Bosch GLM 40 ofrece precisión de ±1,5 mm en un formato diminuto y resistente al polvo de yeso, permitiendo sumar o restar holguras directamente en pantalla.",
+      "queryES": "Bosch Professional GLM 40 medidor laser",
+      "queryUS": "Bosch GLM 40 laser measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-con-medir-una-vez",
+      "heading": "Por qué medir una sola vez el ancho y el alto acaba en ventana devuelta",
+      "level": 2,
+      "paragraphs": [
+        "En albañilería tradicional y reformas, prácticamente ningún hueco de obra está perfectamente a escuadra ni tiene jambas paralelas. Un cargadero puede combarse 8 milímetros en el centro, o una jamba de ladrillo enfoscado puede abrirse 1,2 centímetros entre la parte baja y la superior.",
+        "Si tomas una única medida en el centro y encargas una ventana de PVC o aluminio a medida exacta, es muy probable que no entre por la zona estrecha y tengas que picar el revestimiento, o que quede un hueco excesivo imposible de tapar con tapajuntas estándar. Con un distanciómetro láser, comprobar seis puntos lleva menos de 30 segundos por hueco."
+      ]
+    },
+    {
+      "id": "protocolo-de-las-6-medidas-obligatorias",
+      "heading": "El protocolo de las 6+ medidas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de disparar, verifica en la pantalla del medidor láser que la referencia de medición esté configurada desde la base trasera del equipo. Apoya el medidor plano contra la jamba izquierda o el alféizar, asegurándote de que no haya grumos de yeso o restos de mortero bajo la carcasa.",
+        "En huecos estrechos donde la carcasa del láser no cabe perpendicularmente, o si necesitas medir desde el fondo de un premarco con galce, apoya una escuadra metálica o activa la patilla desplegable del medidor."
+      ],
+      "table": {
+        "caption": "Hoja de campo de mediciones para huecos de ventana y puerta",
+        "headers": [
+          "Medida",
+          "Dónde apoyar el láser",
+          "Qué detecta",
+          "Ejemplo real"
+        ],
+        "rows": [
+          [
+            "Ancho superior",
+            "A 5 cm bajo el dintel",
+            "Desplome o cierre en cabeza",
+            "1.198 mm"
+          ],
+          [
+            "Ancho medio",
+            "A media altura del hueco",
+            "Abombamiento de jambas",
+            "1.204 mm"
+          ],
+          [
+            "Ancho inferior",
+            "A 5 cm sobre el alféizar",
+            "Descuadre en base",
+            "1.195 mm (Mínimo)"
+          ],
+          [
+            "Altura izquierda / derecha",
+            "Sobre alféizar hasta dintel",
+            "Caída de cargadero o suelo",
+            "1.402 mm / 1.396 mm (Mínimo)"
+          ],
+          [
+            "Diagonales (D1 y D2)",
+            "De esquina a esquina opuesta",
+            "Falta de escuadra (paralelogramo)",
+            "1.841 mm vs 1.849 mm (8 mm dif.)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-calcular-la-medida-de-fabricacion-y-holguras",
+      "heading": "Cómo calcular la medida de fabricación: regla del mínimo y holguras",
+      "level": 2,
+      "paragraphs": [
+        "Una vez anotados todos los valores, selecciona siempre el ancho mínimo y la altura mínima. Nunca hagas la media aritmética. En el ejemplo de la tabla anterior, el hueco útil garantizado es de 1.195 × 1.396 mm.",
+        "Sobre esa medida mínima debes descontar la holgura perimetral necesaria para introducir cuñas de nivelación y sellar con espuma de poliuretano de baja expansión. En carpintería de PVC y aluminio sobre obra sin premarco suele descontarse entre 10 y 15 mm totales en ancho y en alto (es decir, 5 a 7,5 mm por lado). Si la diferencia entre las dos diagonales supera los 8–10 mm, conviene aumentar ligeramente la holgura para poder aplomar la hoja dentro del hueco sin forzar el marco."
+      ],
+      "callout": {
+        "label": "Cuidado con el alféizar y las persianas",
+        "text": "Si la ventana lleva cajón de persiana compacto (monoblock), recuerda comprobar si el alféizar exterior tiene pendiente hacia fuera y mide la altura libre real desde el plano donde apoyará el perfil inferior hasta el tope superior."
+      }
+    },
+    {
+      "id": "medicion-de-premarcos-y-puertas-de-paso",
+      "heading": "Particularidades al medir premarcos y puertas de interior",
+      "level": 2,
+      "paragraphs": [
+        "En puertas de paso de madera, los fabricantes trabajan con medidas estándar de hoja (62,5 / 72,5 / 82,5 cm) más el grueso del galce y la holgura del premarco. Aquí el láser resulta clave para verificar tres datos extra: el grosor exacto del tabique terminado (en alicatados de baño o cocina puede variar 15 mm respecto al resto del pasillo), la altura desde el suelo acabado (si aún falta poner tarima o porcelánico, descuenta 12–18 mm) y el plomo de las paredes.",
+        "Cuando midas el grosor de pared apoyando el medidor en una cara, coloca una regla recta o un trozo de tablero plano sobresaliendo del borde opuesto para que el punto láser choque limpiamente contra él."
+      ],
+      "bullets": [
+        "Mide siempre en milímetros, nunca en centímetros con decimales confusos.",
+        "Indica en el parte si las medidas son 'luz de hueco de obra' o 'medida final de fabricación' para evitar que el taller vuelva a descontar holguras dos veces.",
+        "Comprueba el grosor de tabique en tres puntos de la altura para pedir el extensor o tapajuntas adecuado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en un medidor láser para carpintería de cerramientos",
+    "paragraphs": [
+      "Para medir huecos de puertas y ventanas con comodidad, la característica más útil es la pieza final abatible (patilla trasera) con detección automática de esquina, ya que permite medir diagonales exactas desde vértices interiores de 90° sin redondear a ojo.",
+      "También es muy recomendable que el medidor incluya conectividad Bluetooth para volcar las cotas directamente sobre una foto del hueco en el móvil, eliminando errores al transcribir números de una libreta sucia en el taller."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es más preciso el medidor láser que el flexómetro para huecos de ventana?",
+      "answer": "Sí, especialmente en alturas superiores a 1,5 metros y en diagonales, donde el flexómetro se comba por su propio peso o obliga a leer la curva de la cinta en una esquina, introduciendo errores de 3 a 5 mm."
+    },
+    {
+      "question": "¿Cómo mido un hueco que tiene todavía puesta la ventana vieja?",
+      "answer": "Si no puedes retirar la ventana antigua antes de pedir la nueva, mide de jamba a jamba de obra por el exterior o por el interior hasta donde muere el tapajuntas, y comprueba con una broca fina o levantando un trozo de tapajuntas cuánto entra el marco antiguo en el revestimiento."
+    },
+    {
+      "question": "¿Qué hago si el láser da error al medir el canto estrecho de un premarco?",
+      "answer": "Apoya una tarjeta rígida, una escuadra de carpintero o un taco de madera plano contra el canto del premarco para ampliar la superficie donde rebota el punto láser rojo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

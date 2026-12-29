@@ -1,0 +1,212 @@
+{
+  "id": 320,
+  "slug": "makita-sk700gd-vs-dewalt-dce089d1g",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Makita SK700GD vs DeWalt DCE089D1G: 12V CXT vs 12V XR",
+  "metaDescription": "Comparativa de niveles láser 3×360° a batería de 12V: rotación excéntrica de Makita frente a resistencia IP65 y base integrada de DeWalt.",
+  "primaryKeyword": "makita sk700gd vs dewalt dce089d1g",
+  "secondaryKeywords": [
+    "makita sk700gd vs dewalt dce089d1g amazon",
+    "makita sk700gd vs dewalt dce089d1g precio",
+    "makita sk700gd vs dewalt dce089d1g comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en makita sk700gd vs dewalt dce089d1g con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Makita SK700GD",
+    "DeWalt DCE089D1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa 12V Industrial",
+    "range": "35 m (hasta 70 m con receptor)",
+    "precision": "±2 mm a 10 m (Makita) vs ±3 mm a 10 m (DeWalt)",
+    "beamType": "Láser Verde 515 nm",
+    "powerSource": "Makita 12V max CXT vs DeWalt 12V XR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Makita SK700GD y el DeWalt DCE089D1G son dos niveles 3×360° verdes de gama industrial ligados a sus plataformas de baterías de 12V (CXT y XR). Makita gana en precisión (±2 mm a 10 m), alcance con receptor (hasta 70 m) y en su ingeniosa base giratoria excéntrica sobre la línea vertical para alinear esquinas sin perder el plomo. DeWalt responde con certificación IP65 superior frente a lluvia y polvo y un soporte magnético trasero integrado muy rápido en obra.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Makita SK700GD (12V CXT) vs DeWalt DCE089D1G (12V XR)",
+    "headers": [
+      "Especificación",
+      "Makita SK700GD",
+      "DeWalt DCE089D1G"
+    ],
+    "rows": [
+      [
+        "Precisión de nivelación",
+        "±2 mm a 10 m (±0,2 mm/m)",
+        "±3 mm a 10 m (±0,3 mm/m)"
+      ],
+      [
+        "Alcance sin / con receptor",
+        "35 m / 70 m (con LE00855702)",
+        "30–35 m / 50–60 m (con DE0892G)"
+      ],
+      [
+        "Plataforma de batería",
+        "Makita 12V max CXT (o 10.8V CXT)",
+        "DeWalt 12V XR (o 10.8V XR)"
+      ],
+      [
+        "Protección IP",
+        "IP54 (tecnología XPT antipolvo/agua)",
+        "IP65 (chorro de agua y polvo)"
+      ],
+      [
+        "Ajuste fino / Rotación",
+        "Base giratoria excéntrica sobre plomo (±10°)",
+        "Rueda de ajuste fino + imán integrado"
+      ],
+      [
+        "Niveles de brillo",
+        "3 modos (Eco / Normal / Brillante)",
+        "Brillo fijo + modo pulso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita SK700GD",
+      "badge": "Más Preciso y Ajuste Excéntrico",
+      "bestFor": "Carpinteros, instaladores de mamparas y usuarios de Makita 12V CXT que buscan ±2 mm a 10 m",
+      "rangeSpec": "35 m (70 m con receptor)",
+      "precisionSpec": "±2 mm a 10 m",
+      "beamSpec": "Láser Verde 510–530 nm",
+      "powerSpec": "Batería Makita 12V max CXT (BL1021B / BL1041B)",
+      "priceRange": "480–580 €/$",
+      "keySpecs": [
+        "Precisión de ±2 mm a 10 m",
+        "Base excéntrica centrada en el punto de plomo",
+        "3 niveles de brillo y autonomía hasta 14 h (4.0 Ah)"
+      ],
+      "pros": [
+        "El giro excéntrico mantiene el punto de plomada fijo mientras rotas las líneas verticales",
+        "Precisión superior (±0,2 mm/m) y 3 modos de brillo para ahorrar batería",
+        "Compatible con baterías Makita CXT de 2.0 Ah y 4.0 Ah"
+      ],
+      "cons": [
+        "Se vende habitualmente sin batería ni cargador (versión Z/D) a precio elevado",
+        "Protección IP54 inferior al IP65 del DeWalt"
+      ],
+      "analysis": "El Makita SK700GD destaca por una solución mecánica brillante que pocos rivales ofrecen de serie: su base giratoria excéntrica. Cuando colocas el láser sobre una marca de plomada en el suelo y giras el cuerpo con la rueda micrométrica para alinear la línea vertical con la otra esquina de la habitación, el eje de giro coincide exactamente con la intersección del haz vertical en el suelo. Eso evita el clásico problema de que el punto de origen se desplace unos centímetros cada vez que corriges el ángulo. Además, ofrece una precisión de ±2 mm a 10 metros, alcance de hasta 70 metros con receptor y tres intensidades de haz verde para adaptar el consumo. Con una batería CXT de 4.0 Ah puede alcanzar hasta 14 horas de trabajo en modo Eco.",
+      "queryES": "Makita SK700GD nivel laser",
+      "queryUS": "Makita SK700GD 12V CXT green laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Más Robusto e Inmediato",
+      "bestFor": "Pladuristas, estructuristas y cuadrillas en obra dura que necesitan IP65 e imán integrado",
+      "rangeSpec": "30–35 m (50–60 m con receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser Verde",
+      "powerSpec": "Batería DeWalt 12V XR 2.0 Ah incluida en kit D1G",
+      "priceRange": "440–530 €/$",
+      "keySpecs": [
+        "Certificación IP65 y carcasa sobremoldeada",
+        "Soporte magnético pivotante integrado",
+        "Kit D1G completo con batería, cargador y maletín TSTAK"
+      ],
+      "pros": [
+        "Resistencia superior a caídas, lluvia y polvo intenso de obra",
+        "Listo para imantar a perfiles metálicos sin accesorios externos",
+        "El código D1G incluye batería de 2.0 Ah, cargador y maletín TSTAK"
+      ],
+      "cons": [
+        "Sin giro excéntrico sobre la plomada ni selector de brillo",
+        "Precisión nominal de ±3 mm a 10 m frente a ±2 mm de Makita"
+      ],
+      "analysis": "El DeWalt DCE089D1G es una herramienta pensada para sobrevivir al ritmo real de una obra en construcción. Su certificación IP65 y su armadura de goma amarilla absorben golpes y evitan la entrada de polvo fino de hormigón o yeso en los rodamientos del péndulo. Frente al Makita, su gran ventaja práctica es la inmediatez: el soporte magnético con ajuste fino viene integrado en la propia parte trasera del cuerpo, por lo que puedes pegarlo a un perfil de pladur o a una viga metálica en un segundo sin montar bases adicionales. Además, al comprarse normalmente en kit DCE089D1G, llega listo para trabajar con batería 12V XR, cargador y maletín apilable TSTAK, mientras que Makita suele comercializar el SK700GD como cuerpo solo.",
+      "queryES": "DeWalt DCE089D1G nivel laser",
+      "queryUS": "DeWalt DCE089D1G 12V XR green laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-excentrica-vs-iman-integrado",
+      "heading": "Base excéntrica de Makita frente a imán integrado de DeWalt",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de enfoque entre ambos fabricantes se ve nada más apoyar cada nivel en el suelo. Makita centra el SK700GD en la precisión geométrica del replanteo: su mecanismo de rotación excéntrica hace que el cruce de las líneas verticales en el suelo permanezca inmóvil mientras ajustas el ángulo con la rueda fina. Es una delicia para replantear tabiques a escuadra, mamparas de oficina o ejes de pilares.",
+        "DeWalt, en cambio, prioriza la velocidad en altura. Su base magnética trasera integrada te permite colgar el DCE089D1G directamente en un montante metálico, una puerta cortafuegos o una estantería industrial y corregir la vertical con su dial lateral sin sacar adaptadores del maletín."
+      ]
+    },
+    {
+      "id": "precision-alcance-y-brillo",
+      "heading": "Precisión, alcance y regulación de potencia del haz",
+      "level": 2,
+      "paragraphs": [
+        "En especificaciones puras de medición, Makita se impone por un margen claro: ±2 mm a 10 metros (±0,2 mm/m) frente a ±3 mm a 10 metros en DeWalt, además de estirar el alcance con receptor hasta los 70 metros. También ofrece tres modos de brillo (Eco, Normal y Brillante), útiles para evitar reflejos molestos en baños alicatados o alargar la autonomía.",
+        "DeWalt mantiene un único nivel de brillo alto y muy visible en estancias iluminadas, con modo pulso dedicado para su receptor DE0892G. En reformas residenciales estándar de 4 a 8 metros la diferencia de 1 mm a 10 m apenas tiene impacto, pero en naves o locales largos el margen extra de Makita aporta seguridad."
+      ],
+      "callout": {
+        "label": "Atención al formato de venta de Makita",
+        "text": "Antes de comprar el Makita SK700GD, comprueba si el anuncio corresponde a la versión 'solo cuerpo' (sin batería ni cargador) o a un kit con batería CXT. El DeWalt DCE089D1G, por nomenclatura, ya incluye 1 batería de 2.0 Ah y cargador."
+      }
+    },
+    {
+      "id": "proteccion-ip65-vs-ip54-y-baterias",
+      "heading": "Protección IP65 vs IP54 y ecosistemas 12V CXT / 12V XR",
+      "level": 2,
+      "paragraphs": [
+        "Si tu trabajo incluye obra húmeda, fachadas, cubiertas o cortes frecuentes con amoladora cerca del nivel, el sellado IP65 del DeWalt DCE089D1G ofrece una barrera física superior frente al IP54 del Makita SK700GD. DeWalt también soporta mejor los impactos directos gracias a su grueso recubrimiento elastomérico.",
+        "En cuanto a baterías, ambos funcionan con sistemas de 12V muy maduros (CXT en Makita, XR en DeWalt). Si ya posees atornilladores o herramientas de mano de una de estas dos familias, aprovechar tus baterías y cargadores existentes es el factor más rentable de la comparativa."
+      ],
+      "bullets": [
+        "Makita 12V CXT: baterías deslizantes de 1.5, 2.0 y 4.0 Ah (hasta 14 h en SK700GD con 4.0 Ah).",
+        "DeWalt 12V XR: baterías compactas de 2.0, 3.0 y 5.0 Ah compatibles también con 10.8V XR."
+      ]
+    },
+    {
+      "id": "visibilidad-y-mantenimiento-en-obra",
+      "heading": "Visibilidad en interiores iluminados y mantenimiento del péndulo",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Makita SK700GD como el DeWalt DCE089D1G ofrecen una visibilidad excelente en naves industriales y locales con luz diurna gracias a sus diodos verdes de alta potencia. En distancia corta y media (hasta 12 metros), la línea de Makita en modo Normal resulta muy limpia y definida, mientras que en DeWalt destaca el alto contraste sobre hormigón visto o ladrillo hueco.",
+        "Para conservar la precisión de fábrica durante años, ambos fabricantes recomiendan bloquear siempre el interruptor lateral del péndulo antes de meter el equipo en la furgoneta y limpiar periódicamente las ventanas de las torretas con aire comprimido suave o un paño de microfibra seco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Makita SK700GD y DeWalt DCE089D1G",
+    "paragraphs": [
+      "Elige el Makita SK700GD si ya trabajas con baterías Makita 12V CXT, realizas replanteos exigentes desde marcas en suelo donde el giro excéntrico ahorra mucho tiempo, o necesitas la mayor precisión (±2 mm a 10 m) y alcance con receptor (70 m).",
+      "Elige el DeWalt DCE089D1G si priorizas un chasis IP65 a prueba de obra dura, quieres un soporte magnético con ajuste fino integrado de fábrica sin piezas sueltas, buscas un kit completo listo para estrenar o ya usas baterías DeWalt 12V XR."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las baterías Makita 18V LXT en el SK700GD?",
+      "answer": "No directamente. El Makita SK700GD utiliza baterías deslizantes de 12V max CXT (o 10.8V CXT). Existen adaptadores externos con cable en el catálogo Makita (como el ADP09 en algunos mercados), pero el alojamiento integrado es exclusivamente 12V CXT."
+    },
+    {
+      "question": "¿Para qué sirve el giro excéntrico del Makita SK700GD?",
+      "answer": "Permite girar el nivel horizontalmente alrededor del punto de intersección vertical en el suelo, de modo que puedes alinear la línea con una pared lejana sin que el punto de origen en el suelo se mueva de la marca."
+    },
+    {
+      "question": "¿El DeWalt DCE089D1G incluye maletín y batería?",
+      "answer": "Sí, la referencia completa DCE089D1G incluye el nivel, una batería 12V XR de 2.0 Ah, cargador multivoltaje, soporte de techo y maletín TSTAK."
+    },
+    {
+      "question": "¿Cuál de los dos es mejor para exteriores?",
+      "answer": "Con receptor, el Makita SK700GD llega más lejos (hasta 70 m frente a 50–60 m del DeWalt), pero el DeWalt DCE089D1G resiste mejor la lluvia ligera y el polvo gracias a su protección IP65."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

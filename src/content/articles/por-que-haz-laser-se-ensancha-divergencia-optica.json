@@ -1,0 +1,164 @@
+{
+  "id": 80,
+  "slug": "por-que-haz-laser-se-ensancha-divergencia-optica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Por Qué la Línea Láser se Ensancha con la Distancia (Divergencia)",
+  "metaDescription": "Física de la divergencia óptica (mm a 10 y 20 m) y el hábito profesional imprescindible: marcar siempre el centro exacto del haz.",
+  "primaryKeyword": "por que la linea del nivel laser se hace gruesa",
+  "secondaryKeywords": [
+    "por que la linea del nivel laser se hace gruesa guia",
+    "por que la linea del nivel laser se hace gruesa trucos obra",
+    "por que la linea del nivel laser se hace gruesa paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver por que la linea del nivel laser se hace gruesa con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Leica Lino L6G"
+  ],
+  "laserSpecBadge": {
+    "category": "Óptica y Divergencia Láser",
+    "range": "0,5 m a 40 m (sin receptor)",
+    "precision": "±0,2 mm/m a ±0,3 mm/m",
+    "beamType": "Diodo colimado (515 nm / 635 nm)",
+    "powerSource": "Guía técnica de obra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La línea del nivel láser se vuelve más gruesa al alejarte porque ningún haz óptico es perfectamente paralelo: al salir del diodo y atravesar la lente colimadora y el prisma cónico, sufre divergencia angular (medida en milirradianes, mrad). A 2 metros el trazo mide apenas 1,5 mm, pero a 20 metros alcanza entre 5 y 8 mm, por lo que en obra debes marcar siempre el centro exacto del haz y nunca su borde.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Óptica de Baja Divergencia",
+      "bestFor": "Replanteo de tabiquería y techos continuos hasta 30 m",
+      "rangeSpec": "30 m (120 m con LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 500–540 nm (3×360°)",
+      "powerSpec": "Batería 12V Li-Ion / 4× AA",
+      "priceRange": "460–540 €/$",
+      "keySpecs": ["Divergencia controlada", "Diodo verde alta nitidez", "Modo receptor integrado"],
+      "pros": ["Trazo fino y homogéneo incluso a 15-20 m", "Tolerancia de ±0,2 mm/m líder en gama media-alta"],
+      "cons": ["Precio elevado frente a modelos 360° genéricos", "Requiere receptor LR 7 para exteriores soleados"],
+      "analysis": "El Bosch GLL 3-80 CG monta lentes colimadoras rectificadas y diodos verdes de alta eficiencia que mantienen el grosor de línea contenido por debajo de los 4,5 mm a 15 metros en interiores, reduciendo el error visual al trasladar cotas en naves y viviendas amplias.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG Green-Beam 360"
+    },
+    {
+      "name": "Leica Lino L6G",
+      "badge": "Precisión Suiza en Trazo Largo",
+      "bestFor": "Arquitectos, jefes de obra e instaladores de muro cortina",
+      "rangeSpec": "35 m (70 m con RGR 200)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 525 nm (3×360°)",
+      "powerSpec": "Batería Li-Ion 5200 mAh / AA",
+      "priceRange": "580–660 €/$",
+      "keySpecs": ["Óptica Leica de alta colimación", "Base excéntrica con ajuste fino", "IP54"],
+      "pros": ["Línea muy definida en extremos de pasillos largos", "Triple alimentación continua"],
+      "cons": ["Inversión alta para bricolaje ocasional", "Maletín voluminoso"],
+      "analysis": "La óptica de cristal de Leica Geosystems minimiza los halos laterales alrededor del núcleo brillante del haz. Al proyectar a 25 metros, el centro geométrico se distingue con claridad sin el efecto difuminado típico de las lentes acrílicas económicas.",
+      "queryES": "Leica Lino L6G nivel laser",
+      "queryUS": "Leica Lino L6G Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-divergencia-optica-en-niveles-laser",
+      "heading": "Física de la divergencia óptica: qué ocurre dentro del nivel láser",
+      "level": 2,
+      "paragraphs": [
+        "Cuando enciendes un nivel láser de líneas cruzadas o 360°, la luz no nace como un hilo infinito de grosor constante. El diodo semiconductor emite un haz elíptico y bastante abierto que debe pasar primero por una lente colimadora para intentar volver sus rayos paralelos, y después por una lente cilíndrica o un prisma cónico encargado de expandir ese punto en un plano de 120° o 360°.",
+        "Por las leyes de la difracción óptica y las tolerancias de fabricación de las lentes, siempre queda un ángulo residual de apertura llamado divergencia del haz, expresado habitualmente en milirradianes (mrad). Un milirradian equivale aproximadamente a 1 milímetro de ensanchamiento por cada metro de distancia recorrida. En niveles láser de gama básica con óptica plástica, la divergencia oscila entre 0,3 y 0,5 mrad, mientras que en equipos profesionales con óptica de vidrio rectificado baja a 0,15–0,25 mrad."
+      ],
+      "bullets": [
+        "Emisión asimétrica del diodo: el chip láser tiene una apertura rápida y una lenta, generando un perfil elíptico si no se corrige.",
+        "Calidad de la lente colimadora: las lentes de cristal mineral mantienen bordes limpios; el acrílico barato dispersa fotones y crea halo.",
+        "Distancia de proyección: cada metro adicional multiplica proporcionalmente el ancho del trazo sobre la pared."
+      ],
+      "callout": {
+        "label": "Dato óptico clave",
+        "text": "Una línea gruesa no significa que el nivel esté descalibrado. La precisión nominal (por ejemplo ±0,3 mm/m) se mide siempre respecto al eje central de energía del haz, no respecto a sus bordes exteriores."
+      }
+    },
+    {
+      "id": "grosor-real-linea-segun-distancia",
+      "heading": "Cuánto se ensancha la línea a 5, 10, 20 y 30 metros",
+      "level": 2,
+      "paragraphs": [
+        "En una habitación estándar de 4 metros apenas notas la diferencia: el láser dibuja un trazo de entre 1,5 y 2,5 mm que parece tan fino como una mina de portaminas. Sin embargo, en cuanto sales a una nave industrial, un garaje comunitario o un salón diáfano de 15 metros, la geometría pasa factura y obliga a cambiar la técnica de marcado.",
+        "Además de la divergencia pura, influye el ángulo de incidencia. Si proyectas el láser en oblicuo sobre un tabique muy rasante —algo habitual al aplomar fachadas o pasillos largos—, la huella elíptica se estira todavía más sobre el yeso o el ladrillo, pudiendo superar los 10 mm de ancho aparente aunque el equipo sea de gama alta."
+      ],
+      "table": {
+        "caption": "Grosor típico de la línea láser según distancia y calidad óptica (incidencia perpendicular)",
+        "headers": ["Distancia al objetivo", "Gama Bricolaje (0,4 mrad)", "Gama Profesional (0,2 mrad)", "Error potencial si marcas el borde"],
+        "rows": [
+          ["2 metros", "1,8 – 2,2 mm", "1,2 – 1,5 mm", "±0,7 a 1,1 mm"],
+          ["5 metros", "2,5 – 3,5 mm", "1,8 – 2,2 mm", "±1,0 a 1,7 mm"],
+          ["10 metros", "4,5 – 6,0 mm", "2,5 – 3,5 mm", "±1,5 a 3,0 mm"],
+          ["20 metros", "8,0 – 11,0 mm", "4,5 – 6,0 mm", "±2,5 a 5,5 mm"],
+          ["30 metros", "No visible / >14 mm", "6,5 – 8,5 mm (penumbra)", "Requiere receptor láser"]
+        ]
+      }
+    },
+    {
+      "id": "habito-profesional-marcar-centro-exacto",
+      "heading": "El hábito imprescindible en obra: marcar siempre el centro del haz",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido por instaladores noveles consiste en apoyar la punta del lápiz en el borde superior o inferior de la línea verde o roja. Si en un extremo de la pared marcas por el borde superior y en la esquina opuesta, a 12 metros de distancia, marcas por el borde inferior de un haz de 6 mm, acabas de introducir un desnivel artificial de 6 milímetros en una máquina que costó cientos de euros.",
+        "Para eliminar este error humano, observa la intensidad lumínica transversal del trazo: la energía del láser sigue una distribución gaussiana, con un núcleo central mucho más brillante y dos halos laterales más tenues. Sitúa la mina del lápiz exactamente en la mitad del núcleo brillante, o utiliza una tarjeta reflectante milimetrada apoyando la lectura en la cota central."
+      ],
+      "bullets": [
+        "Usa lápiz de carpintero afilado o rotulador de punta fina (0,5 mm) sobre cinta de carrocero si el paramento es oscuro.",
+        "Evita gafas tintadas de baja calidad que amplifican el halo difuso alrededor del núcleo.",
+        "Si proyectas de forma muy oblicua, gira el nivel para acercar el ángulo a 90° respecto a la pared donde vas a marcar."
+      ]
+    },
+    {
+      "id": "laser-verde-vs-rojo-y-uso-de-receptor",
+      "heading": "Por qué el láser verde parece más fino (o más grueso) y cuándo usar receptor",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano es unas cuatro veces más sensible a los 515–525 nm del espectro verde que a los 635 nm del rojo. En interiores con mucha luz ambiental, el haz rojo se percibe apagado y obliga a forzar la vista, mientras que el verde destaca con nitidez. Curiosamente, en habitaciones muy oscuras o sobre superficies blancas satinadas, un láser verde potente sin regulación de brillo puede provocar deslumbramiento retiniano y parecer subjetivamente más ancho de lo que es en realidad.",
+        "A partir de los 15 o 20 metros, especialmente si entra luz solar por ventanas o estás trabajando en exteriores, depender del ojo humano deja de ser preciso. Activa el modo pulso del nivel y acopla un receptor láser electrónico (como el Bosch LR 7 o el Huepar LR-6RG). El fotodiodo interno del receptor detecta el centro energético exacto del haz pulsado con una precisión de ±1 mm, ignorando por completo el grosor visual o los halos."
+      ],
+      "callout": {
+        "label": "Regla de oro a partir de 20 m",
+        "text": "Si necesitas trasladar cotas para soleras, pendientes de saneamiento o anclajes metálicos a más de 20 metros, guarda la tarjeta reflectante y trabaja exclusivamente con receptor láser sobre regla telescópica."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si la línea láser mide 5 mm de ancho a 15 metros, mi nivel está averiado?",
+      "answer": "No. Un grosor de entre 4 y 6 mm a 15 metros es completamente normal por la divergencia óptica física del diodo y la lente colimadora. Solo debes sospechar de una lente sucia o dañada si la línea aparece partida, con doble contorno asimétrico o con manchas borrosas."
+    },
+    {
+      "question": "¿Limpiar el cristal del nivel láser reduce el grosor de la línea?",
+      "answer": "Sí mejora la nitidez cuando hay polvo de yeso, grasa o huellas dactilares, porque la suciedad dispersa la luz y crea un halo ancho alrededor del trazo. Límpialo siempre con un paño de microfibra seco o aire comprimido, nunca con disolventes."
+    },
+    {
+      "question": "¿Los niveles láser rotativos también sufren ensanchamiento del haz?",
+      "answer": "Sí, aunque su óptica colimada suele tener menor divergencia que los niveles de líneas fijas porque proyectan un punto que gira a alta velocidad en lugar de estirarlo con un prisma cónico. Aun así, a 50 metros se trabaja siempre con receptor."
+    },
+    {
+      "question": "¿Cómo sé cuál es el centro exacto de una línea láser gruesa?",
+      "answer": "Coloca un trozo de cartulina blanca o una tarjeta objetivo perpendicular al haz. Verás una franja central de brillo intenso rodeada de bordes ligeramente más suaves; haz tu marca de lápiz justo en el eje medio de esa franja brillante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

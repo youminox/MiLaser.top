@@ -1,0 +1,222 @@
+{
+  "id": 265,
+  "slug": "bosch-glm-50-27-cg-vs-glm-50-27-c",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "medidores-laser-distancia",
+  "title": "Bosch GLM 50-27 CG vs GLM 50-27 C: ¿Verde o Rojo?",
+  "metaDescription": "Comparativa cara a cara entre el Bosch GLM 50-27 CG (verde) y GLM 50-27 C (rojo): visibilidad, autonomía de pilas, precio y veredicto.",
+  "primaryKeyword": "bosch glm 50-27 cg vs glm 50-27 c",
+  "secondaryKeywords": [
+    "bosch glm 50-27 cg vs glm 50-27 c amazon",
+    "bosch glm 50-27 cg vs glm 50-27 c precio",
+    "bosch glm 50-27 cg vs glm 50-27 c comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en bosch glm 50-27 cg vs glm 50-27 c con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Bosch GLM 50-27 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa Bosch 50 m",
+    "range": "0,05 – 50 m",
+    "precision": "±1,5 mm (ISO 16333-1)",
+    "beamType": "Verde 515 nm vs Rojo 635 nm",
+    "powerSource": "2× AA o Batería BA 3.7V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GLM 50-27 CG y el GLM 50-27 C comparten exactamente el mismo chasis IP65, alcance de 50 m, precisión de ±1,5 mm, inclinómetro 360° y Bluetooth con la app MeasureOn. La única diferencia real es el diodo láser: el CG proyecta un punto verde mucho más visible en naves luminosas y exteriores sombreados, mientras que el C emplea láser rojo tradicional, ofreciendo mayor autonomía de pilas y un precio entre 30 y 45 €/$ inferior.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Bosch GLM 50-27 CG vs Bosch GLM 50-27 C",
+    "headers": [
+      "Especificación",
+      "Bosch GLM 50-27 CG (Verde)",
+      "Bosch GLM 50-27 C (Rojo)"
+    ],
+    "rows": [
+      [
+        "Alcance de medición",
+        "0,05 – 50 m",
+        "0,05 – 50 m"
+      ],
+      [
+        "Precisión típica (ISO 16333-1)",
+        "±1,5 mm",
+        "±1,5 mm"
+      ],
+      [
+        "Longitud de onda / Color",
+        "Láser verde 515 nm (<1 mW)",
+        "Láser rojo 635 nm (<1 mW)"
+      ],
+      [
+        "Visibilidad a 25–40 m con luz",
+        "Muy alta (hasta 4× más perceptible)",
+        "Media (requiere tarjeta reflectante con sol)"
+      ],
+      [
+        "Autonomía con 2× AA alcalinas",
+        "~4.000 a 5.000 mediciones",
+        "~8.000 a 10.000 mediciones"
+      ],
+      [
+        "Protección obra",
+        "IP65 + caídas desde 1,5 m",
+        "IP65 + caídas desde 1,5 m"
+      ],
+      [
+        "Conectividad y memoria",
+        "Bluetooth 4.2 (MeasureOn) + 30 registros",
+        "Bluetooth 4.2 (MeasureOn) + 30 registros"
+      ],
+      [
+        "Precio habitual",
+        "145–175 €/$",
+        "110–135 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Mejor Visibilidad",
+      "bestFor": "Naves industriales, escaparates luminosos, fachadas sombreadas y obra diurna",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm (Clase 2)",
+      "powerSpec": "2× AA / Batería Li-Ion BA 3.7V (opcional)",
+      "priceRange": "145–175 €/$",
+      "keySpecs": [
+        "ISO 16333-1 certificada",
+        "IP65 + resistencia caídas 1,5 m",
+        "Bluetooth Bosch MeasureOn"
+      ],
+      "pros": [
+        "Punto verde localizable al instante sobre hormigón claro o techos iluminados",
+        "Incluye alerta por vibración para confirmar la lectura sin mirar la pantalla",
+        "Compatible con batería recargable USB-C BA 3.7V 1.0Ah"
+      ],
+      "cons": [
+        "Consume aproximadamente el doble de batería que el modelo rojo",
+        "Cuesta entre 30 y 45 €/$ más por exactamente las mismas funciones"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG es la referencia de bolsillo en obra nueva y reformas comerciales cuando hay mucha luz ambiental. Al utilizar un diodo verde de 515 nm, el ojo humano detecta el punto sin tener que buscarlo moviendo la muñeca en distancias de 20 a 45 metros, algo que agiliza muchísimo las tomas de medidas en locales con grandes cristaleras o focos LED de obra. Mantiene intacta la robustez de la serie: carcasa engomada IP65 que soporta polvo de cemento, lluvia ligera y caídas desde 1,5 metros sobre solera. El botón lateral de medición resulta muy cómodo cuando mides en alto, y el pitido se complementa con una vibración háptica que agradece cualquiera que trabaje con radiales o martillos cerca. Su único peaje es el consumo: un juego de dos pilas AA rinde en torno a la mitad de disparos que en el GLM 50-27 C, por lo que si mides centenares de cotas al día conviene adquirir la batería recargable BA 3.7V.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Bosch Professional GLM 50-27 C",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Viviendas interiores, oficinas, arquitectos y tasadores",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm (Clase 2)",
+      "powerSpec": "2× AA / Batería Li-Ion BA 3.7V (opcional)",
+      "priceRange": "110–135 €/$",
+      "keySpecs": [
+        "ISO 16333-1 certificada",
+        "IP65 + resistencia caídas 1,5 m",
+        "Bluetooth Bosch MeasureOn"
+      ],
+      "pros": [
+        "Autonomía sobresaliente de hasta 10.000 mediciones por juego de pilas",
+        "Misma precisión, inclinómetro 360° y app MeasureOn que el CG",
+        "Ahorro directo de 30–45 €/$ en la compra"
+      ],
+      "cons": [
+        "El punto rojo cuesta más de localizar más allá de 25 m con luz solar directa",
+        "Sin visor óptico ni cámara (para exteriores puros es mejor el GLM 50-25 G o GLM 100-25 C)"
+      ],
+      "analysis": "El Bosch GLM 50-27 C es prácticamente el mismo instrumento que el CG por dentro y por fuera, cambiando exclusivamente el color del diodo a rojo tradicional de 635 nm. Esto tiene dos consecuencias muy claras en el día a día: por un lado, ahorras dinero desde el primer momento; por otro, duplicas la duración de las pilas alcalinas AA, superando con facilidad las 8.000 mediciones antes de pedir recambio. En viviendas cerradas, pasillos, oficinas en reforma o levantamientos de planos interiores, el punto rojo de Bosch es nítido y más que suficiente hasta los 30–35 metros sin ayuda de placa reflectante. Conviene recordar que conserva el sensor de inclinación 360° para usarlo como nivel digital o calcular pendientes de rampas y cubiertas, la rotación automática de pantalla y la exportación directa de cotas sobre croquis en la app MeasureOn.",
+      "queryES": "Bosch Professional GLM 50-27 C",
+      "queryUS": "Bosch GLM165-27C Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lo-que-comparten-cg-y-c",
+      "heading": "Lo que tienen en común el GLM 50-27 CG y el GLM 50-27 C",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir por el color del haz, conviene despejar una duda frecuente: el GLM 50-27 CG no mide más metros ni es más preciso que el GLM 50-27 C. Ambos están certificados bajo la norma ISO 16333-1 con un alcance máximo de 50 metros (desde 5 cm) y una desviación típica de ±1,5 mm.",
+        "También comparten el cuerpo reforzado con protección IP65 contra chorros de agua y polvo fino, la resistencia testada a caídas de 1,5 metros sobre hormigón, la rosca de trípode de 1/4 de pulgada en la base, el inclinómetro digital de 360 grados y la conectividad Bluetooth para volcar medidas en tiempo real a Bosch MeasureOn."
+      ],
+      "bullets": [
+        "Pantalla a color IPS de alto contraste con números grandes y rotación automática según cómo sujetes el equipo.",
+        "Confirmación háptica por vibración al completar cada disparo, muy útil en entornos ruidosos.",
+        "Tres puntos de referencia seleccionables: borde delantero, borde trasero y centro de rosca de trípode (sin pestaña abatible)."
+      ]
+    },
+    {
+      "id": "visibilidad-en-obra-verde-vs-rojo",
+      "heading": "Visibilidad real en obra: ¿cuánto se nota el láser verde?",
+      "level": 2,
+      "paragraphs": [
+        "El diodo verde de 515 nm del GLM 50-27 CG se sitúa cerca del pico de máxima sensibilidad del ojo humano (en torno a 555 nm). En la práctica, esto se traduce en un punto entre tres y cuatro veces más fácil de localizar a simple vista cuando apuntas a una viga a 28 metros en una nave con lucernarios.",
+        "Ahora bien, ningún distanciómetro láser sin cámara digital hace milagros bajo sol directo de mediodía en exteriores abiertos: ni el rojo ni el verde se ven bien a 40 metros sobre una fachada blanca soleada. Donde el CG marca la diferencia es en interiores muy luminosos, patios sombreados, naves industriales y reformas de locales comerciales con grandes ventanales."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "La precisión del sensor fotodiodo es idéntica en ambos modelos. Que tú veas el punto más brillante en el CG no significa que mida con mayor exactitud, sino que tardarás menos segundos en apuntar al sitio correcto."
+      }
+    },
+    {
+      "id": "autonomia-y-bateria-ba-37v",
+      "heading": "Consumo de pilas y compatibilidad con la batería BA 3.7V",
+      "level": 2,
+      "paragraphs": [
+        "Generar luz láser verde directa (o mediante conversión de frecuencia) exige más corriente eléctrica que alimentar un diodo rojo de 635 nm. Por eso, con el mismo par de pilas alcalinas AA de buena calidad, el GLM 50-27 C duplica prácticamente el número de mediciones respecto al CG.",
+        "Si eliges el modelo verde para uso intensivo diario, la mejor inversión adicional es la batería recargable de litio Bosch BA 3.7V 1.0Ah, que encaja en el mismo alojamiento que las pilas AA y se carga mediante USB-C sin sacarla del medidor."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar",
+      "heading": "Veredicto directo: cuál elegir según tu tipo de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Bosch GLM 50-27 CG (verde) si trabajas con frecuencia en naves industriales, techos altos de más de 5 metros, locales con mucha luz natural o patios exteriores bajo techo. El tiempo que ahorras encontrando el punto amortiza rápidamente los 35 €/$ de diferencia.",
+        "Compra el Bosch GLM 50-27 C (rojo) si realizas levantamientos de pisos, reformas de viviendas cerradas, mediciones para mobiliario o tasaciones interiores. Tendrás exactamente la misma precisión, la misma resistencia IP65 y el doble de autonomía por menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Alternativas si necesitas más de 50 m o cámara exterior",
+    "paragraphs": [
+      "Tanto el CG como el C carecen de pestaña trasera desplegable para esquinas y de visor de cámara. Si trabajas habitualmente en exteriores soleados midiendo fachadas o cubiertas de más de 40 metros, te compensa saltar al Bosch GLM 100-25 C (con cámara y zoom digital) o al Leica DISTO X4."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch GLM 50-27 CG mide más distancia que el GLM 50-27 C?",
+      "answer": "No. Ambos tienen un rango idéntico certificado de 0,05 a 50 metros y la misma precisión de ±1,5 mm."
+    },
+    {
+      "question": "¿Se puede usar batería recargable en los dos modelos?",
+      "answer": "Sí. Tanto el GLM 50-27 C como el CG aceptan indistintamente 2 pilas AA (alcalinas o NiMH) o la batería de litio Bosch BA 3.7V con carga USB-C."
+    },
+    {
+      "question": "¿Tienen ambos inclinómetro para medir ángulos y pendientes?",
+      "answer": "Sí, los dos integran el mismo inclinómetro de 360° que permite medir pendientes en grados o porcentaje y realizar mediciones indirectas de altura."
+    },
+    {
+      "question": "¿Qué versión se ve mejor en exterior a pleno sol?",
+      "answer": "El verde (CG) se distingue algo mejor hasta unos 15–20 metros en sombra o días nublados, pero a pleno sol más allá de 25 metros ambos requieren usar una tarjeta reflectante o pasar a un medidor con visor de cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

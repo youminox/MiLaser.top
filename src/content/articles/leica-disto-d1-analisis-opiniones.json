@@ -1,0 +1,209 @@
+{
+  "id": 121,
+  "slug": "leica-disto-d1-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "Leica DISTO D1: Análisis del Modelo de Entrada Suizo",
+  "metaDescription": "Review del Leica DISTO D1 de 40 m con Bluetooth Smart y manejo en dos botones. Precisión ISO, autonomía y cuándo dar el salto al DISTO D2.",
+  "primaryKeyword": "leica disto d1 analisis",
+  "secondaryKeywords": [
+    "leica disto d1 analisis amazon",
+    "leica disto d1 analisis precio",
+    "leica disto d1 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en leica disto d1 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Leica DISTO D1",
+    "Leica DISTO D2",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor Láser de Distancia",
+    "range": "0,2 a 40 m",
+    "precision": "±2,0 mm (ISO 16331-1)",
+    "beamType": "Láser Rojo 635 nm (Clase 2)",
+    "powerSource": "2× AAA (hasta 10.000 mediciones)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Leica DISTO D1 es un distanciómetro láser compacto de hasta 40 metros diseñado para sustituir la cinta métrica en mediciones rápidas de interiores con precisión certificada ISO 16331-1 (±2,0 mm). Su manejo con solo dos botones y su conectividad Bluetooth Smart con la app Leica DISTO Plan lo hacen ideal para tasadores, interioristas y particulares, aunque carece de pieza abatible para esquinas y de cálculo directo de áreas en pantalla, funciones donde compensa dar el salto al DISTO D2 o al Bosch GLM 40.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Leica DISTO D1 frente a sus rivales directos de bolsillo",
+    "headers": ["Modelo", "Alcance", "Precisión ISO", "Funciones / Conectividad", "Protección / Energía"],
+    "rows": [
+      ["Leica DISTO D1", "40 m", "±2,0 mm", "Distancia + continuo + Bluetooth Smart", "IP54 / 2× AAA (10.000 med.)"],
+      ["Leica DISTO D2", "100 m", "±1,5 mm", "Área, volumen, Pitágoras, pieza abatible, Bluetooth", "IP54 / 2× AAA (10.000 med.)"],
+      ["Bosch Professional GLM 40", "40 m", "±1,5 mm", "Área, volumen, Pitágoras, memoria 10 med. (sin BT)", "IP54 / 2× AAA (5.000 med.)"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO D1",
+      "badge": "Modelo Analizado · Sencillez Suiza",
+      "bestFor": "Tasadores, agentes inmobiliarios, interioristas y bricolaje que vuelcan cotas al móvil",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA (hasta 10.000 mediciones)",
+      "priceRange": "95–120 €/$",
+      "keySpecs": [
+        "Certificación ISO 16331-1",
+        "Bluetooth Smart 4.0",
+        "Solo 87 g con pilas"
+      ],
+      "pros": [
+        "Interfaz de dos botones imposible de operar mal incluso sin leer el manual",
+        "Bluetooth Smart muy estable para pasar cotas directas a planos en el móvil",
+        "Autonomía enorme de hasta 10.000 mediciones con dos pilas AAA"
+      ],
+      "cons": [
+        "No calcula metros cuadrados ni volúmenes directamente en la pantalla del aparato",
+        "Sin pieza trasera abatible para medir desde esquinas interiores o marcos"
+      ],
+      "analysis": "El Leica DISTO D1 apuesta por la máxima simplicidad operativa sin renunciar a la óptica suiza certificada bajo la norma ISO 16331-1. Mientras otros distanciómetros económicos inflan sus especificaciones en condiciones de laboratorio imposibles, el D1 mantiene sus 40 metros de alcance y ±2,0 mm de precisión en paredes reales de obra. Su apuesta es clara: reducir el teclado a dos únicos botones (encender/medir y activar Bluetooth) y delegar la creación de croquis, superficies y presupuestos en la aplicación gratuita Leica DISTO Plan para iOS y Android. Con apenas 87 gramos de peso y protección IP54, cabe en cualquier bolsillo de camisa, aunque su falta de cálculo de área autónomo obliga a llevar el teléfono encima si quieres obtener metros cuadrados al instante.",
+      "queryES": "Leica DISTO D1 medidor laser",
+      "queryUS": "Leica DISTO D1 Laser Distance Meter"
+    },
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Hermano Mayor Profesional",
+      "bestFor": "Arquitectos, instaladores de cocinas y carpinteros que miden esquinas y largos recorridos",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA (hasta 10.000 mediciones)",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Pieza trasera abatible inteligente",
+        "Cálculo de área, volumen y Pitágoras",
+        "Memoria de 10 últimas mediciones"
+      ],
+      "pros": [
+        "Los 100 m de alcance cubren naves industriales y fachadas en sombra",
+        "La pieza trasera abatible con detección automática evita errores en esquinas",
+        "Pantalla retroiluminada de 3 líneas con cálculos integrados sin depender del móvil"
+      ],
+      "cons": [
+        "Precio sensiblemente superior al D1 para usos domésticos esporádicos",
+        "Sigue sin incluir inclinómetro digital para medir alturas con un solo disparo"
+      ],
+      "analysis": "Si dudas entre el D1 y el Leica DISTO D2, la diferencia va mucho más allá de pasar de 40 a 100 metros. El D2 mejora la precisión a ±1,5 mm, añade pantalla retroiluminada con cálculo autónomo de superficies, volúmenes y Pitágoras, e incorpora la clásica pieza trasera abatible con sensor automático que permite apoyar el medidor dentro de marcos de ventanas o esquinas estrechas. Para un carpintero, cocinista o arquitecto técnico que toma decenas de cotas diarias sin sacar el teléfono en cada estancia, el D2 amortiza rápido la diferencia de precio frente al D1.",
+      "queryES": "Leica DISTO D2 medidor laser",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLM 40",
+      "badge": "Mejor Alternativa Económica Sin Bluetooth",
+      "bestFor": "Pintores, albañiles y bricolaje que prefieren calcular m² en el propio aparato",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Cálculo directo de m² y m³",
+        "Resistencia a caídas de 1 m",
+        "Memoria interna de 10 valores"
+      ],
+      "pros": [
+        "Calcula áreas, volúmenes y sumas/restas directamente en pantalla",
+        "Más económico que el DISTO D1 y con precisión nominal de ±1,5 mm"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni conexión con aplicaciones móviles de planos",
+        "Botones pequeños si se trabaja con guantes gruesos de obra"
+      ],
+      "analysis": "El Bosch Professional GLM 40 es el rival natural del Leica DISTO D1 en la franja de los 40 metros. Aunque pierde la conectividad Bluetooth Smart y el peso pluma del modelo suizo, ofrece a cambio funciones integradas de suma, resta, área, volumen y Pitágoras en su propia pantalla retroiluminada por un precio algo inferior. Si tu prioridad es llegar a una habitación, medir ancho por alto y obtener al instante los metros cuadrados para presupuestar pintura o tarima sin abrir ninguna app, el GLM 40 resulta más práctico que el D1.",
+      "queryES": "Bosch Professional GLM 40 medidor laser",
+      "queryUS": "Bosch GLM 40 Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-manejo-en-dos-botones",
+      "heading": "Diseño de bolsillo y manejo real con solo dos botones",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al sostener el Leica DISTO D1 es su tamaño diminuto: mide apenas 115 mm de largo y pesa 87 gramos con las pilas puestas. Su carcasa combina plástico ABS rígido con un sobremoldeado de goma antideslizante que protege los cantos ante caídas accidentales y cumple con la certificación IP54 contra polvo y salpicaduras de agua.",
+        "En la parte frontal solo hay dos botones físicos. El botón principal rojo (ON/DIST) enciende el equipo, proyecta el punto láser y toma la medición con una segunda pulsación; si lo mantienes apretado, activa el modo de medición continua (tracking) para localizar distancias mínimas o máximas al barrer una pared. El segundo botón inferior activa el Bluetooth Smart. No hay menús ocultos ni combinaciones complejas, algo que agradecen quienes solo quieren apuntar, disparar y anotar."
+      ],
+      "bullets": [
+        "Referencia fija siempre desde la base trasera del equipo (no permite cambiar a borde delantero).",
+        "Pantalla LCD monocroma con retroiluminación clara en interiores oscuros o falsos techos.",
+        "Apagado automático tras 90 segundos del láser y 180 segundos de la unidad para ahorrar batería."
+      ]
+    },
+    {
+      "id": "precision-iso-y-alcance-real",
+      "heading": "Precisión certificada ISO 16331-1 y comportamiento a 40 metros",
+      "level": 2,
+      "paragraphs": [
+        "Muchos medidores baratos prometen 50 o 60 metros pero solo cumplen sobre una diana reflectante blanca a oscuras. Leica certifica el DISTO D1 bajo la norma ISO 16331-1, lo que garantiza una precisión de ±2,0 mm hasta los 40 metros en condiciones normales de interior (superficies con reflectividad estándar y luz ambiental moderada).",
+        "En pruebas de pasillo y naves interiores, el D1 responde en menos de medio segundo sobre yeso, ladrillo pintado y madera. Como cualquier láser rojo de 635 nm sin cámara ni visor óptico, su punto se vuelve difícil de localizar a pleno sol en exteriores a partir de 8-10 metros, por lo que es una herramienta pensada para trabajo bajo techo."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "El Leica DISTO D1 mide siempre desde su base trasera y no incluye rosca para trípode de 1/4\". Para lograr la precisión de ±2,0 mm a largas distancias, apoya firmemente la base contra la pared o el marco de referencia para evitar vibraciones de la mano."
+      }
+    },
+    {
+      "id": "bluetooth-smart-y-app-disto-plan",
+      "heading": "Bluetooth Smart y la app Leica DISTO Plan: su verdadero motor",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que el DISTO D1 prescinde de botones de área, volumen o memoria interna es su integración con la aplicación Leica DISTO Plan (disponible para iOS y Android). Al emparejar el medidor por Bluetooth 4.0, cada disparo transfiere la cifra exacta directamente al croquis que estás dibujando en el teléfono o sobre una fotografía de la estancia.",
+        "Este flujo de trabajo evita errores de transcripción al dictar números en voz alta o anotarlos en una libreta sucia, y permite exportar planos en PDF o formatos CAD básicos al instante. Eso sí, si se te acaba la batería del móvil en mitad de una visita, el D1 solo te mostrará la última distancia lineal tomada en pantalla."
+      ]
+    },
+    {
+      "id": "autonomia-y-limitaciones-frente-al-d2",
+      "heading": "Autonomía y qué sacrificas respecto al Leica DISTO D2",
+      "level": 2,
+      "paragraphs": [
+        "Al no alimentar sensores de inclinación complejos ni pantallas a color, dos pilas alcalinas AAA rinden hasta 10.000 mediciones en el DISTO D1. En un uso semanal moderado de tasación o reformas domésticas, puedes pasar varios meses sin cambiar las baterías.",
+        "Sin embargo, antes de comprarlo conviene tener claras tres ausencias importantes frente a su hermano mayor, el DISTO D2: no dispone de pieza abatible trasera para medir desde esquinas interiores, no almacena un historial de las últimas 10 medidas en el propio dispositivo y no permite sumar tramos ni calcular metros cuadrados si no llevas el smartphone conectado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Leica DISTO D1 y cuándo elegir otra opción",
+    "paragraphs": [
+      "El Leica DISTO D1 es una compra acertada si trabajas en tasaciones inmobiliarias, seguros, interiorismo ligero o reformas domésticas donde dibujas planos directamente en tu móvil o tablet mediante Bluetooth y necesitas un equipo ligero, fiable y libre de errores de configuración.",
+      "En cambio, si eres instalador de mobiliario, carpintero o albañil y prefieres calcular metros cuadrados, volúmenes o medir desde rincones difíciles sin sacar el teléfono del bolsillo, te compensará invertir en el Leica DISTO D2 (por su pieza abatible y 100 m de alcance) o ahorrar optando por el Bosch GLM 40 si no necesitas Bluetooth."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Leica DISTO D1 calcula metros cuadrados directamente en su pantalla?",
+      "answer": "No. El DISTO D1 únicamente mide distancias lineales y medición continua en su pantalla. Para obtener áreas o volúmenes de forma automática debes conectarlo por Bluetooth a la app Leica DISTO Plan en tu móvil o tablet."
+    },
+    {
+      "question": "¿Puedo usar el Leica DISTO D1 en exteriores a pleno sol?",
+      "answer": "No es recomendable. Al tener alcance máximo de 40 metros, láser rojo de 635 nm y carecer de visor con cámara, el punto láser resulta casi invisible a pleno sol más allá de 8 o 10 metros. Para exteriores luminosos necesitarías un modelo con cámara digital como el DISTO X4 o Bosch GLM 150-27 C."
+    },
+    {
+      "question": "¿Incluye pieza abatible trasera para medir desde esquinas?",
+      "answer": "No, la base trasera del DISTO D1 es plana y fija. Si necesitas medir diagonales o huecos desde esquinas estrechas de 90°, esa función comienza en el Leica DISTO D2."
+    },
+    {
+      "question": "¿Funciona la app Leica DISTO Plan gratis con el D1?",
+      "answer": "Sí, el emparejamiento Bluetooth, la transferencia de medidas sobre fotos y el dibujo básico de croquis son gratuitos en Leica DISTO Plan. Algunas funciones avanzadas de exportación CAD o planos 3D requieren suscripción dentro de la app, aunque las funciones esenciales no tienen coste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

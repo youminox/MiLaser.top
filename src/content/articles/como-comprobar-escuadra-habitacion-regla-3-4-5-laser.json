@@ -1,0 +1,191 @@
+{
+  "id": 184,
+  "slug": "como-comprobar-escuadra-habitacion-regla-3-4-5-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Comprobar si una Habitación Está a Escuadra con Láser",
+  "metaDescription": "Compara diagonales o aplica el triángulo 3-4-5 con tu medidor láser antes de instalar muebles de cocina, armarios o tarima.",
+  "primaryKeyword": "como comprobar escuadra habitacion con medidor laser",
+  "secondaryKeywords": [
+    "como comprobar escuadra habitacion con medidor laser guia",
+    "como comprobar escuadra habitacion con medidor laser trucos obra",
+    "como comprobar escuadra habitacion con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como comprobar escuadra habitacion con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Makita LD050P"
+  ],
+  "laserSpecBadge": {
+    "category": "Replanteo y Geometría de Obra",
+    "range": "0,05 a 50 m",
+    "precision": "±1,5 mm",
+    "beamType": "Punto láser de medición (635 / 515 nm)",
+    "powerSource": "2× AA o Batería Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si una habitación está a escuadra con un medidor láser, mide sus dos diagonales de esquina a esquina: si son idénticas, los ángulos están a 90°. Para verificar una única esquina antes de montar muebles o alicatar, aplica la regla 3-4-5 midiendo 3 metros en una pared, 4 metros en la contigua y comprobando con el láser que la hipotenusa entre ambas marcas mide exactamente 5,000 metros.",
+  "sections": [
+    {
+      "id": "por-que-importa-escuadra-antes-de-instalar",
+      "heading": "Por qué comprobar la escuadra antes de montar cocina, armarios o tarima",
+      "level": 2,
+      "paragraphs": [
+        "En edificación real, muy pocas esquinas miden exactamente 90,0 grados. Un desvío de apenas un grado en una pared de cuatro metros provoca que la encimera de la cocina o un armario empotrado se abra casi siete centímetros en un extremo respecto al otro, dejando cuñas antiestéticas o impidiendo encajar los módulos prefabricados.",
+        "Con un flexómetro metálico resulta incómodo y poco preciso medir diagonales largas de seis o siete metros en solitario, ya que la cinta se comba y obliga a doblarla en los rincones. Un distanciómetro láser con patilla trasera abatible apoya exactamente en el vértice de la esquina y calcula la distancia real al milímetro en menos de dos segundos."
+      ],
+      "bullets": [
+        "Detecta falsas escuadras antes de pedir encimeras de piedra o muebles a medida.",
+        "Permite decidir desde qué pared maestra empezar a colocar baldosas o lamas de tarima.",
+        "Ahorra tiempo frente a las escuadras metálicas pequeñas de carpintero, que no detectan panzas en paredes largas."
+      ]
+    },
+    {
+      "id": "metodo-1-comparar-diagonales",
+      "heading": "Método 1: Comparación de diagonales en estancias rectangulares",
+      "level": 2,
+      "paragraphs": [
+        "Es el método más rápido cuando la habitación tiene cuatro paredes completas. Despliega la pieza trasera (espolón de esquina) de tu medidor láser y asegúrate de seleccionar la referencia de medición desde la punta de esa pieza en la pantalla del equipo.",
+        "Apoya la punta en el rincón inferior izquierdo y apunta al rincón superior derecho contrario para obtener la Diagonal 1. Repite la operación desde el rincón inferior derecho hacia el superior izquierdo para obtener la Diagonal 2. Si ambas medidas coinciden con un margen inferior a 3 milímetros, la planta está prácticamente a escuadra. Si difieren en 2 o 3 centímetros, la habitación tiene forma de romboide o trapecio."
+      ],
+      "callout": {
+        "label": "Truco de medición",
+        "text": "Mide siempre por encima del rodapié (a unos 15 o 20 cm del suelo) para que el grosor de la madera o cerámica del zócalo no falsee la esquina real de la pared."
+      }
+    },
+    {
+      "id": "metodo-2-regla-3-4-5-con-laser",
+      "heading": "Método 2: La regla del triángulo 3-4-5 con medidor láser",
+      "level": 2,
+      "paragraphs": [
+        "Cuando solo necesitas verificar una esquina concreta (por ejemplo, la L donde irá la cocina o el arranque de un plato de ducha) o cuando la habitación es irregular, aplica el teorema de Pitágoras mediante el triángulo 3-4-5 o cualquiera de sus múltiplos exactos.",
+        "Desde el vértice de la esquina, usa el medidor láser para marcar un punto A a exactamente 3,000 metros sobre una pared y un punto B a 4,000 metros sobre la pared perpendicular. Luego, apoya la base del distanciómetro en el punto A (en modo medición trasera) y apunta a una tarjeta o tope plano colocado en el punto B. Si la lectura marca 5,000 metros, la esquina forma 90 grados exactos."
+      ],
+      "table": {
+        "caption": "Escalas del triángulo rectángulo según el tamaño de la estancia",
+        "headers": [
+          "Escala",
+          "Cateto 1 (Pared A)",
+          "Cateto 2 (Pared B)",
+          "Hipotenusa exacta (90°)"
+        ],
+        "rows": [
+          [
+            "Baño o pasillo estrecho (×0,5)",
+            "1,500 m",
+            "2,000 m",
+            "2,500 m"
+          ],
+          [
+            "Cocina o dormitorio estándar (×1)",
+            "3,000 m",
+            "4,000 m",
+            "5,000 m"
+          ],
+          [
+            "Salón amplio o nave (×2)",
+            "6,000 m",
+            "8,000 m",
+            "10,000 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-interpretar-desvios-y-corregir",
+      "heading": "Qué hacer si la hipotenusa no da 5 metros exactos",
+      "level": 2,
+      "paragraphs": [
+        "Si al medir entre las marcas de 3 y 4 metros obtienes 5,035 metros, significa que la esquina está abierta (más de 90 grados) y deberás reglear o suplementar los muebles, o bien dejar la junta de dilatación oculta bajo un perfil en ese extremo. Si la lectura es menor (por ejemplo, 4,970 metros), la esquina está cerrada (ángulo agudo) y tendrás que hacer cortes en inglete o rebajar las piezas de remate.",
+        "Para suelos cerámicos, este dato te dice al instante si puedes arrancar pegado a una pared o si te conviene trazar una línea maestra en el centro de la habitación para repartir los cortes falsos de forma simétrica en ambos lados."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GLM 50-27 CG",
+      "badge": "Espolón de Esquina + Láser Verde",
+      "bestFor": "Carpinteros, montadores de cocinas y reformistas",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Punto Láser Verde 515 nm",
+      "powerSpec": "2× AA o batería Li-Ion BA 3.7V",
+      "priceRange": "145–175 €/$",
+      "keySpecs": [
+        "Protección IP65 contra polvo y agua",
+        "Inclinómetro 360° integrado",
+        "Bluetooth para planos en MeasureOn"
+      ],
+      "pros": [
+        "Punto verde muy visible en estancias con luz natural al apuntar diagonales",
+        "Carcasa engomada ultrarresistente a caídas de 1,5 m sobre hormigón",
+        "Memoria automática de últimas mediciones para comparar diagonales sin papel"
+      ],
+      "cons": [
+        "Precio superior a distanciómetros básicos de haz rojo",
+        "Consume pilas alcalinas algo más rápido que un diodo rojo"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG es una herramienta pensada para el replanteo rápido de interiores. Su punto verde se localiza al instante al otro lado de un salón iluminado cuando mides diagonales largas, y su carcasa IP65 aguanta polvo de obra sin fallos. Al guardar automáticamente las últimas mediciones en pantalla, puedes disparar las dos diagonales seguidas y comprobar al momento cuántos milímetros se desvía la habitación.",
+      "queryES": "Bosch GLM 50-27 CG medidor laser",
+      "queryUS": "Bosch GLM165-27CG green laser measure"
+    },
+    {
+      "name": "Makita LD050P",
+      "badge": "Compacto Fiable con Patilla",
+      "bestFor": "Bricolaje exigente y comprobaciones rápidas de muebles",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Punto Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Pieza abatible automática en la base",
+        "Función Pitágoras y suma/resta",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Muy ligero y manejable en el bolsillo del pantalón",
+        "Patilla trasera robusta para encajar en rincones difíciles",
+        "Botones sencillos e intuitivos sin menús complejos"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth ni cámara",
+        "El haz rojo pierde visibilidad si da el sol directo en la pared opuesta"
+      ],
+      "analysis": "Para quienes no necesitan transferir planos al móvil y solo buscan un medidor preciso para comprobar escuadras, diagonales y huecos de armarios, el Makita LD050P cumple con creces. Su pieza trasera desplegable permite apoyarlo justo en el vértice de dos paredes para sacar medidas fiables desde la esquina exacta, y su función de resta facilita calcular al momento la diferencia entre dos diagonales.",
+      "queryES": "Makita LD050P medidor laser",
+      "queryUS": "Makita LD050P laser distance measure"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más exacto medir diagonales con el medidor láser o usar un nivel láser de líneas a 90°?",
+      "answer": "Ambos son muy útiles, pero cumplen funciones distintas: el medidor láser de distancia comprueba toda la longitud de la habitación (diagonales completas), mientras que un nivel láser de líneas con escuadra proyecta visualmente los 90° en el suelo para ir apoyando las baldosas directamente."
+    },
+    {
+      "question": "¿Por qué no me da la misma medida si mido sin desplegar la patilla trasera?",
+      "answer": "La base plana del medidor no llega hasta el fondo de un rincón en ángulo de 90°, dejando un hueco muerto de unos milímetros. La patilla abatible se mete justo en el vértice y, si configuras el equipo para medir desde su extremo, obtienes la distancia geométrica exacta."
+    },
+    {
+      "question": "¿Qué margen de error es normal encontrar en una habitación normal?",
+      "answer": "En tabiquería de ladrillo y yeso tradicional es habitual encontrar diferencias de 5 a 15 milímetros entre diagonales en un dormitorio de 3×4 metros. Si supera los 20 milímetros, conviene replantear el mobiliario o los suelos con especial cuidado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 57,
+  "slug": "como-medir-altura-arbol-poste-telemetro-laser-3-puntos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Cómo Medir la Altura de un Árbol o Poste con Telémetro (3 Puntos)",
+  "metaDescription": "Domina el método trigonométrico de 2 y 3 puntos (distancia horizontal + ángulo base + ángulo copa) en ingeniería forestal e inspección.",
+  "primaryKeyword": "como medir altura de un arbol con telemetro laser",
+  "secondaryKeywords": [
+    "como medir altura de un arbol con telemetro laser guia",
+    "como medir altura de un arbol con telemetro laser trucos obra",
+    "como medir altura de un arbol con telemetro laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir altura de un arbol con telemetro laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Nikon Forestry Pro II",
+    "Mileseey PF260 Tour"
+  ],
+  "laserSpecBadge": {
+    "category": "Medición Trigonométrica Forestal",
+    "range": "10 a 1.600 m (objetivos verticales)",
+    "precision": "±0,3 m / ±0,1° de inclinación",
+    "beamType": "Láser Infrarrojo 905 nm + Clinómetro",
+    "powerSource": "CR2 3V / Li-Ion recargable"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1085,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la altura de un árbol o poste con el método de 3 puntos, dispara primero al tronco para fijar la distancia horizontal real (Hd), apunta después a la base del tronco para registrar el ángulo inferior y finalmente apunta a la cima o copa para capturar el ángulo superior. El clinómetro interno calcula la altura total sumando ambos catetos trigonométricos.",
+  "products": [
+    {
+      "name": "Nikon Forestry Pro II",
+      "badge": "Estándar Forestal",
+      "bestFor": "Ingenieros de montes, arboristas e inspectores de tendidos eléctricos",
+      "rangeSpec": "7,5 – 1.600 m",
+      "precisionSpec": "±0,3 m (< 1000 m) / ±0,1° inclinación",
+      "beamSpec": "Láser 905 nm + óptica 6x + clinómetro",
+      "powerSpec": "1× CR2 Litio 3V",
+      "priceRange": "390–450 €/$",
+      "keySpecs": [
+        "Medición de altura de 2 puntos y 3 puntos integrada",
+        "Selector de prioridad al primer o último objetivo (First/Distant)",
+        "Pantalla lateral externa retroiluminada con memoria de 250 registros"
+      ],
+      "pros": [
+        "Permite medir la distancia horizontal al tronco aunque la base esté tapada por maleza",
+        "El modo Distant Target ignora ramas delanteras al apuntar al tronco",
+        "Lectura simultánea en visor interno y pantalla lateral sin perder el encuadre"
+      ],
+      "cons": [
+        "No incorpora rosca estándar de 1/4\" para trípode",
+        "La pila CR2 no es recargable de serie"
+      ],
+      "analysis": "El Nikon Forestry Pro II es el hipsómetro láser de referencia en inventarios forestales y revisión de líneas eléctricas porque resuelve el gran problema del campo: la maleza. Con su modo de 3 puntos, puedes tomar la distancia horizontal apuntando a una zona despejada del fuste a la altura del pecho, y después medir solo los ángulos de base y copa sin necesidad de recibir rebote láser desde el suelo ni desde las hojas más altas. Su pantalla lateral externa permite anotar altura total, diferencia de altura y distancia horizontal de un vistazo.",
+      "queryES": "Nikon Forestry Pro II telemetro forestal",
+      "queryUS": "Nikon Forestry Pro II Laser Rangefinder"
+    },
+    {
+      "name": "Mileseey PF260 Tour",
+      "badge": "Opción Económica con Altura",
+      "bestFor": "Mediciones ocasionales de postes, cubiertas, taludes y golf",
+      "rangeSpec": "5 – 600 m",
+      "precisionSpec": "±0,5 m / ±0,5° inclinación",
+      "beamSpec": "Láser 905 nm + óptica 6x",
+      "powerSpec": "Batería recargable USB o CR2 según versión",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "Modo de altura vertical automática de 2 puntos",
+        "Compensación de pendiente (Slope) con interruptor externo",
+        "Carcasa compacta ligera con protección IP54"
+      ],
+      "pros": [
+        "Precio muy contenido frente a equipos forestales dedicados",
+        "Calcula altura vertical directa desde tu horizontal en un disparo",
+        "Óptica luminosa de 6 aumentos cómoda de sujetar a una mano"
+      ],
+      "cons": [
+        "No dispone de método de 3 puntos independiente (requiere restar si miras base y cima)",
+        "Sin modo específico de prioridad al segundo objetivo para atravesar ramas"
+      ],
+      "analysis": "Para técnicos de telecomunicaciones, instaladores de placas o peritos que solo necesitan estimar la altura de un poste, una antena o un árbol aislado en terreno despejado, el Mileseey PF260 Tour ofrece una solución económica con modo de altura vertical de 2 puntos. Aunque carece de la rutina específica de 3 puntos y del filtrado de ramas del Nikon Forestry Pro II, permite medir la altura desde la horizontal del ojo hasta la cima y sumar manualmente la cota hasta el suelo.",
+      "queryES": "Mileseey PF260 telemetro laser",
+      "queryUS": "Mileseey PF260 Golf Rangefinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fundamento-trigonometrico-3-puntos",
+      "heading": "Por qué el método de 3 puntos es el más preciso en campo",
+      "level": 2,
+      "paragraphs": [
+        "Medir la altura de un árbol o un poste eléctrico con un telémetro láser no consiste en disparar desde la base hasta la copa, sino en resolver dos triángulos rectángulos unidos por una misma horizontal. Para que el cálculo trigonométrico sea exacto, el equipo necesita tres datos: la distancia horizontal real desde tu posición hasta el eje del tronco (Hd), el ángulo vertical hacia la base (θ1) y el ángulo vertical hacia el ápice o copa (θ2).",
+        "La gran ventaja del método de 3 puntos frente al de 2 puntos radica en que desacopla la medición de distancia de la medición angular. En un bosque real, la base del árbol suele estar rodeada de zarzas o helechos y la copa está formada por hojas finas que dispersan el láser. Al disparar el primer punto sobre el tronco limpio a media altura, garantizas una distancia horizontal sólida; para los puntos 2 y 3, el telémetro solo lee su clinómetro interno sin necesitar rebote láser."
+      ],
+      "callout": {
+        "label": "Fórmula que aplica el telémetro",
+        "text": "Altura total = Hd × (tan(θ_copa) − tan(θ_base)). Si la base está por debajo de tu ojo, θ_base es negativo y ambas tangentes se suman automáticamente."
+      }
+    },
+    {
+      "id": "paso-a-paso-medicion-3-puntos",
+      "heading": "Cómo medir paso a paso con la rutina de 3 puntos",
+      "level": 2,
+      "paragraphs": [
+        "Colócate a una distancia del árbol o poste que sea aproximadamente igual a su altura estimada (por ejemplo, entre 20 y 35 metros para un pino adulto). Desde esa distancia, los ángulos de observación se mantienen entre 25° y 45°, que es la zona donde el error de la función tangente resulta mínimo. Si te acercas demasiado, mirarás casi en vertical (>65°) y cualquier temblor de 0,5° multiplicará el error en varios metros.",
+        "Selecciona el modo «3-Point» o «Height» en el menú lateral del telémetro y sigue la secuencia exacta que marca el visor:"
+      ],
+      "bullets": [
+        "Punto 1 (Distancia horizontal al tronco): apunta la cruceta a una zona despejada del fuste o poste y pulsa el botón de disparo. El equipo mide la distancia inclinada, la corrige con el ángulo y fija Hd.",
+        "Punto 2 (Ángulo de la base): sin moverte del sitio, inclina el monocular hacia la base exacta donde el tronco toca el suelo (aunque haya hierba delante) y pulsa para guardar el ángulo inferior.",
+        "Punto 3 (Ángulo de la cima): eleva el telémetro hasta el punto más alto de la copa o la cruceta superior del poste y pulsa de nuevo. La pantalla mostrará al instante la altura total calculada en metros."
+      ]
+    },
+    {
+      "id": "diferencia-metodo-2-puntos-vs-3-puntos",
+      "heading": "Diferencia entre el método de 2 puntos y el de 3 puntos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos telémetros de golf o de gama media anuncian «medición de altura», pero en realidad solo ofrecen el método de 2 puntos (o altura desde la horizontal). En ese sistema, el primer disparo se hace a la base y el segundo a la cima, obligando al láser a rebotar tanto en el suelo como en la parte alta, o bien tomando la distancia solo en la cima.",
+        "Cuando apuntas a la copa de un árbol frondoso o a la punta fina de un poste de hormigón, el haz infrarrojo suele atravesar los huecos entre ramas y rebotar en un árbol situado 40 metros detrás, arrojando una altura completamente falsa. La tabla siguiente resume cuándo conviene cada método:"
+      ],
+      "table": {
+        "caption": "Comparativa de métodos de altura con telémetro láser",
+        "headers": [
+          "Criterio",
+          "Método de 3 Puntos (Forestal)",
+          "Método de 2 Puntos (Estándar)",
+          "Altura 1 Disparo (Horizontal)"
+        ],
+        "rows": [
+          [
+            "Dónde requiere rebote láser",
+            "Solo en el tronco (Punto 1)",
+            "Base y cima / o solo cima",
+            "Solo en el objetivo superior"
+          ],
+          [
+            "Fiabilidad en copas frondosas",
+            "Muy alta (solo usa ángulo arriba)",
+            "Media-Baja (riesgo de fallo en ramas)",
+            "Baja si el láser pasa de largo"
+          ],
+          [
+            "Funciona con maleza en la base",
+            "Sí (estimas visualmente la base)",
+            "No (la maleza bloquea el láser)",
+            "No mide por debajo del ojo"
+          ],
+          [
+            "Terreno con pendiente",
+            "Totalmente preciso",
+            "Preciso si el láser rebota bien",
+            "Solo mide desnivel respecto al ojo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consejos-evitar-errores-campo",
+      "heading": "Trucos de campo para no introducir errores de paralaje ni inclinación",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un telémetro de alta gama, la geometría del árbol puede engañar al operador. En especies de copa ancha y redondeada (como encinas, robles o hayas), el punto más alto real de la copa suele estar en el centro vertical del árbol, no en la rama delantera más cercana a ti. Si apuntas al borde delantero de la copa, el ángulo superior será mayor que el del eje del tronco y sobreestimarás la altura en un 10 % o 15 %.",
+        "Asimismo, si el árbol está inclinado hacia ti o alejándose de ti, colócate siempre perpendicular al plano de inclinación (viendo el árbol inclinarse hacia tu izquierda o tu derecha, nunca hacia delante o atrás). De lo contrario, la distancia horizontal medida al tronco no coincidirá con la vertical proyectada desde la copa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué exigir a un telémetro si vas a medir alturas con frecuencia",
+    "paragraphs": [
+      "Si realizas inventarios forestales, peritaciones de arbolado urbano o inspecciones de postes y torres eléctricas, busca explícitamente un modelo con rutina de 3 puntos (como el Nikon Forestry Pro II). La posibilidad de fijar la distancia horizontal en el tronco y usar solo el clinómetro para base y cima ahorra repetir mediciones y evita lecturas erróneas por ramas interpuestas.",
+      "Para un uso esporádico en estructuras sólidas y despejadas (fachadas, naves, postes metálicos gruesos), un telémetro compacto de 600 m con modo altura de 2 puntos y clinómetro es suficiente, siempre que te sitúes a una distancia equivalente a la altura del objeto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué distancia debo colocarme para medir un árbol de 25 metros?",
+      "answer": "La distancia ideal es similar a la altura estimada del árbol, es decir, entre 20 y 30 metros. A esa distancia el ángulo hacia la copa ronda los 40°-45°, minimizando los errores trigonométricos."
+    },
+    {
+      "question": "¿Se puede medir la altura de un árbol desde la ventana de un coche o desde una ladera?",
+      "answer": "Sí. El método de 3 puntos corrige automáticamente la pendiente del terreno porque toma el ángulo real de la base y el ángulo real de la copa respecto a la horizontal absoluta de tu posición."
+    },
+    {
+      "question": "¿Qué hago si hay ramas delante del tronco al disparar el Punto 1?",
+      "answer": "Activa el modo de prioridad al objetivo lejano (Distant Target Priority) en tu telémetro para que ignore los rebotes cercanos en hojas o matorrales, o bien busca un hueco limpio en el fuste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

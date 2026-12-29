@@ -1,0 +1,199 @@
+{
+  "id": 143,
+  "slug": "dewalt-de0892g-detector-laser-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "DeWalt DE0892G-XJ: Análisis del Detector Láser Verde 50 m",
+  "metaDescription": "Review del receptor DeWalt DE0892G compatible con DCE089D1G, DCE088D1G y DW088CG: precisión seleccionable (±1 mm / ±3 mm) e imanes de obra.",
+  "primaryKeyword": "dewalt de0892g detector laser",
+  "secondaryKeywords": [
+    "dewalt de0892g detector laser amazon",
+    "dewalt de0892g detector laser precio",
+    "dewalt de0892g detector laser comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dewalt de0892g detector laser con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DeWalt DE0892G-XJ",
+    "Bosch LR 7",
+    "Huepar LR-6RG"
+  ],
+  "laserSpecBadge": {
+    "category": "Receptor / Detector Láser de Líneas",
+    "range": "Hasta 50 m (exteriores)",
+    "precision": "±1 mm (fina) / ±3 mm (gruesa)",
+    "beamType": "Láser Verde pulsado (solo DeWalt)",
+    "powerSource": "Pila 9V alcalina (incluida)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DE0892G-XJ es el detector oficial para niveles láser de líneas verdes DeWalt (DCE089D1G, DCE088D1G, DW088CG y DW089LG). Permite ampliar el alcance de trabajo en exteriores a plena luz del sol hasta 50 metros, ofrece dos niveles de precisión seleccionables (±1 mm y ±3 mm), doble pantalla LCD retroiluminada, imanes superiores de obra y mordaza para mira topográfica. No es compatible con láseres rojos ni con niveles rotativos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DeWalt DE0892G-XJ frente a otros detectores de líneas verdes en Amazon",
+    "headers": ["Modelo", "Alcance Máximo", "Precisión Seleccionable", "Compatibilidad", "Protección / Energía"],
+    "rows": [
+      ["DeWalt DE0892G-XJ", "50 m", "±1 mm / ±3 mm", "Líneas verdes DeWalt (DW088CG, DCE089D1G...)", "IP54 · Pila 9V · Pinza + Imanes"],
+      ["Bosch LR 7", "50 m", "±1 mm / ±3 mm", "Líneas rojas y verdes Bosch (GLL 3-80 G/C/CG)", "IP54 · 2× AA 1,5V · Soporte mira"],
+      ["Huepar LR-6RG", "50–60 m", "±1,5 mm / ±2,5 mm", "Líneas rojas y verdes pulsadas ~10 kHz", "Resistente salpicaduras · 2× AA"]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DE0892G-XJ",
+      "badge": "Oficial Ecosistema DeWalt Verde",
+      "bestFor": "Profesionales con niveles láser verdes DeWalt que trabajan en terrazas, fachadas, cimentaciones o naves muy iluminadas",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1 mm (estrecha) / ±3 mm (ancha)",
+      "beamSpec": "Diodos Verdes DeWalt pulsados",
+      "powerSpec": "1× Pila 9V (20+ horas)",
+      "priceRange": "85–115 €/$",
+      "keySpecs": ["Doble LCD retroiluminado", "Imanes superiores", "Pinza resistente incluida", "Apagado automático 5 min"],
+      "pros": [
+        "Compatibilidad garantizada al 100% con DCE089D1G, DCE088D1G, DW088CG y DW089LG",
+        "Doble pantalla LCD (frontal y trasera) con flechas claras y aviso acústico regulable",
+        "Imanes integrados en el canto superior para pegarlo directamente a perfiles o techos metálicos",
+        "Mordaza de sujeción incluida muy robusta para miras de aluminio o reglas de albañil"
+      ],
+      "cons": [
+        "No funciona con láseres rojos (para rojo DeWalt usa el DE0892-XJ) ni con niveles rotativos",
+        "Utiliza pila cuadrada de 9V en lugar de pilas AA o carga USB-C",
+        "Compatible solo con la frecuencia de pulso de los niveles de líneas DeWalt"
+      ],
+      "analysis": "El DeWalt DE0892G-XJ es el accesorio indispensable en cuanto sacas tu nivel láser verde DeWalt al exterior. A plena luz del día, el haz verde deja de verse a simple vista a partir de 10 o 12 metros; con este receptor conectado, recuperas el plano exacto hasta 50 metros de distancia. Su carcasa amarilla y negra sigue la filosofía de construcción robusta de DeWalt: soporta el polvo de obra, incluye dos pantallas LCD retroiluminadas para leer la cota tanto de frente como por detrás de la mira y añade imanes en la parte superior que resultan comodísimos al nivelar estructuras metálicas. Su precisión conmutable entre ±1 mm y ±3 mm permite adaptarlo desde replanteos finos de carpintería hasta nivelación rápida de soleras.",
+      "queryES": "DeWalt DE0892G-XJ detector laser",
+      "queryUS": "DEWALT DW0892G Green Line Laser Detector"
+    },
+    {
+      "name": "Bosch LR 7",
+      "badge": "Alternativa para Ecosistema Bosch",
+      "bestFor": "Quienes tienen un nivel Bosch Professional (como el GLL 3-80 CG o GLL 3-80 C) y buscan detección dual rojo/verde",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1 mm / ±3 mm",
+      "beamSpec": "Rojo y Verde pulsado Bosch",
+      "powerSpec": "2× AA 1,5V",
+      "priceRange": "95–125 €/$",
+      "keySpecs": ["Ventana receptora 8 cm", "Dual Rojo/Verde", "IP54", "2× AA"],
+      "pros": [
+        "Ventana de recepción amplia de 8 cm que facilita cazar el haz a larga distancia",
+        "Detecta tanto láseres rojos como verdes de la gama Bosch Professional",
+        "Funciona con 2 pilas AA estándar fáciles de reemplazar"
+      ],
+      "cons": [
+        "No es compatible de forma fiable con la frecuencia de pulso de DeWalt",
+        "No incorpora imanes en la carcasa (aunque el soporte permite fijación)"
+      ],
+      "analysis": "El Bosch LR 7 es el equivalente directo del DeWalt DE0892G dentro de la gama azul de Bosch. Destaca por su gran ventana receptora de 8 cm y por aceptar pilas AA y diodos tanto rojos como verdes, pero solo debes comprarlo si tu emisor es Bosch, ya que las frecuencias de modulación entre marcas no suelen coincidir.",
+      "queryES": "Bosch Professional LR 7 receptor laser",
+      "queryUS": "Bosch LR 7 Laser Receiver"
+    },
+    {
+      "name": "Huepar LR-6RG",
+      "badge": "Económico Universal 10 kHz",
+      "bestFor": "Usuarios de niveles Huepar, Tacklife o niveles chinos con modo pulso estándar de 10 kHz",
+      "rangeSpec": "50–60 m",
+      "precisionSpec": "±1,5 mm / ±2,5 mm",
+      "beamSpec": "Rojo y Verde ~10 kHz",
+      "powerSpec": "2× AA 1,5V",
+      "priceRange": "42–58 €/$",
+      "keySpecs": ["Precio ajustado", "Doble pantalla", "Nivel burbuja integrado", "Soporte incluido"],
+      "pros": [
+        "Cuesta casi la mitad que los detectores originales de Bosch o DeWalt",
+        "Compatible con la mayoría de niveles láser económicos de haz rojo y verde"
+      ],
+      "cons": [
+        "No funciona con niveles DeWalt DW088CG / DCE089D1G (usan otra modulación)",
+        "Plástico y pinza de sujeción menos robustos para uso duro diario"
+      ],
+      "analysis": "El Huepar LR-6RG es una opción muy económica si trabajas con niveles Huepar o marcas compatibles con pulso de 10 kHz, pero no sirve como sustituto barato del DeWalt DE0892G. En receptores de líneas, la compatibilidad electrónica manda sobre el precio.",
+      "queryES": "Huepar LR-6RG receptor laser",
+      "queryUS": "Huepar LR-6RG Laser Receiver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-exacta-modelos-dewalt",
+      "heading": "Compatibilidad exacta: con qué niveles DeWalt funciona (y con cuáles no)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir el DeWalt DE0892G-XJ al carrito, conviene verificar el código exacto de tu nivel láser. Este detector está calibrado específicamente para la frecuencia de pulso y longitud de onda de los niveles de líneas verdes de DeWalt: DW088CG, DW089LG, DCE088D1G y DCE089D1G (tanto en versiones de Europa '-XJ' como de EE. UU. sin el sufijo).",
+        "Es importante recordar que muchos niveles verdes DeWalt entran automáticamente en modo compatible con detector o requieren pulsar el botón de modo pulso según la generación, pero el DE0892G NO detectará niveles láser rojos DeWalt (como el DW088K o DCE089D1R, que requieren el receptor rojo DE0892-XJ) ni niveles láser rotativos de obra civil (como el DCE074D1R o DW079LG)."
+      ],
+      "callout": {
+        "label": "Aviso de compatibilidad",
+        "text": "En niveles de líneas (cruz o 3×360°), cada fabricante modula el láser a una frecuencia distinta. No compres el DeWalt DE0892G para un nivel Bosch, Leica o Huepar porque el receptor no pitará al pasar el haz."
+      }
+    },
+    {
+      "id": "precision-doble-pantalla-y-uso-en-exteriores",
+      "heading": "Precisión seleccionable (±1 mm / ±3 mm), doble LCD y señal acústica",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar en exteriores con el DE0892G es muy sencillo. El panel frontal incorpora un botón para conmutar entre banda estrecha de alta precisión (±1 mm) y banda ancha (±3 mm). Cuando estás replanteando premarcos metálicos, fachadas ventiladas o pendientes exactas de desagüe, la posición de ±1 mm te obliga a clavar la cota sin margen de error. En cambio, al nivelar tierras, zapatas o encofrados a 40 metros donde la mano tiembla ligeramente, pasar a ±3 mm agiliza muchísimo la lectura.",
+        "La doble pantalla LCD retroiluminada (una delante y otra detrás) evita tener que dar la vuelta a la mira para leer si debes subir o bajar. Además, el altavoz integrado permite elegir entre volumen alto (audible junto a maquinaria), volumen bajo o silencio para interiores."
+      ],
+      "bullets": [
+        "Flecha hacia abajo + pitido rápido: el receptor está demasiado alto, baja la mira.",
+        "Flecha hacia arriba + pitido lento: el receptor está demasiado bajo, sube la mira.",
+        "Barra horizontal continua + pitido fijo: cota exacta alcanzada en el centro del sensor.",
+        "Apagado automático tras 5 minutos de inactividad para ahorrar la pila de 9V."
+      ]
+    },
+    {
+      "id": "mordaza-imanes-y-autonomia",
+      "heading": "Mordaza de sujeción, imanes superiores y pila de 9V",
+      "level": 2,
+      "paragraphs": [
+        "DeWalt incluye en la caja la mordaza de sujeción rápida con tornillo de apriete manual, compatible con miras telescópicas de aluminio, listones de madera o reglas de albañil. En el propio cuerpo del detector hay dos imanes potentes en la parte superior para fijarlo directamente a vigas metálicas o montantes sin usar la pinza.",
+        "Como punto mejorable, el equipo funciona con una pila alcalina de 9V (incluida de serie) en lugar de pilas AA o puerto USB-C. Aunque una pila de 9V ofrece más de 20 horas de trabajo continuo gracias al apagado automático, siempre conviene llevar una de repuesto en el maletín."
+      ]
+    },
+    {
+      "id": "cuando-comprarlo-y-alternativas",
+      "heading": "Veredicto: ¿Cuándo necesitas realmente el DeWalt DE0892G?",
+      "level": 2,
+      "paragraphs": [
+        "Si solo usas tu nivel láser DeWalt en reformas interiores de pisos y baños, no necesitas este detector: la línea verde se ve de sobra hasta 15-20 metros. En cambio, en el instante en que sales a una terraza, patio, cimentación o nave industrial con claraboyas donde el sol borra la línea verde, el DE0892G-XJ multiplica el valor de tu nivel láser hasta los 50 metros reales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el DeWalt DE0892G",
+    "paragraphs": [
+      "Verifica que tu nivel láser DeWalt sea de haz verde y figure entre los modelos compatibles (DW088CG, DW089LG, DCE088D1G o DCE089D1G). Si tu nivel es rojo, busca la referencia DE0892-XJ (sin la 'G' final).",
+      "Comprueba también que la caja incluya la pinza/mordaza de sujeción para mira, ya que en las unidades nuevas originales viene siempre incluida junto a la pila de 9V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DeWalt DE0892G sirve para niveles láser rojos?",
+      "answer": "No. La 'G' de DE0892G indica que está calibrado exclusivamente para haces láser verdes de DeWalt. Para niveles láser rojos de líneas DeWalt necesitas el modelo DE0892-XJ."
+    },
+    {
+      "question": "¿Es lo mismo el DeWalt DE0892G-XJ que el DW0892G?",
+      "answer": "Sí, técnicamente son el mismo detector. DeWalt utiliza la nomenclatura DE0892G-XJ en Europa/España y DW0892G en Estados Unidos y parte de Latinoamérica."
+    },
+    {
+      "question": "¿Tengo que activar algún botón en mi nivel DeWalt para que lo detecte el DE0892G?",
+      "answer": "En modelos como el DCE089D1G o DW088CG, el láser emite de forma continua compatible o dispone de modo pulso según versión; basta con encender el nivel, asegurarte de que no está en modo ahorro si lo tuviera y pasar la ventana frontal del receptor por el plano del haz."
+    },
+    {
+      "question": "¿Incluye el soporte para mira topográfica?",
+      "answer": "Sí, el paquete estándar del DeWalt DE0892G-XJ incluye la mordaza de sujeción robusta para miras y reglas, además de una pila de 9V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos"
+  ]
+}

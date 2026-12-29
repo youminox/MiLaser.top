@@ -1,0 +1,225 @@
+{
+  "id": 291,
+  "slug": "bosch-glm-150-27-c-vs-leica-disto-x4",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Bosch GLM 150-27 C vs Leica DISTO X4: Reyes de Exteriores",
+  "metaDescription": "El duelo definitivo para medir fachadas y tejados al sol: batería Li-Ion y pantalla grande de Bosch contra robustez IP65 y P2P de Leica.",
+  "primaryKeyword": "bosch glm 150-27 c vs leica disto x4",
+  "secondaryKeywords": [
+    "bosch glm 150-27 c vs leica disto x4 amazon",
+    "bosch glm 150-27 c vs leica disto x4 precio",
+    "bosch glm 150-27 c vs leica disto x4 comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en bosch glm 150-27 c vs leica disto x4 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLM 150-27 C",
+    "Leica DISTO X4"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa Gama Alta Exterior",
+    "range": "150 m vs 150 m",
+    "precision": "±1,5 mm vs ±1,0 mm",
+    "beamType": "Rojo + Cámara 5 MP / Pointfinder 4x",
+    "powerSource": "Li-Ion USB-C vs 2× AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ambos alcanzan 150 metros en exterior con visor de cámara, pero responden a prioridades distintas: el Bosch GLM 150-27 C gana en pantalla IPS grande (2,8\" Gorilla Glass), batería Li-Ion USB-C y precio más contenido; el Leica DISTO X4 gana en precisión (±1,0 mm frente a ±1,5 mm), resistencia extrema IP65 (caídas de 2 m) y compatibilidad P2P con el adaptador DST 360.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Bosch GLM 150-27 C vs Leica DISTO X4",
+    "headers": [
+      "Parámetro",
+      "Bosch GLM 150-27 C",
+      "Leica DISTO X4"
+    ],
+    "rows": [
+      [
+        "Alcance máximo",
+        "0,08 – 150 m",
+        "0,05 – 150 m"
+      ],
+      [
+        "Precisión ISO 16331-1",
+        "±1,5 mm",
+        "±1,0 mm"
+      ],
+      [
+        "Visor óptico / cámara",
+        "Cámara 5 MP con zoom digital",
+        "Pointfinder 4x de alta nitidez"
+      ],
+      [
+        "Pantalla",
+        "IPS 2,8\" Gorilla Glass",
+        "IPS 2,4\" antirreflejo"
+      ],
+      [
+        "Protección obra",
+        "IP54 (polvo y salpicaduras)",
+        "IP65 (chorros de agua) + caídas 2 m"
+      ],
+      [
+        "Alimentación",
+        "Li-Ion 3.120 mAh integrada USB-C",
+        "2× pilas AA (1,5 V)"
+      ],
+      [
+        "Medición P2P (punto a punto)",
+        "No disponible",
+        "Sí, ampliable con Leica DST 360"
+      ],
+      [
+        "App CAD compatible",
+        "Bosch MeasureOn",
+        "Leica DISTO Plan"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Máxima Precisión y Robustez",
+      "bestFor": "Arquitectos, topógrafos de obra y técnicos que exigen ±1,0 mm, IP65 real o medición P2P en cubiertas",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Rojo 635 nm + Pointfinder 4x",
+      "powerSpec": "2× pilas AA",
+      "priceRange": "360–430 €/$",
+      "keySpecs": [
+        "IP65 lavable bajo el grifo",
+        "Certificado caídas 2 m sobre hormigón",
+        "Compatible con adaptador Leica DST 360"
+      ],
+      "pros": [
+        "Precisión superior (±1,0 mm) certificada ISO 16331-1",
+        "Carcasa blindada IP65 ideal para lluvia o yeso húmedo",
+        "Óptica Pointfinder 4x más limpia en contrastes extremos"
+      ],
+      "cons": [
+        "Precio notablemente superior al Bosch",
+        "Funciona con 2 pilas AA en lugar de batería Li-Ion USB-C"
+      ],
+      "analysis": "El Leica DISTO X4 está diseñado para sobrevivir a la obra dura sin perder calibración. Su chasis reforzado con goma absorbe caídas de hasta dos metros y su sellado IP65 permite literalmente limpiarlo bajo un chorro de agua tras una jornada de barro o polvo de corte. Más allá de la dureza física, sus ±1,0 mm de tolerancia y su compatibilidad con el cabezal motorizado/manual DST 360 lo colocan en otra liga: puedes estacionarlo en un trípode y medir distancias entre dos puntos inaccesibles en una fachada (P2P) sin moverte de la acera.",
+      "queryES": "Leica DISTO X4",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch GLM 150-27 C",
+      "badge": "Mejor Experiencia Visual y Precio",
+      "bestFor": "Jefes de obra, reformistas, instaladores y aparejadores que priorizan pantalla grande y carga USB-C",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Rojo 650 nm + Cámara 5 MP",
+      "powerSpec": "Li-Ion 3.120 mAh USB-C",
+      "priceRange": "240–290 €/$",
+      "keySpecs": [
+        "Pantalla IPS 2,8\" Gorilla Glass",
+        "Batería Li-Ion 3.120 mAh USB-C",
+        "Botón de disparo lateral + frontal"
+      ],
+      "pros": [
+        "Pantalla más grande y brillante con cristal Gorilla Glass",
+        "Batería de litio recargable por USB-C sin gastar en pilas",
+        "Entre 100 y 140 € más económico que el Leica"
+      ],
+      "cons": [
+        "Protección IP54 frente al IP65 del DISTO X4",
+        "Sin posibilidad de ampliar a medición 3D P2P"
+      ],
+      "analysis": "El Bosch GLM 150-27 C compite cara a cara en alcance (150 m) pero apuesta por la ergonomía moderna y el ahorro operativo. Su pantalla IPS de 2,8 pulgadas protegida con Gorilla Glass es claramente más cómoda para revisar croquis, listas de 50 valores o la imagen ampliada de la cámara bajo luz intensa. Además, la batería integrada de 3.120 mAh con carga USB-C elimina por completo el gasto en pilas AA, manteniendo una precisión de ±1,5 mm que resulta más que suficiente para cualquier obra de edificación o carpintería.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM165-27C Outdoor Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-y-optica-en-fachadas",
+      "heading": "Precisión ISO 16331-1 y nitidez del visor en fachadas al sol",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Bosch GLM 150-27 C como el Leica DISTO X4 cumplen la exigente norma internacional ISO 16331-1, que garantiza que el alcance y la precisión anunciados se cumplen en condiciones reales de obra y no solo en laboratorio oscuro. Sin embargo, Leica afina la tolerancia hasta ±1,0 mm frente a ±1,5 mm de Bosch.",
+        "En una medición puntual de una habitación, medio milímetro es irrelevante. Donde sí importa es al encadenar diez mediciones consecutivas en una nave industrial o al calcular triangulaciones por Pitágoras sobre un tejado a 90 metros: la óptica Leica Pointfinder 4x presenta algo menos de ruido digital y una retícula muy definida en zonas de sombra proyectada."
+      ],
+      "bullets": [
+        "Bosch ofrece pantalla de 2,8\" (más grande y fácil de leer sin gafas de cerca).",
+        "Leica ofrece ±1,0 mm de precisión y un sensor de inclinación 360° calibrado con tolerancia de ±0,2°.",
+        "En ambos casos, el disparo a más de 40 metros exige trípode con rosca 1/4\" para aprovechar la precisión nominal."
+      ]
+    },
+    {
+      "id": "resistencia-ip65-vs-ip54-y-bateria",
+      "heading": "Resistencia IP65 frente a IP54 y dilema energético",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas en obra civil, rehabilitación estructural o cubiertas bajo lluvia fina, el Leica DISTO X4 juega en otra división constructiva. Su certificación IP65 significa estanqueidad total al polvo fino de corte y resistencia a chorros de agua, sumado a pruebas de caída desde 2 metros sobre hormigón. El Bosch GLM 150-27 C se queda en IP54 (salpicaduras y polvo moderado), aunque compensa el frente con su cristal Gorilla Glass.",
+        "En energía ocurre lo opuesto: Bosch apuesta por una batería Li-Ion interna de 3.120 mAh con puerto USB-C que ofrece una autonomía sobresaliente y cero residuos de pilas. Leica mantiene dos pilas AA tradicionales, lo que facilita un reemplazo instantáneo en obra pero obliga a llevar repuesto encima si utilizas mucho la pantalla Pointfinder."
+      ],
+      "callout": {
+        "label": "Nota de durabilidad",
+        "text": "En el Leica DISTO X4, usa siempre pilas alcalinas de marca reconocida o NiMH de calidad; las pilas económicas sulfatan con los cambios de temperatura y pueden dañar los contactos tras unos meses."
+      }
+    },
+    {
+      "id": "software-measureon-vs-disto-plan-y-p2p",
+      "heading": "Conectividad CAD y la carta oculta del sistema P2P",
+      "level": 2,
+      "paragraphs": [
+        "Las dos aplicaciones móviles —Bosch MeasureOn y Leica DISTO Plan— permiten transferir medidas por Bluetooth, acotar fotografías tomadas con el móvil y generar planos en PDF o DXF. Bosch destaca por una curva de aprendizaje muy rápida para instaladores y reformistas, mientras que DISTO Plan ofrece herramientas más avanzadas para arquitectos.",
+        "La diferencia estructural aparece si en el futuro necesitas medir anchuras de ventanas en un tercer piso desde la calle o pendientes de tejados inaccesibles: el Leica DISTO X4 se acopla al adaptador Leica DST 360 (se vende aparte), convirtiéndose en una estación de medición punto a punto (P2P). El Bosch GLM 150-27 C no dispone de ningún accesorio equivalente.",
+        "En el flujo diario de un estudio de arquitectura o una constructora, esta capacidad P2P ahorra horas de replanteo con andamio o plataforma elevadora: estacionas el trípode en la acera, disparas al extremo izquierdo y derecho de un alero o hueco de fachada y obtienes la anchura real sin importar el ángulo de incidencia."
+      ],
+      "bullets": [
+        "Bosch MeasureOn destaca por su interfaz visual rápida para presupuestos de reforma y exportación inmediata a PDF.",
+        "Leica DISTO Plan permite registrar coordenadas 3D con el cabezal DST 360 y exportar directamente en formato DXF/DWG.",
+        "Ambos modelos guardan las últimas mediciones en memoria interna por si trabajas sin batería en el teléfono móvil."
+      ]
+    },
+    {
+      "id": "veredicto-bosch-o-leica",
+      "heading": "Veredicto final: cuál encaja con tu presupuesto y trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Bosch GLM 150-27 C si buscas la mejor relación prestaciones-precio en 150 metros. Por unos 250–280 € obtienes una pantalla IPS gigante de 2,8 pulgadas muy cómoda de usar, carga USB-C comodísima y una precisión de ±1,5 mm sobrada para obra general, reformas, cerramientos y control de ejecución.",
+        "Elige el Leica DISTO X4 si tu prioridad es la durabilidad extrema (IP65 y caídas de 2 m), la máxima exactitud metrológica (±1,0 mm) o si prevés ampliar tu equipo con el cabezal DST 360 para levantamientos complejos P2P en arquitectura y peritajes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendaciones prácticas antes de decidir entre Bosch y Leica",
+    "paragraphs": [
+      "Valora la diferencia de precio real en el momento de la compra: suele rondar los 100 a 130 euros a favor del Bosch GLM 150-27 C. Con ese ahorro puedes comprar un buen trípode con rosca 1/4\" y una placa reflectante profesional, accesorios que mejoran tus mediciones exteriores mucho más que medio milímetro sobre el papel.",
+      "Si compras desde América Latina o Estados Unidos, recuerda que el Bosch GLM 150-27 C se comercializa frecuentemente como Bosch GLM165-27C (idénticas especificaciones internas con lectura en pies, pulgadas y metros), mientras que el Leica DISTO X4 mantiene exactamente el mismo nombre internacional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de los dos ve mejor el objetivo a 100 metros bajo sol fuerte?",
+      "answer": "Ambos resuelven bien los 100 metros gracias a sus cámaras integradas. El visor Pointfinder 4x del Leica DISTO X4 ofrece algo más de nitidez óptica en días muy luminosos, mientras que la pantalla de 2,8\" del Bosch facilita encuadrar el objetivo con mayor comodidad."
+    },
+    {
+      "question": "¿Merece la pena pagar más por el Leica DISTO X4 si no voy a comprar el adaptador P2P?",
+      "answer": "Solo si trabajas en entornos muy agresivos donde necesites protección IP65 frente a lluvia intensa y caídas frecuentes de 2 metros, o si por exigencia contractual necesitas tolerancia de ±1,0 mm."
+    },
+    {
+      "question": "¿Ambos miden ángulos e inclinaciones?",
+      "answer": "Sí, tanto el Bosch GLM 150-27 C como el Leica DISTO X4 incorporan inclinómetro electrónico de 360°, lo que permite medir alturas indirectas por Pitágoras, calcular distancias horizontales reales salvando obstáculos y verificar pendientes de cubiertas o rampas con precisión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

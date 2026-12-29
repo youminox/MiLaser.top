@@ -1,0 +1,179 @@
+{
+  "id": 258,
+  "slug": "como-comprobar-calibracion-nivel-laser-prueba-180-grados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Comprobar si un Nivel Láser Está Descalibrado (Test 180°)",
+  "metaDescription": "Ejecuta en 5 minutos la prueba oficial de rotación a 180° en dos paredes para verificar la exactitud horizontal de tu nivel láser.",
+  "primaryKeyword": "como saber si mi nivel laser esta descalibrado",
+  "secondaryKeywords": [
+    "como saber si mi nivel laser esta descalibrado guia",
+    "como saber si mi nivel laser esta descalibrado trucos obra",
+    "como saber si mi nivel laser esta descalibrado paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como saber si mi nivel laser esta descalibrado con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Huepar B03CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Calibración de Niveles Láser",
+    "range": "Test a 5 m / 10 m",
+    "precision": "±0,2 a ±0,5 mm/m",
+    "beamType": "Línea Horizontal y Vertical",
+    "powerSource": "Trípode o soporte plano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si tu nivel láser está descalibrado en 5 minutos, colócalo a 5 metros de una pared A, marca el centro del haz horizontal (A1), gíralo 180 grados sin moverlo del sitio para marcar la pared opuesta B (B1), trasládalo cerca de la pared B y repite la lectura (B2 y A2). Si la diferencia entre (A1−A2) y (B1−B2) supera la tolerancia del fabricante (ej. 3 mm en 10 m), el péndulo está descalibrado.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Con Alerta CAL Guard",
+      "bestFor": "Profesionales que necesitan aviso automático tras golpes en obra",
+      "rangeSpec": "30 m (120 m con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Láser Verde",
+      "powerSpec": "Batería 12V / 4×AA",
+      "priceRange": "410–480 €/$",
+      "keySpecs": ["Sensor CAL Guard", "Registro de impactos", "Calibración certificable"],
+      "pros": [
+        "El LED rojo CAL Guard avisa si el equipo sufrió un golpe fuerte o calor extremo",
+        "Mantiene ±0,2 mm/m de fábrica con servicio oficial de recalibración"
+      ],
+      "cons": [
+        "Coste elevado frente a equipos de bricolaje si solo haces trabajos puntuales"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG reduce el riesgo de trabajar con un nivel desviado gracias a su sistema CAL Guard, que registra impactos y cambios bruscos de temperatura recomendando ejecutar la prueba de 180 grados antes de continuar.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Beam Laser"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "360° Económico",
+      "bestFor": "Reformas y pladur con presupuesto ajustado",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Láser Verde Osram",
+      "powerSpec": "Batería Li-Ion 5200 mAh USB-C",
+      "priceRange": "135–165 €/$",
+      "keySpecs": ["Diodos Osram", "Puerto USB-C", "Soporte magnético incluido"],
+      "pros": [
+        "Buena precisión inicial de ±0,3 mm/m por una fracción del precio profesional",
+        "Ideal para verificar periódicamente con el test de 180° antes de grandes tiradas"
+      ],
+      "cons": [
+        "Sin sensor electrónico de golpes; requiere comprobación manual tras caídas"
+      ],
+      "analysis": "El Huepar B03CG ofrece tres planos verdes de 360 grados con una tolerancia de ±0,3 mm/m. Como no incluye detector de impactos, realizar el test de comprobación cada dos o tres meses garantiza alicatados y techos sin sorpresas.",
+      "queryES": "Huepar B03CG nivel laser",
+      "queryUS": "Huepar B03CG 3x360 Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-descalibra-un-nivel-laser",
+      "heading": "Por qué se descalibra un nivel láser aunque no se haya roto",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los niveles láser de líneas funcionan mediante un péndulo suspendido por rodamientos de precisión o flejes metálicos y estabilizado por imanes. Un golpe seco en la furgoneta —sobre todo si olvidaste bloquear el péndulo con el interruptor lateral antes de transportarlo— puede doblar milimétricamente el soporte o desplazar el contrapeso de equilibrado.",
+        "También influyen los cambios térmicos extremos (dejar el maletín al sol dentro de un coche a 55 °C) y la acumulación de polvo metálico en los imanes amortiguadores. El problema es que un láser descalibrado sigue encendiendo y proyectando una línea nítida; simplemente esa línea está inclinada uno o dos milímetros por metro."
+      ]
+    },
+    {
+      "id": "paso-a-paso-prueba-180-grados-horizontal",
+      "heading": "Paso a paso: la prueba de los 180 grados en dos paredes (eje horizontal)",
+      "level": 2,
+      "paragraphs": [
+        "El método oficial que utilizan Bosch, Leica y DeWalt para verificar el eje horizontal se basa en anular los posibles desniveles del suelo enfrentando dos paredes paralelas separadas unos 5 metros (10 metros entre sí si dispones de un pasillo o nave amplia). Solo necesitas un lápiz afilado, cinta de carrocero y un metro.",
+        "Sigue esta secuencia exacta sin tocar la altura del trípode ni mover la base de apoyo en cada estación:"
+      ],
+      "bullets": [
+        "1. Coloca el nivel láser en el centro de dos paredes (A y B) separadas 5 metros entre sí (si solo tienes 5 m totales, ponlo a 0,5 m de la pared A). Enciéndelo en modo autonivelante.",
+        "2. Marca en la pared A el centro exacto de la línea horizontal y llámalo punto A1.",
+        "3. Sin mover el láser de sitio, gíralo 180 grados hacia la pared opuesta B, espera 4 segundos a que se estabilice y marca el centro de la línea como punto B1.",
+        "4. Traslada el nivel láser hasta situarlo a unos 50 cm de la pared B, apunta de nuevo hacia B y marca el centro de la línea como B2 (justo encima o debajo de B1).",
+        "5. Gira el láser 180 grados hacia la pared lejana A y marca la nueva altura como punto A2.",
+        "6. Mide en milímetros la distancia vertical dA = |A1 − A2| y dB = |B1 − B2|. La desviación real de tu equipo en esa distancia es el resultado de restar ambas diferencias: Error = |dA − dB|."
+      ],
+      "callout": {
+        "label": "Cómo interpretar el resultado",
+        "text": "Si entre A y B hay 10 metros y la diferencia calculada |dA − dB| es de 2 mm, el error es de 0,2 mm/m (excelente). Si supera el máximo que declara tu fabricante multiplicado por la distancia total, el equipo está fuera de tolerancia."
+      }
+    },
+    {
+      "id": "tolerancias-maximas-admisibles",
+      "heading": "Tabla de tolerancias máximas aceptables según la distancia de prueba",
+      "level": 2,
+      "paragraphs": [
+        "No todos los niveles tienen la misma exigencia. Un equipo de bricolaje de ±0,8 mm/m permite un margen mayor en la prueba que un nivel profesional de ±0,2 mm/m. Consulta esta tabla antes de decidir si debes enviarlo al servicio técnico:"
+      ],
+      "table": {
+        "caption": "Desviación máxima admisible en el test de dos paredes según especificación del láser",
+        "headers": ["Precisión declarada", "Error máximo a 5 m", "Error máximo a 10 m", "Uso recomendado"],
+        "rows": [
+          ["±0,2 mm/m", "1,0 mm", "2,0 mm", "Pladur, falsos techos y obra profesional"],
+          ["±0,3 mm/m", "1,5 mm", "3,0 mm", "Alicatado, carpintería y reformas"],
+          ["±0,4 mm/m", "2,0 mm", "4,0 mm", "Bricolaje avanzado y tabiquería ligera"],
+          ["±0,8 mm/m", "4,0 mm", "8,0 mm", "Cuadros, estanterías y decoración"]
+        ]
+      }
+    },
+    {
+      "id": "como-comprobar-la-linea-vertical-plomada",
+      "heading": "Cómo comprobar la exactitud de la línea vertical (prueba de plomada)",
+      "level": 2,
+      "paragraphs": [
+        "Verificar solo el plano horizontal no basta, ya que el prisma o diodo vertical puede haberse desplazado independientemente tras un golpe lateral. Para comprobar la verticalidad necesitarás un hilo de plomada tradicional colgado del techo en una pared de al menos 2,5 o 3 metros de altura.",
+        "Sitúa el nivel láser a unos 3 metros frente a la pared y haz coincidir la línea vertical proyectada con el hilo de la plomada en la parte inferior. Observa el borde superior junto al techo: la línea láser debe correr paralela al hilo en toda su longitud. Si se separa más de 1,5 mm en 3 metros de altura (para un equipo de ±0,3 mm/m), la línea vertical está desplomada."
+      ]
+    },
+    {
+      "id": "que-hacer-si-da-error",
+      "heading": "Qué hacer si el test confirma que tu nivel está descalibrado",
+      "level": 2,
+      "paragraphs": [
+        "Si el error supera la tolerancia oficial y el equipo está en garantía, no abras la carcasa: perderás la estanqueidad IP y la cobertura del fabricante. En marcas profesionales como Bosch, Leica, DeWalt o Hilti, los servicios técnicos calibran el péndulo sobre banco óptico y entregan un certificado de ajuste.",
+        "En modelos económicos sin servicio técnico rentable donde la reparación cuesta casi tanto como un equipo nuevo, algunos modelos antiguos incorporan tornillos Allen de ajuste en el contrapeso del péndulo, pero tocarlos sin banco de referencia suele empeorar el eje perpendicular. Si trabajas en obra remunerada, lo más seguro es sustituir el equipo o utilizarlo únicamente en trabajos secundarios no críticos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene comprobar la calibración",
+    "paragraphs": [
+      "Convierte la prueba de 180 grados en un hábito rápido antes de arrancar un falso techo grande, un alicatado continuo de cocina-salón o siempre que el maletín haya sufrido una caída desde el banco de trabajo o el maletero.",
+      "Si estás valorando renovar un equipo golpeado, prioriza modelos con bloqueo firme de péndulo o alerta de impactos integrada como el Bosch GLL 3-80 CG."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer la prueba de 180 grados en una habitación de menos de 5 metros?",
+      "answer": "Sí, aunque cuanto mayor sea la distancia entre paredes (idealmente 5 a 10 metros), más fácil será apreciar desviaciones milimétricas a simple vista. A menos de 3 metros el grosor del propio haz (1,5-2 mm) puede enmascarar errores pequeños."
+    },
+    {
+      "question": "¿El suelo desnivelado afecta al resultado de la prueba?",
+      "answer": "No, precisamente por eso el método mueve el equipo de una pared a otra y compara las diferencias relativas. Mientras el suelo esté dentro del rango de autonivelación (±4 grados), el test es 100 % válido."
+    },
+    {
+      "question": "¿Por qué en los niveles de 360° se debe probar la horizontal en cuatro puntos?",
+      "answer": "En los niveles cónicos de 360° (como los 3D/4D), un prisma cónico puede quedar ligeramente ladeado respecto a un eje. Girando el equipo 90° en cada paso (0°, 90°, 180°, 270°) verificas que el plano completo es realmente plano y no forma una leve silla de montar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones"
+  ]
+}

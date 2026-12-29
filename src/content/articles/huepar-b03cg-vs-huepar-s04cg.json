@@ -1,0 +1,212 @@
+{
+  "id": 318,
+  "slug": "huepar-b03cg-vs-huepar-s04cg",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Huepar B03CG vs Huepar S04CG: ¿3D 12 Líneas o 4D 16 Líneas?",
+  "metaDescription": "Diferencias prácticas entre el superventas 3D B03CG y el 4D S04CG con línea de suelo y pantalla LCD. Cuál encaja mejor en tu obra.",
+  "primaryKeyword": "huepar b03cg vs huepar s04cg",
+  "secondaryKeywords": [
+    "huepar b03cg vs huepar s04cg amazon",
+    "huepar b03cg vs huepar s04cg precio",
+    "huepar b03cg vs huepar s04cg comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en huepar b03cg vs huepar s04cg con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Huepar B03CG",
+    "Huepar S04CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa 3D vs 4D Huepar",
+    "range": "25–40 m (hasta 60 m con receptor)",
+    "precision": "±3 mm a 10 m (B03CG) vs ±2 mm a 10 m (S04CG)",
+    "beamType": "Láser Verde Osram 505–520 nm",
+    "powerSource": "Batería Li-Ion + Carga USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Huepar B03CG es un nivel 3D de 12 líneas pensado para pladur, techos y reformas generales con un precio muy ajustado. El Huepar S04CG sube a 4D (16 líneas) añadiendo una segunda línea horizontal inferior a ras de suelo ideal para solados y rodapiés, mejora la precisión a ±2 mm a 10 m, integra pantalla LCD de estado, mando a distancia y permite usar pilas AA de emergencia además de su batería de litio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Huepar B03CG (3D) vs Huepar S04CG (4D)",
+    "headers": [
+      "Característica",
+      "Huepar B03CG (3D)",
+      "Huepar S04CG (4D)"
+    ],
+    "rows": [
+      [
+        "Planos y líneas láser",
+        "3×360° (12 líneas: 1H + 2V)",
+        "4×360° (16 líneas: 2H + 2V)"
+      ],
+      [
+        "Precisión de nivelación",
+        "±3 mm a 10 m",
+        "±2 mm a 10 m"
+      ],
+      [
+        "Alcance sin / con receptor",
+        "25–30 m / 50–60 m",
+        "20–40 m / 50–60 m"
+      ],
+      [
+        "Pantalla y control remoto",
+        "Sin LCD / Sin mando",
+        "Pantalla LCD retroiluminada + Mando Bluetooth/RF"
+      ],
+      [
+        "Alimentación",
+        "Batería Li-Ion 5200 mAh (USB-C)",
+        "Batería Li-Ion 2600 mAh + Soporte 4× AA"
+      ],
+      [
+        "Línea inferior a ras de suelo",
+        "No (torreta horizontal superior)",
+        "Sí (torreta inferior a ~1–1,5 cm del suelo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar B03CG",
+      "badge": "Superventas 3D Calidad-Precio",
+      "bestFor": "Pladuristas, carpinteros, electricistas y reformistas que no necesitan línea a ras de suelo",
+      "rangeSpec": "25–30 m (60 m con receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser Verde Osram 505–520 nm",
+      "powerSpec": "Batería Li-Ion 5200 mAh (USB-C)",
+      "priceRange": "120–150 €/$",
+      "keySpecs": [
+        "3 planos de 360° (12 líneas)",
+        "Gran batería de 5200 mAh (~8 h)",
+        "Torreta superior despejada para techos"
+      ],
+      "pros": [
+        "Autonomía sobresaliente gracias a su batería de 5200 mAh",
+        "Más compacto y ligero, con menos piezas expuestas que proteger",
+        "Precio muy contenido para montar diodos verdes Osram"
+      ],
+      "cons": [
+        "No tiene línea horizontal inferior cerca del suelo para nivelar rastreles o baldosas",
+        "Sin pantalla LCD ni compatibilidad con pilas AA de repuesto"
+      ],
+      "analysis": "El Huepar B03CG es uno de los niveles láser 3×360° más vendidos en Amazon por una razón muy simple: ofrece lo esencial para el 85% de los oficios de interior sin encarecer el producto con funciones accesorias. Su batería de litio de 5200 mAh es enorme para esta categoría y permite aguantar toda la jornada con varios planos activos, recargándose mediante un cable USB-C estándar. La torreta horizontal está situada en la parte superior, lo que resulta perfecto cuando lo montas en un soporte magnético cerca del techo para instalar perfilería de pladur o techos registrables. Con una precisión de ±3 mm a 10 m y un diodo Osram bien definido, cubre con solvencia tabiquería, mobiliario de cocina, alicatado de paredes y carpintería, ahorrando entre 50 y 80 euros frente al S04CG.",
+      "queryES": "Huepar B03CG nivel laser",
+      "queryUS": "Huepar B03CG 3x360 green laser level"
+    },
+    {
+      "name": "Huepar S04CG",
+      "badge": "4D Completo para Solados y Obra Fina",
+      "bestFor": "Soladores, colocadores de tarima, alicatadores y profesionales que buscan ±2 mm a 10 m",
+      "rangeSpec": "20–40 m (60 m con receptor)",
+      "precisionSpec": "±2 mm a 10 m",
+      "beamSpec": "Láser Verde Osram 505–520 nm",
+      "powerSpec": "Batería Li-Ion + Adaptador 4× AA + Carga directa",
+      "priceRange": "175–220 €/$",
+      "keySpecs": [
+        "4 planos de 360° (16 líneas) con haz inferior",
+        "Precisión mejorada de ±2 mm a 10 m",
+        "Pantalla LCD + Mando a distancia + Base elevadora"
+      ],
+      "pros": [
+        "La línea inferior a ras de suelo agiliza enormemente solados, nivelación de recrecidos y rodapiés",
+        "Pantalla LCD clara con nivel de batería, ángulo e indicador de bloqueo",
+        "Triple opción de energía: batería Li-Ion, pilas AA o enchufado directo por USB-C"
+      ],
+      "cons": [
+        "La torreta inferior queda más expuesta a golpes y polvo cuando se apoya en el suelo",
+        "Batería de 2600 mAh algo más justa si enciendes las 16 líneas a la vez"
+      ],
+      "analysis": "El Huepar S04CG da un salto de categoría respecto al B03CG en tres frentes clave: añade un cuarto plano de 360° en la base inferior, mejora la precisión certificada hasta ±2 mm a 10 metros e incorpora pantalla LCD con mando a distancia. Esa línea inferior proyectada a apenas un centímetro del pavimento (y regulable con la plataforma elevadora metálica incluida en la mayoría de kits) es oro puro para quienes colocan suelo radiante, rastreles de tarima exterior, platos de ducha a ras o cerámica de gran formato. Además, el panel LCD te muestra de un vistazo el porcentaje exacto de batería y si el péndulo está bloqueado en modo manual. Aunque su batería de litio es de 2600 mAh, incluye el compartimento adaptador para 4 pilas AA y admite alimentación directa sin batería desde una powerbank o enchufe USB-C.",
+      "queryES": "Huepar S04CG 4D nivel laser",
+      "queryUS": "Huepar S04CG 4D green laser level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-3d-y-4d-en-obra",
+      "heading": "3D (12 líneas) vs 4D (16 líneas): ¿realmente necesitas la línea de suelo?",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel 3D como el Huepar B03CG proyecta un plano horizontal y dos planos verticales perpendiculares de 360°. Con eso ya puedes sacar escuadras en suelo, paredes y techo, pasar la cota de 1 metro por toda una vivienda y aplomar tabiques. El plano horizontal único basta y sobra si trabajas a media altura o en techos.",
+        "El Huepar S04CG añade un segundo plano horizontal en la base inferior del aparato, muy pegado al suelo. Esto cambia las reglas en trabajos específicos: si nivelas un suelo técnico, colocas baldosas rectificadas, compruebas desniveles de una solera o montas muebles bajos con patas regulables, tener la línea verde a ras de suelo evita tener que medir continuamente desde una cota alta con el metro."
+      ]
+    },
+    {
+      "id": "precision-pantalla-lcd-y-mando",
+      "heading": "Precisión de ±2 mm vs ±3 mm, pantalla LCD y mando a distancia",
+      "level": 2,
+      "paragraphs": [
+        "En la ficha técnica hay una mejora tangible a favor del S04CG: pasa de ±3 mm a 10 metros en el B03CG a ±2 mm a 10 metros. En estancias pequeñas de 4 metros la diferencia es mínima, pero en salones diáfanos de 10 o 12 metros agradeces ese milímetro extra de margen al cerrar el perímetro de un rodapié o una moldura.",
+        "La pantalla LCD del S04CG también aporta control real: ves cuánta carga queda antes de salir a otra habitación y evitas que el láser se apague en mitad de un replanteo. El mando a distancia (disponible en la mayoría de paquetes del S04CG, tanto en versión RF como Bluetooth en variantes recientes) permite encender solo el plano horizontal inferior o cambiar al modo pulso desde el otro extremo de la habitación sin mover el nivel de su sitio."
+      ],
+      "callout": {
+        "label": "Cuidado con la torreta inferior del 4D",
+        "text": "En el Huepar S04CG, el cristal inferior queda muy cerca del suelo. Apóyalo siempre sobre su base elevadora metálica o sobre una superficie barrida; las chinas de cemento o el polvo húmedo rayan con facilidad esa ventana inferior si se apoya directamente en bruto."
+      }
+    },
+    {
+      "id": "bateria-y-autonomia-comparada",
+      "heading": "Batería de 5200 mAh frente a sistema híbrido Li-Ion + AA",
+      "level": 2,
+      "paragraphs": [
+        "Curiosamente, el modelo más barato (B03CG) monta una batería de mayor capacidad (5200 mAh frente a 2600 mAh del S04CG). Esto se traduce en unas 8 horas de uso continuo en el B03CG con los 3 planos encendidos, mientras que el S04CG con los 4 planos activos ronda las 4,5 a 5 horas por batería.",
+        "Sin embargo, Huepar compensa esa diferencia en el S04CG de forma inteligente: incluye un adaptador para 4 pilas AA alcalinas y permite trabajar conectado por USB-C incluso sin batería puesta. Si olvidas cargar el nivel la noche anterior, cuatro pilas de ferretería o una batería externa de móvil te salvan el día."
+      ],
+      "bullets": [
+        "Huepar B03CG: 5200 mAh (hasta ~8 h), carga USB-C directa en la batería.",
+        "Huepar S04CG: 2600 mAh (~5 h en 4D) + adaptador 4× AA + uso directo por cable USB-C."
+      ]
+    },
+    {
+      "id": "maletin-y-accesorios-de-serie",
+      "heading": "Maletín rígido y accesorios incluidos en cada modelo",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos suelen llegar en maletines rígidos bien acolchados con espuma de alta densidad, tarjeta diana verde y soporte magnético L-bracket. El S04CG, al estar orientado a trabajos de suelo y techo completo, suele incluir de serie la plataforma elevadora de tijera en aluminio (indispensable para salvar irregularidades de la solera y subir la línea inferior entre 2 y 9 cm).",
+        "En el B03CG el equipamiento es más ligero (bolsa semirrígida o maletín compacto según versión), lo que lo hace más cómodo de transportar si ya llevas un trípode o un puntal telescópico en la furgoneta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Huepar elegir según tu oficio",
+    "paragraphs": [
+      "Elige el Huepar B03CG si te dedicas al pladur, falsos techos, electricidad, fontanería o reformas generales donde el nivel va casi siempre sobre un trípode, un puntal o imantado a perfiles en altura. Pagarás menos, tendrás mayor autonomía con una sola batería y evitarás cuidar una torreta inferior que no vas a usar.",
+      "Elige el Huepar S04CG si eres solador, colocador de tarima/parqué, instalador de muebles bajos o buscas la máxima precisión (±2 mm a 10 m) junto con pantalla LCD, mando a distancia y respaldo de pilas AA. Para trabajos a ras de suelo, esa cuarta línea de 360° se amortiza en la primera obra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Huepar S04CG es compatible con el mismo receptor que el B03CG?",
+      "answer": "Sí. Ambos utilizan modo pulso a 10 kHz y funcionan perfectamente con el receptor Huepar LR-6RG o el LR-5RG en exteriores."
+    },
+    {
+      "question": "¿Se puede apagar la línea inferior del S04CG para usarlo como un 3D normal?",
+      "answer": "Sí. Mediante los botones H y V del teclado superior o desde el mando a distancia puedes activar de forma independiente la línea horizontal superior, la horizontal inferior y cada uno de los dos planos verticales."
+    },
+    {
+      "question": "¿Qué rosca tienen en la base para trípode?",
+      "answer": "Tanto el Huepar B03CG como el S04CG incorporan rosca estándar de 1/4\"-20 en la base (y suelen incluir adaptador o placa con rosca de 5/8\"-11 para trípodes de obra)."
+    },
+    {
+      "question": "¿Cuál resiste mejor el polvo y las salpicaduras?",
+      "answer": "Ambos cuentan con certificación IP54 frente a polvo y salpicaduras ligeras de agua. En obra sucia, el B03CG tiene la ventaja de no llevar torreta inferior expuesta tan cerca del suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

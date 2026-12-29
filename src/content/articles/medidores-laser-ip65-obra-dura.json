@@ -1,0 +1,223 @@
+{
+  "id": 257,
+  "slug": "medidores-laser-ip65-obra-dura",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "medidores-laser-distancia",
+  "title": "Medidores Láser IP65 Resistentes a Caídas, Agua y Polvo",
+  "metaDescription": "Distanciómetros blindados con carcasa antichoque y sellado IP65 para obras de albañilería: Bosch GLM 50-27 CG, Leica DISTO X3 y DeWalt DW03050.",
+  "primaryKeyword": "medidores laser resistentes golpes agua ip65",
+  "secondaryKeywords": [
+    "medidores laser resistentes golpes agua ip65 amazon",
+    "medidores laser resistentes golpes agua ip65 precio",
+    "medidores laser resistentes golpes agua ip65 comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en medidores laser resistentes golpes agua ip65 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Bosch GLM 50-22",
+    "Leica DISTO X3",
+    "DeWalt DW03050-XJ"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidores Láser Blindados IP65",
+    "range": "30 m a 150 m",
+    "precision": "±1,0 a ±1,5 mm",
+    "beamType": "Verde 515 nm / Rojo 635 nm",
+    "powerSource": "2×AA o Li-Ion 3.7V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para albañilería, hormigón y reformas con polvo en suspensión, un medidor láser necesita sellado mínimo IP65 (estanco al polvo y resistente a chorros de agua) y chasis engomado certificado frente a caídas de 1,5 a 2 metros. El Bosch GLM 50-27 CG destaca por su diodo verde y Bluetooth, el Bosch GLM 50-22 ofrece la mejor relación precio-resistencia, y el Leica DISTO X3 lidera en precisión (±1 mm) y resistencia extrema.",
+  "comparisonTable": {
+    "caption": "Comparativa de medidores láser resistentes a obra dura (IP65)",
+    "headers": ["Modelo", "Alcance", "Precisión", "Haz / Óptica", "Protección / Caídas"],
+    "rows": [
+      ["Leica DISTO X3", "150 m", "±1,0 mm", "Láser Rojo 635 nm", "IP65 / Caídas 2 m"],
+      ["Bosch GLM 50-27 CG", "50 m", "±1,5 mm", "Láser Verde 515 nm", "IP65 / Caídas 1,5 m"],
+      ["Bosch GLM 50-22", "50 m", "±1,5 mm", "Láser Rojo 635 nm", "IP65 / Caídas 1,5 m"],
+      ["DeWalt DW03050-XJ", "50 m", "±1,5 mm", "Láser Rojo 635 nm", "IP65 / Caídas 2 m"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Leica DISTO X3",
+      "badge": "Máxima Resistencia y Precisión",
+      "bestFor": "Jefes de obra, topografía interior y estructuras de hormigón",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm (ISO 16331-1)",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2×AA (hasta 4.000 mediciones)",
+      "priceRange": "330–390 €/$",
+      "keySpecs": ["Certificado IP65", "Prueba caída 2 m", "Ampliable a P2P con DST 360"],
+      "pros": [
+        "Soporta caídas de hasta 2 metros sobre hormigón y lavado directo bajo el grifo",
+        "Precisión ISO real de ±1,0 mm hasta 150 metros de alcance en interior",
+        "Compatible con el adaptador DST 360 para medir punto a punto (P2P) en 3D"
+      ],
+      "cons": [
+        "Precio muy superior al de cualquier distanciómetro de 50 metros",
+        "Haz rojo menos llamativo en estancias con sol directo que el verde de Bosch"
+      ],
+      "analysis": "El Leica DISTO X3 fue diseñado específicamente para sobrevivir a la fase sucia de la construcción, cuando aún no hay carpinterías ni pavimentos y el cemento y la humedad dominan el entorno. Su carcasa combina goma maciza amortiguadora con un módulo de medición interno suspendido que absorbe impactos desde 2 metros de altura sin descalibrarse. Además de la certificación IP65 que permite enjuagarlo bajo el grifo si cae en mortero fresco, cumple la norma ISO 16331-1 garantizando ±1,0 mm de error y 150 metros de alcance. Integra sensor de inclinación de 360 grados para medir distancias horizontales salvando obstáculos y Bluetooth Smart para volcar cotas a planos CAD en la app DISTO Plan. Si más adelante necesitas levantar fachadas o cubiertas desde un solo punto, puedes acoplarle el cabezal Leica DST 360 para desbloquear mediciones punto a punto (P2P).",
+      "queryES": "Leica DISTO X3",
+      "queryUS": "Leica DISTO X3 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Mejor Láser Verde IP65",
+      "bestFor": "Electricistas, fontaneros y técnicos de obra que documentan cotas",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm (ISO 16331-1)",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2×AA / Batería Li-Ion BA 3.7V opcional",
+      "priceRange": "145–175 €/$",
+      "keySpecs": ["IP65 + caída 1,5 m", "Bluetooth MeasureOn", "Vibración háptica"],
+      "pros": [
+        "Punto verde cuatro veces más fácil de localizar sobre ladrillo o cemento gris",
+        "Confirmación por vibración y pitido para saber que midió en obras ruidosas",
+        "Admite pilas AA estándar o batería recargable BA 3.7V USB-C de Bosch"
+      ],
+      "cons": [
+        "La batería recargable BA 3.7V suele venderse aparte en la versión básica",
+        "La pantalla consume más energía si mantienes el brillo al máximo todo el día"
+      ],
+      "analysis": "El Bosch GLM 50-27 CG resuelve los dos mayores problemas de medir en una obra activa: el ruido ambiental y la dificultad para ver el punto rojo sobre hormigón o ladrillo perforado. Al incorporar un diodo verde de 515 nm y un motor de vibración interna, notas en la mano el instante exacto en que captura la cota aunque haya una radial funcionando al lado. Su chasis está completamente sellado con grado IP65 y reforzado en las esquinas para resistir caídas de 1,5 metros sobre suelo duro. La pantalla a color de alto contraste gira automáticamente según orientes el medidor, incluye inclinómetro de 360 grados para usar como nivel digital y transfiere medidas por Bluetooth a la app MeasureOn. Es la referencia más equilibrada si buscas robustez IP65 sin pagar el sobrecoste de un equipo de 150 metros.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Bosch Professional GLM 50-22",
+      "badge": "Mejor Calidad-Precio IP65",
+      "bestFor": "Albañiles, yesaires y cuadrillas que buscan durabilidad sin Bluetooth",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2×AA / Batería Li-Ion BA 3.7V opcional",
+      "priceRange": "105–125 €/$",
+      "keySpecs": ["Misma carcasa IP65 que 50-27", "Botón de favoritos", "Autonomía superior"],
+      "pros": [
+        "Comparte exactamente la misma armadura IP65 y resistencia a caídas de 1,5 m",
+        "Mayor duración de pilas al prescindir de diodo verde y módulo Bluetooth",
+        "Botón personalizable para fijar tu función más usada (pitágoras, nivel o área)"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth para exportar croquis al teléfono móvil",
+        "El haz rojo pierde visibilidad rápida en exteriores o naves muy iluminadas"
+      ],
+      "analysis": "Si no necesitas enviar cotas al móvil ni necesitas el punto verde, el Bosch GLM 50-22 te entrega exactamente la misma coraza IP65 del GLM 50-27 CG por unos 40 euros menos. Es un distanciómetro honesto, pensado para ir en el bolsillo del pantalón de trabajo entre polvo de cemento, llaves y metro flexómetro. Mantiene la precisión de ±1,5 mm hasta 50 metros, el inclinómetro digital completo y la vibración de confirmación al medir. Al eliminar el Bluetooth y montar un diodo rojo clásico de 635 nm, exprime bastante más cada pareja de pilas AA. Su interfaz de rueda y botones grandes se maneja sin problemas incluso con guantes finos de montaje, y la pantalla IPS resiste arañazos superficiales mejor que las pantallas plásticas de gama doméstica.",
+      "queryES": "Bosch Professional GLM 50-22",
+      "queryUS": "Bosch GLM165-22 Red Laser Measure"
+    },
+    {
+      "name": "DeWalt DW03050-XJ",
+      "badge": "Chasis Sobremoldeado",
+      "bestFor": "Carpinteros de armar, encofradores y usuarios de plataforma DeWalt",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2×AAA (1,5V)",
+      "priceRange": "95–120 €/$",
+      "keySpecs": ["Sellado IP65", "Prueba de caída 2 m", "Botones grandes para guantes"],
+      "pros": [
+        "Carcasa amarilla sobremoldeada muy visible si cae entre escombros",
+        "Resistencia certificada a caídas de 2 metros con botones sobredimensionados",
+        "Interfaz directa sin submenús complejos para medir al instante"
+      ],
+      "cons": [
+        "Utiliza pilas AAA de menor capacidad que las AA de Bosch y Leica",
+        "Carece de inclinómetro digital y conectividad Bluetooth"
+      ],
+      "analysis": "El DeWalt DW03050-XJ apuesta por la simplicidad mecánica extrema en lugar de funciones digitales avanzadas. Su chasis amarillo y negro sobremoldeado en caucho grueso supera pruebas de caída de 2 metros y cuenta con certificación IP65 frente a polvo y agua. Es una herramienta pensada para el operario que solo quiere encender, pulsar el botón grande de medición —fácil de accionar con guantes gruesos de obra— y sumar o calcular superficies al momento. El punto débil frente a Bosch y Leica está en la ausencia de sensor de inclinación y en el uso de dos pilas AAA, que ofrecen menor autonomía que las AA. A cambio, su color llamativo evita que lo pierdas entre recortes de madera o sacos de obra y su precio suele ser el más contenido del grupo.",
+      "queryES": "DeWalt DW03050-XJ",
+      "queryUS": "DeWalt DW03050 165ft Laser Distance Measurer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-ip65-en-medidor-laser",
+      "heading": "Qué garantiza exactamente la certificación IP65 en una obra de albañilería",
+      "level": 2,
+      "paragraphs": [
+        "Muchos medidores láser económicos presumen de ser resistentes con un sello IP54, pero en una obra con rozadoras, corte de cerámica en seco o lijado de yeso, el IP54 se queda corto. El primer dígito de IP65 (6) certifica estanqueidad total frente a la entrada de polvo fino: ninguna partícula abrasiva puede colarse hasta la lente óptica interna ni bloquear los microinterruptores de la placa.",
+        "El segundo dígito (5) garantiza protección frente a chorros de agua a baja presión desde cualquier dirección. En la práctica, esto significa que puedes seguir midiendo bajo lluvia moderada o limpiar el barro y el polvillo de cemento pasando el equipo brevemente bajo un grifo (sin sumergirlo) después de terminar la jornada."
+      ],
+      "bullets": [
+        "IP54: protege frente a acumulación limitada de polvo y salpicaduras suaves; insuficiente para rozas o cemento.",
+        "IP65: bloqueo total del polvo (6) y resistencia a chorros de agua (5) sin filtraciones.",
+        "IP67: permite inmersión temporal en agua, habitual solo en gamas extremas como Leica DISTO X4/X6."
+      ]
+    },
+    {
+      "id": "puntos-debiles-ante-caidas",
+      "heading": "Por qué se rompen los medidores convencionales al caer y cómo lo evitan los IP65",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un distanciómetro normal cae de metro y medio sobre terrazo o cemento, el plástico rígido transmite toda la energía del golpe al prisma receptor y al diodo emisor. Aunque por fuera no veas grietas, basta un desplazamiento de décimas de milímetro en la óptica interna para que el equipo empiece a arrojar errores de lectura o muestre códigos de fallo térmico.",
+        "Los modelos blindados como el Leica DISTO X3 o los Bosch GLM 50-22 / 50-27 CG resuelven esto mediante dos barreras: un perímetro grueso de elastómero termoplástico (TPE) en las aristas y una suspensión interna que aísla la cámara óptica del chasis exterior. Además, las lentes frontal y receptora van ligeramente hundidas respecto al marco de goma para que nunca toquen el suelo en un impacto plano."
+      ],
+      "callout": {
+        "label": "Prueba rápida tras una caída",
+        "text": "Si tu medidor sufre un golpe fuerte, realiza tres mediciones consecutivas contra una pared conocida usando un flexómetro certificado como testigo. Si la variación supera el doble de su tolerancia (±3 mm), la óptica ha sufrido."
+      }
+    },
+    {
+      "id": "botones-membrana-y-pie-abatible",
+      "heading": "Detalles ergonómicos que marcan la diferencia: membrana sellada y pie de esquina",
+      "level": 2,
+      "paragraphs": [
+        "En obra dura, el punto de fallo más frecuente después de las caídas es la botonera. Los teclados con teclas independientes dejan rendijas donde el yeso húmedo fragua y acaba atascando el botón de disparo. Los cuatro modelos analizados utilizan membranas continuas selladas por ultrasonidos o goma vulcanizada que impiden que la suciedad entre en los contactos.",
+        "Otro detalle decisivo es la parte trasera del equipo. Para medir diagonales desde rincones cerrados o marcos de ventana, conviene que el equipo integre un pie abatible sólido o una base plana perfectamente escuadrada sin holguras. En el Leica DISTO X3, la pieza trasera detecta automáticamente su posición desplegada, evitando el error clásico de olvidar cambiar el punto de referencia en el menú."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento-en-obra",
+      "heading": "Cómo limpiar un medidor láser IP65 sin rayar las lentes ópticas",
+      "level": 2,
+      "paragraphs": [
+        "Tener certificación IP65 no significa que puedas frotar la lente con la manga de la camisa llena de polvo de sílice. El polvo de obra actúa como lija fina sobre el cristal antirreflejante del emisor y del fotodiodo receptor, dispersando el haz y reduciendo el alcance efectivo.",
+        "Lo correcto tras una jornada polvorienta es soplar primero la zona óptica o enjuagar el cuerpo bajo un chorro suave de agua limpia, dejar secar las lentes al aire y pasar únicamente una gamuza de microfibra limpia si quedan manchas de grasa o cal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el medidor IP65 adecuado para tu tipo de obra",
+    "paragraphs": [
+      "Si trabajas en reformas de interiores, instalaciones eléctricas o fontanería y valoras ver el punto láser con claridad sobre materiales oscuros o húmedos, el Bosch GLM 50-27 CG es la opción más completa gracias a su haz verde y conexión MeasureOn. Si buscas exactamente la misma resistencia física al mejor precio porque anotas las cotas en papel, el Bosch GLM 50-22 cumple igual de bien.",
+      "Para obra civil, naves industriales, mediciones de largo alcance hasta 150 metros o trabajos donde necesites precisión de ±1,0 mm y máxima resistencia a caídas de 2 metros, la inversión en el Leica DISTO X3 se justifica desde el primer mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un medidor láser IP65 se puede sumergir en un cubo de agua?",
+      "answer": "No. La certificación IP65 protege frente a chorros de agua a presión desde cualquier ángulo y lluvia intensa, pero no frente a inmersión. Para inmersión accidental hasta 1 metro necesitarías un modelo con grado IP67 o IP68."
+    },
+    {
+      "question": "¿El láser verde del Bosch GLM 50-27 CG mide más distancia que el rojo del GLM 50-22?",
+      "answer": "No en alcance máximo oficial: ambos alcanzan 50 metros en condiciones favorables. La diferencia está en que el ojo humano percibe el punto verde hasta cuatro veces mejor a media distancia en estancias con mucha luz natural."
+    },
+    {
+      "question": "¿Pierde garantía el medidor si lo lavo bajo el grifo?",
+      "answer": "En modelos certificados IP65 como el Leica DISTO X3 o los Bosch GLM 50-22 y 50-27 CG, los fabricantes contemplan el lavado suave bajo agua corriente siempre que la tapa del compartimento de pilas esté correctamente cerrada y su junta limpia."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la norma ISO 16331-1 y las especificaciones genéricas?",
+      "answer": "La norma ISO 16331-1 obliga a medir alcance y precisión tanto en condiciones favorables como desfavorables (superficies oscuras y luz ambiental intensa), garantizando que el ±1,0 o ±1,5 mm anunciado es real en obra y no solo en laboratorio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

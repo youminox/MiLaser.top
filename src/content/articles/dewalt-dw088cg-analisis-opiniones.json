@@ -1,0 +1,232 @@
+{
+  "id": 99,
+  "slug": "dewalt-dw088cg-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "DeWalt DW088CG-XJ: Análisis del Nivel Láser Cruz Verde",
+  "metaDescription": "Review del resistente DeWalt DW088CG verde con modo pulso exterior, base magnética integrada e IP54. Comparativa directa con el Bosch GLL 2-15 G.",
+  "primaryKeyword": "dewalt dw088cg analisis",
+  "secondaryKeywords": [
+    "dewalt dw088cg analisis amazon",
+    "dewalt dw088cg analisis precio",
+    "dewalt dw088cg analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dewalt dw088cg analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DeWalt DW088CG-XJ",
+    "DeWalt DW088K-XJ",
+    "Bosch GLL 2-15 G"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser de Cruz Verde",
+    "range": "20 m (50 m con receptor)",
+    "precision": "±0,3 mm/m",
+    "beamType": "2 líneas (H+V) Verde",
+    "powerSource": "3× AA (1,5V)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DW088CG-XJ es un nivel láser autonivelante de dos líneas en cruz con diodo verde de alta visibilidad, pensado para soportar trato duro en obra gracias a su carcasa sobremoldeada IP54, soporte magnético pivotante integrado y compatibilidad con receptor exterior (DW0892G) hasta 50 metros. Su único punto débil frente a rivales modernos es que no permite bloquear el péndulo para proyectar líneas inclinadas en escaleras.",
+  "comparisonTable": {
+    "caption": "Comparativa directa del DeWalt DW088CG-XJ frente al DW088K rojo y al Bosch GLL 2-15 G",
+    "headers": [
+      "Modelo",
+      "Color / Alcance",
+      "Precisión",
+      "Modo pulso / Inclinado",
+      "Soporte y Protección"
+    ],
+    "rows": [
+      [
+        "DeWalt DW088CG-XJ",
+        "Verde / 20 m (50 m rec.)",
+        "±0,3 mm/m",
+        "Sí pulso / No bloqueo manual",
+        "Base magnética integrada + IP54"
+      ],
+      [
+        "DeWalt DW088K-XJ",
+        "Rojo / 15 m (50 m rec.)",
+        "±0,3 mm/m",
+        "Sí pulso / No bloqueo manual",
+        "Base magnética integrada + IP54"
+      ],
+      [
+        "Bosch GLL 2-15 G",
+        "Verde / 15 m (sin rec.)",
+        "±0,3 mm/m",
+        "No pulso / Sí bloqueo manual",
+        "Soporte LB 10 magnético aparte + IP64"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DW088CG-XJ",
+      "badge": "Análisis Principal",
+      "bestFor": "Pladuristas, electricistas y montadores que buscan dureza de obra y modo pulso",
+      "rangeSpec": "20 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde (H + V)",
+      "powerSpec": "3× AA alcalinas",
+      "priceRange": "175–220 €/$",
+      "keySpecs": [
+        "Modo pulso para receptor DW0892G",
+        "Base magnética giratoria integrada",
+        "Carcasa engomada IP54 (caídas 1 m)"
+      ],
+      "pros": [
+        "Construcción muy robusta con goma gruesa en todas las aristas y maletín TSTAK/rígido",
+        "Imanes integrados directamente en la base trasera pivotante: no necesitas soporte extra para perfiles de pladur",
+        "Modo pulso permanente compatible con receptor verde hasta 50 m en exteriores"
+      ],
+      "cons": [
+        "No dispone de modo bloqueo de péndulo para trazar diagonales en barandillas",
+        "El consumo de 3 pilas AA con haz verde ronda las 10-12 horas (sin batería Li-Ion de serie)"
+      ],
+      "analysis": "El DeWalt DW088CG-XJ es un clásico de batalla en reformas y tabiquería seca. Frente a niveles más orientados a acabados domésticos, su prioridad es resistir golpes en la furgoneta y fijarse al instante sobre montantes metálicos de pladur o vigas gracias a su soporte magnético pivotante integrado en el propio cuerpo. Sus dos líneas verdes alcanzan 20 metros visibles en interiores bien iluminados con una precisión de ±0,3 mm/m, y a diferencia del Bosch GLL 2-15 G sí incorpora modo pulso para trabajar con receptor DeWalt DW0892G hasta 50 metros. Su principal renuncia técnica es la ausencia de modo manual con péndulo bloqueado para líneas inclinadas, por lo que está enfocado al 100% a nivelación horizontal y plomada vertical pura.",
+      "queryES": "DeWalt DW088CG-XJ",
+      "queryUS": "DeWalt DW088CG"
+    },
+    {
+      "name": "DeWalt DW088K-XJ",
+      "badge": "Versión Láser Rojo",
+      "bestFor": "Interiores con poca luz y usuarios que priorizan mayor autonomía con pilas AA",
+      "rangeSpec": "15 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Roja (H + V)",
+      "powerSpec": "3× AA alcalinas",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Misma carcasa IP54 y base magnética",
+        "Mayor autonomía por diodo rojo",
+        "Compatible con receptor DW0892"
+      ],
+      "pros": [
+        "Entre 30 y 40 € más económico que el modelo verde",
+        "Las 3 pilas AA duran casi el doble que en el diodo verde"
+      ],
+      "cons": [
+        "Visibilidad claramente inferior en estancias con grandes ventanales",
+        "Alcance visual reducido a 15 m sin receptor"
+      ],
+      "analysis": "El DeWalt DW088K-XJ comparte exactamente el mismo chasis, precisión de ±0,3 mm/m, soporte magnético y resistencia IP54 que el DW088CG, cambiando únicamente el diodo verde por uno rojo. En cuartos oscuros o sótanos trabaja igual de bien y gasta menos pilas, pero en cuanto entra luz natural por una ventana la línea verde del CG justifica sobradamente la diferencia de precio.",
+      "queryES": "DeWalt DW088K-XJ",
+      "queryUS": "DeWalt DW088K"
+    },
+    {
+      "name": "Bosch GLL 2-15 G",
+      "badge": "Rival Directo",
+      "bestFor": "Instaladores que necesitan bloquear péndulo para escaleras y mayor sellado IP64",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde (H + V)",
+      "powerSpec": "4× AA alcalinas",
+      "priceRange": "165–205 €/$",
+      "keySpecs": [
+        "Protección IP64 superior",
+        "Bloqueo de péndulo para pendientes",
+        "Soporte magnético LB 10"
+      ],
+      "pros": [
+        "Permite proyectar líneas inclinadas bloqueando el péndulo",
+        "Sellado IP64 más hermético frente a polvo muy fino de obra"
+      ],
+      "cons": [
+        "No tiene modo pulso ni admite receptor láser exterior",
+        "El soporte magnético es una pieza aparte que hay que acoplar"
+      ],
+      "analysis": "El Bosch GLL 2-15 G es el competidor natural del DeWalt DW088CG en la misma franja de precio. Bosch gana en sellado (IP64 frente a IP54) y en versatilidad gracias al modo de pendiente con péndulo bloqueado, ideal para carpinteros que montan pasamanos. DeWalt responde con 5 metros extra de alcance visual (20 m), base magnética integrada en el chasis y modo pulso para receptor de 50 metros.",
+      "queryES": "Bosch GLL 2-15 G",
+      "queryUS": "Bosch GLL 2-15 G"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ip54-y-soporte-magnetico",
+      "heading": "Carcasa sobremoldeada IP54 y base magnética integrada: diseñado para durar",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya trabajado con herramientas DeWalt reconocerá al instante la filosofía del DW088CG-XJ. Todo el perímetro exterior está recubierto por una armadura de goma gruesa que absorbe impactos y protege las ventanas de salida del haz, que quedan ligeramente hundidas respecto al marco frontal. Cuenta con certificación IP54 contra polvo y salpicaduras, y supera pruebas de caída de 1 metro sobre hormigón.",
+        "Uno de sus mayores aciertos prácticos es que no dependes de accesorios externos para colgarlo de un perfil metálico. La propia parte trasera del nivel forma una escuadra pivotante con dos potentes imanes de neodimio y un orificio para colgar de un tornillo o clavo en tabiques de ladrillo. En la base inferior incluye además rosca estándar de 1/4\" para trípode o puntal telescópico."
+      ],
+      "bullets": [
+        "Los imanes aguantan sin deslizarse sobre perfiles galvanizados de 0,6 mm de pladur.",
+        "El eje pivotante permite girar el nivel en horizontal sobre el propio perfil sin despegar los imanes.",
+        "Panel de control minimalista con dos botones grandes utilizables con guantes de trabajo."
+      ]
+    },
+    {
+      "id": "visibilidad-haz-verde-y-modo-pulso",
+      "heading": "Visibilidad del haz verde y rendimiento con receptor hasta 50 metros",
+      "level": 2,
+      "paragraphs": [
+        "El diodo verde de clase 2 del DeWalt DW088CG proyecta una línea nítida con un grosor contenido cercano a 2 mm a 5 metros, manteniendo una buena visibilidad hasta los 20 metros en interiores iluminados. En comparación con su hermano rojo (DW088K), el ojo humano percibe el haz verde hasta cuatro veces más brillante en habitaciones con luz diurna.",
+        "Además, el equipo incorpora un modo de pulso continuo (pulsing mode) que se activa desde el panel superior. Aunque a simple vista la línea parece atenuarse ligeramente, ese parpadeo de alta frecuencia permite que un receptor láser compatible como el DeWalt DW0892G detecte el haz hasta a 50 metros de distancia en exteriores o terrazas soleadas donde el ojo no ve absolutamente nada."
+      ],
+      "callout": {
+        "label": "Compatibilidad de receptor",
+        "text": "Para aprovechar los 50 metros en exterior del DW088CG necesitas un receptor específico de frecuencia compatible con diodo verde DeWalt (como el DW0892G); los receptores antiguos exclusivos para láser rojo no siempre captan bien la señal."
+      }
+    },
+    {
+      "id": "autonivelacion-y-ausencia-modo-inclinado",
+      "heading": "Autonivelación rápida y la gran limitación: sin líneas inclinadas",
+      "level": 2,
+      "paragraphs": [
+        "El péndulo interno corrige automáticamente desniveles de hasta ±4° en apenas 3 segundos con una precisión declarada de ±0,3 mm/m (±3 mm cada 10 metros). Si la superficie supera esos 4 grados de inclinación, las líneas parpadean de forma intermitente para avisar al operario de que el nivel está fuera de rango y evitar errores de replanteo.",
+        "Sin embargo, hay un detalle que conviene conocer antes de comprarlo: el DW088CG no tiene interruptor de bloqueo de péndulo para proyectar líneas en diagonal. Cuando apagas el aparato mediante el selector lateral, el péndulo queda bloqueado para transporte seguro, pero el láser se desconecta. Si tu trabajo habitual incluye trazar barandillas de escalera o techos abuhardillados en ángulo, necesitarás un modelo como el Bosch GLL 2-15 G o el Huepar 902CG."
+      ]
+    },
+    {
+      "id": "autonomia-pilas-aa-y-maletin",
+      "heading": "Autonomía con 3 pilas AA y contenido del maletín",
+      "level": 2,
+      "paragraphs": [
+        "El DeWalt DW088CG-XJ se alimenta mediante 3 pilas alcalinas AA estándar (incluidas en la caja). Con ambas líneas encendidas de forma continua, ofrece entre 10 y 12 horas reales de trabajo, una cifra algo justa si haces jornadas completas sin apagar el equipo entre mediciones. Para profesionales que lo usan a diario, compensa tener un juego de pilas recargables NiMH de 2500 mAh en la caja.",
+        "El paquete estándar (-XJ) incluye el nivel láser, las 3 pilas AA, un soporte de pared adicional tipo pinza para techos falsos y un maletín rígido amarillo muy resistente con espuma interior moldeada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Te conviene el DeWalt DW088CG-XJ frente a sus alternativas?",
+    "paragraphs": [
+      "El DeWalt DW088CG-XJ es una apuesta segura si trabajas en tabiquería de pladur, instalación eléctrica, fontanería, falsos techos o alicatado de baños y cocinas donde la robustez física y el soporte magnético integrado ahorran tiempo cada día. La posibilidad de ampliarlo con receptor hasta 50 metros le da además una versatilidad extra para patios y terrazas.",
+      "Solo deberías descartarlo en dos escenarios concretos: si necesitas proyectar líneas inclinadas con frecuencia (en cuyo caso el Bosch GLL 2-15 G es mejor opción) o si buscas líneas completas de 360° alrededor de toda la habitación sin tener que girar el aparato (donde tendrías que subir a un DeWalt DCE089D1G o Bosch GLL 3-80 CG)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DeWalt DW088CG-XJ puede usar baterías de 12V o 18V de DeWalt?",
+      "answer": "No. El modelo DW088CG funciona exclusivamente con 3 pilas AA de 1,5V (o recargables NiMH). Los modelos de DeWalt que aceptan baterías XR 12V/10,8V son la serie DCE, como el DCE088D1G."
+    },
+    {
+      "question": "¿Sirve para proyectar líneas en diagonal para escaleras?",
+      "answer": "No. Al apagar el interruptor se bloquea el péndulo para protegerlo durante el transporte, pero no permite encender los diodos en modo manual con el péndulo bloqueado."
+    },
+    {
+      "question": "¿Qué rosca tiene en la base para trípode?",
+      "answer": "Incorpora una rosca hembra estándar de 1/4\" en la parte inferior, compatible con trípodes ligeros tipo Bosch BT 150, Leica TRI 100 o puntales telescópicos con adaptador de 1/4\"."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre DW088CG y DW088CG-XJ?",
+      "answer": "Es exactamente el mismo nivel láser; las siglas -XJ indican la versión comercializada para el mercado europeo con maletín rígido y documentación en idiomas de la UE."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "diferencia-laser-verde-vs-laser-rojo-visibilidad",
+    "como-usar-nivel-laser-autonivelante-desde-cero"
+  ]
+}

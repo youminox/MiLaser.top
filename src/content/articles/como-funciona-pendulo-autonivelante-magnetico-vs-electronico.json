@@ -1,0 +1,187 @@
+{
+  "id": 234,
+  "slug": "como-funciona-pendulo-autonivelante-magnetico-vs-electronico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Péndulo Magnético vs Nivelación Electrónica en Niveles Láser",
+  "metaDescription": "Entiende el mecanismo interno de amortiguación magnética frente a servomotores electrónicos: precisión, estabilidad ante vibraciones y coste.",
+  "primaryKeyword": "como funciona pendulo autonivelante nivel laser",
+  "secondaryKeywords": [
+    "como funciona pendulo autonivelante nivel laser guia",
+    "como funciona pendulo autonivelante nivel laser trucos obra",
+    "como funciona pendulo autonivelante nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como funciona pendulo autonivelante nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "Huepar RL300HVG"
+  ],
+  "laserSpecBadge": {
+    "category": "Tecnología de Autonivelación Láser",
+    "range": "15–500 m según sistema",
+    "precision": "±0,3 mm/m (péndulo) vs ±0,05 mm/m (servo)",
+    "beamType": "Péndulo Magnético / Servomotor Dual",
+    "powerSource": "AA / Litio / Ni-MH"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un péndulo autonivelante magnético funciona suspendiendo el conjunto óptico del láser sobre un cardán de baja fricción que busca la vertical por gravedad, mientras imanes de neodimio frenan las oscilaciones por corrientes de Foucault en menos de 4 segundos. Frente a él, la nivelación electrónica usa inclinómetros digitales y servomotores paso a paso para corregir la posición con mayor precisión (±0,05–0,1 mm/m) e inmunidad frente a vibraciones de maquinaria.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch GLL 2-15 G",
+      "badge": "Ejemplo de Péndulo Magnético",
+      "bestFor": "Interiores, pladur, electricidad y reformas rápidas sin vibraciones fuertes",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde Cruz (Péndulo)",
+      "powerSpec": "4× AA",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Amortiguación pendular magnética de ±4°",
+        "Bloqueo mecánico de transporte",
+        "Protección IP64 contra polvo y salpicaduras"
+      ],
+      "pros": [
+        "Nivelación casi instantánea sin consumo eléctrico de motores",
+        "Mecánica sencilla, ligera y de coste contenido",
+        "Muy fiable si se respeta el bloqueo al guardarlo en el maletín"
+      ],
+      "cons": [
+        "El haz oscila si alguien golpea el forjado o pasa un camión pesado cerca",
+        "Más sensible a descalibrarse tras caídas si el péndulo estaba desbloqueado"
+      ],
+      "analysis": "El Bosch GLL 2-15 G representa la madurez del sistema pendular con amortiguación magnética. Su módulo óptico cuelga libremente de un cardán de precisión rodeado por imanes estacionarios que estabilizan la línea verde en unos 3–4 segundos. Al no requerir servomotores, ofrece un tamaño compacto y un precio accesible para trabajos de interior.",
+      "queryES": "Bosch GLL 2-15 G nivel laser",
+      "queryUS": "Bosch GLL 2-15 G Green Line Laser"
+    },
+    {
+      "name": "Huepar RL300HVG",
+      "badge": "Ejemplo de Nivelación Electrónica",
+      "bestFor": "Exteriores, nivelación de terrenos, soleras y obras con vibraciones",
+      "rangeSpec": "600 m (diámetro con receptor)",
+      "precisionSpec": "±0,1 mm/m",
+      "beamSpec": "Rotativo Verde (Servomotor)",
+      "powerSpec": "Batería Recargable + Mando",
+      "priceRange": "420–520 €/$",
+      "keySpecs": [
+        "Autonivelación electrónica por servomotores en ejes X e Y",
+        "Bloqueo automático de seguridad ante golpes o viento (TILT)",
+        "Pendiente digital regulable en ambos ejes"
+      ],
+      "pros": [
+        "Precisión hasta tres veces superior a un péndulo doméstico",
+        "No requiere bloqueo manual mecánico al apagarlo",
+        "Permite trabajar en pendientes inclinadas manteniendo el eje transversal nivelado"
+      ],
+      "cons": [
+        "Mayor peso, volumen y precio por la electrónica de control",
+        "Tarda ligeramente más en autonivelarse tras un golpe fuerte (8–15 s)"
+      ],
+      "analysis": "El Huepar RL300HVG sustituye la suspensión gravitatoria pasiva por dos sensores electrónicos de nivel y servomotores internos que ajustan el cabezal rotativo con una precisión de ±0,1 mm/m. Además, incorpora alarma de inclinación (modo TILT) que detiene el haz si una ráfaga de viento o una máquina mueve el trípode, evitando errores silenciosos en obra.",
+      "queryES": "Huepar RL300HVG nivel laser rotativo",
+      "queryUS": "Huepar RL300HVG Electronic Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-pendulo-magnetico-corrientes-foucault",
+      "heading": "Cómo funciona por dentro el péndulo de amortiguación magnética",
+      "level": 2,
+      "paragraphs": [
+        "En un nivel láser de líneas cruzadas convencional, los diodos emisores y los prismas no están atornillados al chasis exterior, sino montados sobre una pieza metálica pesada suspendida de un eje cardánico con rodamientos de fricción mínima. Cuando apoyas el nivel sobre una superficie inclinada (dentro de un margen de ±3° a ±4°), la gravedad tira del contrapeso inferior del péndulo hasta que los haces quedan estrictamente horizontales y verticales.",
+        "Sin un freno, ese péndulo oscilaría durante minutos como un columpio. Para detenerlo en apenas 3 segundos sin tocar físicamente el eje (lo que añadiría rozamiento y error), la parte inferior del péndulo incorpora una placa de cobre o aluminio que se mueve entre potentes imanes permanentes de neodimio. Al moverse el metal dentro del campo magnético, se inducen corrientes eléctricas parásitas (corrientes de Foucault) que generan una fuerza de frenado proporcional a la velocidad: frena fuerte al oscilar y desaparece por completo en cuanto el péndulo se detiene a cero."
+      ],
+      "bullets": [
+        "No consume batería para nivelar, únicamente para alimentar los diodos láser",
+        "Cero desgaste mecánico por fricción en la zona de equilibrio",
+        "Si la carcasa supera los ±4° de inclinación, el péndulo topa físicamente con el chasis y hace parpadear el haz"
+      ]
+    },
+    {
+      "id": "como-trabajan-los-servomotores-electronicos",
+      "heading": "Nivelación electrónica con inclinómetros MEMS y servomotores",
+      "level": 2,
+      "paragraphs": [
+        "Los niveles láser rotativos de obra y algunos modelos de líneas de gama alta (como los sistemas de nivelación electrónica de Leica o Topcon) prescinden del péndulo libre. En su lugar, utilizan dos viales electrónicos o inclinómetros de alta sensibilidad colocados a 90° (ejes X e Y) que miden en tiempo real la desviación respecto al plano horizontal.",
+        "Un microcontrolador lee continuamente esos sensores y envía impulsos a dos pequeños motores paso a paso acoplados a husillos de precisión. Estos motores inclinan la plataforma óptica hasta que ambos sensores marcan exactamente 0,000°. Como la plataforma queda fijada mecánicamente por los tornillos de los motores cuando alcanza el nivel, el sistema no baila con corrientes de aire ni con pequeñas vibraciones del suelo."
+      ],
+      "callout": {
+        "label": "Por qué existe el modo TILT en los electrónicos",
+        "text": "Un péndulo libre se reajusta solo si el trípode se hunde 2 mm, lo cual puede pasar desapercibido y arruinar una solera. Los niveles electrónicos activan la función TILT (anti-deriva): si alguien golpea el trípode, el láser se apaga y pita para obligarte a revisar la cota de referencia antes de seguir hormigonando."
+      }
+    },
+    {
+      "id": "tabla-comparativa-pendulo-vs-electronico",
+      "heading": "Diferencias prácticas en obra: precisión, vibraciones y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre un sistema pendular y uno electrónico no es una cuestión de calidad absoluta, sino de entorno de trabajo y distancia de proyección. A menos de 15 metros en una vivienda tranquila, la precisión de ±0,3 mm/m de un buen péndulo magnético es indistinguible en la práctica y mucho más ágil al cambiar de habitación.",
+        "Sin embargo, en forjados metálicos vibratorios, naves industriales con puente grúa o exteriores expuestos al viento a más de 30 metros, el péndulo magnético entra en micro-oscilación continua ensanchando el haz, mientras que el servomotor electrónico mantiene una lectura estable."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: Péndulo Magnético vs Servomotor Electrónico",
+        "headers": ["Parámetro técnico", "Péndulo Magnético", "Servomotor Electrónico"],
+        "rows": [
+          ["Precisión típica", "±0,2 a ±0,3 mm/m", "±0,05 a ±0,1 mm/m"],
+          ["Rango de autonivelación", "±3° a ±4°", "±5° (hasta ±6° en modelos de obra)"],
+          ["Comportamiento ante vibración", "El haz tiembla o se ensancha", "Inmune a vibraciones leves; alerta TILT si se mueve"],
+          ["Pendientes digitales (grados/%)", "No (solo modo manual bloqueado)", "Sí, regulable en 1 o 2 ejes con precisión"],
+          ["Protección en transporte", "Requiere bloqueo mecánico manual", "Bloqueo automático al apagar"],
+          ["Coste medio de adquisición", "40 € – 380 €", "350 € – 1.800 €"]
+        ]
+      }
+    },
+    {
+      "id": "cuidados-para-no-descalibrar-el-mecanismo",
+      "heading": "Cómo cuidar el mecanismo para no perder calibración",
+      "level": 2,
+      "paragraphs": [
+        "El 90% de los niveles de péndulo magnético que llegan al servicio técnico descalibrados comparten la misma causa: fueron transportados en la furgoneta con el interruptor en posición desbloqueada. Cada bache hace que el péndulo pesado golpee violentamente contra los topes internos de goma o aluminio, doblando milimétricamente el soporte del cardán.",
+        "Adquiere el hábito estricto de deslizar el bloqueo mecánico antes de soltar el láser del trípode. Por el contrario, los equipos electrónicos con servomotores soportan mejor los traslados porque sus engranajes mantienen sujeta la plataforma óptica incluso apagada, aunque requieren recalibración periódica en banco si sufren una caída directa del trípode."
+      ],
+      "bullets": [
+        "Comprueba la calibración cada 6 meses con la prueba de pared a pared a 10 metros",
+        "Evita exponer péndulos magnéticos a campos magnéticos externos muy intensos o virutas de hierro sueltas",
+        "En equipos electrónicos, deja que completen su ciclo de nivelación antes de tomar la primera cota"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sistema elegir según tu oficio",
+    "paragraphs": [
+      "Si trabajas en reformas de interiores, pladur, carpintería, fontanería o alicatado dentro de viviendas, un nivel láser de péndulo magnético (de líneas cruzadas o 3×360°) te dará mayor rapidez, ligereza y un precio mucho más contenido.",
+      "Reserva la inversión en nivelación electrónica con servomotores para obra civil, excavación, hormigón armado, soleras industriales, instalación de terrazas o trabajos donde necesites generar pendientes exactas en porcentaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué los imanes del péndulo no atraen ni desvían el nivel?",
+      "answer": "Porque la placa amortiguadora del péndulo está fabricada en cobre o aluminio, metales no ferromagnéticos. Los imanes no atraen el péndulo cuando está quieto; únicamente generan resistencia electromagnética mientras hay movimiento relativo."
+    },
+    {
+      "question": "¿Es más preciso un nivel láser electrónico que uno de péndulo?",
+      "answer": "Sí. Mientras un buen péndulo magnético ofrece ±0,2 a ±0,3 mm/m (±2 a ±3 mm cada 10 m), los niveles rotativos electrónicos alcanzan ±0,05 a ±0,1 mm/m (±0,5 a ±1 mm cada 10 m), imprescindibles en grandes distancias."
+    },
+    {
+      "question": "¿Se puede reparar un péndulo magnético descalibrado?",
+      "answer": "En marcas profesionales como Bosch, Leica, DeWalt o Stabila existen tornillos internos de ajuste fino y servicio técnico oficial para recalibrarlo. En modelos muy económicos de gama baja, el coste de calibración suele superar el valor del equipo nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

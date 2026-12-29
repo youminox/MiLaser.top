@@ -1,0 +1,234 @@
+{
+  "id": 93,
+  "slug": "topcon-rl-h5a-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Topcon RL-H5A: Análisis del Rotativo de Obra 800 m",
+  "metaDescription": "Por qué el Topcon RL-H5A con precisión de 10 segundos de arco, alcance de 800 m y receptor LS-80X/LS-100D es el favorito en movimiento de tierras.",
+  "primaryKeyword": "topcon rl-h5a analisis",
+  "secondaryKeywords": [
+    "topcon rl-h5a analisis amazon",
+    "topcon rl-h5a analisis precio",
+    "topcon rl-h5a analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en topcon rl-h5a analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Topcon RL-H5A",
+    "Bosch GRL 400 H",
+    "Leica Rugby 610"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser Rotativo Obra Civil",
+    "range": "800 m (diámetro con receptor)",
+    "precision": "±10\" (±1,5 mm a 30 m)",
+    "beamType": "Láser Rojo 635 nm · 600 rpm",
+    "powerSource": "Batería Ni-MH BT-79Q / 4× D"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Topcon RL-H5A es un nivel láser rotativo horizontal profesional con pendiente manual en un eje, alcance de hasta 800 metros de diámetro con receptor y precisión de ±10 segundos de arco (±1,5 mm a 30 m). Su combinación de sellado IP66, autonivelación electrónica rápida de ±5° y hasta 100 horas de autonomía lo convierten en el estándar de facto para excavaciones, cimentaciones y soleras exteriores.",
+  "comparisonTable": {
+    "caption": "Comparativa del Topcon RL-H5A frente a sus principales competidores en obra civil",
+    "headers": [
+      "Modelo",
+      "Alcance (diám.)",
+      "Precisión",
+      "Pendiente / Funciones",
+      "Protección / Autonomía"
+    ],
+    "rows": [
+      [
+        "Topcon RL-H5A",
+        "800 m",
+        "±1,5 mm a 30 m (10\")",
+        "Horizontal + Pendiente manual 1 eje",
+        "IP66 / 60 h (Ni-MH) – 100 h (4× D)"
+      ],
+      [
+        "Bosch GRL 400 H",
+        "400 m",
+        "±2,4 mm a 30 m (±0,08 mm/m)",
+        "Horizontal automático puro",
+        "IP56 / 30 h (Ni-MH) – 50 h (2× D)"
+      ],
+      [
+        "Leica Rugby 610",
+        "600 m (800 m RE160)",
+        "±2,2 mm a 30 m",
+        "Horizontal automático + 1 botón",
+        "IP67 / 40 h (Li-Ion) – 60 h (4× D)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Topcon RL-H5A",
+      "badge": "Modelo Analizado · Top Obra Civil",
+      "bestFor": "Contratistas de excavación, cimentación, hormigonado de naves y movimiento de tierras",
+      "rangeSpec": "800 m (diám.)",
+      "precisionSpec": "±10\" (±1,5 mm a 30 m)",
+      "beamSpec": "Láser Rojo 635 nm · 600 rpm",
+      "powerSpec": "Batería recargable BT-79Q o 4× pilas D",
+      "priceRange": "750–980 €/$",
+      "keySpecs": [
+        "IP66 contra polvo y lluvia intensa",
+        "Alarma electrónica HI (Height of Instrument)",
+        "Pendiente manual en un eje hasta ±5°"
+      ],
+      "pros": [
+        "Precisión superior de ±10 segundos de arco (±1,5 mm a 30 m) frente a rivales de 400–600 m",
+        "Alcance real de 800 m de diámetro con los receptores Topcon LS-80X o LS-100D",
+        "Autonomía líder de hasta 60 h con batería Ni-MH y 100 h con cuatro pilas alcalinas D"
+      ],
+      "cons": [
+        "La pendiente en un eje es manual (sin porcentaje digital en pantalla como el RL-SV2S)",
+        "No proyecta haz vertical ni plomada de 90° para alineaciones de fachada"
+      ],
+      "analysis": "El Topcon RL-H5A evolucionó a partir del mítico RL-H4C manteniendo exactamente lo que esperan las cuadrillas de obra civil: encender, esperar cinco segundos y empezar a dar cotas sin menús enrevesados. Su motorización electrónica nivela dentro de un rango de ±5° y gira a 600 rpm, frecuencia idónea tanto para receptores de mano como para sensores montados en el brazo de una retroexcavadora. Frente al Bosch GRL 400 H, duplica el diámetro de trabajo hasta los 800 metros y mejora notablemente la precisión angular (10\" frente a ~16\" en Bosch), lo que en tiradas largas de 150–200 metros marca la diferencia entre una solera perfecta y un charco acumulado. Además, su sistema de alerta de cambio de altura (HI) detiene la rotación si alguien golpea el trípode o el viento lo mueve, obligando a revisar la cota antes de seguir hormigonando.",
+      "queryES": "Topcon RL-H5A nivel laser rotativo",
+      "queryUS": "Topcon RL-H5A Rotary Laser Level"
+    },
+    {
+      "name": "Bosch GRL 400 H",
+      "badge": "Alternativa Compacta 400 m",
+      "bestFor": "Constructores residenciales, piscinas, vallas y parcelas de tamaño medio",
+      "rangeSpec": "400 m (diám.)",
+      "precisionSpec": "±2,4 mm a 30 m",
+      "beamSpec": "Láser Rojo 635 nm · 600 rpm",
+      "powerSpec": "Batería Ni-MH o 2× pilas D",
+      "priceRange": "580–720 €/$",
+      "keySpecs": [
+        "Operación con un solo botón",
+        "Protección IP56",
+        "Receptor LR 1 incluido en el kit habitual"
+      ],
+      "pros": [
+        "Manejo extremadamente simple con un único botón de encendido",
+        "Más ligero y económico si no trabajas en parcelas de más de 150 m",
+        "Soporte técnico y repuestos muy extendidos en ferreterías industriales"
+      ],
+      "cons": [
+        "Sin función de pendiente manual para rampas o drenajes",
+        "Menor alcance (400 m) y protección IP56 inferior al IP66 del Topcon"
+      ],
+      "analysis": "El Bosch GRL 400 H es una alternativa muy válida cuando el presupuesto manda y las obras se limitan a viviendas unifamiliares, piscinas o cimentaciones medianas. Comparte la filosofía de sencillez extrema, pero ofrece la mitad de alcance que el Topcon RL-H5A, menor estanqueidad bajo lluvia intensa (IP56 frente a IP66) y carece de ajuste de pendiente en un eje.",
+      "queryES": "Bosch GRL 400 H nivel laser rotativo",
+      "queryUS": "Bosch GRL 400 H Rotary Laser"
+    },
+    {
+      "name": "Leica Rugby 610",
+      "badge": "Alternativa Ultra Resistente IP67",
+      "bestFor": "Obras con barro extremo, lluvia constante y cuadrillas con alta rotación de operarios",
+      "rangeSpec": "600 m (800 m con RE160)",
+      "precisionSpec": "±2,2 mm a 30 m",
+      "beamSpec": "Láser Rojo 635 nm · 600 rpm",
+      "powerSpec": "Li-Ion 40 h / 4× pilas D",
+      "priceRange": "780–950 €/$",
+      "keySpecs": [
+        "Sellado total IP67 sumergible",
+        "Un solo botón sin errores de uso",
+        "Carcasa reforzada para caídas de trípode"
+      ],
+      "pros": [
+        "Grado de protección IP67 superior frente a inmersión accidental o manguerazos",
+        "Batería Li-Ion moderna con carga rápida y opción de pilas alcalinas",
+        "Fiabilidad mecánica sobresaliente en climas muy duros"
+      ],
+      "cons": [
+        "No permite inclinar el plano en pendiente manual",
+        "Precisión nominal algo inferior al Topcon (2,2 mm frente a 1,5 mm a 30 m)"
+      ],
+      "analysis": "El Leica Rugby 610 compite en precio directo con el Topcon RL-H5A y gana en estanqueidad bruta gracias a su certificación IP67 y batería de litio. Sin embargo, el Topcon RL-H5A mantiene la ventaja técnica para quienes necesitan mayor precisión en largas distancias (±1,5 mm a 30 m) y la posibilidad de inclinar el cabezal manualmente para dar caída a cunetas, colectores o explanadas.",
+      "queryES": "Leica Rugby 610 nivel laser rotativo",
+      "queryUS": "Leica Rugby 610 Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-10-segundos-arco-y-alcance",
+      "heading": "Precisión de 10 segundos de arco y alcance real de 800 metros",
+      "level": 2,
+      "paragraphs": [
+        "En nivelación de terrenos y grandes losas de hormigón, la precisión se mide en segundos de arco (\"). El Topcon RL-H5A ofrece una exactitud horizontal de ±10 segundos de arco, lo que equivale a un error máximo de ±1,5 mm a 30 metros o ±5 mm a 100 metros de distancia radial. Es una de las tolerancias más cerradas dentro de los rotativos de nivelación horizontal sin doble pendiente digital.",
+        "Su radio de acción efectivo alcanza los 400 metros desde el trípode (800 metros de diámetro total) trabajando con los receptores Topcon LS-80X o LS-100D. Esto permite estacionar el láser una sola vez en una zona protegida fuera del paso de camiones y dúmperes, cubriendo toda la parcela o la nave industrial sin perder tiempo cambiando estaciones ni trasladando cotas."
+      ],
+      "bullets": [
+        "Velocidad de rotación fija a 600 rpm optimizada para lectura instantánea en receptores digitales y de maquinaria.",
+        "Autonivelación electrónica rápida con servomotores en rango de ±5°.",
+        "Alerta automática de movimiento (HI Alert) que detiene el haz si el trípode sufre un golpe."
+      ]
+    },
+    {
+      "id": "pendiente-manual-un-eje",
+      "heading": "Cómo funciona la pendiente manual en un eje para drenajes y rampas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el RL-H5A es principalmente un nivel horizontal automático, incorpora un modo de pendiente manual en el eje X muy apreciado en obra civil. Pulsando el botón de pendiente, el servomotor del eje X se desacopla de la autonivelación mientras el eje Y perpendicular sigue manteniendo la horizontal automática para evitar errores de alabeo lateral.",
+        "De este modo puedes inclinar el plano hasta ±5° (aproximadamente un 8,7 %) usando las flechas del panel superior hasta hacer coincidir el haz con una marca de mira calculada previamente en el extremo de la tubería o de la explanada. No muestra el porcentaje en pantalla como un láser de doble pendiente digital, pero resulta rápido y fiable para zanjas de saneamiento, aceras y plataformas con caída única."
+      ],
+      "callout": {
+        "label": "Consejo de obra con receptor LS-100D",
+        "text": "Si adquieres el kit con el receptor digital LS-100D en lugar del básico LS-80X, verás en milímetros exactos cuánto te falta para llegar al cero en la mira topográfica, reduciendo a la mitad el tiempo de replanteo de zapatas y rasantes."
+      }
+    },
+    {
+      "id": "construccion-ip66-y-autonomia",
+      "heading": "Resistencia IP66 en obra dura y hasta 100 horas de autonomía",
+      "level": 2,
+      "paragraphs": [
+        "El chasis amarillo de alto contraste del Topcon RL-H5A cuenta con certificación IP66: es totalmente estanco al polvo fino de cemento o zahorra y resiste chorros de agua potentes y lluvia intensa sin interrumpir la jornada. Sus dos asas laterales integradas facilitan transportarlo con guantes gruesos y protegen la jaula superior del cabezal rotativo frente a golpes laterales.",
+        "Otro punto fuerte frente a modelos de litio cerrados es su doble sistema de alimentación. Con la batería recargable Ni-MH BT-79Q alcanza hasta 60 horas de funcionamiento continuo; si se agota en mitad de una obra remota sin corriente, basta con instalar el portapilas incluido con cuatro pilas alcalinas tamaño D (LR20) para obtener hasta 100 horas adicionales."
+      ]
+    },
+    {
+      "id": "diferencias-kits-ls80x-vs-ls100d",
+      "heading": "Qué kit elegir en Amazon: receptor LS-80X frente a LS-100D",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar el Topcon RL-H5A en tiendas online verás configuraciones distintas que cambian el precio final. La unidad principal del láser es idéntica, pero el paquete varía según la batería (pilas secas vs batería recargable DB-79A/BT-79Q con cargador) y, sobre todo, según el receptor incluido.",
+        "El receptor LS-80X ofrece indicación visual por flechas LCD y aviso acústico estándar, suficiente para nivelar encofrados y replantear alturas generales. El receptor LS-100D añade lectura numérica milimétrica directa en pantalla (±45 mm de ventana de captura) y mayor inmunidad frente a luces estroboscópicas de maquinaria, por lo que compensa la pequeña diferencia de precio si trabajas en hormigonado fino o movimiento de tierras de precisión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Topcon RL-H5A y qué accesorios necesitas",
+    "paragraphs": [
+      "El Topcon RL-H5A es la compra recomendada si ejecutas cimentaciones, excavaciones, pavimentos industriales, piscinas grandes o nivelación agrícola/paisajística donde necesitas cubrir cientos de metros con error milimétrico y resistencia climática real. Su equilibrio entre precisión de 10\", autonomía récord y simplicidad de manejo explica por qué sigue liderando flotas de alquiler y constructoras.",
+      "Recuerda que un rotativo de obra no funciona solo: si no tienes ya equipamiento topográfico, busca el paquete completo que incluya trípode de aluminio de rosca 5/8\" (con patas de punta metálica para clavar en tierra) y mira telescópica de 4 o 5 metros graduada en centímetros y milímetros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Topcon RL-H5A se ve a simple vista en exteriores?",
+      "answer": "No. Como todos los niveles rotativos de obra de Clase 2, el haz rojo a 600 rpm está diseñado para ser detectado por el receptor electrónico (LS-80X o LS-100D) hasta 400 metros de radio, no para verse a simple vista bajo la luz del sol."
+    },
+    {
+      "question": "¿Qué rosca de trípode usa el Topcon RL-H5A?",
+      "answer": "Utiliza rosca topográfica estándar de 5/8 de pulgada en la base, compatible con todos los trípodes profesionales de obra de Topcon, Leica, Bosch o Stanley."
+    },
+    {
+      "question": "¿Sirve el Topcon RL-H5A para trabajar en vertical (alinear fachadas o muros)?",
+      "answer": "No. El RL-H5A es un nivel rotativo estrictamente horizontal (con pendiente manual en un eje). Si necesitas proyectar un plano vertical de 90° para fachadas o tabiquería exterior, debes optar por un modelo dual como el Topcon RL-SV2S o el Leica Rugby 640."
+    },
+    {
+      "question": "¿Cuánta garantía suele ofrecer Topcon en el RL-H5A?",
+      "answer": "Topcon ofrece habitualmente 5 años de garantía del fabricante en la serie RL-H5A en distribuidores autorizados, reflejo de la durabilidad de su conjunto de servomotores y diodo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "diferencia-nivel-laser-lineas-360-vs-nivel-rotativo",
+    "como-usar-nivel-laser-rotativo-tripode-receptor-mira"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 138,
+  "slug": "como-medir-paredes-curvas-arcos-bovedas-triangulacion-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Medir Paredes Curvas, Arcos y Bóvedas por Triangulación",
+  "metaDescription": "Método geométrico de cuerda y flecha (sagita) con medidor láser para calcular el radio exacto y la superficie de muros curvos.",
+  "primaryKeyword": "como medir pared curva o arco con medidor laser",
+  "secondaryKeywords": [
+    "como medir pared curva o arco con medidor laser guia",
+    "como medir pared curva o arco con medidor laser trucos obra",
+    "como medir pared curva o arco con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir pared curva o arco con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D2",
+    "Bosch GLM 150-27 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Geometría y Replanteo Láser",
+    "range": "0,05 – 150 m",
+    "precision": "±1,0 a ±1,5 mm",
+    "beamType": "Láser Rojo 635 nm / Verde 515 nm",
+    "powerSource": "Li-Ion / 2× AAA / AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir una pared curva, arco o bóveda con un medidor láser, traza una cuerda recta entre dos puntos extremos conocidos (c) y mide perpendicularmente la distancia desde el centro de esa cuerda hasta el punto más saliente o hundido de la curva (flecha o sagita, f). Con ambos datos aplicas la fórmula R = (c² / 8f) + (f / 2) para hallar el radio exacto, la longitud del arco y los metros cuadrados de revestimiento.",
+  "products": [
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Compacto de Precisión",
+      "bestFor": "Replanteo rápido de arcos interiores, tabiquería curva de pladur y medición de flechas en reforma",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA 1,5V",
+      "priceRange": "155–185 €/$",
+      "keySpecs": ["ISO 16331-1", "Pieza final automática", "Bluetooth Smart", "Memoria 10 mediciones"],
+      "pros": [
+        "Pieza trasera abatible con detección automática para apoyar justo en la jamba del arco",
+        "Tamaño de bolsillo muy cómodo para trabajar subido a un andamio midiendo bóvedas",
+        "Transferencia directa de cuerda y flecha por Bluetooth a apps CAD móviles"
+      ],
+      "cons": [
+        "Sin visor digital con cámara; en exteriores muy soleados requiere tablilla reflectante",
+        "No incluye sensor de inclinación 360° para desnivelar cuerdas automáticamente"
+      ],
+      "analysis": "El Leica DISTO D2 destaca en trabajos de triangulación interior gracias a su pieza final inteligente, que evita errores sistemáticos al apoyar el equipo contra el arranque de un arco o una esquina de muro curvo. Su precisión certificada ISO 16331-1 de ±1,5 mm garantiza que el cálculo derivado del radio no arrastre desviaciones al cortar canales flexibles de pladur o plantillas de carpintería.",
+      "queryES": "Leica DISTO D2 medidor laser",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch GLM 150-27 C",
+      "badge": "Ideal Exteriores y Bóvedas Altas",
+      "bestFor": "Medición de arcos de fachada, bóvedas de iglesia o naves industriales con mucha luz",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm + Cámara 8×",
+      "powerSpec": "Batería Li-Ion 3,6V USB-C",
+      "priceRange": "260–310 €/$",
+      "keySpecs": ["Visor digital con zoom", "Inclinómetro 360°", "IP54", "MeasureOn"],
+      "pros": [
+        "La cámara con cruceta permite apuntar exactamente al clave de un arco a 12 metros de altura",
+        "El inclinómetro integrado asegura que la flecha se mida a 90° reales respecto a la cuerda",
+        "Permite dibujar el croquis de la curva directamente en la app MeasureOn"
+      ],
+      "cons": [
+        "Precio claramente superior a un distanciometro básico de interior",
+        "Cuerpo algo más voluminoso para llevar en el bolsillo del pantalón"
+      ],
+      "analysis": "Cuando la bóveda está a seis o diez metros del suelo o la fachada recibe sol directo, ver el punto rojo sin visor es prácticamente imposible. El Bosch GLM 150-27 C resuelve ese cuello de botella con su cámara digital con zoom de hasta 8 aumentos, permitiendo clavar el disparo en la clave del arco y verificar el ángulo exacto con su inclinómetro de 360 grados.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM 150-27 C Blaze Outdoor Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-medicion-directa-en-curvas",
+      "heading": "Por qué un medidor láser no puede medir la longitud de una curva directamente",
+      "level": 2,
+      "paragraphs": [
+        "Un distanciometro láser calcula el tiempo de vuelo o el desfase de fase de un haz óptico que viaja en línea recta. Por definición física, el láser no puede doblarse siguiendo el perímetro de un tabique curvo de cartón yeso, una pared de mampostería semicircular o el intradós de una bóveda de cañón.",
+        "Si intentas aproximar la curva dando disparos cortos tangenciales o midiendo a cinta flexible sin referencia de radio, el error acumulado al fabricar muebles curvos, encimeras o perfiles metálicos curvados suele superar el centímetro. En cambio, si transformas la curva en magnitudes rectas mediante cuerda, flecha o triangulación polar desde un punto fijo, obtienes la geometría exacta con precisión milimétrica."
+      ],
+      "callout": {
+        "label": "Regla de oro en obra",
+        "text": "Nunca dividas una pared curva en tramos rectos a ojo si vas a encargar vidrio curvo, carpintería a medida o piedra natural. Mide siempre la cuerda, la flecha en el punto medio y al menos dos flechas auxiliares a cuartos de luz para comprobar si el arco es circular o parabólico."
+      }
+    },
+    {
+      "id": "metodo-cuerda-y-flecha-paso-a-paso",
+      "heading": "Método 1: Cuerda y flecha (sagita) para arcos circulares y tabiques curvos",
+      "level": 2,
+      "paragraphs": [
+        "Este es el procedimiento más rápido en reformas e interiorismo cuando el muro describe un arco de circunferencia regular. Solo necesitas tu medidor láser, un lápiz y, si el tramo es amplio, un cordel o tiralíneas tensado entre los dos extremos.",
+        "Al apoyar la base del medidor láser exactamente sobre la línea recta que une ambos extremos (la cuerda), garantizas que la lectura perpendicular hasta el muro curvo corresponde a la flecha real. Si tu distanciometro dispone de inclinómetro digital, utilízalo para asegurar que el disparo hacia el muro forma 90° respecto a la horizontal o vertical de referencia."
+      ],
+      "bullets": [
+        "Paso 1 (Medir la cuerda c): Marca los puntos A y B donde nace y termina la curva. Dispara el láser desde A hasta B para obtener la longitud recta exacta de la cuerda (c).",
+        "Paso 2 (Localizar el punto medio): Marca el centro exacto de esa cuerda (c / 2) en el suelo, en el cordel tensado o mediante una regla apoyada entre A y B.",
+        "Paso 3 (Medir la flecha f): Sitúa la base trasera del medidor láser en el punto medio (c / 2) apuntando perpendicularmente hacia la pared curva y dispara. Esa distancia es la flecha o sagita (f).",
+        "Paso 4 (Calcular el radio R): Aplica R = (c² / 8f) + (f / 2). Por ejemplo, para una cuerda de 4,00 m y una flecha de 0,50 m: R = (16 / 4) + 0,25 = 4,25 m.",
+        "Paso 5 (Calcular el desarrollo del arco L): Obtén el ángulo central α = 2 × arcsen(c / 2R) en radianes y multiplica L = R × α. Multiplica L por la altura del muro para sacar los m² reales de alicatado, pintura o placa."
+      ]
+    },
+    {
+      "id": "tabla-rapida-cuerda-flecha-radio",
+      "heading": "Tabla de referencia rápida: Radio y desarrollo según cuerda y flecha",
+      "level": 2,
+      "paragraphs": [
+        "En replanteos de obra conviene verificar rápidamente si los números tienen sentido antes de cortar material. La siguiente tabla recoge combinaciones habituales en arcos de paso, barras curvas y muros de distribución, expresadas en metros."
+      ],
+      "table": {
+        "caption": "Cálculo rápido de radio (R) y longitud de arco (L) a partir de cuerda (c) y flecha (f)",
+        "headers": ["Cuerda c (m)", "Flecha f (m)", "Radio R (m)", "Longitud de Arco L (m)", "Diferencia vs Cuerda"],
+        "rows": [
+          ["2,00", "0,20", "2,60", "2,05", "+0,05 m (+2,5%)"],
+          ["2,00", "0,40", "1,45", "2,20", "+0,20 m (+10,0%)"],
+          ["3,00", "0,30", "3,90", "3,08", "+0,08 m (+2,7%)"],
+          ["3,00", "0,60", "2,18", "3,31", "+0,31 m (+10,3%)"],
+          ["4,00", "0,50", "4,25", "4,16", "+0,16 m (+4,0%)"],
+          ["5,00", "0,80", "4,31", "5,33", "+0,33 m (+6,6%)"]
+        ]
+      }
+    },
+    {
+      "id": "metodo-triangulacion-curvas-irregulares",
+      "heading": "Método 2: Triangulación desde dos bases fijas para curvas irregulares o elípticas",
+      "level": 2,
+      "paragraphs": [
+        "En edificios antiguos, bóvedas deformadas por el paso del tiempo o muros orgánicos que no siguen un radio constante, la fórmula de cuerda y flecha pierde exactitud porque la curva no es un arco de círculo perfecto. En esos casos se recurre a la triangulación pura desde dos puntos de estación fijos (A y B).",
+        "Marca sobre la pared curva una serie de puntos numerados cada 30 o 50 cm (P1, P2, P3...). Mide primero la distancia base entre tus dos estaciones A y B en el suelo. Después, desde el punto A dispara a cada marca P1, P2, P3; y desde el punto B repite los disparos a las mismas marcas. Con tres lados conocidos por cada triángulo (AB, A-Pn y B-Pn), puedes trasladar la geometría exacta a AutoCAD o a una plantilla física a escala 1:1 con error inferior a 2 mm."
+      ],
+      "bullets": [
+        "Usa un trípode con rosca 1/4\" en las estaciones A y B para que el centro óptico no se desplace entre disparo y disparo.",
+        "Activa la referencia trasera o de trípode en el medidor láser antes de iniciar la serie de mediciones.",
+        "Si mides una bóveda alta, coloca una cinta de carrocero numerada o proyecta un nivel láser de líneas verticales para alinear los puntos P1..Pn en un mismo plano."
+      ]
+    },
+    {
+      "id": "como-medir-bovedas-y-arcos-en-altura",
+      "heading": "Cómo medir la flecha de una bóveda o arco elevado sin subir al andamio",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesitas calcular el radio de un arco de medio punto, carpanel o rebajado situado a varios metros de altura, la función Pitágoras indirecta combinada con el inclinómetro de tu medidor láser te ahorra montar un andamio solo para tomar cotas.",
+        "Coloca el distanciometro sobre un trípode estable en la vertical de la clave del arco (el punto más alto). Mide en vertical (90,0°) hasta la clave para obtener la altura máxima H1. Luego apunta a los dos arranques laterales del arco (impostas): el equipo, si cuenta con medición indirecta de altura o inclinómetro de 360°, calculará la cota vertical de las impostas H2 y la distancia horizontal entre ambas (la cuerda c). La flecha del arco será simplemente H1 − H2."
+      ],
+      "callout": {
+        "label": "Precaución con la función Pitágoras",
+        "text": "En alturas superiores a 6 metros, sostener el medidor a mano alzada introduce errores de ángulo que deforman la cota calculada. Usa siempre trípode o apoya la base del láser en una superficie rígida nivelada."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede medir una pared curva con el modo continuo (tracking) del medidor láser?",
+      "answer": "El modo continuo te sirve para localizar rápidamente el punto más cercano o más lejano (mínimo y máximo) respecto a una referencia recta, lo cual es muy útil para encontrar la flecha máxima sin buscarla a ojo. Sin embargo, no mide el desarrollo curvo del muro por sí solo."
+    },
+    {
+      "question": "¿Cuántos puntos debo triangular en una curva irregular para hacer una plantilla?",
+      "answer": "Para carpintería, mármol o vidrio curvo, toma puntos cada 25 a 30 cm si el radio es cerrado (menor de 2 metros) y cada 50 cm en curvas suaves. Cuanto menor sea el radio, más densa debe ser la nube de triángulos."
+    },
+    {
+      "question": "¿Qué error de precisión es aceptable al medir el radio por cuerda y flecha?",
+      "answer": "Ten en cuenta que un error de 2 mm al medir la flecha se amplifica al calcular el radio en arcos muy rebajados. Por eso conviene usar un medidor con precisión ±1,5 mm o ±1,0 mm y apoyar el equipo sobre una base plana o trípode."
+    },
+    {
+      "question": "¿Qué medidor láser necesito si la bóveda está oscura o a más de 15 metros?",
+      "answer": "En interiores oscuros el punto láser rojo se ve perfectamente a 15-20 metros, pero conviene que el medidor tenga pantalla retroiluminada e inclinómetro de 360° (como el Bosch GLM 50-27 C o GLM 150-27 C) para asegurar la perpendicularidad de los disparos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

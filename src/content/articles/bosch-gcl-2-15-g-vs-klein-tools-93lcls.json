@@ -1,0 +1,182 @@
+{
+  "id": 305,
+  "slug": "bosch-gcl-2-15-g-vs-klein-tools-93lcls",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Bosch GCL 2-15 G vs Klein Tools 93LCLS: Cruz y Plomada",
+  "metaDescription": "Qué nivel láser con puntos de plomada conviene más a electricistas y montadores de tabiques: haz verde Bosch vs robustez Klein Tools.",
+  "primaryKeyword": "bosch gcl 2-15 g vs klein tools 93lcls",
+  "secondaryKeywords": [
+    "bosch gcl 2-15 g vs klein tools 93lcls amazon",
+    "bosch gcl 2-15 g vs klein tools 93lcls precio",
+    "bosch gcl 2-15 g vs klein tools 93lcls comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en bosch gcl 2-15 g vs klein tools 93lcls con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GCL 2-15 G",
+    "Klein Tools 93LCLS"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser Cruz + Puntos de Plomada",
+    "range": "15 m (GCL 2-15 G) vs 20 m / 30 m (93LCLS)",
+    "precision": "±0,3 mm/m vs ±4,5 mm a 10 m",
+    "beamType": "Láser Verde 500–540 nm / 510–530 nm",
+    "powerSource": "3× AA (Bosch) / 3× AA (Klein Tools)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GCL 2-15 G gana en precisión de líneas (±0,3 mm/m) y calidad del soporte giratorio RM 1 con imanes potentes para perfiles de pladur. El Klein Tools 93LCLS destaca por su carcasa sobremoldeada resistente a caídas de 1 metro, mayor alcance nominal de plomada (hasta 30 m en interior) y un bloqueo de péndulo muy pensado para electricistas que trabajan en escalera.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Bosch GCL 2-15 G frente a Klein Tools 93LCLS",
+    "headers": ["Parámetro técnico", "Bosch Professional GCL 2-15 G", "Klein Tools 93LCLS"],
+    "rows": [
+      ["Configuración de haz", "Cruz verde + 2 puntos de plomada (arriba/abajo)", "Cruz verde + 2 puntos de plomada (arriba/abajo)"],
+      ["Alcance de líneas", "15 m (sin receptor)", "20 m (hasta 30 m en puntos de plomada)"],
+      ["Precisión líneas / puntos", "±0,3 mm/m líneas · ±0,7 mm/m puntos", "±4,5 mm a 10 m líneas · ±6 mm a 10 m puntos"],
+      ["Rango de autonivelación", "±4° en menos de 4 segundos", "±4° en ~4 segundos"],
+      ["Protección IP y caídas", "IP54 (polvo y salpicaduras)", "IP54 + prueba de caída de 1 m"],
+      ["Alimentación", "3× AA (aprox. 6 h con líneas + puntos)", "3× AA (aprox. 9 h según modo activo)"],
+      ["Soporte incluido", "Soporte giratorio RM 1 + pinza de techo BM 3 (según kit)", "Soporte magnético integrado con rosca 1/4\""]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GCL 2-15 G",
+      "badge": "Mayor Precisión de Línea",
+      "bestFor": "Montadores de pladur, carpinteros e instaladores de cocinas y luminarias",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 500–540 nm",
+      "powerSpec": "3× AA (1,5 V)",
+      "priceRange": "180–230 €/$",
+      "keySpecs": ["Líneas ±0,3 mm/m", "Puntos plomada ±0,7 mm/m", "Soporte RM 1", "IP54"],
+      "pros": [
+        "Línea verde fina y muy nítida hasta 12–15 metros sin engrosarse demasiado en la pared",
+        "Soporte giratorio RM 1 que pivota sobre el punto de plomada inferior sin perder la referencia del suelo",
+        "Precisión superior (±0,3 mm/m frente a ~±0,45 mm/m del Klein) para encuentros largos de tabiquería"
+      ],
+      "cons": [
+        "Sin modo pulso para receptor exterior: limitado estrictamente a interiores",
+        "El consumo con líneas y puntos encendidos a la vez ronda las 6 horas reales con pilas alcalinas"
+      ],
+      "analysis": "El Bosch GCL 2-15 G es un clásico de obra seca por una razón mecánica concreta: su soporte RM 1 permite girar el cuerpo del láser manteniendo el punto de plomada inferior clavado exactamente sobre la marca del suelo. Cuando replanteas un tabique de pladur o trasladas el eje de una luminaria desde el pavimento al forjado, esa excentricidad cero ahorra correcciones constantes. En diodo verde (500–540 nm), la visibilidad bajo tubos LED de obra supera con claridad a su hermano rojo GCL 2-15, manteniendo un grosor de haz contenido a 10 metros. Su límite está en el alcance neto de 15 metros y en la ausencia de compatibilidad con receptores LR 7, por lo que en naves muy luminosas o fachadas se queda corto. Tampoco incluye batería de litio de serie, aunque acepta pilas recargables NiMH sin problemas de voltaje al arranque.",
+      "queryES": "Bosch Professional GCL 2-15 G",
+      "queryUS": "Bosch GCL 2-15 G Green Laser"
+    },
+    {
+      "name": "Klein Tools 93LCLS",
+      "badge": "Más Robusto para Electricistas",
+      "bestFor": "Electricistas, instaladores de bandejas portacables, HVAC y fontanería",
+      "rangeSpec": "20 m (30 m puntos)",
+      "precisionSpec": "±4,5 mm a 10 m",
+      "beamSpec": "Láser Verde 510–530 nm",
+      "powerSpec": "3× AA (1,5 V)",
+      "priceRange": "150–195 €/$",
+      "keySpecs": ["Alcance 20 m líneas", "Plomada hasta 30 m", "Soporte magnético integrado", "Caída 1 m / IP54"],
+      "pros": [
+        "Imanes traseros integrados en el propio cuerpo con gran fuerza de agarre sobre vigas IPN y cajas eléctricas",
+        "Carcasa con goma gruesa pensada para sobrevivir a golpes en caja de herramientas y caídas de 1 m",
+        "Botones independientes claros para alternar cruz, horizontal, vertical y puntos de plomada"
+      ],
+      "cons": [
+        "El punto de plomada inferior queda ligeramente desplazado respecto al eje de giro si no usas trípode centrado",
+        "Algo más voluminoso y pesado en el cinturón que el Bosch GCL 2-15 G"
+      ],
+      "analysis": "El Klein Tools 93LCLS nace orientado al oficio eléctrico y de instalaciones mecánicas en obra terciaria. Frente al Bosch, integra el soporte magnético directamente en la base articulada del equipo, lo que evita andar buscando accesorios sueltos dentro del maletín cuando estás subido a una escalera de tijera marcando downlights o cajas de registro. Su haz verde ofrece un alcance nominal de 20 metros en líneas y hasta 30 metros en los puntos de plomada superior e inferior, muy útil en naves con techos de 6 a 8 metros donde necesitas subir el eje de un pilar o una bandeja. La tolerancia oficial de ±4,5 mm a 10 metros es suficiente para canalizaciones, tuberías y bandejas, aunque ligeramente menos estricta que la del Bosch si vas a ajustar muebles de cocina o carpintería fina. El interruptor lateral de bloqueo de péndulo tiene buen tacto incluso con guantes de trabajo.",
+      "queryES": "Klein Tools 93LCLS nivel laser",
+      "queryUS": "Klein Tools 93LCLS Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-entre-bosch-gcl-2-15-g-y-klein-tools-93lcls",
+      "heading": "Diferencia real en obra: precisión de replanteo frente a agilidad en instalación",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel ambos equipos hacen exactamente lo mismo: proyectan una cruz verde (línea horizontal y línea vertical) junto con dos puntos de plomada colineales hacia el techo y hacia el suelo. Sin embargo, al sacarlos del maletín en una reforma real aparecen dos filosofías de diseño muy distintas.",
+        "Bosch apuesta por la modularidad y la exactitud milimétrica. El GCL 2-15 G entrega ±0,3 mm/m en las líneas, lo que a 10 metros supone un error máximo teórico de 3 mm. Además, al acoplarse sobre el raíl del soporte RM 1, puedes hacer un ajuste fino con el tornillo lateral o girar el cabezal manteniendo el punto de plomada inferior fijo sobre una marca de tiralíneas.",
+        "Klein Tools prioriza la velocidad de anclaje y la resistencia física. El 93LCLS lleva una pinza magnética integrada con imanes de neodimio en el propio chasis y una pinza auxiliar para perfiles de techo técnico. Para un electricista que cambia de habitación diez veces por hora, no tener que ensamblar soportes externos ahorra minutos reales cada jornada."
+      ],
+      "bullets": [
+        "Si trasladas ejes de tabiques de pladur o alineas carpintería: los ±0,3 mm/m del Bosch marcan la diferencia en tiradas largas.",
+        "Si subes puntos desde suelo a techos altos de 5–8 m para luminarias o bandejas: los 30 m de alcance de plomada del Klein ofrecen mayor reserva de brillo.",
+        "En visibilidad de haz, ambos diodos verdes (500–540 nm) rinden de forma muy similar bajo iluminación artificial de interior."
+      ],
+      "callout": {
+        "label": "Detalle clave de plomada",
+        "text": "En el Bosch GCL 2-15 G el punto inferior sale por la ventana base y coincide con el eje de giro del soporte RM 1; en el Klein 93LCLS el soporte integrado te obliga a comprobar que el punto inferior no quede tapado por el propio pie si lo apoyas directamente en el suelo sin abrir la base."
+      }
+    },
+    {
+      "id": "visibilidad-alcance-y-autonomia",
+      "heading": "Visibilidad del haz verde, alcance útil y gestión de pilas",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de los dos modelos está pensado para trabajar a pleno sol en exteriores porque carecen de modo receptor electrónico (pulso). Su terreno natural son interiores, garajes, locales comerciales y naves cubiertas.",
+        "En estancias con ventanales amplios, el Klein Tools 93LCLS estira algo más el alcance declarado hasta los 20 metros en líneas y 30 metros en puntos, mientras que Bosch declara 15 metros tanto en líneas como en puntos de plomada. En la práctica, a partir de 12–14 metros con luz diurna indirecta, ambas líneas se ensanchan a unos 3–4 mm y conviene apagar la línea que no estés usando para concentrar potencia y ahorrar batería.",
+        "Respecto a la alimentación, ambos recurren a 3 pilas AA de 1,5 V. El Klein Tools logra hasta 9 horas en modo de una sola línea, mientras que el Bosch ronda las 6 horas con cruz y puntos activos. En obra diaria conviene llevar un juego de pilas NiMH recargables de 2400–2500 mAh o pilas alcalinas industriales de repuesto en la maleta."
+      ]
+    },
+    {
+      "id": "ergonomia-soportes-y-resistencia",
+      "heading": "Ergonomía, imanes y resistencia a caídas en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "La carcasa del Klein Tools 93LCLS transmite sensación de herramienta de cuadro eléctrico americano: goma perimetral gruesa, certificación IP54 frente a polvo y salpicaduras, y ensayo de caída de 1 metro declarado por fabricante. Los botones superiores tienen relieve marcado para cambiar de modo sin mirar.",
+        "El Bosch GCL 2-15 G mantiene un cuerpo más compacto y ligero, también con protección IP54, pero su punto fuerte ergonómico está en la combinación con el soporte RM 1 y la pinza de techo BM 3 (incluida en los kits completos). Su rosca de trípode combina 1/4\" y 5/8\", mientras que el Klein monta rosca estándar de 1/4\" en la base."
+      ],
+      "bullets": [
+        "Rosca de trípode Bosch: doble rosca 1/4\" y 5/8\" compatible directo con trípodes de obra pesados.",
+        "Rosca de trípode Klein: 1/4\" estándar (requiere adaptador si usas trípode de 5/8\").",
+        "Bloqueo de péndulo: ambos permiten bloquear el péndulo para proyectar líneas inclinadas en barandillas o escaleras."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-oficio",
+      "heading": "Veredicto: cuándo elegir Bosch GCL 2-15 G y cuándo Klein Tools 93LCLS",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre el Bosch GCL 2-15 G y el Klein Tools 93LCLS depende directamente de si tu prioridad es la precisión de acabado o la rapidez de fijación magnética en instalaciones.",
+        "Compra el Bosch GCL 2-15 G si montas tabiquería seca, instalas muebles de cocina, colocas mamparas o realizas replanteos donde 1 o 2 milímetros de desviación a 10 metros se notan en el remate. También es mejor opción si ya tienes trípodes con rosca 5/8\" o valoras girar el láser sobre el punto de plomada sin mover la base.",
+        "Compra el Klein Tools 93LCLS si eres electricista, técnico de climatización o fontanero de obra nueva. Su soporte magnético integrado, la mayor resistencia al maltrato diario en la caja de herramientas y la potencia de sus puntos de plomada hasta 30 metros lo hacen más ágil para colgar bandejas, centrar focos y pasar bajantes entre plantas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar tu láser de cruz con plomada",
+    "paragraphs": [
+      "Comprueba siempre qué incluye la versión exacta del vendedor antes de cerrar el pedido. En el caso del Bosch GCL 2-15 G existen kits básicos solo con el soporte RM 1 y funda blanda, y kits en maletín L-BOXX o maletín rígido que añaden la pinza de techo BM 3 y la placa reflectante verde, muy útil cuando pasas puntos al techo en locales luminosos.",
+      "Si trabajas habitualmente en espacios de más de 15 metros o necesitas líneas perimetrales continuas en las cuatro paredes para falsos techos, valora dar el salto a un nivel de 360 grados (como un 1×360° o 3×360°) en lugar de un láser de cruz frontal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar receptor láser con el Bosch GCL 2-15 G o el Klein Tools 93LCLS?",
+      "answer": "No. Ninguno de estos dos modelos incorpora modo pulso compatible con receptores láser electrónicos. Si necesitas trabajar en exteriores a plena luz del día más allá de 15–20 metros, debes elegir modelos con modo receptor como el Bosch GLL 3-80 G o niveles 3×360° con función pulso."
+    },
+    {
+      "question": "¿Para qué sirven exactamente los puntos de plomada en un nivel de cruz?",
+      "answer": "Los puntos de plomada proyectan un haz vertical exacto hacia el techo y hacia el suelo. Permiten trasladar un punto marcado en el pavimento (por ejemplo, el centro de una isla de cocina, el eje de un pilar o un paso de bajante) directamente al techo con total verticalidad sin usar plomada de hilo."
+    },
+    {
+      "question": "¿Funcionan con pilas recargables AA estos dos niveles láser?",
+      "answer": "Sí, tanto el Bosch GCL 2-15 G como el Klein Tools 93LCLS admiten pilas recargables NiMH AA de 1,2 V de buena capacidad, aunque con pilas alcalinas de 1,5 V el indicador de batería tarda más en marcar nivel bajo y el brillo en los últimos minutos de carga es más estable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "diferencia-laser-verde-vs-laser-rojo-visibilidad",
+    "como-usar-nivel-laser-autonivelante-desde-cero"
+  ]
+}

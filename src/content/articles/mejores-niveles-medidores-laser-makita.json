@@ -1,0 +1,200 @@
+{
+  "id": 299,
+  "slug": "mejores-niveles-medidores-laser-makita",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Mejores Niveles y Medidores Láser Makita (CXT 12V y Serie LD)",
+  "metaDescription": "Análisis del catálogo láser Makita en Amazon: niveles verdes SK700GD y SK105GDZ con batería CXT y distanciómetros LD050P y LD080PI.",
+  "primaryKeyword": "niveles y medidores laser makita",
+  "secondaryKeywords": [
+    "niveles y medidores laser makita amazon",
+    "niveles y medidores laser makita precio",
+    "niveles y medidores laser makita comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en niveles y medidores laser makita con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Makita SK700GD",
+    "Makita SK105GDZ",
+    "Makita LD050P",
+    "Makita LD080PI"
+  ],
+  "laserSpecBadge": {
+    "category": "Catálogo Láser Makita",
+    "range": "25–35 m (Niveles) | 50–80 m (Medidores)",
+    "precision": "±2 mm/10 m (SK) | ±1,5–2 mm (LD)",
+    "beamType": "Verde CXT 12V / Rojo LD",
+    "powerSource": "Batería Makita CXT 12V max / AAA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo láser de Makita destaca por integrar sus niveles verdes (SK700GD de 3×360° y SK105GDZ en cruz) en la plataforma de baterías CXT de 12V max, ofreciendo hasta 22 horas de autonomía con una batería de 4.0 Ah. En medición de distancias, la serie LD (LD050P de 50 m y LD080PI de 80 m con inclinómetro 360°) ofrece electrónica fiable fabricada bajo estándares de precisión profesionales.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales niveles y medidores láser Makita disponibles en Amazon",
+    "headers": ["Modelo", "Categoría", "Alcance", "Precisión", "Alimentación / IP"],
+    "rows": [
+      ["Makita SK700GD", "Nivel 3×360° Verde", "35 m (70 m con receptor)", "±2 mm a 10 m", "CXT 12V max / IP54"],
+      ["Makita SK105GDZ", "Nivel Cruz Verde", "35 m (80 m con receptor)", "±3 mm a 10 m", "CXT 12V max / IP54"],
+      ["Makita LD050P", "Distanciómetro 50 m", "0,05 – 50 m", "±2,0 mm", "2× AAA / IP54"],
+      ["Makita LD080PI", "Distanciómetro 80 m + Inclinómetro", "0,05 – 80 m", "±1,5 mm", "2× AAA / IP54"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita SK700GD",
+      "badge": "Mejor 3×360° Makita",
+      "bestFor": "Profesionales con ecosistema Makita CXT 12V que realizan pladur, techos y replanteo integral",
+      "rangeSpec": "35 m (70 m con receptor LE00855702)",
+      "precisionSpec": "±2 mm a 10 m (±0,2 mm/m)",
+      "beamSpec": "Láser Verde 3×360° (510–530 nm)",
+      "powerSpec": "Batería Makita CXT 10.8V / 12V max",
+      "priceRange": "450–540 €/$ (solo cuerpo)",
+      "keySpecs": ["3 planos completos 360°", "Base giratoria excéntrica con ajuste fino", "Selector de brillo en 3 modos"],
+      "pros": ["Autonomía sobresaliente con baterías CXT de 2.0 o 4.0 Ah", "Ajuste fino rotatorio integrado para cuadrar líneas verticales sin mover el trípode", "Tecnología XPT frente a polvo y salpicaduras"],
+      "cons": ["La versión 'Z' / 'GD' suele venderse sin batería ni cargador", "Algo más pesado al montar baterías de 4.0 Ah"],
+      "analysis": "El Makita SK700GD es el buque insignia de la marca japonesa en nivelación interior. Proyecta un plano horizontal y dos verticales de 360° que se cruzan en ángulo recto, pero su gran baza práctica es el mecanismo de giro fino excéntrico en la base: permite pivotar los planos verticales alrededor del punto de plomada inferior con precisión milimétrica. Al alimentarse con baterías deslizantes CXT de 12V max, un usuario que ya tenga atornilladores Makita de 12V puede compartir cargador y baterías, alcanzando jornadas enteras sin recargar.",
+      "queryES": "Makita SK700GD",
+      "queryUS": "Makita SK700GDZ 12V max CXT Green 360 Laser"
+    },
+    {
+      "name": "Makita SK105GDZ",
+      "badge": "Mejor Cruz CXT 12V",
+      "bestFor": "Carpinteros, montadores de cocinas, electricistas y alicatadores",
+      "rangeSpec": "35 m (80 m con receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser Verde Cruz (1H + 1V)",
+      "powerSpec": "Batería Makita CXT 12V max",
+      "priceRange": "240–300 €/$ (solo cuerpo)",
+      "keySpecs": ["Ángulo de apertura amplio (180° H / 160° V)", "Modo Eco y Modo Brillo", "Incluye soporte magnético en L"],
+      "pros": ["Gran apertura del haz horizontal que cubre casi dos paredes desde una esquina", "Autonomía de hasta 40 horas en modo Eco con batería 4.0 Ah", "Carcasa compacta y muy bien equilibrada"],
+      "cons": ["No incluye batería ni cargador en la referencia Z", "Sin puntos de plomada independientes"],
+      "analysis": "El Makita SK105GDZ resuelve el problema clásico de los niveles de cruz tradicionales: su haz horizontal abre hasta 180° y el vertical supera los 160°, proyectando líneas muy largas incluso en habitaciones pequeñas. Su diodo verde mantiene una visibilidad excelente hasta 35 metros en interior y permite trabajar en modo Eco para ahorrar energía cuando la luz ambiente es moderada. Si ya tienes herramientas Makita CXT 12V en tu furgoneta, es una de las opciones más rentables del catálogo.",
+      "queryES": "Makita SK105GDZ",
+      "queryUS": "Makita SK105GDZ 12V Green Cross Line Laser"
+    },
+    {
+      "name": "Makita LD050P",
+      "badge": "Distanciómetro Compacto",
+      "bestFor": "Presupuestos rápidos, carpinteros y mediciones interiores de hasta 50 m",
+      "rangeSpec": "0,05 – 50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo Clase II (635 nm)",
+      "powerSpec": "2× AAA (hasta 3000 mediciones)",
+      "priceRange": "85–115 €/$",
+      "keySpecs": ["Cálculo de áreas, volúmenes y Pitágoras", "Memoria de las últimas 5 mediciones", "Diseño de bolsillo de 100 gramos"],
+      "pros": ["Muy ligero y fácil de manejar con una sola mano", "Botones directos sin menús complicados", "Buena protección frente a polvo y salpicaduras (IP54)"],
+      "cons": ["Sin conectividad Bluetooth", "No incluye inclinómetro ni pieza trasera desplegable automática"],
+      "analysis": "El Makita LD050P es un distanciómetro directo al grano, fabricado con óptica contrastada y pensado para quien quiere medir habitaciones, calcular metros cuadrados de pintura o suelo y guardar el aparato en el bolsillo del pantalón. Con 50 metros de alcance y ±2,0 mm de precisión cubre prácticamente cualquier vivienda o local comercial. No tiene Bluetooth ni funciones complejas, lo que simplifica su uso con guantes y alarga la vida de sus dos pilas AAA hasta unas 3.000 mediciones.",
+      "queryES": "Makita LD050P",
+      "queryUS": "Makita LD050P 164 ft Laser Distance Measurer"
+    },
+    {
+      "name": "Makita LD080PI",
+      "badge": "Mejor Medidor Makita",
+      "bestFor": "Arquitectos técnicos, jefes de obra y cubiertas con medición indirecta por inclinación",
+      "rangeSpec": "0,05 – 80 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA (hasta 5000 mediciones)",
+      "priceRange": "155–195 €/$",
+      "keySpecs": ["Sensor de inclinación 360° integrado", "Pieza final desplegable automática para esquinas", "Precisión mejorada de ±1,5 mm"],
+      "pros": ["Inclinómetro 360° para medir alturas inaccesibles y pendientes de tejado", "Pieza trasera automática que evita errores al medir desde marcos o esquinas", "Memoria de 20 mediciones y rosca de trípode 1/4\""],
+      "cons": ["Sin cámara visor ni Bluetooth", "Pantalla monocroma algo justa a pleno sol"],
+      "analysis": "El Makita LD080PI da un salto importante respecto al LD050P al elevar el alcance a 80 metros, mejorar la precisión a ±1,5 mm e incorporar un sensor de inclinación de 360°. Gracias al inclinómetro puede calcular distancias horizontales reales salvando obstáculos (como medir una fachada por encima de un coche o un seto) y realizar cálculos de Pitágoras con un solo disparo. Su pieza trasera abatible detecta automáticamente si estás midiendo desde una esquina interior.",
+      "queryES": "Makita LD080PI",
+      "queryUS": "Makita LD080PI 262 ft Laser Distance Measurer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventaja-ecosistema-cxt-12v-makita",
+      "heading": "La ventaja de las baterías Makita CXT 12V en niveles láser",
+      "level": 2,
+      "paragraphs": [
+        "Quien ya trabaja con herramientas inalámbricas Makita conoce la comodidad de no depender de pilas alcalinas desechables ni de cables propietarios con conectores frágiles. Los niveles láser de la serie SK (como el SK105GDZ y el SK700GD) utilizan las mismas baterías deslizantes CXT de 10.8V / 12V max que sus atornilladores de impacto o sierras de calar compactas.",
+        "Esto aporta dos beneficios reales en obra: una autonomía masiva (entre 20 y 40 horas según el brillo y el número de planos con una batería de 4.0 Ah) y la tranquilidad de poder intercambiar la batería en 3 segundos con la del atornillador si se agota a media tarde.",
+        "Eso sí, ten muy en cuenta la nomenclatura de Makita al comprar en Amazon: las referencias terminadas en 'Z' o sin kit de maletín completo suelen venderse como 'solo cuerpo' (bare tool), sin batería ni cargador."
+      ],
+      "bullets": [
+        "SK700GD / SK105GDZ: compatibles con baterías BL1016 (1.5 Ah), BL1021B (2.0 Ah) y BL1041B (4.0 Ah).",
+        "Adaptador USB ADP08 opcional: permite usar la batería CXT como powerbank en obra.",
+        "También existen versiones de 4 pilas AA en gamas anteriores (como el SK104Z), aunque con menor autonomía."
+      ],
+      "callout": {
+        "label": "Atención al comprar en Amazon",
+        "text": "Si no tienes baterías Makita CXT de 12V (ojo: no sirven las LXT de 18V sin adaptador específico), busca el kit que incluya batería BL1021B y cargador DC10SB, o añade ambos al carrito por separado."
+      }
+    },
+    {
+      "id": "serie-ld-medidores-distancia-makita",
+      "heading": "Qué ofrece la serie LD de distanciómetros láser Makita",
+      "level": 2,
+      "paragraphs": [
+        "En el apartado de medición de distancias, Makita colabora históricamente con ingeniería óptica suiza de primer nivel para su gama LD (LD030P, LD050P, LD080PI). Aunque no compiten en conectividad Bluetooth avanzada frente a un Bosch GLM 50-27 CG o un Leica DISTO D2 con app de planos, destacan por su robustez física y fiabilidad de lectura.",
+        "El LD050P cubre las necesidades de carpinteros y reformistas de interior hasta 50 metros, mientras que el LD080PI añade el sensor de inclinación 360° y la pestaña trasera automática para esquinas, convirtiéndose en una herramienta muy completa para mediciones técnicas sin depender del móvil."
+      ]
+    },
+    {
+      "id": "comparativa-makita-frente-a-bosch-y-dewalt",
+      "heading": "Makita frente a Bosch Professional y DeWalt: cuándo merece la pena",
+      "level": 2,
+      "paragraphs": [
+        "Frente a DeWalt (serie DCE088/DCE089) y Bosch Professional (GLL 2-15 G / GLL 3-80 CG), Makita ofrece un nivel de precisión óptica equivalente (±0,2 a ±0,3 mm/m) y una ergonomía excelente en su base giratoria excéntrica del SK700GD.",
+        "Su punto menos competitivo es el precio cuando se compra el kit completo con batería CXT si no se posee ya la plataforma de 12V, y la ausencia de conectividad Bluetooth en sus niveles de líneas y medidores LD actuales. Para usuarios fieles al azul de Makita, la unificación de baterías es el argumento decisivo."
+      ]
+    },
+    {
+      "id": "accesorios-compatibles-makita",
+      "heading": "Accesorios clave para completar tu equipo láser Makita",
+      "level": 2,
+      "paragraphs": [
+        "Para exprimir al máximo los niveles SK700GD o SK105GDZ en exteriores o techos altos, conviene conocer los accesorios originales compatibles:"
+      ],
+      "bullets": [
+        "Receptor Makita LE00855702: imprescindible para detectar el haz verde hasta 70-80 metros con sol.",
+        "Rosca de trípode dual: los niveles SK incluyen rosca de 1/4\" y adaptador o rosca de 5/8\" en su soporte magnético.",
+        "Maletín Makpac: muchos kits vienen listos para apilarse sobre los maletines modulares Makpac de tu furgoneta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu herramienta láser Makita sin equivocarte de referencia",
+    "paragraphs": [
+      "Lo primero que debes comprobar antes de pulsar en comprar es si ya utilizas herramientas Makita de 12V CXT o si tu taller es íntegramente LXT 18V. Las baterías de 18V no encajan directamente en los niveles SK105GDZ ni SK700GD, por lo que necesitarías al menos una batería CXT de 2.0 Ah y su cargador correspondiente.",
+      "Si buscas un distanciómetro puro y no necesitas volcar cotas por Bluetooth a AutoCAD o MeasureOn, el Makita LD080PI ofrece una relación durabilidad-precisión difícil de batir gracias a su inclinómetro 360° y su pestaña abatible automática."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven mis baterías Makita de 18V LXT en los niveles láser SK700GD o SK105GDZ?",
+      "answer": "No directamente. Los niveles láser SK700GD y SK105GDZ utilizan la plataforma compacta CXT de 10.8V / 12V max. Si quieres usar baterías LXT de 18V, existen modelos específicos como el SK700GD con adaptador o niveles LXT dedicados, pero el estándar de esta serie es 12V CXT."
+    },
+    {
+      "question": "¿Qué significa la letra 'Z' al final de Makita SK105GDZ?",
+      "answer": "En la nomenclatura de Makita, la 'Z' indica que se suministra solo el cuerpo de la máquina (en caja de cartón o bolsa), sin baterías ni cargador incluidos."
+    },
+    {
+      "question": "¿El medidor láser Makita LD080PI tiene Bluetooth?",
+      "answer": "No. Ni el LD050P ni el LD080PI incorporan Bluetooth. Si necesitas transferir cotas automáticamente a una app de planos en el móvil, debes mirar alternativas como Bosch GLM 50-27 CG o Leica DISTO D2."
+    },
+    {
+      "question": "¿Se puede usar el Makita SK700GD en exteriores a plena luz del día?",
+      "answer": "Para uso visual directo a plena luz del sol el alcance se reduce a unos pocos metros, igual que cualquier nivel láser. Activando el modo receptor y usando el detector compatible Makita, alcanza hasta 70 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "diferencia-laser-verde-vs-laser-rojo-visibilidad",
+    "como-usar-nivel-laser-autonivelante-desde-cero"
+  ]
+}

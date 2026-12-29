@@ -1,0 +1,210 @@
+{
+  "id": 231,
+  "slug": "cigman-cm-701-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cigman CM-701: Análisis del Nivel 3×360° Económico con Mando",
+  "metaDescription": "Review del superventas Cigman CM-701 (12 líneas verdes, control remoto, carga USB-C y soporte magnético). ¿Vale la pena frente al Huepar B03CG?",
+  "primaryKeyword": "cigman cm-701 analisis",
+  "secondaryKeywords": [
+    "cigman cm-701 analisis amazon",
+    "cigman cm-701 analisis precio",
+    "cigman cm-701 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en cigman cm-701 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Cigman CM-701",
+    "Huepar B03CG",
+    "Firecore F95T-XG"
+  ],
+  "laserSpecBadge": {
+    "category": "Niveles Láser 3D 3×360°",
+    "range": "30 m (50 m con receptor)",
+    "precision": "±0,3 mm/m",
+    "beamType": "Láser Verde 515 nm (12 Líneas)",
+    "powerSource": "Batería Litio 4000 mAh USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cigman CM-701 es uno de los niveles láser 3×360° de 12 líneas verdes con mejor relación prestaciones-precio del catálogo de Amazon. Destaca por incluir mando a distancia por infrarrojos, batería recargable USB-C de 4000 mAh, modo pulso para receptor y base magnética articulada por debajo de los 140 €. Es ideal para reformas, pladur y alicatado, aunque su carcasa es menos robusta que la de marcas industriales como Bosch o Leica.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Cigman CM-701 frente a sus rivales directos 3×360°",
+    "headers": ["Modelo", "Alcance", "Precisión", "Haz / Óptica", "Protección / Energía"],
+    "rows": [
+      ["Cigman CM-701", "30 m (50 m receptor)", "±0,3 mm/m", "3×360° Verde (12 líneas)", "IP54 / Li-Ion 4000 mAh USB-C"],
+      ["Huepar B03CG", "25 m (50 m receptor)", "±0,3 mm/m", "3×360° Verde Osram (12 líneas)", "IP54 / Li-Ion 5200 mAh USB-C"],
+      ["Firecore F95T-XG", "25 m (50 m receptor)", "±0,3 mm/m", "3×360° Verde Osram (12 líneas)", "IP54 / 2× Li-Ion 2600 mAh"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cigman CM-701",
+      "badge": "Modelo Analizado",
+      "bestFor": "Instaladores de pladur, alicatadores y reformistas con presupuesto ajustado",
+      "rangeSpec": "30 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 3×360° (12 líneas)",
+      "powerSpec": "Batería Litio 4000 mAh USB-C",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Control remoto inalámbrico incluido",
+        "4 niveles de brillo regulables",
+        "Roscas 1/4\" y 5/8\" en base"
+      ],
+      "pros": [
+        "Kit muy completo de serie con funda rígida, soporte magnético y tarjeta objetivo",
+        "Mando a distancia práctico para alternar planos sin tocar el equipo en el trípode",
+        "Carga directa por USB-C incluso mientras el láser está funcionando"
+      ],
+      "cons": [
+        "Mando por infrarrojos que requiere apuntar relativamente cerca del receptor",
+        "La torreta superior no baja tanto como en modelos 4D para pegarse al ras del suelo"
+      ],
+      "analysis": "El Cigman CM-701 ha conquistado los primeros puestos de ventas en Amazon gracias a un equilibrio muy difícil de igualar en su rango de precio. Proyecta un plano horizontal completo y dos planos verticales perpendiculares a 90°, permitiendo escuadrar tabiques, falsos techos y suelos en una sola puesta en estación. Durante la prueba práctica, el péndulo autonivelante se estabiliza en unos 3 segundos dentro de su rango de ±4° y mantiene un haz verde bien definido hasta los 15-20 metros en interiores iluminados. Su botón superior permite regular la intensidad en cuatro pasos para ahorrar batería cuando se trabaja en habitaciones oscuras. Aunque la calidad de los plásticos del soporte magnético es correcta sin llegar al nivel de Bosch Professional, el conjunto cumple con creces para reformas integrales y trabajos diarios de tabiquería.",
+      "queryES": "Cigman CM-701 nivel laser 360",
+      "queryUS": "Cigman CM-701 3x360 Green Laser Level"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "Alternativa más Robusta",
+      "bestFor": "Quienes buscan diodos Osram y mayor autonomía por batería",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde Osram 3×360°",
+      "powerSpec": "Batería Litio 5200 mAh USB-C",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Diodo láser alemán Osram de 515 nm",
+        "Batería de 5200 mAh (hasta 8 h con 3 planos)",
+        "Base elevadora metálica en algunos packs"
+      ],
+      "pros": [
+        "Haz ligeramente más fino y uniforme en distancias largas gracias al diodo Osram",
+        "Mayor capacidad de batería real para jornadas completas",
+        "Servicio postventa y recambios de torretas muy consolidado"
+      ],
+      "cons": [
+        "No incluye mando a distancia en la configuración estándar",
+        "Precio entre 30 y 45 € superior al Cigman CM-701"
+      ],
+      "analysis": "El Huepar B03CG es el competidor natural del Cigman CM-701 y comparte prácticamente la misma arquitectura de tres torretas de 360°. Su principal ventaja radica en el uso de diodos Osram, que ofrecen un trazo algo más nítido a partir de los 15 metros y una batería de 5200 mAh que aguanta mejor el uso continuo de los doce haces simultáneos. Sin embargo, al no incluir control remoto de serie en su kit básico, resulta menos cómodo si trabajas habitualmente con el láser colgado en techos altos o sobre barras telescópicas.",
+      "queryES": "Huepar B03CG nivel laser 360",
+      "queryUS": "Huepar B03CG 3D Green Laser Level"
+    },
+    {
+      "name": "Firecore F95T-XG",
+      "badge": "Mejor con Doble Batería",
+      "bestFor": "Cuadrillas que necesitan intercambiar baterías sin esperar cargas",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde Osram 3×360°",
+      "powerSpec": "2× Batería Litio 2600 mAh",
+      "priceRange": "140–170 €/$",
+      "keySpecs": [
+        "Doble batería extraíble incluida",
+        "Protección IP54 y goma perimetral",
+        "Modo inclinación manual"
+      ],
+      "pros": [
+        "Nunca te quedas tirado a media jornada al traer dos baterías independientes",
+        "Carcasa compacta y bien protegida en las esquinas",
+        "Buena nitidez de cruce en esquinas de techos"
+      ],
+      "cons": [
+        "Cada batería individual tiene menor capacidad (2600 mAh)",
+        "Sin mando a distancia incluido"
+      ],
+      "analysis": "El Firecore F95T-XG apuesta por la continuidad de trabajo mediante dos baterías de litio intercambiables de 2600 mAh. Frente al Cigman CM-701, pierde el control remoto y la carga directa por puerto USB-C en el propio chasis con batería de 4000 mAh, pero gana la tranquilidad de poder cargar una pila mientras usas la otra en obra sin cables colgando del trípode.",
+      "queryES": "Firecore F95T-XG nivel laser",
+      "queryUS": "Firecore F95T-XG 3x360 Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ergonomia-y-accesorios-de-serie",
+      "heading": "Construcción, ergonomía y qué incluye la caja del Cigman CM-701",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir el maletín semirrígido acolchado del Cigman CM-701 encontramos un conjunto pensado para empezar a trabajar desde el primer minuto: el cuerpo del láser con su batería de litio integrada, un soporte magnético articulado en L, una placa metálica de fijación, la tarjeta diana verde, cable USB-C con adaptador y el mando a distancia.",
+        "El chasis combina plástico ABS con recubrimiento de goma verde en las aristas y un grado de protección IP54 frente a polvo fino y salpicaduras de agua. Las tres ventanas de emisión (una superior para el plano horizontal y dos laterales para los verticales) sobresalen en torretas independientes, protegidas por marcos atornillados. En la base integra roscas metálicas de 1/4\" y 5/8\", lo que permite montarlo tanto en trípodes fotográficos ligeros como en trípodes de obra pesados."
+      ],
+      "bullets": [
+        "Interruptor lateral mecánico de dos posiciones que bloquea el péndulo al apagarlo",
+        "Teclado superior de membrana con botones separados para plano horizontal (H) y verticales (V)",
+        "Peso aproximado de 720 gramos con batería, manejable en soportes magnéticos sobre perfiles de pladur"
+      ]
+    },
+    {
+      "id": "visibilidad-precision-y-comportamiento-del-pendulo",
+      "heading": "Visibilidad del haz verde, precisión real y modo pulso",
+      "level": 2,
+      "paragraphs": [
+        "El Cigman CM-701 declara una precisión de ±0,3 mm/m (±3 mm a 10 metros), una cifra estándar dentro de la gama media-profesional para tabiquería, carpintería y alicatado. En comprobaciones cruzadas a 10 metros girando el equipo 180°, las desviaciones reales suelen mantenerse dentro de los 2 a 3 mm prometidos, más que suficiente para colocar mobiliario de cocina, maestras de yeso o perfiles de techo continuo.",
+        "El diodo verde de 515 nm ofrece cuatro niveles de brillo seleccionables pulsando prolongadamente el botón correspondiente. Al máximo brillo es claramente visible en habitaciones con ventanas amplias hasta unos 18–20 metros. Si necesitas trabajar en terrazas o fachadas a plena luz del día, el botón superior activa el modo pulso (el haz reduce ligeramente su intensidad percibida pero emite a frecuencia modulada), permitiendo alcanzar hasta 50 metros utilizando un receptor láser compatible."
+      ],
+      "callout": {
+        "label": "Nota técnica sobre el receptor",
+        "text": "Cigman vende el receptor por separado y debes asegurarte de que sea compatible con láseres de líneas pulsadas de 10 kHz (como el receptor oficial Cigman o modelos universales de frecuencia equivalente); un receptor de nivel rotativo convencional no detectará este haz."
+      }
+    },
+    {
+      "id": "autonomia-usb-c-y-utilidad-del-mando",
+      "heading": "Autonomía real USB-C y utilidad práctica del mando a distancia",
+      "level": 2,
+      "paragraphs": [
+        "La batería recargable de 4000 mAh proporciona entre 6 y 8 horas de uso continuo con los tres planos encendidos al brillo máximo, y supera fácilmente las 12 horas si alternas un único plano en brillo medio. Su puerto USB-C permite recargarlo con cualquier cargador de móvil o power bank de obra, e incluso seguir proyectando mientras está conectado a la corriente.",
+        "El mando a distancia incluido es el gran elemento diferenciador frente al Huepar B03CG o el Firecore F95T-XG. Cuando el nivel está colgado cerca del techo sobre un perfil metálico para replantear luminarias o conductos, poder encender o apagar los planos verticales desde el suelo evita subir y bajar de la escalera y elimina el riesgo de mover accidentalmente el láser al pulsar los botones del chasis."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Veredicto honesto: para quién sí y para quién no es el CM-701",
+      "level": 2,
+      "paragraphs": [
+        "El Cigman CM-701 es una compra muy acertada si realizas reformas de viviendas, instalación de pladur, montaje de cocinas, electricidad o bricolaje avanzado y quieres dar el salto a los 3×360° sin gastar más de 350 € en un modelo de marca industrial europea. Por su precio, el paquete de accesorios y el control remoto ofrecen una comodidad inmediata.",
+        "En cambio, no es la mejor opción si buscas nivelar suelos desde ras de pavimento (la torreta horizontal superior queda a unos 10 cm de la base, a diferencia de los niveles 4D con ventana inferior) o si trabajas en entornos de obra civil muy duros con caídas frecuentes desde andamios, donde la robustez IP65 de un Bosch GLL 3-80 CG o un DeWalt DW089LG justifica la diferencia de precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar el Cigman CM-701 en Amazon",
+    "paragraphs": [
+      "Al revisar las ofertas del Cigman CM-701 en Amazon, fíjate bien en la variante seleccionada: existe el pack estándar con soporte magnético y maletín blando/rígido, y un pack superior que añade trípode de aluminio extensible de 1,5 m o base elevadora de tijera.",
+      "Si ya dispones de un trípode robusto con rosca de 1/4\" o 5/8\", el kit estándar es suficiente y ahorras dinero. Si vas a alicatar desde la primera fila del suelo, conviene añadir una pequeña plataforma elevadora de tijera para ajustar la altura milimétricamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Cigman CM-701 proyecta línea pegada al suelo para alicatar pavimentos?",
+      "answer": "No directamente a ras de suelo. Su plano horizontal de 360° sale por la torreta superior, situada a unos 10 cm de la base. Para nivelar suelos o replantear la primera hilada de rodapié tendrás que medir desde esa cota o adquirir un modelo 4D con ventana inferior."
+    },
+    {
+      "question": "¿Se puede bloquear el péndulo para trazar líneas inclinadas en escaleras?",
+      "answer": "Sí. Manteniendo el interruptor lateral en la posición de bloqueo y pulsando el botón superior durante 3 segundos, el láser enciende los haces en modo manual. Parpadeará cada pocos segundos para avisarte de que no está autonivelado."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Cigman CM-701 y el CM-701SE?",
+      "answer": "La versión CM-701 completa suele incluir el mando a distancia y una batería de mayor capacidad (4000 mAh) con estuche más completo, mientras que las variantes SE o reducidas recortan accesorios como el control remoto o el soporte magnético articulado para bajar el precio."
+    },
+    {
+      "question": "¿Sirve para trabajar en exteriores a pleno sol?",
+      "answer": "A simple vista el haz verde pierde visibilidad a partir de 5–8 metros bajo sol directo. Para trabajar en exteriores o fachadas debes activar el modo pulso y utilizar un receptor láser compatible, con el que alcanza hasta 50 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

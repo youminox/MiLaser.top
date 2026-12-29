@@ -1,0 +1,218 @@
+{
+  "id": 116,
+  "slug": "como-calcular-sacos-mortero-autonivelante-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Calcular Sacos de Mortero Autonivelante Midiendo Espesores",
+  "metaDescription": "Usa el promedio de cotas medidas con láser (1,6–1,8 kg/m² por mm de espesor) para pedir los sacos exactos de pasta autonivelante.",
+  "primaryKeyword": "calcular sacos mortero autonivelante con nivel laser",
+  "secondaryKeywords": [
+    "calcular sacos mortero autonivelante con nivel laser guia",
+    "calcular sacos mortero autonivelante con nivel laser trucos obra",
+    "calcular sacos mortero autonivelante con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver calcular sacos mortero autonivelante con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar S04CG",
+    "Bosch GLM 50-27 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Cálculo de Cotas y Soleras",
+    "range": "Plano 360° de 20–40 m",
+    "precision": "±1,5 a ±2 mm / 10 m",
+    "beamType": "Láser Verde 360° / 4D rasante",
+    "powerSource": "Batería Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular los sacos exactos de mortero autonivelante, proyecta un plano láser horizontal de 360° sobre la estancia, toma una cuadrícula de cotas con el metro hasta el haz, identifica el punto más alto (cota menor) y calcula la diferencia media en milímetros. Multiplica la superficie (m²) por el espesor medio (mm) y por el consumo del fabricante (1,6–1,8 kg/m²/mm), dividiendo entre 25 kg por saco.",
+  "products": [
+    {
+      "name": "Huepar S04CG",
+      "badge": "Ideal para Soleras (4D)",
+      "bestFor": "Replanteo de suelos y pastas autonivelantes gracias a su diodo inferior rasante a 8 mm del suelo",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±2 mm a 10 m",
+      "beamSpec": "Láser Verde 4×360°",
+      "powerSpec": "Batería Li-Ion 7.4V 2600mAh",
+      "priceRange": "190–230 €/$",
+      "keySpecs": [
+        "Línea horizontal inferior muy próxima al pavimento",
+        "Pantalla LCD con inclinación",
+        "Control remoto Bluetooth"
+      ],
+      "pros": [
+        "Permite medir cotas de suelo sin trípode alto ni cálculos incómodos",
+        "Cubre toda la habitación de una sola tirada sin girar el equipo"
+      ],
+      "cons": [
+        "Volumen mayor que un nivel básico de dos líneas"
+      ],
+      "analysis": "En trabajos de recrecido y autonivelante, un nivel láser 4D como el Huepar S04CG agiliza el levantamiento de cotas porque su torreta inferior proyecta el plano horizontal a escasos milímetros del forjado existente. Así puedes apoyar una regla o flexómetro vertical directamente en cada punto de la cuadrícula y leer las diferencias de altura con rapidez y mínima posibilidad de error.",
+      "queryES": "Huepar S04CG Nivel Laser 4D",
+      "queryUS": "Huepar S04CG 4D Green Laser Level"
+    },
+    {
+      "name": "Bosch GLM 50-27 CG",
+      "badge": "Complemento de Medición",
+      "bestFor": "Medir en segundos los metros cuadrados exactos de estancias irregulares antes de pedir palets",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA o batería Li-Ion Bosch",
+      "priceRange": "145–175 €/$",
+      "keySpecs": [
+        "Cálculo automático de áreas",
+        "Protección IP65",
+        "Conexión Bluetooth MeasureOn"
+      ],
+      "pros": [
+        "Evita errores de superficie en pasillos o habitaciones en L",
+        "Punto verde muy visible incluso en obras diáfanas"
+      ],
+      "cons": [
+        "No proyecta plano de nivelación, es un medidor de distancias"
+      ],
+      "analysis": "Antes de calcular espesores, necesitas saber con exactitud la superficie neta a cubrir. Un medidor láser verde como el Bosch GLM 50-27 CG calcula el área total en segundos y resiste el polvo de obra gracias a su sellado IP65, evitando quedarse corto por estimar los metros a ojo.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-calculo-a-ojo",
+      "heading": "Por qué falla el cálculo a ojo en morteros autonivelantes",
+      "level": 2,
+      "paragraphs": [
+        "Un desnivel imperceptible a simple vista de apenas 6 milímetros entre la entrada de un salón y la zona de ventanas supone añadir 6 litros de masa adicional por cada metro cuadrado en el punto bajo. En una estancia de 40 m², esa diferencia aparentemente pequeña equivale a casi 10 sacos extra de 25 kg que nadie había previsto en el presupuesto.",
+        "Quedarse corto a mitad de vertido es uno de los peores imprevistos en obra: el mortero autonivelante empieza a tirar en 20–30 minutos y dejar un paño a medias genera juntas frías que luego marcan el pavimento vinílico o la tarima flotante."
+      ],
+      "bullets": [
+        "El mortero autonivelante estándar (base cemento o anhidrita) consume entre 1,5 y 1,8 kg por cada m² y milímetro de espesor.",
+        "La mayoría de fabricantes comercializan sacos de 25 kg (algunos productos técnicos vienen en sacos de 20 kg)."
+      ]
+    },
+    {
+      "id": "paso-1-plano-laser-y-cuadricula",
+      "heading": "Paso 1: Proyectar el plano láser 360° y trazar la cuadrícula de cotas",
+      "level": 2,
+      "paragraphs": [
+        "Coloca tu nivel láser autonivelante (preferiblemente un modelo 360° o 4D con línea inferior baja) en el centro de la habitación o sobre un trípode estable apartado de las zonas de paso. Enciéndelo y espera a que el péndulo quede completamente quieto.",
+        "Divide mentalmente el suelo en una cuadrícula de 1×1 metro o de 1,5×1,5 metros en salas grandes. Apoya un flexómetro metálico o una regla milimetrada en vertical en cada nodo de la cuadrícula y anota la altura exacta donde el haz láser corta la cinta."
+      ],
+      "callout": {
+        "label": "Truco de obra",
+        "text": "Si usas un nivel láser convencional a media altura (por ejemplo a 90 cm), mide siempre con el mismo metro apoyado en el suelo en posición bien vertical; inclinar el flexómetro 5° introduce errores de varios milímetros."
+      }
+    },
+    {
+      "id": "paso-2-punto-alto-y-espesor-medio",
+      "heading": "Paso 2: Localizar el punto más alto y calcular el espesor medio real",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda la regla inversa de las cotas con láser: cuanto menor es la lectura en el metro, más alto está el suelo físico en ese punto. Por ejemplo, si el láser está a 500 mm en la esquina norte y a 518 mm en el centro de la habitación, la esquina norte es el punto más alto del forjado y el centro tiene un hundimiento de 18 mm respecto a ella.",
+        "Una vez identificado el punto más alto, decide el espesor mínimo que necesitas garantizar allí según la ficha técnica del producto (normalmente entre 2 y 3 mm para pastas de alisado fino, o 5–10 mm para recrecidos). Después, resta la cota del punto más alto a cada lectura de tu cuadrícula, súmalas y divide entre el número total de puntos medidos para obtener el espesor medio."
+      ],
+      "bullets": [
+        "Espesor en cada punto = Espesor mínimo deseado + (Lectura del punto − Lectura más baja).",
+        "Espesor medio = Suma de espesores de todos los puntos / Número de puntos medidos."
+      ]
+    },
+    {
+      "id": "formula-y-tabla-consumo-sacos",
+      "heading": "Fórmula exacta y tabla de consumo por metro cuadrado",
+      "level": 2,
+      "paragraphs": [
+        "Con el espesor medio en milímetros y la superficie exacta en metros cuadrados, aplica la siguiente fórmula universal: Kilogramos totales = Superficie (m²) × Espesor medio (mm) × Factor de consumo (kg/m²/mm). Divide el resultado entre 25 para obtener el número exacto de sacos y añade siempre un 5%–10% de margen de seguridad por absorción del soporte o irregularidades puntuales.",
+        "La siguiente tabla resume el número aproximado de sacos de 25 kg necesarios usando un consumo estándar de 1,7 kg/m² por milímetro de espesor:"
+      ],
+      "table": {
+        "caption": "Sacos de 25 kg necesarios según superficie y espesor medio (consumo base 1,7 kg/m²/mm, sin margen extra)",
+        "headers": [
+          "Superficie (m²)",
+          "Espesor medio 3 mm",
+          "Espesor medio 5 mm",
+          "Espesor medio 10 mm",
+          "Espesor medio 15 mm"
+        ],
+        "rows": [
+          [
+            "15 m² (habitación)",
+            "4 sacos (76,5 kg)",
+            "6 sacos (127,5 kg)",
+            "11 sacos (255 kg)",
+            "16 sacos (382,5 kg)"
+          ],
+          [
+            "30 m² (salón)",
+            "7 sacos (153 kg)",
+            "11 sacos (255 kg)",
+            "21 sacos (510 kg)",
+            "31 sacos (765 kg)"
+          ],
+          [
+            "50 m² (planta)",
+            "11 sacos (255 kg)",
+            "17 sacos (425 kg)",
+            "34 sacos (850 kg)",
+            "51 sacos (1.275 kg)"
+          ],
+          [
+            "100 m² (local)",
+            "21 sacos (510 kg)",
+            "34 sacos (850 kg)",
+            "68 sacos (1.700 kg)",
+            "102 sacos (2.550 kg)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-antes-de-verter",
+      "heading": "Errores frecuentes al medir espesores y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es medir únicamente las cuatro esquinas de la estancia. Muchos forjados antiguos y soleras presentan 'panzas' o depresiones justo en el centro de la habitación que quedan fuera de una medición perimetral. Incluir al menos dos o tres puntos centrales cambia por completo la media.",
+        "Tampoco olvides comprobar las juntas perimetrales y posibles grietas o pasos de instalaciones antes del vertido: si no sellas correctamente los encuentros con rodapiés, bajantes o huecos de escalera con espuma o cinta perimetral, el mortero líquido se filtrará por debajo consumiendo varios sacos adicionales sin subir el nivel."
+      ],
+      "bullets": [
+        "Imprima siempre el soporte absorbente antes de verter para evitar que el hormigón chupe el agua de amasado y genere cráteres.",
+        "Coloca testigos o peones de nivel ajustados con el láser en el centro de salas grandes para guiar el rastrillo dentado durante el extendido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el consumo estándar de un mortero autonivelante por milímetro?",
+      "answer": "La mayoría de morteros autonivelantes cementosos consumen entre 1,6 y 1,8 kg de polvo por cada metro cuadrado y milímetro de espesor. Los productos ligeros o de base anhidrita pueden bajar ligeramente a 1,5 kg/m²/mm; conviene verificar siempre la ficha técnica del saco."
+    },
+    {
+      "question": "¿Qué porcentaje de sacos extra conviene pedir por seguridad?",
+      "answer": "Se recomienda añadir entre un 5% y un 10% sobre el cálculo teórico, redondeando siempre al saco entero superior. En superficies muy irregulares o suelos antiguos con grietas rellenadas sobre la marcha, es preferible contar con un 10% de margen."
+    },
+    {
+      "question": "¿Sirve un nivel láser de dos líneas normal o necesito uno 360°?",
+      "answer": "Un nivel de dos líneas sirve perfectamente si lo colocas en una esquina o sobre un trípode giratorio, aunque tendrás que ir rotándolo si la habitación es muy ancha. Un nivel 360° o 4D ahorra mucho tiempo porque proyecta el plano completo en todas las direcciones a la vez."
+    },
+    {
+      "question": "¿Se puede usar el mismo método para calcular hormigón o mortero tradicional de recrecido?",
+      "answer": "Sí, el levantamiento de cotas en cuadrícula con el nivel láser es idéntico. Solo cambia el factor de densidad del material: en lugar de 1,7 kg/m²/mm, el mortero semiseco de recrecido suele rondar los 1,9–2,0 kg/m²/mm (alrededor de 20 kg por m² y centímetro de espesor)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

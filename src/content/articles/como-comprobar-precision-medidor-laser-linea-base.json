@@ -1,0 +1,164 @@
+{
+  "id": 310,
+  "slug": "como-comprobar-precision-medidor-laser-linea-base",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Comprobar si tu Medidor Láser Sigue Midiendo al Milímetro",
+  "metaDescription": "Prueba casera de línea base de 3 tramos (A+B = C) para verificar la exactitud real de tu distanciómetro sin pasar por laboratorio.",
+  "primaryKeyword": "como comprobar si mi medidor laser mide bien",
+  "secondaryKeywords": [
+    "como comprobar si mi medidor laser mide bien guia",
+    "como comprobar si mi medidor laser mide bien trucos obra",
+    "como comprobar si mi medidor laser mide bien paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como comprobar si mi medidor laser mide bien con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 50-27 CG",
+    "Leica DISTO D2"
+  ],
+  "laserSpecBadge": {
+    "category": "Verificación y Calibración",
+    "range": "Prueba en pasillo de 10–15 m",
+    "precision": "Tolerancia ISO 16331-1 (±1,5 mm)",
+    "beamType": "Rojo 635 nm / Verde 515 nm",
+    "powerSource": "Cualquier distanciómetro láser"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si un medidor láser mide bien sin acudir a un laboratorio, realiza la prueba de línea base de 3 tramos (A + B = C) en un pasillo de unos 10 metros, o compara 10 mediciones repetidas contra una cinta métrica metálica certificada Clase I/II. Si la diferencia supera ±3 mm en 10 metros (dos veces la tolerancia nominal de ±1,5 mm), el equipo tiene un error de desplazamiento constante (offset) o desajuste óptico.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Estabilidad IP65",
+      "bestFor": "Mantener la calibración tras golpes ligeros y polvo en obra",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm",
+      "powerSpec": "2× AA o Li-Ion 3,7V",
+      "priceRange": "140–170 €/$",
+      "keySpecs": ["ISO 16331-1", "Caída 1,5 m", "IP65"],
+      "pros": [
+        "Mantiene la estabilidad de la óptica incluso tras caídas accidentales de hasta 1,5 metros",
+        "Certificado bajo norma ISO 16331-1 de precisión real"
+      ],
+      "cons": [
+        "No permite ajuste manual de offset por el usuario si se descalibra"
+      ],
+      "analysis": "Cuando un medidor barato falla la prueba de línea base tras un par de golpes, suele deberse a que su módulo óptico va fijado con plástico blando. El Bosch GLM 50-27 CG encapsula el bloque emisor-receptor dentro de un chasis absorbente IP65 probado a 1,5 metros.",
+      "queryES": "Bosch Professional GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D2",
+      "badge": "Referencia Metrológica",
+      "bestFor": "Arquitectos y carpinteros que exigen repetibilidad milimétrica",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "175–215 €/$",
+      "keySpecs": ["ISO 16331-1", "100 m alcance", "Pieza final automática"],
+      "pros": [
+        "Excelente repetibilidad entre mediciones consecutivas sobre el mismo punto",
+        "Sensor automático en la pieza final abatible para medir desde esquinas sin error de cálculo"
+      ],
+      "cons": [
+        "Sin visor con cámara para largas distancias en exterior"
+      ],
+      "analysis": "El Leica DISTO D2 rara vez presenta derivas térmicas o errores de offset en el rango de 0,05 a 100 metros. Es la referencia habitual cuando necesitas fiabilidad en replanteos de carpintería, vidrio a medida o peritajes.",
+      "queryES": "Leica DISTO D2",
+      "queryUS": "Leica DISTO D2 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-linea-base-tres-tramos",
+      "heading": "El método de los 3 tramos (A + B = C) para detectar errores de offset",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más traicionero de un medidor láser tras un golpe no es que deje de encender, sino que sume o reste siempre una cantidad fija (por ejemplo, +8 mm en cada disparo) por desplazamiento de la lente o de la referencia trasera. Compararlo contra una cinta métrica barata de ferretería puede llevarte a error porque muchas cintas de Clase III tienen holgura en el remache de la uña.",
+        "La prueba de línea base de 3 tramos elimina por completo la necesidad de una cinta métrica de laboratorio, porque el propio medidor se comprueba a sí mismo mediante una ecuación simple: si mides un tramo completo C y luego lo divides en dos sub-tramos A y B desde un punto intermedio, la suma de A + B debe ser igual a C. Si existe un error fijo (offset 'e'), aparecerá dos veces en (A + e) + (B + e) y solo una vez en (C + e), delatando el desvío exacto al instante."
+      ],
+      "bullets": [
+        "Paso 1: Busca un pasillo recto de unos 8 a 12 metros entre dos paredes lisas y claras (Pared 1 y Pared 2).",
+        "Paso 2: Coloca un tablero o caja pesada en medio del pasillo (a unos 4 metros de la Pared 1) y márcala como punto P.",
+        "Paso 3: Apoya la base del medidor en la Pared 1 y mide hasta la Pared 2 (valor C). Repite 3 veces y anota la media.",
+        "Paso 4: Apoya la base del medidor en la Pared 1 y mide hasta la cara cercana de la caja en P (valor A).",
+        "Paso 5: Apoya la base del medidor en la cara lejana de la caja (descontando el grosor exacto de la caja si usas una caja, o mejor aún, usa una marca en el suelo con una escuadra fina de aluminio de 1 mm) y mide hasta la Pared 2 (valor B)."
+      ],
+      "callout": {
+        "label": "Fórmula de diagnóstico rápido",
+        "text": "Calcula: Diferencia = (A + B) - C. Si el resultado está entre -3 mm y +3 mm, tu medidor está dentro de tolerancia normal (±1,5 mm por disparo). Si la diferencia es de +8 mm o -10 mm, tu equipo tiene un error fijo de offset de esa magnitud."
+      }
+    },
+    {
+      "id": "prueba-repetibilidad-y-referencia",
+      "heading": "Prueba de repetibilidad y chequeo de la referencia (delantera vs trasera)",
+      "level": 2,
+      "paragraphs": [
+        "Además del error fijo, un medidor puede perder repetibilidad por suciedad en la lente o fallo del oscilador interno. Para verificarlo, apoya el medidor sobre una mesa firme apuntando a una pared blanca a exactamente 5 metros y realiza 10 disparos seguidos sin mover el equipo.",
+        "En un distanciómetro sano de ±1,5 mm, al menos 9 de cada 10 lecturas deben clavarse en el mismo milímetro o variar como mucho ±1 mm (por ejemplo, entre 5,000 m y 5,001 m). Si ves saltos aleatorios de 5,000 m a 5,006 m y 4,994 m en el mismo punto, limpia las lentes con aire y microfibra; si continúa, el fotodiodo está degradado.",
+        "Por último, verifica que no tengas seleccionada por error la referencia frontal o la pieza trasera desplegable en el menú. Muchos usuarios creen que su láser mide mal 'por 11 centímetros' simplemente porque cambiaron el punto de origen de la parte trasera a la parte delantera del cuerpo."
+      ],
+      "table": {
+        "caption": "Interpretación de resultados en la comprobación de tu medidor láser",
+        "headers": ["Resultado observado", "Causa probable", "Solución"],
+        "rows": [
+          ["Desviación fija de 10–15 cm en todas las medidas", "Referencia frontal/trasera o pieza final mal seleccionada", "Revisa el icono de referencia en pantalla (base trasera vs punta frontal)"],
+          ["(A + B) - C entre 0 y ±3 mm", "Tolerancia normal ISO 16331-1 (±1,5 mm por medición)", "Equipo apto para obra y carpintería"],
+          ["(A + B) - C mayor de ±5 mm constante", "Desajuste de offset por golpe en módulo óptico o pieza final doblada", "Revisa la pieza trasera; si persiste, requiere calibración SAT"],
+          ["Lecturas inestables con saltos > 4 mm en 10 disparos", "Lente frontal sucia, polvo interno o fallo electrónico", "Limpia las ópticas con paño de microfibra seco y repite el test"]
+        ]
+      }
+    },
+    {
+      "id": "cuando-recalibrar-o-sustituir",
+      "heading": "¿Se puede calibrar en casa un medidor láser de distancia?",
+      "level": 2,
+      "paragraphs": [
+        "En el 95 % de los medidores comerciales (Bosch GLM, Leica DISTO, DeWalt, Makita), el usuario no tiene acceso a un menú de ajuste de offset. Solo algunos equipos industriales o modelos específicos con menú oculto de fábrica permiten corregir milímetros, y hacerlo sin patrón certificado puede empeorar la curva de error a largas distancias.",
+        "Si tu medidor económico de 40 euros falla el test de línea base por más de 5 mm, el coste de enviarlo a calibrar supera el valor del aparato. En cambio, en equipos de gama profesional como un Leica DISTO X4 o un Bosch GLM 150-27 C, sí compensa solicitar una verificación y ajuste en servicio técnico oficial."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-verificar-exactitud",
+      "heading": "Errores habituales que falsean la prueba de exactitud en casa",
+      "level": 2,
+      "paragraphs": [
+        "El primer error clásico que genera falsos positivos es el error de coseno por falta de perpendicularidad: basta desviar la puntería apenas 3 grados hacia un lado o hacia arriba en un pasillo de 10 metros para que la hipotenusa añada 14 mm de lectura ficticia respecto a la perpendicular real entre paredes. Apoya siempre el dorso del equipo plano contra un zócalo recto o usa una escuadra de albañil como guía fija en los tres tramos.",
+        "También conviene dejar aclimatar el medidor durante 15 minutos antes de medir si viene del maletero de una furgoneta muy fría o muy caliente, ya que los cambios bruscos de temperatura pueden empañar la lente receptora o alterar ligeramente el tiempo de vuelo del pulso. Por último, evita disparar directamente contra pintura satinada brillante, espejos o mármol traslúcido durante la prueba A + B = C; pega un trozo de cartulina blanca mate en ambas paredes para asegurar un retorno limpio y homogéneo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi medidor láser mide 10 o 12 cm de menos de repente?",
+      "answer": "Casi con total seguridad has pulsado sin querer el botón de cambio de referencia y el medidor está calculando la distancia desde la parte delantera (la lente) o desde la rosca del trípode en lugar de hacerlo desde la base trasera."
+    },
+    {
+      "question": "¿Influye el color de la pared en la precisión del medidor láser?",
+      "answer": "En superficies mates claras o medias la precisión se mantiene intacta. Sin embargo, superficies muy brillantes (espejos, acero), traslúcidas (mármol blanco translúcido, poliestireno expandido) o muy oscuras pueden alterar ligeramente el punto de rebote en 1–3 mm o provocar Error 255/256."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene comprobar la precisión de un distanciómetro?",
+      "answer": "Si lo usas a diario en obra, haz la prueba rápida de los 3 tramos cada 6 meses y siempre inmediatamente después de cualquier caída al suelo desde más de un metro de altura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

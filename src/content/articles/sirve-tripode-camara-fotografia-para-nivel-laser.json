@@ -1,0 +1,195 @@
+{
+  "id": 158,
+  "slug": "sirve-tripode-camara-fotografia-para-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tripodes-puntales-soportes-laser",
+  "title": "¿Sirve un Trípode de Fotografía para un Nivel o Medidor Láser?",
+  "metaDescription": "Ventajas, límites de carga, vibraciones de rótulas de bola y cuándo necesitas dar el salto a un trípode de manivela de construcción.",
+  "primaryKeyword": "sirve un tripode de camara para nivel laser",
+  "secondaryKeywords": [
+    "sirve un tripode de camara para nivel laser guia",
+    "sirve un tripode de camara para nivel laser trucos obra",
+    "sirve un tripode de camara para nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver sirve un tripode de camara para nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch BT 150",
+    "Leica TRI 100"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Compatibilidad y Soportes",
+    "range": "Rosca estándar 1/4\"-20 vs 5/8\"-11",
+    "precision": "Estabilidad ante vibración de péndulo",
+    "beamType": "Compatible con niveles de líneas y distanciómetros",
+    "powerSource": "Soporte mecánico de aluminio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, un trípode de cámara fotográfica sirve perfectamente para niveles láser de líneas cruzadas ligeros (hasta 1,5 kg) y para medidores láser de distancia en interiores, ya que ambos comparten la rosca universal de 1/4\"-20. Sin embargo, las rótulas de bola, las patas finas sin refuerzo central y la falta de manivela de ajuste fino lo hacen poco práctico e inestable en obras con suelo irregular o con niveles rotativos pesados.",
+  "products": [
+    {
+      "name": "Bosch Professional BT 150",
+      "badge": "Estándar Económico de Obra",
+      "bestFor": "Niveles láser de líneas 2D y 3D en reformas interiores",
+      "rangeSpec": "Altura de 55 a 157 cm",
+      "precisionSpec": "Columna con manivela de ajuste fino",
+      "beamSpec": "Rosca universal 1/4\"",
+      "powerSpec": "Aluminio ligero (1,3 kg)",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Burbuja esférica integrada",
+        "Travesaños centrales de bloqueo",
+        "Patas de aluminio extensibles",
+        "Funda de transporte incluida"
+      ],
+      "pros": [
+        "Cuesta prácticamente lo mismo que un trípode fotográfico básico pero tiene columna de manivela",
+        "El refuerzo central impide que las patas se abran sobre suelos lisos de gres"
+      ],
+      "cons": [
+        "No admite niveles rotativos pesados de rosca 5/8\"",
+        "Su altura máxima de 1,57 m se queda corta para techos altos sin soporte adicional"
+      ],
+      "analysis": "El Bosch BT 150 demuestra por qué no merece la pena arriesgar un nivel láser caro sobre un trípode de fotografía barato. Por unos 50 €/$ ofrece rosca de 1/4\" compatible con casi cualquier láser de líneas o distanciómetro, pero añade una cremallera con manivela para ajustar el plano horizontal al milímetro y cruceta central rígida.",
+      "queryES": "Bosch BT 150 tripode",
+      "queryUS": "Bosch BT150 Compact Tripod"
+    },
+    {
+      "name": "Leica TRI 100",
+      "badge": "Precisión para Distanciómetros",
+      "bestFor": "Medidores láser DISTO con función Pitágoras y nivelación fina",
+      "rangeSpec": "Altura de 70 a 172 cm",
+      "precisionSpec": "Cabezal basculante con burbuja",
+      "beamSpec": "Rosca 1/4\" con zapata de ajuste",
+      "powerSpec": "Aluminio anodizado (2,4 kg)",
+      "priceRange": "130–160 €/$",
+      "keySpecs": [
+        "Cabezal de giro suave para apuntar fachadas",
+        "Pies de goma antideslizantes",
+        "Compatible con adaptadores Leica FTA360",
+        "Bolsa acolchada incluida"
+      ],
+      "pros": [
+        "Absorbe vibraciones al pulsar botones en mediciones a 100+ metros",
+        "Ajuste micrométrico ideal para apuntar objetivos pequeños con puntero digital"
+      ],
+      "cons": [
+        "Más pesado y voluminoso que un trípode fotográfico de viaje"
+      ],
+      "analysis": "El Leica TRI 100 está optimizado para distanciómetros láser de largo alcance. Cuando mides una fachada a 80 metros con Pitágoras o apuntas al alero de un tejado, cualquier holgura en una rótula de cámara multiplica el error en centímetros; el TRI 100 bloquea el cabezal sin cabeceo residual.",
+      "queryES": "Leica TRI 100 tripode",
+      "queryUS": "Leica TRI 100 Tripod"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-rosca-1-4-y-5-8",
+      "heading": "Compatibilidad de roscas: 1/4\"-20 frente a 5/8\"-11",
+      "level": 2,
+      "paragraphs": [
+        "El primer requisito para saber si puedes aprovechar tu trípode de fotografía es comprobar la rosca inferior de tu herramienta láser. La totalidad de los distanciómetros láser (Bosch GLM, Leica DISTO, Huepar) y casi todos los niveles láser de líneas cruzadas compactos y 3×360° incorporan una rosca hembra de 1/4\"-20, idéntica a la de las cámaras réflex y sin espejo.",
+        "Por el contrario, los niveles láser rotativos de obra civil, los niveles ópticos automáticos y algunos niveles 3D pesados solo traen rosca gruesa de 5/8\"-11. Aunque existen adaptadores metálicos de 1/4\" a 5/8\" por apenas 5 euros, no es recomendable montar un rotativo de 2,5 o 3 kg girando a 600 rpm sobre un trípode fotográfico ligero."
+      ],
+      "bullets": [
+        "Medidor láser de distancia (< 300 g): 100 % compatible con trípode de cámara.",
+        "Nivel láser de 2 líneas o 3×360° compacto (< 1,2 kg): compatible en interior.",
+        "Nivel láser rotativo de obra (> 2 kg): incompatible por peso, rosca 5/8\" y vibración del rotor."
+      ]
+    },
+    {
+      "id": "problemas-rotula-bola-y-vibraciones",
+      "heading": "Los 3 problemas ocultos de un trípode de cámara en la obra",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la rosca encaje a la perfección, trabajar con un trípode de fotografía en una reforma presenta tres inconvenientes prácticos que conviene conocer antes de colgar un nivel de 300 euros.",
+        "El primero es la rótula de bola: diseñada para encuadrar fotos rápidamente, suele ceder un par de grados al apretar la palomilla o inclinarse más allá del margen de ±4° de autonivelación del láser. El segundo es la ausencia de manivela de cremallera: si necesitas subir la línea láser exactamente 3 centímetros hasta una marca de cota de metro, tendrás que aflojar la columna central a pulso mientras sujetas el aparato. El tercero son las patas de aluminio fino sin cruceta central, que resbalan sobre suelo recién fregado o vibran cuando pasa alguien caminando cerca, haciendo temblar el péndulo magnético del láser."
+      ],
+      "callout": {
+        "label": "Truco con trípode fotográfico",
+        "text": "Si vas a usar un trípode de cámara de forma puntual en casa, bloquea la columna central abajo del todo, abre las patas al máximo y coloca un peso ligero colgado del gancho inferior para eliminar el temblor de la línea."
+      }
+    },
+    {
+      "id": "comparativa-tripode-camara-vs-obra",
+      "heading": "Comparativa directa: trípode fotográfico vs. trípode de construcción",
+      "level": 2,
+      "paragraphs": [
+        "En esta tabla resumimos las diferencias reales entre utilizar un trípode de fotografía doméstico y un trípode específico de nivelación láser con columna de manivela."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre trípodes de cámara y de nivelación láser",
+        "headers": [
+          "Característica",
+          "Trípode de Fotografía",
+          "Trípode Láser con Manivela (ej. BT 150)",
+          "Trípode Topográfico Pesado (5/8\")"
+        ],
+        "rows": [
+          [
+            "Rosca estándar",
+            "1/4\"-20",
+            "1/4\"-20 (o 5/8\" según modelo)",
+            "5/8\"-11"
+          ],
+          [
+            "Ajuste fino de altura",
+            "Manual a pulso (impreciso)",
+            "Manivela de cremallera milimétrica",
+            "Sin columna (patas fijas + mira)"
+          ],
+          [
+            "Cabezal",
+            "Rótula de bola o 3 ejes",
+            "Base plana con nivel de burbuja",
+            "Plataforma plana ancha"
+          ],
+          [
+            "Resistencia al polvo/yeso",
+            "Baja (cierres de plástico delicados)",
+            "Media-Alta (cierres de palanca robustos)",
+            "Muy Alta (exterior, barro, agua)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-si-merece-la-pena-aprovecharlo",
+      "heading": "Cuándo puedes usarlo sin problemas y cuándo debes cambiar",
+      "level": 2,
+      "paragraphs": [
+        "Si eres aficionado al bricolaje y vas a colgar cuadros, instalar estanterías o alicatar un baño un fin de semana al año, tu trípode de cámara robusto (de aluminio medio, no los modelos ultraligeros de plástico de 20 euros) te ahorrará comprar otro accesorio. También es muy útil como soporte para un distanciómetro láser cuando realizas mediciones indirectas de Pitágoras en exteriores.",
+        "En cambio, si trabajas profesionalmente en pladur, carpintería o albañilería, el polvo de obra acaba gripando los tubos telescópicos finos de fotografía en pocas semanas. Un trípode de obra como el Bosch BT 150 o un puntal telescópico hasta el techo amortiza su precio desde la primera habitación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un adaptador de 1/4\" a 5/8\" en un trípode de cámara?",
+      "answer": "Físicamente encaja, pero solo debes hacerlo si el equipo pesa menos de 1,5 kg y el trípode tiene patas gruesas con refuerzo central; nunca lo uses para niveles rotativos pesados."
+    },
+    {
+      "question": "¿Sirve un trípode de cámara para usar un medidor láser con función Pitágoras?",
+      "answer": "Sí, de hecho mejora muchísimo la precisión frente a medir a mano alzada porque mantiene fijo el punto de pivote trasero al girar el ángulo hacia arriba."
+    },
+    {
+      "question": "¿Afecta el cabezal de plástico del trípode al nivel de autonivelación?",
+      "answer": "Solo si cede por el peso. Mientras la plataforma quede dentro de ±3° respecto a la horizontal, el péndulo interno del nivel láser corregirá la inclinación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tripodes-puntales-nivel-laser",
+    "mejores-soportes-magneticos-nivel-laser",
+    "bosch-bt-150-tripode-analisis-opiniones",
+    "bosch-bt-250-tripode-analisis-opiniones"
+  ]
+}

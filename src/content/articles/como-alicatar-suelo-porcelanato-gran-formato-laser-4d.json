@@ -1,0 +1,205 @@
+{
+  "id": 92,
+  "slug": "como-alicatar-suelo-porcelanato-gran-formato-laser-4d",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Colocar Porcelanato de Gran Formato a Escuadra con Láser 4D",
+  "metaDescription": "Traza ejes maestros a 90° a ras de pavimento y controla la planitud de piezas de 120×60 cm sin cejas ni descuadres acumulados.",
+  "primaryKeyword": "como colocar porcelanato gran formato con nivel laser",
+  "secondaryKeywords": [
+    "como colocar porcelanato gran formato con nivel laser guia",
+    "como colocar porcelanato gran formato con nivel laser trucos obra",
+    "como colocar porcelanato gran formato con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como colocar porcelanato gran formato con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar S04CG",
+    "Huepar FL360G"
+  ],
+  "laserSpecBadge": {
+    "category": "Solado Gran Formato con Láser 4D",
+    "range": "30 – 40 m (diám.)",
+    "precision": "±0,2 – 0,3 mm/m",
+    "beamType": "Láser Verde 510–520 nm (4× 360°)",
+    "powerSource": "Batería Li-Ion 7,4 V / 3,7 V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar porcelanato de gran formato (120×60 cm o superior) con un nivel láser 4D, sitúa el equipo en la intersección de los ejes principales usando la torreta inferior a apenas 8–10 mm del pavimento para revisar la planitud del soporte y proyecta simultáneamente los dos planos verticales a 90° sobre el suelo. Así alineas las juntas maestras de extremo a extremo sin usar bota-líneas que se borran con el adhesivo.",
+  "products": [
+    {
+      "name": "Huepar S04CG",
+      "badge": "Estándar 4D para Soladores",
+      "bestFor": "Soladores profesionales y colocación de porcelanato rectificado 120×60 o 120×120 cm",
+      "rangeSpec": "40 m (diám.)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 4× 360° (16 líneas)",
+      "powerSpec": "Batería Li-Ion 7,4 V 2600 mAh + 4× AA",
+      "priceRange": "190–240 €/$",
+      "keySpecs": [
+        "Torreta inferior rasante para suelos",
+        "Base elevadora de ajuste fino",
+        "Pantalla LCD + Bluetooth"
+      ],
+      "pros": [
+        "Plano horizontal inferior proyectado a menos de 1 cm del soporte para detectar panzas en la solera",
+        "Dos planos verticales a 90° que dibujan la escuadra completa en suelo, paredes y techo",
+        "Incluye plataforma elevadora de tornillo sin fin para salvar el grosor del cemento cola"
+      ],
+      "cons": [
+        "Consumo elevado con los cuatro conos encendidos a la vez",
+        "Requiere limpiar con cuidado el cristal de la torreta inferior frente a salpicaduras de cola"
+      ],
+      "analysis": "El Huepar S04CG es el formato de nivel 4D más extendido entre soladores precisamente por su torreta horizontal inferior. Al colocar porcelanato de 120×60 cm, no solo aporta la escuadra perfecta mediante sus dos planos verticales de 360° cruzados en el suelo, sino que permite barrer la solera con el haz inferior antes de amasar el cemento cola para localizar zonas hundidas o crestas que provocarían cejas entre piezas.",
+      "queryES": "Huepar S04CG nivel laser 4D",
+      "queryUS": "Huepar S04CG 4D Green Laser Level"
+    },
+    {
+      "name": "Huepar FL360G",
+      "badge": "Especialista en Suelos 360°",
+      "bestFor": "Comprobación rápida de planitud de soleras y nivelación de pavimentos continuos",
+      "rangeSpec": "30 m (diám.)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 1× 360° rasante",
+      "powerSpec": "Batería Li-Ion integrada USB-C",
+      "priceRange": "75–105 €/$",
+      "keySpecs": [
+        "Haz rasante ultra bajo a 8 mm del suelo",
+        "Cuerpo compacto protegido IP54",
+        "Modo inclinación manual"
+      ],
+      "pros": [
+        "Proyecta un plano horizontal de 360° a ras de suelo con gran nitidez",
+        "Mucho más ligero y económico que un 4D completo si ya tienes escuadra aparte",
+        "Carga directa por USB-C en obra"
+      ],
+      "cons": [
+        "No proyecta líneas verticales a 90° para trazar ejes de juntas",
+        "No sustituye a un 3D/4D cuando necesitas arrancar habitaciones en escuadra"
+      ],
+      "analysis": "El Huepar FL360G es una herramienta específica para pavimentos: proyecta un único plano horizontal verde de 360° a apenas 8 mm de altura. Resulta muy práctico para comprobar en segundos la planeidad de una solera autonivelante o para verificar que ninguna esquina de una baldosa de gran formato quede levantada respecto a la cota general de la estancia.",
+      "queryES": "Huepar FL360G nivel laser suelos",
+      "queryUS": "Huepar FL360G Floor Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-laser-4d-gran-formato",
+      "heading": "Por qué un láser 4D supera al cordel y al bota-líneas en piezas de 120×60 cm",
+      "level": 2,
+      "paragraphs": [
+        "Colocar porcelanato rectificado de gran formato (120×60 cm, 90×90 cm o 120×120 cm) con junta mínima de 1,5 o 2 mm no admite errores acumulados. Con el cordel trazador (bota-líneas) tradicional, en cuanto extiendes el adhesivo cementoso con la llana dentada pierdes la marca de tiza y debes guiarte por la pieza anterior; si una baldosa gira apenas medio milímetro, al llegar a la otra punta del salón la junta se habrá abierto casi un centímetro respecto al tabique.",
+        "Un nivel láser 4D proyecta cuatro planos completos de 360°: dos horizontales (uno superior para techos y otro inferior rasante a 8–10 mm del suelo) y dos verticales perpendiculares a 90°. Al cruzar ambos planos verticales sobre el pavimento obtienes dos ejes maestros luminosos e imborrables que pasan por encima del cemento cola recién peinado y te permiten alinear cada fila con precisión óptica."
+      ],
+      "bullets": [
+        "El haz láser nunca se tapa con el mortero cola porque incide desde arriba sobre las aristas de las baldosas.",
+        "Permite comprobar de un vistazo la continuidad de la junta a través de pasillos y habitaciones contiguas.",
+        "La torreta inferior rasante detecta desniveles milimétricos en la solera antes de empezar a pegar."
+      ]
+    },
+    {
+      "id": "paso-1-comprobar-planitud-solera",
+      "heading": "Paso 1: Inspección de la planitud del soporte con la torreta inferior",
+      "level": 2,
+      "paragraphs": [
+        "La normativa técnica para cerámica de gran formato exige que la solera no presente desviaciones superiores a 2 mm bajo una regla de 2 metros. Antes de abrir el primer saco de adhesivo C2TE S1, coloca el láser 4D en el centro de la estancia y enciende únicamente el plano horizontal inferior.",
+        "Con un flexómetro metálico o una tarjeta milimetrada, mide la altura desde el suelo hasta el haz verde en las cuatro esquinas, en el centro y en los umbrales de las puertas. Si la lectura nominal en tu punto de referencia es de 18 mm y en un rincón sube a 26 mm, sabes de antemano que ahí tienes una depresión de 8 mm que deberás corregir con pasta autonivelante o compensar antes de encolar, evitando así huecos bajo la pieza y roturas futuras."
+      ],
+      "callout": {
+        "label": "Dato crítico de obra",
+        "text": "Nunca intentes absorber desniveles de más de 5 mm aumentando el espesor del cemento cola solo en una esquina de una placa de 120×60 cm. Al retraer el mortero durante el fraguado, tirará de la esquina y creará una ceja imposible de corregir con cuñas."
+      }
+    },
+    {
+      "id": "paso-2-replantear-ejes-maestros",
+      "heading": "Paso 2: Replanteo de los dos ejes maestros a 90° sin recortes feos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez verificado el soporte, enciende los dos planos verticales de 360° del nivel 4D. La intersección de ambos haces en el suelo forma una cruz perfecta de 90°. Desplaza el aparato (manteniéndolo paralelo a la pared principal más visible, normalmente la entrada o el ventanal del salón) hasta comprobar con el metro qué anchura de recorte queda en todo el perímetro.",
+        "El objetivo del replanteo es evitar tiras estrechas de menos de 10–15 cm junto a rodapiés o marcos de puerta, desplazando los ejes maestros medio módulo si es necesario. Cuando encuentres la posición óptima, marca en las paredes opuestas la prolongación de las líneas verticales con lápiz de obra por si alguien mueve accidentalmente el láser durante la jornada."
+      ]
+    },
+    {
+      "id": "tabla-tolerancias-gran-formato",
+      "heading": "Tolerancias recomendadas y espesor de llana según formato",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar la preparación y el control láser al tamaño real de la baldosa evita desperfectos en el acabado final. La siguiente tabla resume los parámetros de trabajo recomendados."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos de colocación para porcelanato rectificado con referencia láser",
+        "headers": [
+          "Formato de pieza",
+          "Junta mínima recomendada",
+          "Desviación máx. soporte",
+          "Técnica de encolado y control"
+        ],
+        "rows": [
+          [
+            "60 × 60 cm",
+            "1,5 – 2,0 mm",
+            "≤ 3 mm en 2 m",
+            "Llana 10 mm · Cruz láser cada 3 filas"
+          ],
+          [
+            "90 × 90 cm",
+            "2,0 mm",
+            "≤ 2 mm en 2 m",
+            "Doble encolado + sistema nivelación cuña"
+          ],
+          [
+            "120 × 60 cm",
+            "2,0 mm",
+            "≤ 2 mm en 2 m",
+            "Doble encolado + control láser en eje largo"
+          ],
+          [
+            "120 × 120 cm",
+            "2,0 – 3,0 mm",
+            "≤ 1,5 mm en 2 m",
+            "Doble encolado + ventosas + cota rasante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-3-colocacion-y-control-cejas",
+      "heading": "Paso 3: Colocación en doble encolado y control de cota con base elevadora",
+      "level": 2,
+      "paragraphs": [
+        "Sitúa el nivel láser 4D sobre su plataforma elevadora de tornillo en una zona ya limpia (o fuera del área de paso inmediato) alineado con las marcas de pared que dibujaste antes. Ajusta la altura de la torreta inferior de modo que el plano horizontal quede exactamente 2 mm por encima de la cara vista de la primera baldosa maestra ya nivelada.",
+        "Aplica el adhesivo en doble encolado (peinando la solera en líneas rectas paralelas al lado corto y aplicando una capa fina en el reverso de la placa para eliminar bolsas de aire). Coloca la pieza haciendo coincidir su arista con el haz vertical del láser, asienta con maza de goma o vibrador de ventosa y coloca los clips y cuñas de nivelación. Para comprobar que la pieza está a cota exacta, apoya un taco calibrado o la punta del flexómetro sobre la baldosa: el haz horizontal verde debe incidir siempre en la misma marca milimétrica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura mínima del suelo proyecta un nivel láser 4D?",
+      "answer": "La mayoría de niveles láser 4D con torreta inferior (como el Huepar S04CG o similares) proyectan el plano horizontal a entre 8 y 12 mm del suelo cuando están apoyados directamente, y permiten subirlo hasta unos 8–9 cm usando su base elevadora metálica."
+    },
+    {
+      "question": "¿Es mejor alinear el láser con la pared más larga o con el pasillo?",
+      "answer": "Siempre debes alinear el eje principal con la línea de visión dominante al entrar en la vivienda o con el pasillo distribuidor. Las paredes de obra rara vez están perfectamente a escuadra entre sí, y el láser te permite repartir ese pequeño descuadre hacia las zonas menos visibles bajo muebles."
+    },
+    {
+      "question": "¿El sistema de nivelación por cuñas sustituye al nivel láser?",
+      "answer": "No. Las cuñas y calzos igualan la altura entre dos piezas contiguas para evitar cejas, pero no garantizan que todo el pavimento esté plano respecto al nivel horizontal general ni que las juntas vayan rectas y a 90° a lo largo de 8 o 10 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

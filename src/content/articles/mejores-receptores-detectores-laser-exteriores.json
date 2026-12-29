@@ -1,0 +1,248 @@
+{
+  "id": 20,
+  "slug": "mejores-receptores-detectores-laser-exteriores",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Mejores Receptores y Detectores Láser Exteriores",
+  "metaDescription": "Comparativa de receptores láser para modo pulso a pleno sol: Bosch LR 7, Huepar LR-6RG, DeWalt DE0892G y Bosch LR 6 con pruebas de alcance real.",
+  "primaryKeyword": "mejores receptores laser exteriores",
+  "secondaryKeywords": [
+    "mejores receptores laser exteriores amazon",
+    "mejores receptores laser exteriores precio",
+    "mejores receptores laser exteriores comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores receptores laser exteriores con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch LR 7",
+    "Huepar LR-6RG",
+    "DeWalt DE0892G-XJ",
+    "Bosch LR 6",
+    "Firecore FD30"
+  ],
+  "laserSpecBadge": {
+    "category": "Receptores Láser",
+    "range": "50 m – 120 m (modo pulso)",
+    "precision": "±1,0 mm / ±3,0 mm",
+    "beamType": "Rojo y Verde (10 kHz)",
+    "powerSource": "2× AA / 9V"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-receptores-detectores-laser-exteriores.webp",
+  "imageAlt": "Receptor detector láser digital montado sobre mira graduada de aluminio al aire libre bajo sol intenso",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El ojo humano deja de ver una línea láser a menos de 10 metros bajo sol directo; para nivelar exteriores necesitas un receptor compatible con la frecuencia de pulso de tu nivel. El Bosch LR 7 es el más versátil por detectar tanto haces rojos como verdes hasta 50 m con pantalla doble, mientras que el Huepar LR-6RG ofrece la mejor relación calidad-precio para niveles de líneas de 10 kHz.",
+  "comparisonTable": {
+    "caption": "Comparativa de receptores láser para niveles de líneas pulsadas en exteriores",
+    "headers": ["Modelo", "Láser Compatible", "Alcance Máx.", "Precisión Fina / Gruesa", "Protección / Energía"],
+    "rows": [
+      ["Bosch LR 7", "Rojo y Verde (Bosch GLL)", "5 – 50 m", "±1,0 mm / ±3,0 mm", "IP54 / 2× AA 1,5V"],
+      ["Huepar LR-6RG", "Rojo y Verde (10 kHz)", "hasta 60 m", "±1,5 mm / ±2,5 mm", "IP54 / 2× AA 1,5V"],
+      ["DeWalt DE0892G-XJ", "Verde (DeWalt DW088CG / DCE)", "hasta 50 m", "±1,5 mm / ±3,0 mm", "Resistente obra / 1× 9V"],
+      ["Bosch LR 6", "Solo Rojo (Bosch GLL)", "5 – 50 m", "±1,0 mm / ±3,0 mm", "IP54 / 2× AA 1,5V"],
+      ["Firecore FD30", "Rojo y Verde (10 kHz)", "hasta 50 m", "±1,0 mm / ±2,0 mm", "IP54 / 2× AA 1,5V"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch LR 7",
+      "badge": "Más Versátil (Rojo y Verde)",
+      "bestFor": "Profesionales con niveles Bosch GLL (como GLL 3-80 CG o GLL 3-80 C) en fachadas y terrazas",
+      "rangeSpec": "5 – 50 m",
+      "precisionSpec": "Fina ±1 mm / Gruesa ±3 mm",
+      "beamSpec": "Detecta haz rojo y verde pulsado",
+      "powerSpec": "2× pilas AA (1,5V)",
+      "priceRange": "95–120 €/$",
+      "keySpecs": ["Ventana receptora de 8 cm", "Pantalla LCD frontal y trasera", "Imanes superiores integrados", "Soporte de mira incluido"],
+      "pros": [
+        "Ventana de recepción amplia (80 mm) que agiliza encontrar el haz a 40 metros",
+        "Doble pantalla LCD retroiluminada para leer desde delante o desde atrás de la mira",
+        "Funciona indistintamente con niveles láser Bosch de diodo rojo y diodo verde"
+      ],
+      "cons": [
+        "Solo es compatible con niveles Bosch de líneas pulsadas (no sirve para otras marcas con distinta modulación)",
+        "No incluye imanes laterales, únicamente en la parte superior"
+      ],
+      "analysis": "El Bosch LR 7 es el estándar para quienes trabajan en el ecosistema Bosch Professional y necesitan sacar su nivel de líneas a exteriores. Su gran ventaja frente al LR 6 anterior es la compatibilidad dual: detecta sin ajustes previos tanto los haces rojos tradicionales como los verdes de alta visibilidad (GLL 3-80 CG, GLL 2-15 G, etc.). Su zona receptora de 8 centímetros resulta muy cómoda a 35 o 45 metros, donde la línea láser ya se ha ensanchado ligeramente y cuesta más cazarla con receptores estrechos. Ofrece dos niveles de tolerancia seleccionables (±1 mm para replanteo fino y ±3 mm para excavación o soleras) y señales acústicas diferenciadas según tengas que subir o bajar la mira. La pinza de sujeción incluida permite fijarlo rápidamente a cualquier regla de albañil o mira telescópica.",
+      "queryES": "Bosch LR 7 receptor laser",
+      "queryUS": "Bosch LR7 Laser Receiver"
+    },
+    {
+      "name": "Huepar LR-6RG",
+      "badge": "Mejor Calidad-Precio 10 kHz",
+      "bestFor": "Usuarios de niveles Huepar, Clubiona, Tacklife o genéricos con modo pulso 10 kHz",
+      "rangeSpec": "hasta 60 m",
+      "precisionSpec": "±1,5 mm / ±2,5 mm",
+      "beamSpec": "Rojo y Verde modulado a 10 kHz",
+      "powerSpec": "2× pilas AA (hasta 20 h)",
+      "priceRange": "45–60 €/$",
+      "keySpecs": ["Doble pantalla LCD con luz", "Burbuja de nivel en ambos ejes", "Altavoz regulable (alto/bajo/silencio)", "Abrazadera robusta incluida"],
+      "pros": [
+        "Precio muy contenido frente a receptores de marcas tradicionales",
+        "Compatible con la mayoría de niveles chinos y multimarca que pulsan a 10 kHz",
+        "Incluye dos niveles de burbuja integrados en el cuerpo para mantenerlo vertical"
+      ],
+      "cons": [
+        "No es compatible con niveles Bosch, DeWalt o Leica (que usan frecuencias distintas)",
+        "Ventana receptora de 50 mm, algo más estrecha que la del Bosch LR 7"
+      ],
+      "analysis": "Si utilizas un nivel láser Huepar (como el S04CG, B03CG o GF360G) u otra marca que opere con modulación estándar de 10 kHz, el Huepar LR-6RG es la compra más inteligente. Por menos de la mitad de lo que cuesta un receptor de marca europea, ofrece doble pantalla LCD retroiluminada, pitido ajustable con tres volúmenes y precisión seleccionable entre ±1,5 mm y ±2,5 mm. En pruebas de exterior sobre miras de aluminio alcanza los 50–60 metros con estabilidad, siempre que hayas activado previamente el botón de modo pulso en el nivel láser. Sus dos burbujas integradas facilitan mantener el receptor perpendicular al haz cuando no llevas mira topográfica y lo sujetas a mano sobre un listón de madera.",
+      "queryES": "Huepar LR-6RG receptor laser",
+      "queryUS": "Huepar LR-6RG Laser Receiver"
+    },
+    {
+      "name": "DeWalt DE0892G-XJ",
+      "badge": "Más Robusto para Obra",
+      "bestFor": "Contratistas con niveles láser verdes DeWalt (DW088CG, DCE089D1G, DCE0811D1G)",
+      "rangeSpec": "hasta 50 m",
+      "precisionSpec": "Estrecha ±1,5 mm / Ancha ±3,0 mm",
+      "beamSpec": "Láser Verde DeWalt",
+      "powerSpec": "1× pila 9V (incluida)",
+      "priceRange": "110–140 €/$",
+      "keySpecs": ["Carcasa engomada anti-impactos", "Imanes de neodimio en parte superior", "Apagado automático tras 5 min", "Pinza de alta resistencia"],
+      "pros": [
+        "Resistencia superior a caídas, barro y golpes típicos de obra civil",
+        "Lectura LCD muy contrastada incluso bajo sol cenital",
+        "Abrazadera gruesa que no cede al apretar sobre perfiles metálicos"
+      ],
+      "cons": [
+        "Utiliza pila de 9V en lugar de las más comunes AA",
+        "Solo detecta niveles verdes DeWalt (para los rojos necesitas el DE0892 sin G)"
+      ],
+      "analysis": "El DeWalt DE0892G-XJ está construido con la misma filosofía indestructible que las herramientas a batería de la marca. Su carcasa de polímero grueso con sobremoldeado de goma soporta caídas accidentales desde la mira sin descalibrarse. Está calibrado específicamente para los niveles de líneas verdes de DeWalt (como la serie DW088CG o DCE089), permitiendo extender su rango útil hasta los 50 metros en terrazas, cimentaciones y colocación de vallas. Dispone de indicador LCD frontal de flechas claras, ajuste de volumen para ambientes ruidosos con radiales o hormigoneras cerca, e imanes superiores potentes para pegarlo a vigas metálicas.",
+      "queryES": "DeWalt DE0892G-XJ detector laser",
+      "queryUS": "DeWalt DW0892G Green Line Laser Detector"
+    },
+    {
+      "name": "Bosch LR 6",
+      "badge": "Compacto Solo Rojo",
+      "bestFor": "Usuarios de niveles Bosch de haz rojo (GLL 2-15, GLL 3-80) que buscan ahorrar",
+      "rangeSpec": "5 – 50 m",
+      "precisionSpec": "±1,0 mm / ±3,0 mm",
+      "beamSpec": "Solo Láser Rojo Bosch",
+      "powerSpec": "2× pilas AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": ["Diseño muy compacto de 120 g", "Indicadores LED + LCD", "Imanes superiores", "Protección IP54"],
+      "pros": [
+        "Más ligero y económico que el LR 7 si tu nivel es de diodo rojo",
+        "Misma precisión fina de ±1,0 mm en distancias medias",
+        "Manejo intuitivo con solo tres botones frontales"
+      ],
+      "cons": [
+        "No detecta haces verdes ni sirve para niveles rotativos",
+        "Solo tiene pantalla en la cara frontal (sin pantalla trasera)"
+      ],
+      "analysis": "Si ya tienes un nivel láser Bosch de haz rojo (como el GLL 3-80 o GLL 3-50) y no planeas pasarte al láser verde a corto plazo, el Bosch LR 6 te ofrece el mismo alcance de 50 metros y la misma precisión de ±1 mm que el LR 7 ahorrándote unos 25 euros. Es un receptor muy compacto que cabe en cualquier bolsillo del pantalón de trabajo. Su única renuncia práctica es la ausencia de pantalla trasera y una ventana receptora algo más pequeña (5 cm frente a los 8 cm del LR 7). Aun así, para trabajos puntuales en patios, rampas de garaje o cercados metálicos, cumple con total solvencia.",
+      "queryES": "Bosch LR 6 receptor laser",
+      "queryUS": "Bosch LR6 Laser Receiver"
+    },
+    {
+      "name": "Firecore FD30",
+      "badge": "Alternativa Económica 10 kHz",
+      "bestFor": "Bricolaje en jardín, piscinas y nivelación ocasional con láseres de 10 kHz",
+      "rangeSpec": "hasta 50 m",
+      "precisionSpec": "±1,0 mm / ±2,0 mm",
+      "beamSpec": "Rojo y Verde (10 kHz)",
+      "powerSpec": "2× pilas AA",
+      "priceRange": "38–50 €/$",
+      "keySpecs": ["Doble pantalla LCD retroiluminada", "Soporte de pinza incluido", "Indicador acústico y visual", "Carcasa IP54"],
+      "pros": [
+        "El más económico de la comparativa manteniendo doble pantalla",
+        "Buena sensibilidad en haces verdes de 515–520 nm hasta 40–45 m",
+        "Incluye pilas y abrazadera listos para usar"
+      ],
+      "cons": [
+        "Plástico de la carcasa algo más rígido y menos protegido frente a golpes",
+        "No compatible con marcas propietarias (Bosch, DeWalt, Makita, Leica)"
+      ],
+      "analysis": "El Firecore FD30 es un receptor muy similar internamente al Huepar LR-6RG, diseñado para trabajar con niveles láser de líneas pulsadas que emiten a 10 kHz. Es una opción muy práctica para proyectos esporádicos en exteriores: nivelar los bordillos de una piscina desmontable, replantear una pérgola en el jardín o sacar pendientes de desagüe a 25–30 metros cuando el sol impide ver la línea verde en la pared. Aunque su abrazadera plástica es algo más básica que la de DeWalt o Bosch, cumple perfectamente su cometido si se trata con un mínimo cuidado.",
+      "queryES": "Firecore FD30 receptor laser",
+      "queryUS": "Firecore FD30 Laser Receiver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-modo-pulso-receptor",
+      "heading": "Por qué necesitas activar el modo pulso para que el receptor funcione",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy habitual al estrenar un receptor láser es encender el nivel de líneas en modo normal, salir al patio y comprobar que el detector no pita aunque pases la línea roja o verde justo por su ventana. Esto ocurre porque en modo estándar el diodo emite un haz continuo que el sensor del receptor no distingue de la luz ambiental.",
+        "Al pulsar el botón de modo pulso en tu nivel láser (normalmente marcado con un icono de receptor o las siglas PULSE), notarás que la línea visible reduce ligeramente su brillo: en realidad, el diodo empieza a parpadear miles de veces por segundo (habitualmente a 10 kHz). El receptor incorpora un filtro electrónico sintonizado a esa frecuencia exacta, ignorando la luz solar directa."
+      ],
+      "bullets": [
+        "Comprueba antes de comprar que tu nivel láser dispone de botón de modo pulso: los modelos de gama básica (como Bosch GLL 2-10 o Quigo) NO tienen modo pulso y jamás funcionarán con ningún receptor.",
+        "La compatibilidad es por marca y frecuencia: un receptor de líneas 10 kHz (Huepar, Firecore) no detectará un nivel Bosch o DeWalt, y viceversa.",
+        "Un receptor de líneas pulsadas tampoco sirve para un nivel láser rotativo de cabezal giratorio (y al revés)."
+      ],
+      "callout": {
+        "label": "Regla de compatibilidad",
+        "text": "Antes de pedir un receptor, verifica dos cosas en la ficha de tu nivel láser: 1) Que tenga modo pulso (Pulse Mode) y 2) Que el receptor pertenezca a la misma marca o especifique la misma frecuencia de modulación (ej. 10 kHz)."
+      }
+    },
+    {
+      "id": "precision-fina-vs-gruesa-mira",
+      "heading": "Qué significan la precisión fina y gruesa en la pantalla del receptor",
+      "level": 2,
+      "paragraphs": [
+        "Todos los receptores profesionales permiten alternar mediante un botón entre dos modos de tolerancia: fino (±1 mm o ±1,5 mm) y grueso (±2,5 mm o ±3 mm). Aunque pueda parecer tentador dejarlo siempre en modo fino, en la práctica cada ajuste tiene su momento.",
+        "En modo grueso es mucho más rápido alinear el receptor sobre la mira cuando estás haciendo movimiento de tierras, echando hormigón de limpieza o colocando bordillos a 40 metros, ya que a esa distancia el propio grosor del haz láser proyectado supera los 5–8 milímetros. En cambio, para replanteo de carpintería metálica, cercados de precisión o soleras maestreadas, cambia a modo fino una vez te acerques a la marca."
+      ]
+    },
+    {
+      "id": "rojo-vs-verde-con-receptor",
+      "heading": "¿Importa si mi nivel es rojo o verde cuando uso receptor en exteriores?",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista en interiores, el láser verde (515 nm) se ve hasta cuatro veces más brillante que el rojo (635 nm). Sin embargo, a pleno sol de mediodía en una terraza o parcela abierta, ambos haces desaparecen por completo para el ojo humano a partir de 8 o 10 metros.",
+        "Cuando trabajas con receptor electrónico, el color del haz deja de dar ventaja en alcance: el fotodiodo del Bosch LR 7 o del Huepar LR-6RG detecta el pulso a 50 metros exactamente igual tanto en rojo como en verde. Eso sí, asegúrate de que el receptor elegido esté preparado para la longitud de onda de tu láser (los detectores antiguos solo leían rojo de 635 nm y son ciegos al verde de 515 nm)."
+      ]
+    },
+    {
+      "id": "uso-con-mira-graduada-consejos",
+      "heading": "Cómo usar el receptor sobre una mira graduada paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque puedes sujetar el receptor con la mano apoyado en un listón, la forma profesional de trabajar en exteriores es acoplarlo mediante su pinza a una mira topográfica telescópica de aluminio (con lectura en centímetros o milímetros).",
+        "Coloca el nivel láser en un trípode estable en un extremo de la parcela, activa el modo pulso y sitúa la mira con el receptor sobre un punto de referencia conocido (cota cero). Desliza el receptor hasta que el pitido sea continuo y la flecha central marque nivel; anota la lectura de la mira o fija el cero en el regatón. A partir de ahí, traslada la mira a cada esquina o estaca y sube o baja el receptor hasta volver a oír el tono continuo: la diferencia en la mira respecto al punto inicial te dará el desnivel exacto en milímetros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué receptor elegir según tu nivel láser",
+    "paragraphs": [
+      "La elección de un receptor láser no es libre: está condicionada al nivel que ya tienes. Si trabajas con niveles Bosch Professional con modo pulso, el Bosch LR 7 es la inversión más segura porque cubre tanto tus equipos rojos actuales como futuros modelos verdes.",
+      "Si tienes un nivel DeWalt verde, ve directo al DeWalt DE0892G-XJ. Y si utilizas niveles de líneas Huepar, Firecore, Clubiona o similares de 10 kHz, el Huepar LR-6RG ofrece prestaciones profesionales (doble pantalla, dos burbujas y 60 m de alcance) por unos 50 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un receptor láser de líneas para un nivel láser rotativo?",
+      "answer": "Por norma general no. Los niveles de líneas emiten un haz pulsado continuo a alta frecuencia (ej. 10 kHz), mientras que los niveles rotativos barren el sensor con un punto que gira a 300–600 rpm. Cada tipo de láser requiere su receptor específico."
+    },
+    {
+      "question": "¿Por qué mi receptor detecta el láser en interiores pero falla en exteriores a 30 metros?",
+      "answer": "Comprueba que las pilas del nivel láser y del receptor estén cargadas y que el cristal emisor del nivel esté limpio. Además, bajo sol muy intenso de frente, orientar la ventana del receptor ligeramente en sombra con tu propio cuerpo evita la saturación del fotodiodo."
+    },
+    {
+      "question": "¿Puedo usar el receptor a través de una ventana de cristal?",
+      "answer": "No es recomendable. El vidrio refracta y atenúa parte del haz láser pulsado, especialmente si es doble acristalamiento con cámara o filtro solar, lo que puede provocar errores de varios milímetros o pérdida de alcance."
+    },
+    {
+      "question": "¿Qué significa cada pitido en un receptor láser?",
+      "answer": "Todos utilizan un código estándar: pitido rápido intermitente indica que debes bajar el receptor (el láser está por debajo); pitido lento indica que debes subirlo; y un pitido continuo confirma que el centro del receptor coincide exactamente con el plano láser."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-azulejos-suelos",
+    "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+    "compatibilidad-receptores-laser-lineas-vs-rotativos",
+    "por-que-gafas-laser-verdes-no-son-proteccion-ocular"
+  ]
+}

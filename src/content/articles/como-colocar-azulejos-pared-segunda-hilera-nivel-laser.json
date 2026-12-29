@@ -1,0 +1,153 @@
+{
+  "id": 84,
+  "slug": "como-colocar-azulejos-pared-segunda-hilera-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Colocar Azulejos en Baño y Cocina Empezando por la 2ª Hilera",
+  "metaDescription": "Evita desniveles del suelo apoyando la regla de aluminio sobre la línea horizontal del láser y controlando juntas verticales en cruz.",
+  "primaryKeyword": "como alicatar pared azulejos con nivel laser",
+  "secondaryKeywords": [
+    "como alicatar pared azulejos con nivel laser guia",
+    "como alicatar pared azulejos con nivel laser trucos obra",
+    "como alicatar pared azulejos con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como alicatar pared azulejos con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Huepar S04CG",
+    "Bosch GLL 3-80 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Alicatado y Revestimiento Cerámico",
+    "range": "15 – 40 m (3×360° o 4D)",
+    "precision": "±0,2 mm/m a ±0,3 mm/m",
+    "beamType": "Láser Verde 360° (plano bajo + vertical)",
+    "powerSource": "Guía paso a paso de obra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alicatar un baño o cocina sin arrastrar los desniveles del suelo, empieza siempre por la segunda hilera fijando una regla de aluminio perfectamente nivelada con la línea horizontal del láser. Sube todo el paño apoyando las piezas sobre esa guía y deja la primera hilera inferior para el final, cortando cada pieza a medida contra el pavimento o plato de ducha.",
+  "products": [
+    {
+      "name": "Huepar S04CG (4D 16 Líneas)",
+      "badge": "Favorito en Alicatado y Solados",
+      "bestFor": "Soladores y alicatadores que necesitan línea horizontal baja a ras de suelo",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 4×360° (Osram)",
+      "powerSpec": "Batería Li-Ion / Pilas AA / USB-C",
+      "priceRange": "210–250 €/$",
+      "keySpecs": ["Torreta inferior a 12 mm del suelo", "Base elevadora metálica", "Pantalla LCD y mando"],
+      "pros": ["El plano inferior 360° permite replantear el suelo del baño antes de subir paredes", "Incluye soporte magnético con ajuste fino y plataforma elevadora"],
+      "cons": ["Maletín rígido algo voluminoso", "Requiere cuidado con el polvo de cemento cola en las torretas"],
+      "analysis": "Su diodo inferior montado en la base proyecta una línea continua a pocos milímetros del pavimento, ideal para verificar caídas de ducha y fijar la regla de arranque de la segunda hilera con precisión milimétrica.",
+      "queryES": "Huepar S04CG nivel laser 4D",
+      "queryUS": "Huepar S04CG 4D Green Laser Level"
+    },
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Referencia Profesional 3×360°",
+      "bestFor": "Empresas de reformas integrales que buscan servicio técnico y fiabilidad diaria",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería 12V Li-Ion / 4× AA",
+      "priceRange": "460–540 €/$",
+      "keySpecs": ["3 planos completos de 360°", "IP54", "Calibración Simply Connected"],
+      "pros": ["Cubre las cuatro paredes del baño a la vez sin mover el trípode", "Óptica de muy baja divergencia con trazo fino"],
+      "cons": ["Precio más del doble que alternativas Huepar", "No tiene segunda línea horizontal inferior"],
+      "analysis": "Permite proyectar una sola cota horizontal continua en todo el perímetro del baño para que las juntas de las cuatro paredes coincidan exactamente en las esquinas, incluso alrededor de ventanas y cajas de mecanismos.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG Green-Beam"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-empezar-por-la-segunda-hilera",
+      "heading": "Por qué nunca debes empezar a alicatar apoyando en el suelo",
+      "level": 2,
+      "paragraphs": [
+        "En obra nueva o reforma, ningún pavimento está perfectamente plano de esquina a esquina, y menos aún en un cuarto de baño donde existen pendientes hacia el desagüe de la ducha. Si colocas la primera hilera de azulejos directamente sobre el suelo y empiezas a subir, la junta horizontal copiará esa inclinación y la hilera superior llegará torcida respecto al techo o a la cenefa.",
+        "La solución profesional consiste en empezar por la segunda hilera. Antes de amasar el cemento cola, enciende tu nivel láser 360° en el centro de la estancia, mide la altura total de la pared y calcula el despiece vertical para evitar tiras estrechas (menores de un tercio de pieza) tanto en el techo como junto al rodapié. Busca el punto más bajo del suelo y sitúa la línea horizontal del láser a una altura equivalente a una pieza menos 1 o 2 cm de margen de corte."
+      ],
+      "bullets": [
+        "Despiece equilibrado: si arriba te queda una tira de 4 cm, baja 3 o 4 cm la línea de arranque de la segunda hilera.",
+        "Línea perimetral 360°: al usar un láser 360°, garantizas que la junta horizontal dé la vuelta completa a la habitación y cierre exactamente a la misma altura en la pared de partida."
+      ]
+    },
+    {
+      "id": "fijacion-regla-aluminio-paso-a-paso",
+      "heading": "Cómo fijar la regla de aluminio sobre la línea del láser",
+      "level": 2,
+      "paragraphs": [
+        "Una vez definida la altura de la línea horizontal verde en toda la pared, toma un perfil recto de aluminio o un listón metálico de pladur bien derecho. Sitúa su cara superior exactamente alineada con el centro del haz láser. No te fíes de apoyarlo simplemente sobre unos ladrillos: el peso del porcelánico de gran formato hará que se hunda si no está anclado.",
+        "Fija la regla a la pared usando tacos de golpe o tornillos largos cada 50–60 cm, comprobando tras apretar cada tornillo que el borde superior sigue coincidiendo con la línea del láser. Si la pared tiene ya la impermeabilización líquida de la zona de ducha y no quieres perforarla, puedes sujetar la regla con puntales telescópicos apoyados contra el suelo o con sargentos y calzos rígidos."
+      ],
+      "table": {
+        "caption": "Secuencia de trabajo y controles con nivel láser durante el alicatado",
+        "headers": ["Fase", "Plano láser activo", "Qué controlas", "Tolerancia recomendada"],
+        "rows": [
+          ["1. Replanteo de arranque", "Horizontal 360°", "Punto más bajo del suelo y altura 2ª hilera", "±1 mm en todo el perímetro"],
+          ["2. Fijación de regla", "Horizontal 360°", "Cara superior de la regla de aluminio", "0 mm de pandeo entre apoyos"],
+          ["3. Colocación vertical", "Vertical 90° (cruz)", "Aplomado de la columna maestra y esquinas", "±0,5 mm por metro de altura"],
+          ["4. Primera hilera final", "Opcional / Metro", "Corte individual de cada pieza al suelo", "Junta perimetral 2–3 mm (silicona)"]
+        ]
+      }
+    },
+    {
+      "id": "control-juntas-verticales-y-esquinas",
+      "heading": "Control de plomo vertical y encuentros en esquinas",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la regla horizontal evita que las hiladas caigan, las líneas verticales del nivel láser impiden que las juntas se vayan abriendo o cerrando a medida que subes hacia el techo. Activa el plano vertical formando una cruz con la línea horizontal y alinea el canto de la primera columna maestra de azulejos con ese haz vertical.",
+        "Si trabajas con piezas rectificadas de gran formato (60×120 cm o similares) con junta mínima de 1,5 mm, el más mínimo descuadre en la tercera fila se convierte en un problema visible junto al marco de la puerta. Deja el láser encendido de forma intermitente (o continuo si tienes batería de repuesto) para verificar cada dos o tres hiladas que la junta vertical sigue clavada al haz."
+      ],
+      "callout": {
+        "label": "Atención a la junta de dilatación inferior",
+        "text": "Cuando retires la regla al día siguiente para colocar la primera hilera inferior, corta cada pieza dejando 2 o 3 mm libres respecto al pavimento terminado y rellena esa junta con silicona neutra elástica en lugar de lechada rígida."
+      }
+    },
+    {
+      "id": "remate-primera-hilera-y-plato-ducha",
+      "heading": "Remate final de la primera hilera contra suelo y plato de ducha",
+      "level": 2,
+      "paragraphs": [
+        "Transcurridas 12 a 24 horas desde que terminaste la pared superior y el cemento cola ha fraguado por completo, desatornilla la regla de aluminio. Ahora tienes un borde inferior recto, firme y perfectamente nivelado del que colgar los recortes de la primera hilera.",
+        "Mide la distancia vertical en los dos extremos de cada pieza (especialmente sobre el plato de ducha o en suelos con pendiente pronunciada), descuenta el grosor de las crucetas superiores y la junta de dilatación inferior, y corta cada azulejo con cortadora manual o disco de diamante. El resultado visual es impecable: todas las juntas horizontales del baño lucen rectas como un espejo y el ajuste contra el suelo absorbe cualquier irregularidad sin notarse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no se empieza el alicatado por la fila de abajo usando calzos?",
+      "answer": "Usar calzos plásticos sobre un suelo irregular funciona cuando el desnivel es de apenas 2 mm, pero si el suelo cae 1 cm en dos metros, los calzos acaban cediendo o dejando huecos grandes. La regla fijada con láser garantiza rigidez absoluta."
+    },
+    {
+      "question": "¿Qué altura debe tener la segunda hilera respecto al suelo?",
+      "answer": "Mide la altura de un azulejo completo y réstale entre 1 y 2 cm para que la primera hilera inferior entre siempre cortada a medida, absorbiendo las subidas o bajadas del pavimento."
+    },
+    {
+      "question": "¿Es mejor un nivel láser de cruz o uno 360° para alicatar un baño?",
+      "answer": "Un láser de cruz sirve para una pared cada vez, pero un 360° (3D o 4D) proyecta la misma cota horizontal en las cuatro paredes a la vez sin mover el trípode, asegurando que las juntas coincidan en todas las esquinas."
+    },
+    {
+      "question": "¿Se puede fijar la regla sin taladrar la pared de la ducha?",
+      "answer": "Sí. Para no perforar la lámina impermeabilizante, sujeta la regla mediante puntales regulables contra el suelo o utiliza un adhesivo de montaje rápido con soportes temporales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 136,
+  "slug": "como-configurar-precision-fina-gruesa-receptor-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Precisión Fina (±1 mm) vs Gruesa (±3 mm) en Receptores Láser",
+  "metaDescription": "Cuándo usar banda ancha para excavación rápida y cuándo conmutar a banda estrecha para encofrados, acabados y rasantes exactas.",
+  "primaryKeyword": "precision fina vs gruesa receptor laser",
+  "secondaryKeywords": [
+    "precision fina vs gruesa receptor laser guia",
+    "precision fina vs gruesa receptor laser trucos obra",
+    "precision fina vs gruesa receptor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver precision fina vs gruesa receptor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "DeWalt DE0892G-XJ",
+    "Bosch LR 7"
+  ],
+  "laserSpecBadge": {
+    "category": "Configuración de receptores electrónicos láser",
+    "range": "5–50 m (líneas) / hasta 400 m (rotativos)",
+    "precision": "Fina ±1 mm vs Gruesa ±2,5–3 mm",
+    "beamType": "Receptor para láser rojo/verde en modo pulso",
+    "powerSource": "Pila 9V o 2× AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La precisión fina (±1 mm) en un receptor láser estrecha la ventana electrónica que indica el punto cero, exigiendo alinear la mira con exactitud milimétrica para encofrados, soleras y acabados. La precisión gruesa (±3 mm) amplía esa banda de tolerancia para localizar el haz rápidamente en excavaciones, rellenos de zahorra o cuando el trípode vibra por el viento o maquinaria pesada.",
+  "products": [
+    {
+      "name": "Bosch LR 7",
+      "badge": "Dual Rojo y Verde",
+      "bestFor": "Instaladores que combinan niveles de líneas rojas y verdes en exteriores hasta 50 m",
+      "rangeSpec": "5–50 m",
+      "precisionSpec": "Fina ±1 mm / Gruesa ±3 mm",
+      "beamSpec": "Compatible con láser rojo y verde (modo pulso)",
+      "powerSpec": "2× AA 1.5V",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Ventana receptora de 8 cm de altura",
+        "Pantalla LCD retroiluminada por ambas caras",
+        "Imanes superiores e inclinación IP54"
+      ],
+      "pros": [
+        "Detecta tanto líneas verdes como rojas de la serie Bosch GCL/GLL",
+        "Conmutación directa de banda fina (±1 mm) a gruesa (±3 mm) en el frontal",
+        "Señal acústica de tres niveles de volumen para obras ruidosas"
+      ],
+      "cons": [
+        "No compatible con niveles rotativos de haz giratorio (como GRL 400 H)",
+        "El soporte de mira se vende incluido pero es de plástico rígido"
+      ],
+      "analysis": "El Bosch LR 7 destaca por su ventana de recepción de 80 mm, mucho más amplia que la de receptores básicos, lo que facilita cazar el haz en segundos cuando trabajas solo con la mira. Su selector de precisión permite alternar al instante entre ±1 mm para replanteos de carpintería metálica o albardillas y ±3 mm cuando nivelas terrenos irregulares.",
+      "queryES": "Bosch Professional LR 7 receptor laser",
+      "queryUS": "Bosch LR 7 Laser Receiver"
+    },
+    {
+      "name": "DeWalt DE0892G-XJ",
+      "badge": "Robusto para Verde",
+      "bestFor": "Niveles láser de líneas verdes DeWalt (DCE088G / DCE089G) en obra exterior",
+      "rangeSpec": "Hasta 50 m",
+      "precisionSpec": "Estrecha ±1 mm / Ancha ±3 mm",
+      "beamSpec": "Específico para láser verde en modo pulso",
+      "powerSpec": "1× pila 9V",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Carcasa engomada de alta resistencia a caídas",
+        "Pinza resistente para mira incluida",
+        "Apagado automático tras 5 min sin señal"
+      ],
+      "pros": [
+        "Muy resistente a golpes en el fondo de la caja de herramientas",
+        "Lectura clara con flechas LCD de dirección y tono continuo en cota cero",
+        "Pinza metálica-plástica con buen apriete en reglas de aluminio"
+      ],
+      "cons": [
+        "Solo funciona con niveles de haz verde (no sirve para rojo)",
+        "Utiliza pila cuadrada de 9V en lugar de AA comunes"
+      ],
+      "analysis": "El DeWalt DE0892G-XJ ofrece dos bandas de tolerancia bien diferenciadas mediante su botón de precisión: en modo estrecho exige clavar el milímetro antes de emitir el pitido continuo, mientras que en modo ancho acelera enormemente el trabajo de campo en cimentaciones y zanjas.",
+      "queryES": "DeWalt DE0892G receptor laser verde",
+      "queryUS": "DeWalt DW0892G Green Line Laser Detector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-banda-muerta-en-receptor",
+      "heading": "Qué es la banda muerta (deadband) en un receptor láser",
+      "level": 2,
+      "paragraphs": [
+        "Cuando activas un receptor láser y deslizas la mira arriba o abajo buscando el plano del haz, el equipo no marca una única línea infinitamente delgada: define una franja central llamada banda muerta o zona cero. Mientras el haz láser incida dentro de esa franja de altura en el fotodiodo, el receptor muestra la barra horizontal fija en la pantalla LCD y emite un pitido continuo.",
+        "Cambiar entre precisión fina y gruesa simplemente estrecha o ensancha electrónicamente esa franja central. En modo fino (±1 mm), la zona cero mide apenas 2 milímetros de altura total; en modo grueso (±3 mm), la zona cero abarca 6 milímetros de margen antes de avisar que estás alto o bajo."
+      ],
+      "callout": {
+        "label": "Regla práctica de campo",
+        "text": "Cuanto más estrecha es la banda elegida (±1 mm), más estable debe estar el trípode del emisor láser y más firme debes sujetar la mira. A 100 metros de distancia con viento, el modo fino puede hacer oscilar el pitido continuamente."
+      }
+    },
+    {
+      "id": "cuando-usar-precision-fina-vs-gruesa",
+      "heading": "Cuándo usar precisión fina (±1 mm) y cuándo gruesa (±3 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual en obra es dejar el receptor bloqueado siempre en precisión fina pensando que así todo saldrá mejor. Si estás dirigiendo a un maquinista de retroexcavadora para vaciar un sótano o extendiendo grava de relleno, trabajar en ±1 mm ralentiza a todo el equipo porque el más mínimo movimiento del brazo hace saltar la flecha arriba/abajo.",
+        "En cambio, si estás ajustando la altura de un encofrado de losa, colocando placas de anclaje metálicas o sacando la rasante de una solera fratasada, usar precisión gruesa puede acumular hasta 6 mm de diferencia entre dos esquinas opuestas. La siguiente tabla resume qué modo activar en cada fase."
+      ],
+      "table": {
+        "caption": "Guía rápida de selección de precisión en receptores láser",
+        "headers": [
+          "Trabajo en obra",
+          "Modo recomendado",
+          "Tolerancia típica",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Excavación de zanjas y vaciados",
+            "Gruesa (±3 mm / ±5 mm)",
+            "±10 a ±20 mm en terreno",
+            "Localización rápida del cero sin falsos avisos por pulso"
+          ],
+          [
+            "Extendidos de zahorra y rellenos",
+            "Gruesa (±3 mm)",
+            "±5 a ±10 mm",
+            "Agiliza el guiado de maquinaria y compactación"
+          ],
+          [
+            "Encofrados, losas y soleras hormigón",
+            "Fina (±1 mm)",
+            "±2 a ±3 mm",
+            "Evita resaltes y charcos en acabados planos"
+          ],
+          [
+            "Albardillas, vallas y carpintería exterior",
+            "Fina (±1 mm)",
+            "±1 a ±2 mm",
+            "Alineación visual exacta en remates arquitectónicos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-que-afectan-lectura-larga-distancia",
+      "heading": "Por qué el diámetro del haz y la distancia limitan la precisión fina",
+      "level": 2,
+      "paragraphs": [
+        "Ningún haz láser es perfectamente paralelo: a medida que se aleja del emisor sufre divergencia y se ensancha. A 10 metros una línea láser mide unos 2 mm de grosor, pero a 50 metros puede superar los 6 u 8 mm de ancho. Aunque el receptor calcula el centro energético del pulso recibido, las turbulencias térmicas del aire caliente sobre el asfalto (centelleo) hacen vibrar ese centro varios milímetros.",
+        "Si notas que a más de 40 metros el receptor en modo fino cambia erráticamente entre flecha arriba y flecha abajo sin mover la mira, no está estropeado: estás viendo la vibración atmosférica o del trípode. Conmutar a modo grueso estabiliza la lectura al instante."
+      ],
+      "bullets": [
+        "Asegúrate de activar siempre el botón de 'Modo Pulso' o 'Receptor' en el nivel láser antes de buscar la señal.",
+        "Mantén limpia la ventana roja o verde del sensor receptor; el barro seco atenúa el pulso.",
+        "Verifica que el nivel láser emisor esté dentro de su rango de temperatura y con batería suficiente."
+      ]
+    },
+    {
+      "id": "truco-combinar-ambos-modos-en-obra",
+      "heading": "El truco de combinar precisión gruesa y fina en la misma jornada",
+      "level": 2,
+      "paragraphs": [
+        "En receptores con pantalla digital milimétrica (como los de gama alta rotativa) ves exactamente cuántos milímetros te faltan, pero en receptores estándar de tres flechas el flujo más rápido consiste en empezar en modo grueso para aproximar la mira a la cota en un segundo y, una vez bloqueada la altura aproximada sobre el terreno, pulsar el botón de precisión fina para clavar el milímetro definitivo antes de marcar con el lápiz o el rotulador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve cualquier receptor láser para cualquier marca de nivel láser?",
+      "answer": "No siempre. Para niveles de líneas cruzadas debes respetar el color del haz (rojo ~635 nm vs verde ~515 nm) y la frecuencia de modulación del pulso (habitualmente 10 kHz en Bosch/DeWalt, aunque cada marca tiene incompatibilidades). En niveles rotativos también depende de la velocidad de giro (rpm)."
+    },
+    {
+      "question": "¿La precisión fina del receptor mejora la precisión del propio nivel láser?",
+      "answer": "No. El receptor solo detecta con mayor exactitud dónde está el centro del haz que le llega. Si el nivel láser emisor tiene un error de ±0,3 mm/m, a 30 metros el haz puede estar desplazado ±9 mm respecto a la horizontal real aunque el receptor esté en modo ±1 mm."
+    },
+    {
+      "question": "¿Por qué mi receptor no pita aunque veo el láser pasando por la ventana?",
+      "answer": "En el 95% de los casos ocurre porque olvidaste activar el 'Modo Pulso / Receptor' en el nivel láser de líneas. Sin pulso modulado de alta frecuencia, el receptor ignora la luz continua para no confundirse con la luz solar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

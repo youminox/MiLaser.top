@@ -1,0 +1,227 @@
+{
+  "id": 179,
+  "slug": "huepar-902cg-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Huepar 902CG: Análisis del Nivel 2×360° Compacto Verde",
+  "metaDescription": "Evaluación del Huepar 902CG de 8 líneas (1 horizontal 360° + 1 vertical 360°). Precisión, modo pulso exterior y relación calidad-precio.",
+  "primaryKeyword": "huepar 902cg analisis",
+  "secondaryKeywords": [
+    "huepar 902cg analisis amazon",
+    "huepar 902cg analisis precio",
+    "huepar 902cg analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en huepar 902cg analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Huepar 902CG",
+    "Huepar B03CG",
+    "Bosch UniversalLevel 360"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser 2×360° Verde (8 Líneas)",
+    "range": "25–30 m (50 m con receptor)",
+    "precision": "±3 mm a 10 m (±0,3 mm/m)",
+    "beamType": "Verde Osram 510–530 nm (2×360°)",
+    "powerSource": "4× AA (alcalinas o recargables)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Huepar 902CG es un nivel láser verde de 2×360° (un plano horizontal completo y un plano vertical completo, equivalente a 8 líneas) que destaca por montar diodos Osram alemanes, protección IP54 y modo pulso exterior de hasta 50 metros a un precio muy contenido. Funciona con 4 pilas AA estándar y es una opción muy equilibrada para alicatados, muebles de cocina, electricidad y reformas domésticas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Huepar 902CG frente a sus alternativas 360° de gama media y entrada",
+    "headers": [
+      "Modelo",
+      "Planos 360°",
+      "Alcance (sin / con receptor)",
+      "Precisión",
+      "Alimentación / Protección"
+    ],
+    "rows": [
+      [
+        "Huepar 902CG",
+        "2×360° (1H + 1V)",
+        "25–30 m / 50 m (LR-6RG)",
+        "±3 mm a 10 m",
+        "4× AA / IP54"
+      ],
+      [
+        "Huepar B03CG",
+        "3×360° (1H + 2V)",
+        "25 m / 50–60 m (LR-6RG)",
+        "±3 mm a 10 m",
+        "Batería Li-Ion USB-C / IP54"
+      ],
+      [
+        "Bosch UniversalLevel 360",
+        "1×360° H + 1×120° V",
+        "24 m (diámetro) / Sin modo pulso",
+        "±0,4 mm/m",
+        "4× AA / IP54"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar 902CG",
+      "badge": "Mejor Relación Precio 2×360°",
+      "bestFor": "Instaladores de cocinas, electricistas, alicatadores y bricolaje avanzado que buscan 2 planos 360° sin pagar un 3D completo",
+      "rangeSpec": "25–30 m (50 m con receptor)",
+      "precisionSpec": "±3 mm a 10 m (±0,3 mm/m)",
+      "beamSpec": "Láser Verde Osram 2×360°",
+      "powerSpec": "4× Pilas AA",
+      "priceRange": "105–135 €/$",
+      "keySpecs": [
+        "Diodo verde Osram",
+        "Modo pulso exterior 50 m",
+        "Soporte magnético 360° incluido",
+        "IP54"
+      ],
+      "pros": [
+        "Cubre techo, suelo y las cuatro paredes en un solo eje vertical de 360° además del horizonte completo",
+        "Incluye modo pulso real compatible con receptores Huepar LR-5RG / LR-6RG para exteriores",
+        "Soporte magnético en L robusto y roscas 1/4\" y 5/8\" en la base"
+      ],
+      "cons": [
+        "Funciona con 4 pilas AA en lugar de batería Li-Ion USB-C (conviene usar pilas recargables NiMH)",
+        "Al tener solo un plano vertical, no forma escuadra automática de 90° en el techo como los modelos 3×360°"
+      ],
+      "analysis": "Muchos compradores dudan entre un nivel de líneas cruzadas básico (que solo proyecta hacia delante en ~120°) y un nivel 3×360° de 12 líneas que sube bastante de precio. El Huepar 902CG ocupa justo ese punto intermedio tan inteligente: ofrece un plano horizontal de 360° alrededor de toda la habitación y un plano vertical de 360° que recorre pared, techo, pared opuesta y suelo. Con eso resuelves el 90% de los trabajos de interior: desde nivelar todos los enchufes de un salón y colgar muebles altos de cocina hasta replantear un tabique recto o alicatar un baño completo. Al montar unidades emisoras verdes de Osram, la línea mantiene buena nitidez en estancias iluminadas y una precisión de ±3 mm a 10 metros. Además, su soporte magnético con pinza y roscas duales facilita colgarlo en cualquier perfil metálico o trípode estándar.",
+      "queryES": "Huepar 902CG Nivel Laser 2x360",
+      "queryUS": "Huepar 902CG 2x360 Green Laser Level"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "Salto a 3×360° + USB-C",
+      "bestFor": "Quienes instalan tabiquería seca (pladur) o suelos cerámicos y necesitan escuadras a 90° continuas",
+      "rangeSpec": "25 m (50–60 m con receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "Láser Verde Osram 3×360°",
+      "powerSpec": "Batería Li-Ion 5.2Ah USB-C",
+      "priceRange": "145–185 €/$",
+      "keySpecs": [
+        "3 planos completos 360°",
+        "Carga directa USB-C",
+        "Escuadra 90° en suelo y techo"
+      ],
+      "pros": [
+        "Añade un segundo plano vertical de 360° para formar cruces a 90° en techo y suelo",
+        "Batería de litio recargable de gran capacidad por USB-C"
+      ],
+      "cons": [
+        "Algo más voluminoso y entre 40 y 50 euros más caro que el 902CG"
+      ],
+      "analysis": "Si tu trabajo principal consiste en levantar tabiques de pladur en ángulo recto o comprobar escuadras de habitaciones antes de solar, el Huepar B03CG merece la pequeña diferencia de precio frente al 902CG porque añade el tercer plano de 360° y sustituye las pilas AA por una batería recargable USB-C de larga duración.",
+      "queryES": "Huepar B03CG Nivel Laser 3x360",
+      "queryUS": "Huepar B03CG 3x360 Green Laser Level"
+    },
+    {
+      "name": "Bosch UniversalLevel 360",
+      "badge": "Alternativa Verde Hogar",
+      "bestFor": "Bricolaje doméstico que prefiere garantía de marca europea y uso sencillo en interiores",
+      "rangeSpec": "24 m (diámetro 12 m radio)",
+      "precisionSpec": "±0,4 mm/m",
+      "beamSpec": "Verde 1×360° H + 1×120° V",
+      "powerSpec": "4× AA",
+      "priceRange": "130–160 €/$",
+      "keySpecs": [
+        "Horizonte 360°",
+        "Uso intuitivo con 2 botones",
+        "Precisión ±0,4 mm/m"
+      ],
+      "pros": [
+        "Respaldo de marca Bosch y excelente acabado de plásticos",
+        "Muy fácil de usar para usuarios ocasionales"
+      ],
+      "cons": [
+        "Su línea vertical no es de 360° (solo ~120° frontal), por lo que no pasa al techo trasero",
+        "Sin modo pulso para receptor exterior"
+      ],
+      "analysis": "El Bosch UniversalLevel 360 pertenece a la gama verde de bricolaje de Bosch. Aunque ofrece un plano horizontal completo de 360°, su línea vertical es abierta pero no cerrada en 360°, y carece de modo receptor exterior. En prestaciones puras de obra y versatilidad por cada euro invertido, el Huepar 902CG sale claramente vencedor.",
+      "queryES": "Bosch UniversalLevel 360 Nivel Laser",
+      "queryUS": "Bosch UniversalLevel 360 Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-2x360-frente-a-cruz-y-3x360",
+      "heading": "¿Qué te da un láser 2×360° frente a uno de cruz simple o 3×360°?",
+      "level": 2,
+      "paragraphs": [
+        "Un nivel láser de líneas cruzadas convencional solo proyecta hacia la pared que tienes delante. Si estás poniendo un zócalo o trasladando la altura de los interruptores en un dormitorio, tienes que girar el trípode cuatro veces. El Huepar 902CG proyecta el plano horizontal en 360° continuos, marcando las cuatro paredes simultáneamente.",
+        "Por su parte, el plano vertical de 360° te permite alinear una fila de focos empotrados en el techo pasando por encima de la cabeza del aparato, o trasladar una línea de plomo desde el suelo hasta el techo sin mover el trípode. Lo único que no hace respecto a un 3×360° es proyectar dos verticales perpendiculares a la vez para formar una cruz de 90° en el techo."
+      ],
+      "bullets": [
+        "Conmutación independiente: puedes encender solo el plano horizontal, solo el vertical o ambos a la vez para ahorrar pilas.",
+        "Modo manual con péndulo bloqueado: manteniendo pulsado el botón superior tras bloquear el péndulo, proyecta líneas inclinadas para barandillas de escalera o techos abuhardillados."
+      ]
+    },
+    {
+      "id": "autonomia-pilas-aa-y-truco-recargables",
+      "heading": "Autonomía con 4 pilas AA y recomendación de baterías recargables",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otros modelos más recientes de la marca que ya traen batería de litio integrada, el Huepar 902CG funciona con 4 pilas AA estándar. Con pilas alcalinas nuevas y ambos planos de 360° encendidos, la autonomía ronda las 4 a 5 horas continuas (unas 8 horas si usas solo un plano).",
+        "Aunque tener pilas AA te salva si te quedas sin carga en mitad de una obra (compras un paquete en cualquier ferretería), el consumo de los diodos verdes hace muy recomendable utilizar pilas recargables NiMH de alta capacidad (como Eneloop Pro de 2.500 mAh), que mantienen mejor el brillo y reducen el coste por hora a prácticamente cero."
+      ],
+      "callout": {
+        "label": "Dato práctico de compra",
+        "text": "Fíjate bien en la ficha del producto en Amazon porque Huepar comercializa el 902CG en varias configuraciones: kit básico con soporte magnético en L y bolsa blanda, o kit con maletín rígido y trípode/soporte elevador."
+      }
+    },
+    {
+      "id": "modo-pulso-y-uso-con-receptor",
+      "heading": "Modo pulso para exteriores hasta 50 metros",
+      "level": 2,
+      "paragraphs": [
+        "Pulsando el botón específico de modo pulso en el panel superior, el brillo del haz verde atenúa ligeramente su visibilidad a simple vista pero comienza a pulsar a alta frecuencia (10 kHz). Esto permite que los receptores láser electrónicos de Huepar (como el LR-5RG o LR-6RG) detecten la línea hasta 50 metros de distancia en patios, jardines o terrazas soleadas.",
+        "La protección contra polvo y salpicaduras es IP54, adecuada para interiores con polvo de obra y uso esporádico en exteriores secos, aunque conviene resguardarlo si empieza a llover."
+      ]
+    },
+    {
+      "id": "soporte-magnetico-y-accesorios",
+      "heading": "Soporte magnético en L y compatibilidad con trípodes",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos mejor resueltos del paquete del Huepar 902CG es su soporte magnético en L incluido de serie. Permite adherir el nivel con firmeza sobre perfiles metálicos de pladur, vigas de acero o marcos de puerta, e incorpora dos roscas (1/4\" y 5/8\") en la base para acoplarlo a cualquier trípode de fotografía o de obra.",
+        "Si necesitas ajustar la altura milimétricamente para alicatar sobre una bañera o montar muebles de cocina, puedes combinarlo con una base elevadora de tijera o un puntal telescópico hasta el techo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Para quién es el Huepar 902CG y cuándo dar el salto al B03CG?",
+    "paragraphs": [
+      "El Huepar 902CG es una compra redonda para reformas domésticas, instaladores de mobiliario de cocina, electricistas, fontaneros y alicatadores que quieren la comodidad de un horizonte completo de 360° y una plomada vertical continua por poco más de 100 euros.",
+      "Solo te recomendaríamos pagar la diferencia hacia el Huepar B03CG (3×360°) si montas tabiquería de pladur con frecuencia, necesitas comprobar escuadras de 90° en habitaciones vacías sin mover el láser o prefieres sí o sí la comodidad de la carga directa por USB-C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en autonivelarse el Huepar 902CG?",
+      "answer": "Su péndulo magnético se estabiliza en menos de 3 segundos dentro de un margen de ±4°. Si el suelo o soporte está inclinado más de 4°, el láser parpadea rápidamente para avisar de que está fuera de nivel."
+    },
+    {
+      "question": "¿Qué roscas de trípode tiene en la base?",
+      "answer": "El propio cuerpo del 902CG lleva rosca estándar de 1/4\"-20 (compatible con trípodes de cámara y trípodes ligeros), mientras que el soporte magnético en L incluido aporta además rosca de 5/8\"-11 para trípodes de obra."
+    },
+    {
+      "question": "¿Se puede usar mientras se está cargando por cable?",
+      "answer": "No, el Huepar 902CG no tiene puerto de carga USB integrado; funciona exclusivamente con 4 pilas AA (alcalinas o recargables externas)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

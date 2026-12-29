@@ -1,0 +1,194 @@
+{
+  "id": 176,
+  "slug": "como-calcular-suelo-laminado-vinilico-parquet-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Calcular Cajas de Suelo Laminado o Vinílico con Láser",
+  "metaDescription": "Método exacto para medir estancias, añadir la merma del 10% al 15% según colocación recta o en espiga y comprar las cajas justas.",
+  "primaryKeyword": "calcular metros suelo laminado con medidor laser",
+  "secondaryKeywords": [
+    "calcular metros suelo laminado con medidor laser guia",
+    "calcular metros suelo laminado con medidor laser trucos obra",
+    "calcular metros suelo laminado con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver calcular metros suelo laminado con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch UniversalDistance 50C",
+    "Mileseey S2"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Medición de Superficies",
+    "range": "0,05 – 50 m",
+    "precision": "±1,5 a ±2,0 mm",
+    "beamType": "Láser Rojo / Verde (Clase 2)",
+    "powerSource": "Función Área + Suma automática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular las cajas de suelo laminado o vinílico con un medidor láser, activa la función de área (Largo × Ancho) en cada habitación descontando armarios empotrados que no vayas a solar, y suma los metros cuadrados totales. Añade un 8%–10% de merma para instalación recta o un 15% para espiga o diagonal, y divide el resultado entre los m² que cubre cada caja redondeando siempre hacia arriba.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch UniversalDistance 50C",
+      "badge": "Ideal Reformas y Hogar",
+      "bestFor": "Medir estancias completas y calcular áreas acumuladas enviando los datos al móvil",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Cálculo automático de área y volumen",
+        "Bluetooth Bosch MeasureOn",
+        "Pantalla a color"
+      ],
+      "pros": [
+        "Modo de área directo con solo dos disparos (largo y ancho)",
+        "Envía las medidas a la app para dibujar el croquis de cada habitación"
+      ],
+      "cons": [
+        "Haz rojo suficiente para interiores, aunque menos visible en terrazas con sol"
+      ],
+      "analysis": "El Bosch UniversalDistance 50C simplifica el levantamiento de pisos enteros gracias a su pantalla a color y su modo de cálculo de superficie integrado. Puedes ir sumando habitaciones automáticamente y pasar el croquis por Bluetooth al teléfono para no perder ningún apunte al llegar al almacén de materiales.",
+      "queryES": "Bosch UniversalDistance 50C Medidor Laser",
+      "queryUS": "Bosch UniversalDistance 50C Laser Measure"
+    },
+    {
+      "name": "Mileseey S2",
+      "badge": "Económico y Preciso",
+      "bestFor": "Bricolaje avanzado y mediciones puntuales de pisos o locales sin gastar de más",
+      "rangeSpec": "50 m / 70 m (según versión)",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo + Nivel de burbuja",
+      "powerSpec": "2× AAA",
+      "priceRange": "30–42 €/$",
+      "keySpecs": [
+        "Función Área / Pitágoras",
+        "Memoria de 20 lecturas",
+        "Doble nivel de burbuja"
+      ],
+      "pros": [
+        "Precisión de ±1,5 mm por menos de la mitad que las marcas europeas",
+        "Permite cambiar el punto de referencia entre la base y el frontal del aparato"
+      ],
+      "cons": [
+        "Sin Bluetooth ni aplicación de planos"
+      ],
+      "analysis": "Si solo necesitas calcular con exactitud los metros cuadrados de tu vivienda y medir rodapiés para pedir el suelo vinílico o tarima, el Mileseey S2 ofrece precisión profesional de ±1,5 mm, función automática de superficie y memoria interna a un precio muy contenido.",
+      "queryES": "Mileseey S2 Medidor Laser",
+      "queryUS": "Mileseey S2 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medir-estancias-regulares-e-irregulares",
+      "heading": "Cómo medir habitaciones rectas, en L y con pilares con el medidor láser",
+      "level": 2,
+      "paragraphs": [
+        "Antes de disparar el láser, verifica en la pantalla del medidor si el punto de referencia está configurado desde la base trasera del equipo (ideal cuando apoyas el aparato contra la pared o el rodapié). Asegúrate de apoyar la parte posterior plana contra el zócalo o la pared perpendicular para que el haz no viaje en diagonal.",
+        "Para habitaciones rectangulares, basta con usar el modo Área del medidor: dispara una vez a lo largo y otra a lo ancho; el equipo multiplicará ambas cifras al instante. Si la estancia tiene forma de L o un pasillo con recovecos, divídela mentalmente en dos o tres rectángulos sencillos, mide cada uno por separado y usa el botón '+' del medidor para ir acumulando los metros cuadrados."
+      ],
+      "bullets": [
+        "Mide siempre el largo y ancho máximos de la habitación; no descuentes pilares pequeños ni mochetas porque las lamas recortadas alrededor rara vez se aprovechan enteras.",
+        "Si vas a instalar suelo continuo sin perfiles de transición entre salón y pasillo, mide también el fondo de los pasos de puerta (unos 15–20 cm adicionales).",
+        "Aprovecha el mismo recorrido para sumar el perímetro de las paredes (en metros lineales) y calcular así las tiras de rodapié necesarias."
+      ]
+    },
+    {
+      "id": "porcentaje-merma-segun-patron",
+      "heading": "Qué porcentaje de merma aplicar según el patrón de colocación",
+      "level": 2,
+      "paragraphs": [
+        "Comprar exactamente los metros cuadrados que mide el suelo es el camino más rápido para quedarse sin material en la última fila, con el riesgo añadido de que el fabricante cambie de lote o tono si tienes que pedir otra caja semanas después.",
+        "La merma depende directamente de la geometría de la vivienda y del ángulo en el que coloques las lamas."
+      ],
+      "table": {
+        "caption": "Porcentaje de desperdicio (merma) recomendado según tipo de instalación",
+        "headers": [
+          "Tipo de colocación / Geometría",
+          "Merma recomendada",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Instalación recta estándar en estancias cuadradas",
+            "8% – 10%",
+            "El recorte sobrante al final de una fila suele servir para iniciar la siguiente"
+          ],
+          [
+            "Estancias estrechas, muchos pasillos o ángulos raros",
+            "10% – 12%",
+            "Mayor proporción de cortes longitudinales en paredes descuadradas"
+          ],
+          [
+            "Colocación en diagonal (45°)",
+            "15%",
+            "Los cortes triangulares en todo el perímetro generan sobrantes no reutilizables"
+          ],
+          [
+            "Diseño en espiga (Herringbone) o chevrón",
+            "15% – 18%",
+            "Requiere respetar machihembrado izquierdo/derecho y cortes angulados constantes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ejemplo-calculo-cajas-paso-a-paso",
+      "heading": "Ejemplo práctico: pasar de metros cuadrados a cajas exactas",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que has medido con tu láser un salón de 24,50 m², un pasillo de 6,20 m² y dos dormitorios de 12,30 m² y 10,00 m². La suma neta de superficie es de 53,00 m².",
+        "Si vas a colocar tarima laminada en línea recta en un piso con varias puertas, aplicamos un 10% de merma: 53,00 × 1,10 = 58,30 m² necesarios. Ahora revisas la ficha técnica del suelo elegido y ves que cada caja contiene 8 lamas y cubre 2,13 m²."
+      ],
+      "bullets": [
+        "Divide el total con merma entre los metros por caja: 58,30 / 2,13 = 27,37 cajas.",
+        "Redondea siempre al entero superior: necesitarás pedir 28 cajas (que equivalen a 59,64 m² reales).",
+        "Conserva al menos media caja sobrante guardada en un lugar seco por si en el futuro necesitas sustituir una lama dañada por humedad o impacto."
+      ],
+      "callout": {
+        "label": "No olvides la base aislante ni el rodapié",
+        "text": "La manta o base aislante (foam o polietileno de alta densidad) se vende en rollos de 10 m² o 15 m² y apenas tiene merma (basta con un 5%). Para el rodapié, suma los metros lineales de todas las paredes, resta el ancho de las puertas y añade un 10% por los cortes a inglete en esquinas."
+      }
+    },
+    {
+      "id": "errores-frecuentes-medicion",
+      "heading": "Errores frecuentes al medir suelos con láser",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en viviendas amuebladas es disparar el láser contra las patas de una mesa o un sofá en lugar de contra la pared opuesta. Si hay muebles altos que tapan el zócalo, apoya el medidor por encima a la altura de la cintura manteniendo el cuerpo bien paralelo al suelo; la desviación por inclinación de apenas 2° en 5 metros apenas supone 3 milímetros, irrelevante para el cálculo de cajas.",
+        "También conviene comprobar si las paredes están muy descuadradas midiendo el ancho en dos puntos distintos de la habitación (junto a la puerta y junto a la ventana) y quedándote con la medida mayor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo incluir los armarios empotrados en el cálculo?",
+      "answer": "Solo si vas a solar el interior de los armarios. Si los armarios ya tienen suelo o puertas con carril fijado directamente a la solera, mide hasta el frente del armario."
+    },
+    {
+      "question": "¿Cuántos metros extra pido para suelo vinílico en clic respecto al laminado?",
+      "answer": "El porcentaje de merma es prácticamente idéntico (10% en recto, 15% en espiga), ya que ambos formatos trabajan con lamas rígidas machihembradas de longitudes similares."
+    },
+    {
+      "question": "¿Es mejor redondear las cajas hacia arriba si sale 27,1?",
+      "answer": "Sí, aunque el decimal sea muy bajo (por ejemplo 27,1 o 27,2 cajas), redondea siempre a 28 cajas. Es preferible tener 4 o 5 lamas de repuesto del mismo lote que arriesgarte a que falte una pieza en el último dormitorio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": 240,
+  "slug": "cuando-enviar-nivel-laser-calibracion-certificado-iso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Cada Cuánto Calibrar un Láser de Obra con Certificado ISO",
+  "metaDescription": "Intervalos recomendados en obra civil, controles internos trimestrales y qué incluye un certificado trazable de calibración óptica.",
+  "primaryKeyword": "cuando calibrar nivel laser certificado iso",
+  "secondaryKeywords": [
+    "cuando calibrar nivel laser certificado iso guia",
+    "cuando calibrar nivel laser certificado iso trucos obra",
+    "cuando calibrar nivel laser certificado iso paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver cuando calibrar nivel laser certificado iso con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica Rugby 610",
+    "Topcon RL-H5A"
+  ],
+  "laserSpecBadge": {
+    "category": "Metrología y Calibración ISO",
+    "range": "Control anual / Post-impacto",
+    "precision": "Trazabilidad ENAC / ISO 9001",
+    "beamType": "Rotativos y Líneas 360°",
+    "powerSource": "Laboratorio óptico certificado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En obra civil, edificación bajo norma ISO 9001 y trabajos con tolerancias milimétricas, se recomienda enviar el nivel láser a calibración certificada cada 12 meses. Si el equipo sufre una caída, un golpe fuerte en el maletín o presenta desviaciones superiores a su ficha técnica en la prueba de campo de 20–30 metros, debe calibrarse de inmediato sin esperar al vencimiento anual.",
+  "products": [
+    {
+      "name": "Leica Rugby 610",
+      "badge": "Estabilidad en Obra Civil",
+      "bestFor": "Movimiento de tierras, soleras de hormigón y licitaciones con control ISO",
+      "rangeSpec": "800 m (diámetro)",
+      "precisionSpec": "±2,2 mm a 30 m",
+      "beamSpec": "Láser Rojo 635 nm (600 rpm)",
+      "powerSpec": "Batería Li-Ion / 4× D",
+      "priceRange": "780–950 €/$",
+      "keySpecs": [
+        "Protección IP67 sumergible",
+        "Certificado de fábrica incluido",
+        "Servicio técnico Leica con trazabilidad"
+      ],
+      "pros": [
+        "Mantiene la calibración durante campañas largas gracias a su chasis sellado",
+        "Red amplia de laboratorios oficiales para emitir certificado anual",
+        "Operación con un solo botón que evita errores de pendiente accidental"
+      ],
+      "cons": [
+        "No permite introducir pendientes digitales en X/Y",
+        "El coste del certificado oficial anual ronda los 90–140 €"
+      ],
+      "analysis": "El Leica Rugby 610 es uno de los rotativos más habituales en contratas de obra pública porque conserva con mucha fiabilidad su tolerancia de ±2,2 mm a 30 metros entre revisiones anuales. Su sellado IP67 protege los servomotores del polvo de cemento y la lluvia, reduciendo desajustes prematuros.",
+      "queryES": "Leica Rugby 610 nivel laser rotativo",
+      "queryUS": "Leica Rugby 610 Rotary Laser"
+    },
+    {
+      "name": "Topcon RL-H5A",
+      "badge": "Largo Alcance y Precisión",
+      "bestFor": "Nivelación de naves industriales, carreteras y excavación con receptor",
+      "rangeSpec": "800 m (diámetro)",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Láser Rojo 635 nm (600 rpm)",
+      "powerSpec": "Batería recargable / 4× D",
+      "priceRange": "790–980 €/$",
+      "keySpecs": [
+        "Precisión ±10 segundos de arco",
+        "Pendiente manual en un eje",
+        "Protección IP66"
+      ],
+      "pros": [
+        "Alta precisión angular (±1,5 mm a 30 m) apta para pavimentación fina",
+        "Alerta automática de desplazamiento de altura (HI)",
+        "Excelente estabilidad térmica frente a cambios bruscos de sol a sombra"
+      ],
+      "cons": [
+        "Volumen y peso pensados para trípode pesado de aluminio",
+        "Requiere calibración en servicio autorizado para ajustar el colimador"
+      ],
+      "analysis": "Con ±10 segundos de arco (±1,5 mm a 30 m), el Topcon RL-H5A exige verificaciones periódicas cuando trabaja en soleras láser o pistas deportivas. Cualquier holgura tras una caída del trípode se traduce en centímetros de error a 100 metros de distancia.",
+      "queryES": "Topcon RL-H5A nivel laser rotativo",
+      "queryUS": "Topcon RL-H5A Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intervalos-calibracion-segun-uso",
+      "heading": "Frecuencia recomendada según el tipo de obra y exigencia",
+      "level": 2,
+      "paragraphs": [
+        "No todas las obras requieren el mismo rigor metrológico. Un albañil que alicata cuartos de baño con un láser de líneas a menos de 4 metros de distancia tolerará sin problemas una ligera deriva que, en cambio, arruinaría el encofrado de un forjado o el tendido de una tubería de saneamiento con pendiente del 1 %.",
+        "Además del criterio técnico, en proyectos auditados bajo sistemas de gestión de calidad ISO 9001 o en pliegos de obra pública, la dirección facultativa suele exigir que todo instrumento de medición cuente con un certificado de calibración vigente (normalmente con validez de 12 meses) y etiqueta identificativa con fecha de próxima revisión."
+      ],
+      "table": {
+        "caption": "Planificación orientativa de calibración y controles internos",
+        "headers": [
+          "Perfil de uso",
+          "Chequeo rápido en obra",
+          "Envío a laboratorio ISO"
+        ],
+        "rows": [
+          [
+            "Obra civil, movimiento de tierras y obra pública",
+            "Semanal o al inicio de cada tajo crítico",
+            "Cada 12 meses (obligatorio por calidad)"
+          ],
+          [
+            "Soleras de hormigón, naves y fachadas ventiladas",
+            "Mensual (prueba de dos ejes a 30 m)",
+            "Cada 12 meses"
+          ],
+          [
+            "Pladur, falsos techos y carpintería interior",
+            "Trimestral (prueba de pared a 10 m)",
+            "Cada 18–24 meses o tras golpe"
+          ],
+          [
+            "Bricolaje y reformas puntuales",
+            "Antes de trabajos exigentes",
+            "Solo si falla la prueba de campo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-incluye-certificado-iso",
+      "heading": "Qué incluye exactamente un certificado de calibración trazable",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir entre una simple revisión de taller («el técnico dice que va bien») y un certificado de calibración con trazabilidad a patrones nacionales o internacionales (ENAC en España, NIST en EE. UU., o laboratorios acreditados bajo ISO/IEC 17025). En el documento oficial deben figurar tanto las lecturas previas al ajuste (estado «como se recibió») como las lecturas finales tras la puesta a punto.",
+        "Si el equipo llegó descalibrado de forma severa, conocer las desviaciones previas permite al jefe de obra evaluar si las mediciones realizadas las últimas semanas siguen siendo válidas dentro de la tolerancia del proyecto o si hay que repasar cotas antes de hormigonar."
+      ],
+      "bullets": [
+        "Identificación inequívoca: marca, modelo, número de serie del equipo y fecha exacta de ensayo.",
+        "Condiciones ambientales del laboratorio óptico (temperatura y estabilidad durante la medición).",
+        "Desviaciones medidas en los ejes X, Y y plomada (en milímetros a 10 m o 30 m, y en segundos de arco).",
+        "Incertidumbre de medida del patrón colimador utilizado y código de trazabilidad.",
+        "Estado de conformidad (Apto / Ajustado / Fuera de tolerancia) y firma del responsable técnico."
+      ]
+    },
+    {
+      "id": "senales-calibracion-inmediata",
+      "heading": "Cinco señales de que debes calibrar antes de cumplir el año",
+      "level": 2,
+      "paragraphs": [
+        "Esperar automáticamente a la fecha de caducidad de la pegatina es un error caro cuando un accidente en obra ha desplazado la óptica interna. Los péndulos magnéticos y los servomotores electrónicos son mecanismos de precisión que pueden perder el cero aunque la carcasa exterior no muestre grietas.",
+        "Debes retirar el equipo del tajo y verificarlo de inmediato si ocurre cualquiera de estas situaciones:"
+      ],
+      "bullets": [
+        "El trípode ha volcado por una racha de viento o un enganchón con maquinaria, aunque el láser siga encendiendo.",
+        "Al girar el nivel 180° en la misma posición, la línea proyectada en una pared a 20 metros se desplaza más del doble de la tolerancia declarada.",
+        "Notas que el rotor o el péndulo tardan más de 8 segundos en estabilizarse o emiten un zumbido mecánico irregular.",
+        "El equipo ha sufrido cambios térmicos extremos (de -10 °C en furgoneta a +35 °C al sol) junto con condensación interna.",
+        "Dos operarios con niveles distintos obtienen diferencias superiores a 3–4 mm en el mismo nivel de referencia."
+      ],
+      "callout": {
+        "label": "Dato técnico de obra",
+        "text": "En niveles rotativos con servomotores (como Topcon RL-H5A o Bosch GRL 600 CHV), muchos modelos permiten ejecutar una recalibración electrónica de usuario mediante combinación de botones, pero esta no sustituye al certificado ISO exigido en auditorías."
+      }
+    },
+    {
+      "id": "verificacion-previa-antes-de-enviar",
+      "heading": "Cómo hacer un control interno trimestral en 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Para no pagar envíos innecesarios al laboratorio ni trabajar a ciegas, implanta un control interno trimestral en un pasillo o nave de al menos 20 a 30 metros. Coloca el láser junto a la pared A (o en el centro si es de líneas), marca la altura exacta del haz en la pared B a 30 metros, gira el cuerpo del instrumento 180° y vuelve a marcar en la pared B.",
+        "La diferencia entre ambas marcas dividida por dos representa el error real del eje comprobado. Si un rotativo especificado en ±2 mm a 30 m arroja una diferencia total de 6 mm (3 mm de error real), está fuera de especificaciones y necesita ajuste óptico en laboratorio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta calibrar un nivel láser con certificado ISO?",
+      "answer": "En servicios técnicos oficiales y laboratorios metrológicos, la verificación con certificado trazable suele costar entre 65 y 110 € para niveles de líneas cruzadas y entre 95 y 160 € para niveles rotativos de obra, sin contar piezas dañadas si hubiera que sustituir rodamientos o prismas."
+    },
+    {
+      "question": "¿Un láser nuevo de fábrica viene calibrado con certificado?",
+      "answer": "Los modelos profesionales (Leica, Topcon, Bosch, Stabila) incluyen un certificado de inspección de fábrica o declaración de conformidad con la fecha de producción, pero algunas contratas de obra pública exigen una calibración local reciente si el equipo lleva meses almacenado."
+    },
+    {
+      "question": "¿Se puede calibrar en casa un nivel láser de líneas?",
+      "answer": "Algunos modelos económicos llevan tornillos de ajuste ocultos bajo tapones de goma, pero tocarlos sin un colimador óptico ni mesa nivelada suele empeorar la plomada o el otro eje perpendicular. En equipos profesionales, el ajuste debe hacerlo un taller cualificado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

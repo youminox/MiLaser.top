@@ -1,0 +1,190 @@
+{
+  "id": 178,
+  "slug": "como-instalar-puertas-interiores-premarco-plomo-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Cómo Instalar Puertas y Premarcos a Plomo en Dos Ejes con Láser",
+  "metaDescription": "Evita que la hoja de la puerta se abra o cierre sola comprobando el aplomado frontal y lateral simultáneamente con haz vertical.",
+  "primaryKeyword": "como poner premarco puerta a plomo con nivel laser",
+  "secondaryKeywords": [
+    "como poner premarco puerta a plomo con nivel laser guia",
+    "como poner premarco puerta a plomo con nivel laser trucos obra",
+    "como poner premarco puerta a plomo con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como poner premarco puerta a plomo con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "DeWalt DW088CG-XJ",
+    "Bosch GLL 2-15 G"
+  ],
+  "laserSpecBadge": {
+    "category": "Carpintería y Aplomado de Huecos",
+    "range": "15 – 20 m",
+    "precision": "±0,3 mm/m",
+    "beamType": "Cruz Verde (Horizontal + Vertical)",
+    "powerSource": "Trípode o soporte magnético"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar un premarco o puerta interior a plomo en dos ejes con nivel láser, sitúa el haz vertical en ángulo oblicuo (a unos 45° respecto al hueco) o alterna la posición frontal y lateral sin mover las cuñas. Comprueba primero el plomo del larguero de las bisagras en el eje del tabique y en el eje perpendicular usando un metro en cabeza, centro y pie, y después traslada la altura del cabezal con la línea horizontal.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "DeWalt DW088CG-XJ",
+      "badge": "Cruz Verde Robusto",
+      "bestFor": "Carpinteros e instaladores de puertas que necesitan línea vertical amplia y soporte magnético resistente",
+      "rangeSpec": "20 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde 2 líneas",
+      "powerSpec": "3× AA",
+      "priceRange": "165–205 €/$",
+      "keySpecs": [
+        "Línea vertical de gran apertura",
+        "Base magnética pivotante integrada",
+        "Carcasa engomada IP54"
+      ],
+      "pros": [
+        "Proyecta la línea vertical casi hasta el suelo y techo incluso estando cerca del hueco de puerta",
+        "Imanes traseros potentes para fijarlo en montantes metálicos de pladur al montar premarcos"
+      ],
+      "cons": [
+        "No tiene plano de 360°, aunque para puertas individuales resulta más rápido y ligero"
+      ],
+      "analysis": "El DeWalt DW088CG-XJ es un clásico entre instaladores de puertas de madera y carpintería interior por su sencillez y resistencia a golpes. Su diodo verde proyecta una línea vertical muy nítida desde apenas 1,5 metros del premarco, permitiéndote verificar el aplomado completo de arriba a abajo sin estar moviendo el trípode por el pasillo.",
+      "queryES": "DeWalt DW088CG-XJ Nivel Laser Verde",
+      "queryUS": "DEWALT DW088LG Green Cross Line Laser"
+    },
+    {
+      "name": "Bosch GLL 2-15 G",
+      "badge": "Compacto para Reformas",
+      "bestFor": "Reformas de vivienda y bricolaje exigente con soporte LB 10 incluido",
+      "rangeSpec": "15 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Cruz Verde 2 líneas",
+      "powerSpec": "4× AA (o BA 3.7V según kit)",
+      "priceRange": "120–150 €/$",
+      "keySpecs": [
+        "Soporte magnético LB 10",
+        "IP64",
+        "Modo inclinación manual"
+      ],
+      "pros": [
+        "Muy compacto y fácil de colocar en pasillos estrechos con el soporte LB 10",
+        "Precisión de ±0,3 mm/m suficiente para dejar holguras uniformes de 2 mm en toda la hoja"
+      ],
+      "cons": [
+        "Alcance limitado a 15 metros en interiores, más que suficiente para puertas pero justo para naves"
+      ],
+      "analysis": "Para instalar puertas en pisos y pasillos estrechos donde un trípode grande estorba, el Bosch GLL 2-15 G con su soporte magnético LB 10 o una pinza de techo DK 10 ofrece una solución ágil, precisa y fácil de nivelar en segundos.",
+      "queryES": "Bosch Professional GLL 2-15 G",
+      "queryUS": "Bosch GLL 2-15 G Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-abren-solas-las-puertas",
+      "heading": "Por qué una puerta se abre o cierra sola (el fallo de los dos ejes)",
+      "level": 2,
+      "paragraphs": [
+        "Es un problema clásico en reformas: el instalador comprueba con un nivel de burbuja que el marco está recto mirando de frente, pero se olvida de comprobar la inclinación hacia dentro o hacia fuera de la habitación. Si el larguero de las bisagras está desplomado apenas 4 milímetros en ese segundo eje, la gravedad hará que la hoja pivote sola hasta golpear la pared o cerrarse de golpe.",
+        "Con un nivel láser de líneas cruzadas verificas ambos ejes en menos de un minuto sin depender de que el premarco de madera venga perfectamente recto de fábrica (muchos listones de pino presentan ligeras combas)."
+      ],
+      "table": {
+        "caption": "Comprobaciones clave al aplomar un premarco o block de puerta",
+        "headers": [
+          "Elemento del hueco",
+          "Eje a comprobar",
+          "Tolerancia máxima recomendada"
+        ],
+        "rows": [
+          [
+            "Larguero de bisagras (Eje frontal)",
+            "Inclinación izquierda / derecha en el plano del tabique",
+            "±1 mm en 2,03 m de altura"
+          ],
+          [
+            "Larguero de bisagras (Eje lateral)",
+            "Inclinación hacia dentro / fuera de la estancia",
+            "±1 mm en 2,03 m de altura"
+          ],
+          [
+            "Cabezal superior",
+            "Horizontalidad entre ambos largueros",
+            "±1 mm en 72–82 cm de ancho"
+          ],
+          [
+            "Larguero de cerradura",
+            "Paralelismo respecto al de bisagras + alabeo",
+            "Ancho uniforme ±1,5 mm arriba, centro y abajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-aplomado-dos-ejes",
+      "heading": "Paso a paso: cómo aplomar el premarco en ambos ejes con el haz vertical",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el nivel láser en un trípode frente a la puerta, a unos 2 metros de distancia dentro de la habitación, y activa la cruz verde (horizontal + vertical). Si tienes un láser de 2 líneas (no 360°), comprobarás los dos ejes en dos posiciones rápidas del trípode.",
+        "Empieza siempre por el larguero donde irán las bisagras, ya que es el que soporta todo el peso y dicta el movimiento de la hoja."
+      ],
+      "bullets": [
+        "Paso 1 (Eje frontal): Proyecta la línea vertical sobre el canto visto del larguero de bisagras. Mide la distancia desde el borde de la madera hasta la línea láser arriba, en el centro y abajo (por ejemplo, exactamente 10 mm en los tres puntos). Ajusta con cuñas de plástico o madera hasta clavarlo.",
+        "Paso 2 (Eje lateral): Mueve el trípode hacia un lado (o usa el segundo plano vertical si tienes un láser 3×360°) para proyectar el haz vertical sobre la cara ancha interior del mismo larguero. Vuelve a medir arriba, centro y abajo para asegurarte de que no cae hacia delante ni hacia atrás.",
+        "Paso 3 (Cabezal y altura del suelo): Usa la línea horizontal del láser para comprobar que el cabezal está perfectamente a nivel y para igualar la altura de todas las puertas de un mismo pasillo respecto al suelo terminado.",
+        "Paso 4 (Segundo larguero): No uses solo el láser para el larguero de la cerradura; mide con un listón patrón o flexómetro el ancho libre exacto arriba, centro y abajo respecto al larguero de bisagras ya fijado, manteniendo la misma distancia en los tres puntos."
+      ],
+      "callout": {
+        "label": "Truco con espuma de poliuretano",
+        "text": "Antes de aplicar espuma de baja expansión entre el premarco y el tabique, coloca tres codales (listones de madera cortados a la medida exacta del hueco) arriba, en el centro y abajo. Así evitarás que la espuma empuje el centro del premarco hacia dentro al expandirse."
+      }
+    },
+    {
+      "id": "igualar-alturas-en-pasillos",
+      "heading": "Cómo igualar la altura de varias puertas en un mismo pasillo",
+      "level": 2,
+      "paragraphs": [
+        "En pasillos largos con cuatro o cinco puertas enfrentadas, cualquier diferencia de medio centímetro en la altura de los dinteles salta a la vista en cuanto colocas las tapajuntas.",
+        "Enciende el plano horizontal del láser en el centro del pasillo (o proyecta una cota de 1 metro en todas las jambas) y mide hacia arriba hasta el suelo terminado de cada habitación. De este modo, si el suelo del baño sube 4 mm respecto al pasillo por el espesor del gres, podrás rebajar o ajustar el premarco antes de recibirlo con mortero o espuma."
+      ]
+    },
+    {
+      "id": "puertas-correderas-casoneto-pladur",
+      "heading": "Particularidades en premarcos de puerta corredera (casoneto)",
+      "level": 2,
+      "paragraphs": [
+        "En armazones metálicos para puertas correderas ocultas en tabique de pladur o ladrillo, el nivelado del riel superior es tan crítico como el plomo vertical. Si el carril superior cae aunque sea 2 milímetros hacia un lado, la hoja se deslizará sola y golpeará el tope.",
+        "Usa el haz horizontal del láser a ras de la parte inferior del riel para comprobar que ambos extremos están exactamente a la misma cota antes de atornillar el armazón a los montantes o recibir las garras con yeso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor un láser de 2 líneas o uno de 3×360° para instalar puertas?",
+      "answer": "Uno de 2 líneas cruzadas (como el Bosch GLL 2-15 G o DeWalt DW088CG) es suficiente y más económico, aunque tendrás que girar el trípode para comprobar el segundo eje. Un láser 3×360° permite ver ambos planos verticales simultáneamente sin mover el aparato."
+    },
+    {
+      "question": "¿Qué hago si la pared está torcida y el premarco queda a plomo pero sobresale por arriba?",
+      "answer": "El premarco siempre debe quedar a plomo; nunca lo tuerzas para seguir una pared desplomada o la puerta rozará y se abrirá sola. El descuadre de la pared se absorbe después cepillando ligeramente la tapajuntas o rejuntando el hueco."
+    },
+    {
+      "question": "¿Cuánta holgura dejo debajo de la hoja respecto al suelo terminado?",
+      "answer": "Lo habitual en puertas interiores estándar es dejar entre 8 y 10 mm desde el borde inferior de la hoja hasta el suelo acabado (o hasta el nivel de referencia marcado con el láser si aún no está puesto el parquet)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

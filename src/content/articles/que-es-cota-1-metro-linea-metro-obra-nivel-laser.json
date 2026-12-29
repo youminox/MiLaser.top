@@ -1,0 +1,197 @@
+{
+  "id": 51,
+  "slug": "que-es-cota-1-metro-linea-metro-obra-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Qué Es Pasar la Cota de 1 Metro en Obra y Cómo Hacerlo con Láser",
+  "metaDescription": "El método maestro de constructores para marcar el nivel +1,00 m desde el suelo terminado en toda una planta con un láser 360°.",
+  "primaryKeyword": "como pasar nivel cota de 1 metro obra con laser",
+  "secondaryKeywords": [
+    "como pasar nivel cota de 1 metro obra con laser guia",
+    "como pasar nivel cota de 1 metro obra con laser trucos obra",
+    "como pasar nivel cota de 1 metro obra con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como pasar nivel cota de 1 metro obra con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Huepar B03CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Replanteo de Obra",
+    "range": "30–40 m (120 m receptor)",
+    "precision": "±0,2 mm/m",
+    "beamType": "Plano Horizontal 360° Verde",
+    "powerSource": "Batería 12V / Li-Ion"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pasar la cota de 1 metro (o línea de metro) en obra consiste en trazar una referencia horizontal continua exactamente a +1,00 m sobre el nivel del suelo terminado (NPT) en todas las paredes de una planta. Con un nivel láser 360° se sitúa el haz a esa altura desde el punto maestro y se marca con lápiz y triángulo invertido en cada estancia.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Estándar Profesional de Obra",
+      "bestFor": "Jefes de obra, albañiles y electricistas en plantas completas",
+      "rangeSpec": "30 m (120 m con receptor LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde (CAL Guard)",
+      "powerSpec": "Batería 12V 2,0 Ah + 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Precisión ±0,2 mm/m certificada",
+        "Aviso de descalibración CAL Guard",
+        "Protección IP54 polvo y salpicaduras"
+      ],
+      "pros": [
+        "Cubre toda una planta de vivienda sin pérdida de nitidez",
+        "Sistema Dual Power para no parar si se agota la batería de litio",
+        "Rosca de 1/4\" y 5/8\" compatible con trípodes de obra pesados"
+      ],
+      "cons": [
+        "Precio elevado frente a modelos semiprofesionales",
+        "Requiere receptor LR 7 para exteriores soleados"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es la herramienta de referencia cuando se trata de pasar cotas de nivel entre estancias comunicadas con precisión milimétrica. Su precisión de ±0,2 mm/m asegura que, al cruzar un pasillo de 15 metros, la desviación acumulada se mantenga por debajo de los 3 milímetros exigidos en replanteos de carpintería y pavimentos.",
+      "queryES": "Bosch GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Reformas de pisos, autónomos y replanteos interiores",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Verde Osram",
+      "powerSpec": "Batería Li-Ion 5200 mAh",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Plano horizontal 360° continuo",
+        "Base magnética pivotante incluida",
+        "Carga rápida USB-C"
+      ],
+      "pros": [
+        "Permite pasar la línea de metro en pisos completos por un tercio del coste",
+        "Base magnética con ajuste fino para fijar en guardavivos o perfiles",
+        "Buena visibilidad en interiores con luz de obra"
+      ],
+      "cons": [
+        "Menor alcance con receptor que los equipos de gama alta",
+        "Sin alerta electrónica de golpes tipo CAL Guard"
+      ],
+      "analysis": "Para reformas de viviendas y locales comerciales de hasta 150 m², el Huepar B03CG cumple con solvencia al pasar la cota de 1 metro. Combinado con un trípode de manivela que permita ajustar la altura con precisión, permite marcar todo el perímetro de la planta en menos de diez minutos.",
+      "queryES": "Huepar B03CG Nivel Laser 3D",
+      "queryUS": "Huepar B03CG 3D Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-exactamente-la-cota-de-1-metro",
+      "heading": "Qué es la línea de metro o cota +1,00 m NPT y por qué es universal",
+      "level": 2,
+      "paragraphs": [
+        "En albañilería y construcción, cuando una obra está en fase de estructura o tabiquería todavía no existe el pavimento definitivo, o bien el forjado presenta desniveles de varios centímetros. Si cada oficio midiera desde el suelo en bruto que tiene debajo, las puertas quedarían a distintas alturas y los enchufes subirían o bajarían en cada habitación.",
+        "Para evitarlo se establece una única referencia común en toda la planta: la cota de +1,00 metro respecto al Nivel de Piso Terminado (NPT). Se elige el metro porque queda a la altura cómoda de la cintura para medir hacia arriba o hacia abajo con el flexómetro, y por encima de futuros recrecidos, escombros o rodapiés que podrían tapar una marca más baja."
+      ],
+      "bullets": [
+        "NPT (Nivel de Piso Terminado): cota 0,00 m correspondiente a la superficie pisable final (baldosa, tarima o mármol).",
+        "Símbolo en obra: línea horizontal corta con un triángulo invertido apoyado sobre ella y el texto '+1.00 m'.",
+        "Quién la utiliza: albañiles, fontaneros, electricistas, carpinteros de puertas y montadores de cocina."
+      ]
+    },
+    {
+      "id": "tabla-medidas-desde-cota-1-metro",
+      "heading": "Tabla de cotas habituales referenciadas desde la línea de +1,00 m",
+      "level": 2,
+      "paragraphs": [
+        "Una vez marcada la línea de metro en todos los paramentos y pilares, cualquier operario puede replantear su instalación sumando o restando centímetros directamente desde esa raya sin esperar a que esté echada la solera."
+      ],
+      "table": {
+        "caption": "Ejemplos de replanteo en obra midiendo desde la cota +1,00 m",
+        "headers": ["Elemento de obra", "Altura final sobre NPT", "Medida desde la línea +1,00 m", "Dirección"],
+        "rows": [
+          ["Recrecido / solera terminada", "0,00 m", "100 cm", "Hacia abajo"],
+          ["Enchufes estándar", "0,30 m", "70 cm", "Hacia abajo"],
+          ["Interruptores de luz", "1,05–1,10 m", "5 a 10 cm", "Hacia arriba"],
+          ["Cabezal de premarco de puerta (203 cm)", "2,05 m", "105 cm", "Hacia arriba"],
+          ["Tomas de agua lavabo", "0,55–0,60 m", "40 a 45 cm", "Hacia abajo"],
+          ["Falso techo de pladur terminado", "2,50 m", "150 cm", "Hacia arriba"]
+        ]
+      }
+    },
+    {
+      "id": "como-pasar-cota-1-metro-paso-a-paso",
+      "heading": "Cómo pasar la cota de 1 metro con nivel láser 360° paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de usar la clásica manguera de agua transparente —que exige dos personas y es propensa a burbujas de aire—, un nivel láser con plano horizontal de 360° permite a un solo operario trasladar la cota maestra a todas las habitaciones en cuestión de minutos."
+      ],
+      "bullets": [
+        "1. Localiza el punto maestro de cota 0,00 m: suele ser el rellano de la escalera, el umbral de la puerta de entrada o una marca dejada por el topógrafo/arquitecto.",
+        "2. Suma 1,00 m desde ese NPT (o descuenta el espesor del futuro pavimento si mides desde un forjado en bruto: por ejemplo, si van 5 cm de mortero + baldosa, marca a 105 cm del forjado).",
+        "3. Coloca el nivel láser 360° sobre un trípode con columna de manivela en el centro del distribuidor o pasillo desde donde tengas visual hacia la mayoría de puertas.",
+        "4. Ajusta la manivela del trípode hasta que el haz horizontal verde o rojo coincida exactamente con tu marca maestra de +1,00 m.",
+        "5. Recorre todas las paredes visibles y traza con lápiz de carpintero o rotulador permanente una raya horizontal de 5 cm sobre el haz en esquinas y jambas.",
+        "6. Si una habitación queda fuera de la línea de visión, traslada el trípode al umbral de esa estancia y vuelve a calar el haz sobre una de las marcas recién hechas antes de continuar."
+      ],
+      "callout": {
+        "label": "Precaución al cambiar de estación",
+        "text": "Cada vez que muevas el trípode a otra habitación para prolongar la cota, verifica el haz contra al menos dos marcas anteriores separadas entre sí. Así detectas al instante si el suelo vibró o si el láser sufrió un golpe."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-pasar-niveles",
+      "heading": "Tres errores frecuentes que arruinan el replanteo de planta",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más grave es medir la cota de 1 metro tomando como referencia el suelo de la habitación más cercana sin comprobar previamente si el forjado tiene pendiente. En rehabilitaciones de edificios antiguos es habitual encontrar diferencias de hasta 4 centímetros entre la fachada y el patio interior; si no fijas un único punto maestro, acabarás con escalones imprevistos en los umbrales.",
+        "El segundo error es trabajar con el trípode apoyado sobre planchas de madera flexibles o tableros sueltos: cada paso cerca del trípode hace oscilar el péndulo y desplaza la línea varios milímetros. Por último, evita marcar sobre yeso polvoriento sin limpiarlo antes con la mano, o la línea desaparecerá antes de que entren los electricistas."
+      ]
+    },
+    {
+      "id": "comprobacion-cierre-circuito",
+      "heading": "Cómo comprobar el cierre del nivel en plantas grandes",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas la cota por un recorrido circular de varias estancias (por ejemplo, pasillo, salón, cocina y vuelta al recibidor), al regresar al punto de partida debes hacer una comprobación de cierre. Enfoca la última marca contra la marca inicial del punto maestro.",
+        "En edificación residencial, una diferencia de cierre inferior a 2 o 3 milímetros en todo el perímetro de la planta se considera excelente. Si supera los 5 milímetros, revisa la calibración del nivel láser haciendo una prueba de espejo en un pasillo de 10 metros antes de dar por buenas las marcas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué necesitas además del láser para pasar cotas rápido",
+    "paragraphs": [
+      "El accesorio más rentable para pasar la cota de 1 metro no es un receptor caro, sino un trípode con cremallera y manivela central. Subir y bajar el haz milímetro a milímetro girando la manivela tarda tres segundos, mientras que ajustar tres patas telescópicas a ojo puede llevarte varios minutos en cada cambio de estación.",
+      "Si trabajas en naves o locales muy diáfanos donde la luz solar entra directa por ventanales, añade una tarjeta receptora reflectante o un receptor electrónico para leer el haz con precisión más allá de los 15 metros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre pasar niveles con manguera de agua y con láser 360°?",
+      "answer": "La manguera de agua funciona por vasos comunicantes y no se descalibra, pero requiere dos personas, es lenta y falla si quedan burbujas de aire. El láser 360° permite trabajar a una sola persona diez veces más rápido, siempre que el equipo esté correctamente calibrado."
+    },
+    {
+      "question": "¿A qué altura se deja la línea de metro si aún no está puesto el suelo?",
+      "answer": "Debes sumar el grosor del pavimento y adhesivo o recrecido futuro. Si el proyecto prevé 4 cm de mortero y 1,5 cm de gres porcelánico con cola, la marca de +1,00 m NPT se traza a 105,5 cm desde el forjado limpio."
+    },
+    {
+      "question": "¿Qué precisión mínima debe tener un láser para pasar cotas en obra?",
+      "answer": "Lo recomendable es ±0,2 mm/m o ±0,3 mm/m como máximo. Un nivel de bricolaje de ±0,8 mm/m puede acumular casi 1 cm de error al cruzar una planta de 12 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

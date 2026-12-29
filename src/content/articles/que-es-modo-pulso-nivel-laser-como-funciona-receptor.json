@@ -1,0 +1,182 @@
+{
+  "id": 62,
+  "slug": "que-es-modo-pulso-nivel-laser-como-funciona-receptor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Qué Es el Modo Pulso de un Nivel Láser y Cómo Detecta el Receptor",
+  "metaDescription": "Frecuencia modulada (10 kHz), por qué el haz parece más tenue al activarlo y cómo multiplica el alcance hasta 60 metros a pleno sol.",
+  "primaryKeyword": "que es modo pulso nivel laser como funciona",
+  "secondaryKeywords": [
+    "que es modo pulso nivel laser como funciona guia",
+    "que es modo pulso nivel laser como funciona trucos obra",
+    "que es modo pulso nivel laser como funciona paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver que es modo pulso nivel laser como funciona con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch LR 7",
+    "Huepar LR-6RG"
+  ],
+  "laserSpecBadge": {
+    "category": "Modo Pulso y Receptores",
+    "range": "Hasta 50–80 metros",
+    "precision": "±1 a ±2 mm con receptor",
+    "beamType": "Modulación 10 kHz (PWM)",
+    "powerSource": "Diodo pulsado + Fotodiodo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo pulso (o modo receptor) es una función electrónica que hace parpadear el diodo del nivel láser a una frecuencia modulada muy alta, normalmente en torno a 10 kHz (10.000 ciclos por segundo). Aunque el ojo humano percibe una línea continua algo más tenue, el fotodiodo del receptor láser filtra la luz solar constante y detecta únicamente esa señal pulsante, multiplicando el alcance útil hasta 50 o 60 metros a pleno sol.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch LR 7",
+      "badge": "Receptor Rojo y Verde",
+      "bestFor": "Niveles láser Bosch GLL de líneas rojas o verdes con modo receptor en exteriores",
+      "rangeSpec": "5 m – 50 m",
+      "precisionSpec": "±1 mm (fino) / ±3 mm (grueso)",
+      "beamSpec": "Láser Rojo y Verde",
+      "powerSpec": "2× AA (aprox. 30 h)",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Ventana de recepción de 8 cm",
+        "Pantalla LCD retroiluminada doble",
+        "Protección IP54 contra polvo y lluvia"
+      ],
+      "pros": [
+        "Detecta tanto diodos rojos (635 nm) como verdes (515 nm)",
+        "Gran ventana receptora de 80 mm que acelera la localización del plano"
+      ],
+      "cons": [
+        "Incompatible con niveles de otras marcas modulados fuera de su frecuencia",
+        "Precio superior al de receptores universales de gama media"
+      ],
+      "analysis": "El Bosch LR 7 es el ejemplo perfecto de cómo un receptor moderno aprovecha el modo pulso de los niveles de líneas GLL 3-80 CG o GLL 3-80. Gracias a su filtro óptico dual y a su electrónica sintonizada a la frecuencia de pulso de Bosch, localiza el plano horizontal o vertical hasta a 50 metros bajo luz solar directa cuando el ojo humano no ve absolutamente nada del haz.",
+      "queryES": "Bosch Professional LR 7 Receptor Laser",
+      "queryUS": "Bosch LR7 Laser Receiver"
+    },
+    {
+      "name": "Huepar LR-6RG",
+      "badge": "Receptor 10 kHz Económico",
+      "bestFor": "Niveles láser de líneas Huepar (y compatibles 10 kHz) en trabajos de jardín o fachadas",
+      "rangeSpec": "Hasta 50–60 m",
+      "precisionSpec": "±1,5 mm / ±2,5 mm",
+      "beamSpec": "Láser Rojo y Verde 10 kHz",
+      "powerSpec": "2× AAA",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Sintonizado a frecuencia PWM de 10 kHz",
+        "Doble pantalla LED frontal y trasera",
+        "Incluye mordaza para mira topográfica"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio para trabajos puntuales en exteriores",
+        "Señal acústica regulable e indicadores LED visibles a distancia"
+      ],
+      "cons": [
+        "Ventana de detección más estrecha (unos 5 cm) que modelos profesionales",
+        "Solo funciona si el láser emite exactamente en modo pulso de 10 kHz"
+      ],
+      "analysis": "El Huepar LR-6RG demuestra el funcionamiento estándar del modo pulso a 10 kHz: cuando activas el botón de receptor en un láser compatible, la electrónica del LR-6RG ignora la luz ambiente del sol y dispara sus flechas LCD y su pitido continuo en cuanto el haz pulsado cruza su sensor.",
+      "queryES": "Huepar LR-6RG Receptor Laser",
+      "queryUS": "Huepar LR-6RG Laser Receiver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-fisico-modulacion-pwm",
+      "heading": "Cómo funciona la modulación por pulsos a 10 kHz",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones normales en interiores, un nivel láser de líneas emite un haz continuo (o con una modulación mínima para optimizar batería). El problema aparece al salir al exterior: la luz del sol tiene una intensidad miles de veces superior a la del diodo láser (limitado por normativa a Clase 2, < 1 mW). A partir de 8 o 10 metros al sol, tu vista ya no distingue la línea roja o verde sobre una pared clara.",
+        "Al pulsar el botón del modo pulso (identificado normalmente con el icono de un receptor o una onda), el microcontrolador del nivel láser comienza a encender y apagar el diodo a gran velocidad mediante modulación por ancho de pulso (PWM), habitualmente a 10 kHz (10.000 veces por segundo) o frecuencias cercanas según el fabricante. El sensor interno del receptor incorpora un filtro pasa-banda electrónico sintonizado a esa frecuencia exacta: descarta la luz solar continua (0 Hz) y el parpadeo de las lámparas fluorescentes (50/60 Hz o 100/120 Hz), leyendo solo el código pulsante del láser."
+      ]
+    },
+    {
+      "id": "por-que-el-haz-se-ve-mas-tenue",
+      "heading": "Por qué la línea láser parece más floja al activar el modo pulso",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy habitual la primera vez que se usa esta función es pensar que el láser se está quedando sin batería porque el brillo de la línea cae visiblemente al activar el modo pulso. No es ningún fallo ni falta de carga.",
+        "Al modular el haz por pulsos (por ejemplo, con un ciclo de trabajo del 50 %), el diodo permanece apagado la mitad del tiempo y encendido la otra mitad. Como el parpadeo ocurre a 10.000 Hz, tu ojo integra la luz en una línea continua pero percibe menos flujo luminoso medio. Por ese motivo, conviene apagar el modo pulso cuando vuelvas a trabajar dentro de una habitación sin receptor, recuperando así el 100 % del brillo visual."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "En algunos modelos de gama profesional, activar el modo pulso además optimiza el consumo de la batería o protege el diodo térmico cuando trabaja a pleno sol, pero siempre reduce la visibilidad directa a simple vista."
+      }
+    },
+    {
+      "id": "tabla-modo-normal-vs-modo-pulso",
+      "heading": "Modo continuo vs Modo pulso: qué cambia en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "Entender la diferencia operativa entre ambos modos evita errores de compra y frustraciones en obra cuando intentas trabajar fuera de casa."
+      ],
+      "table": {
+        "caption": "Comparativa de comportamiento entre el modo visual estándar y el modo pulso",
+        "headers": ["Característica", "Modo Normal (Visual)", "Modo Pulso (Con Receptor)"],
+        "rows": [
+          ["Visibilidad a simple vista", "Máxima (100 % brillo)", "Reducida (~40–60 % brillo aparente)"],
+          ["Alcance interior sin receptor", "15 – 30 metros según luz", "10 – 15 metros (más tenue)"],
+          ["Alcance exterior a pleno sol", "2 – 5 metros (casi invisible)", "50 – 80 metros con receptor"],
+          ["Lectura por receptor electrónico", "No detecta la línea", "Sí, lectura acústica y en pantalla"],
+          ["Precisión típica a 30 m", "Depende del grosor del haz", "±1 mm a ±3 mm según ajuste del receptor"]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-el-receptor-paso-a-paso",
+      "heading": "Cómo trabajar con modo pulso y receptor en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el sistema es sencillo, seguir un orden lógico te ahorrará caminatas innecesarias de un extremo a otro de la parcela o la fachada."
+      ],
+      "bullets": [
+        "1. Nivelación previa: coloca el nivel láser sobre un trípode estable en un punto desde el que veas toda la zona de trabajo y deja que autonivele por completo.",
+        "2. Activa el modo pulso: pulsa el botón del receptor en el láser y confirma que el LED indicador correspondiente se enciende (verás que la línea baja ligeramente de intensidad).",
+        "3. Enciende el receptor y elige precisión: selecciona modo fino (±1 mm) para replanteos de soleras, encofrados o carpintería, o modo grueso (±2,5 a ±3 mm) para movimientos de tierras rápidos.",
+        "4. Barre verticalmente con la mira: desplaza el receptor arriba y abajo por la zona donde calculas que pasa el plano. Cuando los pitidos rápidos pasen a un tono continuo y aparezca la barra horizontal central en la pantalla, estás en la cota exacta.",
+        "5. Marca siempre por el centro del sensor: todos los receptores llevan muescas laterales alineadas con la mitad exacta de la ventana receptora para trasladar la marca con lápiz o rotulador."
+      ]
+    },
+    {
+      "id": "mitos-comunes-sobre-el-modo-pulso",
+      "heading": "Mitos comunes que conviene descartar",
+      "level": 2,
+      "paragraphs": [
+        "El primer mito es creer que el modo pulso sirve para ver la línea más lejos sin receptor: hace justo lo contrario, la atenúa ligeramente para que pueda leerla el sensor electrónico. El segundo mito es pensar que cualquier nivel láser trae modo pulso de serie. Muchos modelos económicos de bricolaje carecen de esta función electrónica; si compras un receptor aparte para uno de esos láseres básicos, el receptor nunca pitará.",
+        "Por último, recuerda que las gafas tintadas rojas o verdes tampoco sustituyen al modo pulso en exteriores. Las gafas filtran parte del espectro solar para aumentar el contraste a 8 o 10 metros bajo sombra, pero a 35 metros bajo el sol de mediodía solo un receptor electrónico con el láser en modo pulso te dará la cota real."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Todos los niveles láser tienen modo pulso?",
+      "answer": "No. Los niveles láser de líneas muy básicos o de uso estrictamente doméstico suelen carecer de modo pulso. Revisa siempre en la ficha técnica si indica \"alcance con receptor\" o \"modo pulso / pulse mode\" antes de comprar un detector."
+    },
+    {
+      "question": "¿Puedo usar el modo pulso en interiores?",
+      "answer": "Sí, aunque normalmente no hace falta. Resulta muy útil en naves industriales enormes de más de 30 metros con claraboyas muy luminosas donde la vista ya no distingue el haz sobre el hormigón."
+    },
+    {
+      "question": "¿Por qué mi receptor no pita aunque el láser está apuntando directo a la ventana?",
+      "answer": "Las dos causas más habituales son haber olvidado activar el botón de modo pulso en el nivel láser, o estar usando un receptor incompatible (por ejemplo, un receptor de nivel rotativo o de otra marca con distinta frecuencia de modulación)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

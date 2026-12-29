@@ -1,0 +1,265 @@
+{
+  "id": 251,
+  "slug": "niveles-laser-modo-pulso-exteriores-50m",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Niveles Láser de Líneas con Modo Pulso para Exteriores",
+  "metaDescription": "Niveles 3D y cruzados capaces de alcanzar 50–120 metros al aire libre emparejados con receptor digital: Bosch, DeWalt y Huepar.",
+  "primaryKeyword": "niveles laser modo pulso exteriores",
+  "secondaryKeywords": [
+    "niveles laser modo pulso exteriores amazon",
+    "niveles laser modo pulso exteriores precio",
+    "niveles laser modo pulso exteriores comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en niveles laser modo pulso exteriores con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "DeWalt DCE089D1G",
+    "Huepar B03CG",
+    "Huepar BOX-1G"
+  ],
+  "laserSpecBadge": {
+    "category": "Líneas con Modo Pulso (Exteriores)",
+    "range": "50 m a 120 m (con receptor)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "Láser Verde Pulsado 5–10 kHz",
+    "powerSource": "Li-Ion 12V / 10.8V / USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A pleno sol ninguna línea láser de cruce se ve a simple vista más allá de 5 o 10 metros; para nivelar terrazas, vallas, pérgolas o fachadas hasta 50–120 metros necesitas un nivel con modo pulso compatible con receptor digital. Los modelos más fiables en Amazon son el Bosch GLL 3-80 CG (hasta 120 m con LR 7), el DeWalt DCE089D1G (50 m), el Huepar B03CG (60 m) y el compacto Huepar BOX-1G.",
+  "comparisonTable": {
+    "caption": "Comparativa de niveles láser de líneas con modo pulso para exteriores",
+    "headers": [
+      "Modelo",
+      "Alcance con Receptor",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Bosch Professional GLL 3-80 CG",
+        "120 m (receptor LR 7)",
+        "±0,2 mm/m",
+        "3 × 360° Verde (500–540 nm)",
+        "IP54 · Batería 12V GBA / AA"
+      ],
+      [
+        "DeWalt DCE089D1G",
+        "50 m (receptor DE0892G)",
+        "±0,3 mm/m",
+        "3 × 360° Verde",
+        "IP65 · Batería 10.8V / 12V XR"
+      ],
+      [
+        "Huepar B03CG",
+        "60 m (receptor LR-6RG/5RG)",
+        "±0,3 mm/m",
+        "3 × 360° Verde Osram",
+        "IP54 · Li-Ion USB-C 5200 mAh"
+      ],
+      [
+        "Huepar BOX-1G",
+        "50 m (receptor LR-6RG/5RG)",
+        "±0,2 mm/m",
+        "Cruz Verde 130° H / 150° V",
+        "IP54 · 4× AA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Mayor Alcance 120 m",
+      "bestFor": "Reformas integrales que combinan interiores y replanteos exteriores de terrazas o fachadas",
+      "rangeSpec": "30 m (120 m con LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3 × 360° Láser Verde",
+      "powerSpec": "Batería 12V GBA / 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Modo pulso siempre listo o activable con un clic",
+        "Compatible con receptor Bosch LR 7 (rojo y verde)",
+        "Precisión ±0,2 mm/m líder en niveles de líneas"
+      ],
+      "pros": [
+        "Alcanza hasta 120 m de diámetro en exterior con el receptor LR 7",
+        "Mantiene solo 2 mm de desvío teórico a 10 metros reales",
+        "El receptor LR 7 detecta tanto haces verdes como rojos"
+      ],
+      "cons": [
+        "Grado IP54: requiere precaución si empieza a llover",
+        "El receptor LR 7 se compra aparte en la mayoría de packs"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es el nivel de líneas con mayor alcance efectivo al aire libre de su categoría: emparejado con el receptor Bosch LR 7 alcanza hasta 120 metros (60 metros de radio desde el trípode), cubriendo parcelas residenciales completas sin necesidad de pasar a un rotativo mucho más caro. Su precisión de ±0,2 mm/m evita que el error acumulado desvirtúe caídas suaves de patios o terrazas. Es importante recordar que el receptor LR 7 suele venderse por separado, por lo que conviene sumarlo al presupuesto si vas a trabajar fuera con frecuencia.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Más Robusto IP65",
+      "bestFor": "Albañiles, cerramientos de parcela, muros y carpintería exterior bajo polvo o humedad",
+      "rangeSpec": "30 m (50 m con DE0892G)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3 × 360° Láser Verde",
+      "powerSpec": "Batería 10.8V / 12V XR Li-Ion",
+      "priceRange": "390–460 €/$",
+      "keySpecs": [
+        "Certificación IP65 contra polvo y chorros de agua",
+        "Prueba de caída desde 2 metros de altura",
+        "Modo pulso permanente para receptor DE0892G"
+      ],
+      "pros": [
+        "Carcasa blindada con goma gruesa pensada para obra sucia exterior",
+        "Protección IP65 real frente a polvo de radial y llovizna",
+        "Soporte magnético pivote integrado en la base"
+      ],
+      "cons": [
+        "Alcance máximo de 50 m con receptor, menor que Bosch o Huepar",
+        "Cuerpo más pesado y voluminoso que otros 3D"
+      ],
+      "analysis": "Si vas a sacar el nivel láser al jardín, a una fachada en obras o a un patio donde hay polvo de mortero, cortes de piedra y riesgo de llovizna, el DeWalt DCE089D1G ofrece una tranquilidad mecánica muy superior a los modelos IP54. Su carcasa sobremoldeada IP65 supera caídas de 2 metros y su modo pulso constante trabaja directamente con el receptor verde DE0892G hasta 50 metros de distancia. Es la alternativa más dura para quien no quiere tratar el láser como un instrumento de laboratorio.",
+      "queryES": "DeWalt DCE089D1G",
+      "queryUS": "DeWalt DW089LG 12V Green 360 Laser"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "Mejor Calidad-Precio 60 m",
+      "bestFor": "Autónomos y bricoladores avanzados que nivelan patios, vallas y piscinas por poco dinero",
+      "rangeSpec": "25 m (60 m con LR-6RG)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3 × 360° Láser Verde Osram",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "140–175 €/$",
+      "keySpecs": [
+        "Botón dedicado de modo pulso exterior",
+        "Compatible con receptores económicos Huepar LR-5RG / LR-6RG",
+        "Tres planos 360° completos"
+      ],
+      "pros": [
+        "El conjunto nivel + receptor Huepar cuesta menos de la mitad que marcas premium",
+        "Alcance sólido de 50–60 m al aire libre con el receptor LR-6RG",
+        "Batería de larga duración recargable por USB-C"
+      ],
+      "cons": [
+        "Protección IP54 limitada frente a lluvia o polvo intenso",
+        "El modo pulso reduce ligeramente el brillo visible a ojo desnudo"
+      ],
+      "analysis": "El Huepar B03CG democratiza el replanteo exterior de medio alcance porque tanto el nivel como sus receptores compatibles (LR-5RG y LR-6RG) tienen precios muy contenidos en Amazon. Activando el botón superior de modo pulso, el haz modula su frecuencia para que el fotodiodo del receptor lo capture sin problemas hasta 60 metros bajo luz solar directa. Es una solución muy rentable para nivelar vallas, bordillos de jardín, pérgolas o casetas prefabricadas.",
+      "queryES": "Huepar B03CG",
+      "queryUS": "Huepar B03CG 3D Green Laser Level"
+    },
+    {
+      "name": "Huepar BOX-1G",
+      "badge": "Cruz Compacto 50 m Económico",
+      "bestFor": "Presupuestos ajustados que solo necesitan cruz frontal en exterior con receptor",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Cruz Verde Amplia (130° H / 150° V)",
+      "powerSpec": "4× AA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Gran precisión de ±0,2 mm/m a 10 m",
+        "Modo pulso integrable con receptor Huepar",
+        "Ángulo de apertura vertical de 150°"
+      ],
+      "pros": [
+        "Precio muy bajo incluyendo modo pulso real de 50 m",
+        "Ángulo vertical amplio ideal para fachadas y cercados",
+        "Compacto y fácil de transportar en mochila"
+      ],
+      "cons": [
+        "No proyecta 360°, hay que girar el trípode para cubrir otra orientación",
+        "Funciona con 4 pilas AA sin batería de litio de serie"
+      ],
+      "analysis": "Muchos niveles láser de cruz económicos eliminan el modo pulso para abaratar costes, dejándote ciego en cuanto sales al exterior. El Huepar BOX-1G conserva tanto la modulación por pulso hasta 50 metros como una precisión declarada de ±0,2 mm/m, todo en un formato compacto por debajo de los 95 euros. Si solo vas a nivelar un muro de contención o una valla recta y no necesitas 360° simultáneos, es la puerta de entrada más sensata al replanteo exterior.",
+      "queryES": "Huepar BOX-1G",
+      "queryUS": "Huepar BOX-1G Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-modo-pulso-y-por-que-necesita-receptor",
+      "heading": "Cómo funciona el modo pulso y por qué sin receptor no sirve al sol",
+      "level": 2,
+      "paragraphs": [
+        "Existe una confusión muy extendida entre compradores primerizos: pensar que pulsar el botón de 'modo pulso' o 'exterior' hace que la línea verde brille más al sol. En realidad ocurre justo lo contrario: el diodo comienza a parpadear a altísima frecuencia (normalmente entre 5 kHz y 10 kHz), lo que incluso reduce ligeramente su brillo percibido por el ojo humano.",
+        "Ese parpadeo codificado sirve para que el sensor óptico de un receptor digital (detector láser) distinga el haz de tu nivel frente a la radiación infrarroja y visible del sol. Al pasar el receptor arriba y abajo sobre una regla o jalón, una pantalla LCD y un pitido te indican el punto exacto de nivel aunque el haz sea completamente invisible a simple vista."
+      ],
+      "callout": {
+        "label": "Compatibilidad obligatoria",
+        "text": "Un receptor de nivel rotativo estándar no suele detectar niveles de líneas (y un receptor para haz rojo puede no detectar el verde salvo modelos duales como el Bosch LR 7 o Huepar LR-6RG). Verifica siempre la tabla de compatibilidad antes de comprar el receptor suelto."
+      }
+    },
+    {
+      "id": "limites-reales-lineas-vs-rotativo-exterior",
+      "heading": "Niveles de líneas con modo pulso vs nivel rotativo: dónde está el límite",
+      "level": 2,
+      "paragraphs": [
+        "Aunque un nivel de líneas 360° con modo pulso alcance entre 50 y 120 metros de diámetro con receptor, no sustituye a un láser rotativo en obras de gran envergadura. A partir de 35–40 metros de radio, la potencia repartida en un abanico continuo de 360° se atenúa más rápido que un punto único girando a 600 rpm, exigiendo que pases el receptor con más calma.",
+        "Sin embargo, para parcelas de chalets de hasta 800–1.000 m², terrazas, piscinas domésticas, soleras pequeñas, vallas y fachadas, un nivel 3×360° con receptor ofrece una polivalencia imposible para un rotativo: durante la semana lo usas dentro de casa para pladur y cocinas, y el viernes lo sacas al jardín con el receptor."
+      ],
+      "bullets": [
+        "Hasta 25–30 m de radio (50–60 m diámetro): un nivel de líneas con modo pulso trabaja rápido y sin fallos.",
+        "De 30 a 60 m de radio: solo modelos potentes como el Bosch GLL 3-80 CG + LR 7 mantienen buena captación.",
+        "Más de 60 m de radio o movimientos de tierra pesados: es terreno exclusivo de niveles rotativos IP67."
+      ]
+    },
+    {
+      "id": "consejos-uso-exterior-viento-tripode",
+      "heading": "Tres reglas prácticas al usar un nivel de líneas en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de la precisión al aire libre no es la luz solar, sino el viento golpeando un trípode ligero de fotografía. Un trípode doméstico de aluminio fino vibra con rachas moderadas y hace que el péndulo magnético oscile o dispare la alarma de desnivelación.",
+        "Utiliza siempre un trípode robusto de obra con patas bloqueables y coloca el equipo en una zona ligeramente resguardada si hace aire. Además, orienta la cara trasera del receptor hacia la sombra de tu propio cuerpo cuando trabajes a más de 30 metros para leer mejor las flechas de la pantalla LCD."
+      ]
+    },
+    {
+      "id": "como-trasladar-cotas-exteriores-con-receptor-y-mira",
+      "heading": "Paso a paso para nivelar una terraza o valla a 50 metros con receptor digital",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el nivel láser en un punto central desde el que tengas línea visual hacia toda la zona de trabajo y activa el modo pulso en el panel superior. Fija el receptor digital a una mira telescópica o regla de aluminio con su mordaza y colócala sobre tu punto de referencia inicial (por ejemplo, el umbral de la puerta de salida al jardín).",
+        "Desliza el receptor arriba o abajo hasta que la pantalla marque la línea central de nivel y el pitido sea continuo; bloquea entonces la mordaza en la regla. A partir de ese momento, cada vez que traslades la regla a una esquina de la terraza o a un poste de valla, sabrás al instante si debes subir o bajar la cota hasta igualar el pitido continuo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué combinación de nivel + receptor elegir según tu presupuesto",
+    "paragraphs": [
+      "Si buscas la máxima distancia y precisión para combinar obra interior exigente con replanteos exteriores de hasta 120 metros de diámetro, el binomio Bosch GLL 3-80 CG + receptor LR 7 es la opción más capaz del mercado.",
+      "Si trabajas en entornos muy polvorientos o húmedos al aire libre y priorizas la resistencia mecánica IP65, elige el DeWalt DCE089D1G con su receptor DE0892G. Para presupuestos contenidos o uso mixto en reformas y jardín, el Huepar B03CG con receptor LR-6RG (o el Huepar BOX-1G si solo necesitas cruz frontal) ofrece un rendimiento sorprendentemente sólido por menos de la mitad de inversión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar cualquier receptor láser con mi nivel en modo pulso?",
+      "answer": "No. Debe coincidir tanto el tipo de modulación (frecuencia de pulsos del nivel de líneas, normalmente 5–10 kHz) como la longitud de onda del diodo (verde o rojo, salvo receptores duales universales)."
+    },
+    {
+      "question": "¿Por qué no veo la línea verde en el patio aunque active el modo pulso?",
+      "answer": "Porque el modo pulso no aumenta la visibilidad óptica para el ojo humano; sirve exclusivamente para que el sensor electrónico del receptor digital pueda captar el haz bajo luz solar intensa."
+    },
+    {
+      "question": "¿El modo pulso gasta más o menos batería?",
+      "answer": "Generalmente consume un poco menos o prácticamente lo mismo que el modo normal, ya que el diodo alterna ciclos rápidos de encendido y apagado. Lo que sí conviene es apagar las líneas verticales si solo estás nivelando cotas horizontales con el receptor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

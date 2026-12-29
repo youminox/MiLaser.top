@@ -1,0 +1,187 @@
+{
+  "id": 210,
+  "slug": "como-medir-fachadas-ventiladas-despiece-paneles-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Medir Fachadas Ventiladas y Despiece de Paneles con Láser",
+  "metaDescription": "Flujo de trabajo de oficina técnica para acotar huecos, juntas y escuadras exteriores con visor digital Pointfinder sin andamiaje previo.",
+  "primaryKeyword": "medir fachada ventilada con distanciometro laser",
+  "secondaryKeywords": [
+    "medir fachada ventilada con distanciometro laser guia",
+    "medir fachada ventilada con distanciometro laser trucos obra",
+    "medir fachada ventilada con distanciometro laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver medir fachada ventilada con distanciometro laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO S910",
+    "Bosch GLM 150-27 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Levantamiento de Fachadas",
+    "range": "150 – 300 m",
+    "precision": "±1,0 a ±1,5 mm",
+    "beamType": "Cámara Digital Pointfinder",
+    "powerSource": "Batería Li-Ion"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir una fachada ventilada y calcular el despiece de paneles desde la calle sin montar andamios, utiliza un distanciómetro con visor de cámara digital (Pointfinder) montado sobre trípode estable y función P2P (punto a punto) o inclinómetro de 360°. Dispara siempre desde una estación fija a las aristas de forjados, jambas y dinteles de ventanas, exportando las coordenadas por Bluetooth o DXF para ajustar las juntas de dilatación.",
+  "products": [
+    {
+      "name": "Leica DISTO S910",
+      "badge": "Referencia en Despiece DXF",
+      "bestFor": "Oficinas técnicas de fachadas ventiladas, muros cortina y rehabilitaciones",
+      "rangeSpec": "300 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Cámara 4x + Base Smart P2P",
+      "powerSpec": "Batería Li-Ion integrada",
+      "priceRange": "1.450–1.750 €/$",
+      "keySpecs": [
+        "Medición P2P punto a punto",
+        "Exportación directa DXF (CAD)",
+        "Cámara 4x Pointfinder",
+        "Alcance 300 m"
+      ],
+      "pros": [
+        "Mide directamente el ancho y alto de cualquier hueco en altura desde un único punto del suelo",
+        "Guarda los puntos 3D en archivo DXF listo para abrir en AutoCAD o BricsCAD"
+      ],
+      "cons": [
+        "Inversión elevada orientada a empresas instaladoras y estudios de arquitectura",
+        "Exige trípode firme y base nivelada para mantener la precisión P2P"
+      ],
+      "analysis": "En proyectos de fachada ventilada con paneles de composite, cerámica extrusionada o piedra natural, un error de 1 cm en el despiece genera cortes inservibles en fábrica. El Leica DISTO S910 permite levantar la geometría completa de huecos de ventana y paños ciegos en coordenadas 3D reales desde la acera, ahorrando semanas de andamiaje previo.",
+      "queryES": "Leica DISTO S910",
+      "queryUS": "Leica DISTO S910 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLM 150-27 C",
+      "badge": "Alternativa Compacta con Visor",
+      "bestFor": "Aparejadores y jefes de obra que verifican cotas y alturas indirectas",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Cámara 8x + Inclinómetro 360°",
+      "powerSpec": "Batería Li-Ion 3.6V",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "Visor cámara con zoom",
+        "Memoria 50 valores",
+        "Bluetooth MeasureOn",
+        "IP54"
+      ],
+      "pros": [
+        "Cámara muy nítida para apuntar a cornisas y cargaderos bajo sol directo",
+        "Exporta fotografías con cotas superpuestas directamente a la app MeasureOn"
+      ],
+      "cons": [
+        "No realiza medición P2P 3D entre dos puntos cualesquiera en el aire como el S910",
+        "Para anchos horizontales de huecos altos exige estacionar perpendicular al plano"
+      ],
+      "analysis": "Cuando el presupuesto no justifica un equipo P2P de Leica, el Bosch GLM 150-27 C resuelve con solvencia la toma de alturas de frentes, antepechos y paños totales mediante su visor con cámara y su sensor de inclinación, documentando cada cota sobre una foto real de la fachada.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM165-27CGL / GLM 150-27 C Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limitaciones-cinta-y-laser-sin-visor-en-fachadas",
+      "heading": "Por qué falla un medidor convencional al acotar fachadas exteriores",
+      "level": 2,
+      "paragraphs": [
+        "En una rehabilitación energética con fachada ventilada, los errores de replanteo rara vez vienen del ancho de la planta baja, sino de desplomes acumulados entre plantas, variaciones de grueso en los cantos de forjado y desalineaciones entre huecos de ventanas aparentemente idénticos. Medir solo en planta baja y extrapolar hacia arriba es la causa número uno de retrasos en obra.",
+        "Un distanciómetro láser convencional de punto rojo resulta prácticamente ciego a pleno sol por encima de los 15 metros: no ves dónde apunta el haz y es fácil disparar a una persiana o al cristal en lugar de a la jamba de ladrillo. Por eso el levantamiento exterior exige obligatoriamente un visor digital con cámara (Pointfinder) que muestre en pantalla la cruz de puntería ampliada."
+      ],
+      "table": {
+        "caption": "Requisitos instrumentales según el alcance y tipo de despiece de fachada",
+        "headers": [
+          "Tipo de trabajo en fachada",
+          "Instrumento mínimo recomendado",
+          "Tolerancia crítica de replanteo"
+        ],
+        "rows": [
+          [
+            "Medición de altura total y cantos de forjado",
+            "Distanciómetro con cámara + inclinómetro (ej. GLM 150-27 C)",
+            "±3 a 5 mm en 20 m"
+          ],
+          [
+            "Despiece industrializado (alucobond / porcelánico)",
+            "Medidor P2P 3D sobre trípode (ej. Leica DISTO S910)",
+            "±2 mm entre aristas de hueco"
+          ],
+          [
+            "Comprobación de aplomado de subestructura",
+            "Nivel láser rotativo o 360° + plomada óptica / estación",
+            "±1,5 mm cada 10 m de altura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "flujo-trabajo-campo-estacionamiento",
+      "heading": "Flujo de trabajo paso a paso desde la acera sin andamios",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener cotas fiables sin subir a una plataforma elevadora, el orden de toma de datos es tan importante como el aparato empleado:"
+      ],
+      "bullets": [
+        "1. Estaciona el trípode en un punto firme de la acera opuesta, a una distancia aproximada equivalente a 1–1,5 veces la altura del edificio para evitar ángulos demasiado agudos.",
+        "2. Toma primero una fotografía general de la fachada y numera en papel o tablet cada eje vertical de ventanas y cada nivel de forjado.",
+        "3. Con el visor digital activado, apunta a una superficie opaca y mate (ladrillo, hormigón, perfil de aluminio anodizado), evitando vidrios reflectantes que desvían el láser.",
+        "4. Si usas un equipo P2P (punto a punto), dispara sucesivamente a las cuatro esquinas de cada ventana para obtener ancho real, alto real y descuadre diagonal.",
+        "5. Si usas un medidor con inclinómetro sin P2P, mide alturas parciales en vertical estricta (proyección horizontal fija) y verifica los anchos desde las propias ventanas interiores."
+      ],
+      "callout": {
+        "label": "Regla de oro en fachadas",
+        "text": "Nunca midas la anchura de un hueco de ventana en planta tercera basándote solo en la planta primera: en edificios de ladrillo visto es habitual encontrar variaciones de 2 a 4 cm entre pisos."
+      }
+    },
+    {
+      "id": "control-desplomes-y-juntas-dilatacion",
+      "heading": "Cómo detectar desplomes del soporte para regular la subestructura",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja de la fachada ventilada es que las ménsulas de aluminio regulables permiten absorber las irregularidades del cerramiento original, pero solo si conoces de antemano cuánto sobresale o se hunde cada paño. Desde tu estación fija con el láser, compara la distancia horizontal (proyección en el plano X) medida a la base del edificio frente a la medida en la cornisa superior.",
+        "Si la diferencia de distancia horizontal supera los 3 o 4 centímetros, deberás prever ménsulas de mayor longitud en la zona hundida para garantizar que la cámara de aire ventilada (habitualmente de 30 a 50 mm libres tras el aislamiento) se mantenga continua en toda la altura sin estrangular el flujo convectivo."
+      ]
+    },
+    {
+      "id": "del-campo-al-despiece-cad",
+      "heading": "Paso de datos de campo al plano de despiece en CAD",
+      "level": 2,
+      "paragraphs": [
+        "Al volcar las cotas o el archivo DXF en AutoCAD, define primero las juntas estructurales y las juntas abiertas entre paneles (normalmente de 6 a 10 mm según el fabricante del revestimiento). Comprueba que las líneas de junta coincidan con los ejes de dinteles y alfeizares reales medidos en obra, dejando un margen de ajuste en las piezas de remate lateral y coronación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir una fachada acristalada o muro cortina con un distanciómetro láser?",
+      "answer": "Sobre vidrio limpio el láser atraviesa el cristal o rebota en ángulo, generando errores. Debes apuntar siempre a los montantes metálicos opacos, a los tapajuntas de aluminio o a los cantos de forjado visibles."
+    },
+    {
+      "question": "¿Qué error tiene medir alturas con inclinómetro si la fachada está desplomada?",
+      "answer": "El cálculo de altura indirecta con inclinómetro funciona correctamente aunque la fachada esté desplomada siempre que midas los puntos superior e inferior por separado en el espacio (función de medición de perfil/altura entre dos disparos)."
+    },
+    {
+      "question": "¿Es obligatorio usar trípode para medir fachadas con cámara Pointfinder?",
+      "answer": "Por encima de 15 metros de altura, sí. A pulso el zoom 4x o 8x amplifica el temblor de la mano y hace casi imposible clavar la cruz sobre una arista de ladrillo o una junta de 1 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

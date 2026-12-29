@@ -1,0 +1,182 @@
+{
+  "id": 122,
+  "slug": "como-medir-flecha-deformacion-vigas-rehabilitacion-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Medir la Flecha y Deformación de Vigas con Láser",
+  "metaDescription": "Procedimiento técnico para arquitectos e ingenieros en inspecciones de forjados de madera y acero mediante barrido de cotas láser.",
+  "primaryKeyword": "como medir flecha de una viga con medidor laser",
+  "secondaryKeywords": [
+    "como medir flecha de una viga con medidor laser guia",
+    "como medir flecha de una viga con medidor laser trucos obra",
+    "como medir flecha de una viga con medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir flecha de una viga con medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO X3",
+    "Bosch GLM 50-27 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Medición Estructural de Obra",
+    "range": "0,05 a 50–150 m",
+    "precision": "±1,0 a ±1,5 mm",
+    "beamType": "Láser Rojo / Verde con inclinómetro",
+    "powerSource": "Li-Ion / 2× AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la flecha de una viga con medidor láser, sitúa el distanciómetro en un punto de referencia nivelado (idealmente sobre un trípode o apoyado en el plano horizontal de un nivel láser) y toma la cota vertical hasta la cara inferior de la viga en ambos apoyos (L₀ y L₁) y en el centro del vano (L/2). La flecha aparente es la diferencia entre la media aritmética de los extremos y la lectura central, que luego debes comparar con la luz libre (L/300, L/400 o L/500).",
+  "products": [
+    {
+      "name": "Leica DISTO X3",
+      "badge": "Precisión Estructural IP65",
+      "bestFor": "Arquitectos técnicos e ingenieros en peritajes de rehabilitación y estructuras",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser Rojo 635 nm + Inclinómetro 360°",
+      "powerSpec": "2× AA",
+      "priceRange": "280–330 €/$",
+      "keySpecs": [
+        "Precisión ±1,0 mm ISO 16331-1",
+        "IP65 y resistente a caídas de 2 m",
+        "Compatible con adaptador P2P DST 360"
+      ],
+      "pros": [
+        "Error mínimo de ±1,0 mm vital cuando se miden flechas de pocos milímetros",
+        "Inclinómetro 360° integrado que avisa si el disparo no es totalmente vertical"
+      ],
+      "cons": [
+        "El módulo P2P para medir puntos 3D desde una sola estación se vende aparte",
+        "Haz rojo menos visible bajo luz fuerte en naves abiertas"
+      ],
+      "analysis": "En inspecciones de forjados antiguos, una variación de ±2 mm en el medidor puede falsear el diagnóstico entre una viga sana y una sobrecargada. El Leica DISTO X3 aporta una precisión certificada de ±1,0 mm y un sensor de inclinación de 360° que garantiza la verticalidad exacta del disparo hacia el intradós de la viga.",
+      "queryES": "Leica DISTO X3 medidor laser",
+      "queryUS": "Leica DISTO X3 Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLM 50-27 CG",
+      "badge": "Mejor Visibilidad Verde en Naves",
+      "bestFor": "Inspecciones de vigas metálicas o de madera oscuras en entornos luminosos",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Verde 515 nm + Inclinómetro 360°",
+      "powerSpec": "2× AA o batería Li-Ion BA 3.7V",
+      "priceRange": "150–180 €/$",
+      "keySpecs": [
+        "Diodo verde muy visible sobre madera oscura",
+        "IP65 con carcasa reforzada",
+        "Bluetooth MeasureOn"
+      ],
+      "pros": [
+        "El punto verde destaca con claridad sobre vigas de madera vieja o acero pintado de negro",
+        "Inclinómetro digital para asegurar disparos a 90,0° respecto a la horizontal"
+      ],
+      "cons": [
+        "Precisión nominal de ±1,5 mm ligeramente menos fina que el DISTO X3",
+        "Sin adaptador P2P para triangulación directa en el espacio"
+      ],
+      "analysis": "Cuando inspeccionas cubiertas de madera carbonizada o cerchas metálicas oscuras, localizar un punto rojo en altura resulta lento. El Bosch GLM 50-27 CG resuelve esa limitación con su diodo verde de alta visibilidad, su sensor de inclinación para clavar la vertical y conectividad Bluetooth para registrar la serie de cotas en planta.",
+      "queryES": "Bosch GLM 50-27 CG",
+      "queryUS": "Bosch GLM165-27CG Green Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-flecha-total-y-desnivel",
+      "heading": "Qué estás midiendo realmente: flecha geométrica frente a asiento de apoyo",
+      "level": 2,
+      "paragraphs": [
+        "En rehabilitación de edificios antiguos, un error habitual consiste en medir directamente desde el suelo hasta el centro de la viga y asumir que la diferencia respecto a un muro cercano es la deformación de la viga. En inmuebles históricos, los suelos raramente están nivelados; si tomas el pavimento como plano de referencia sin comprobarlo, sumarás el desnivel del solado a la supuesta flecha estructural.",
+        "Además, los extremos de una viga pueden haber sufrido un asiento diferencial o un desplome de muro de carga. Por eso el método correcto siempre relaciona la cota del centro de la viga (o de sus puntos de cuarto y tercio de vano) con la línea recta teórica que une sus dos apoyos reales, usando un plano de referencia estrictamente horizontal."
+      ],
+      "bullets": [
+        "Flecha aparente (f): distancia vertical entre la recta que une los apoyos y la fibra inferior deformada.",
+        "Contraflecha previa: en vigas de madera labrada a mano o acero laminado, conviene comprobar si existe curvatura original.",
+        "Fisuración asociada: acompaña siempre la lectura láser con inspección de grietas en el centro del vano (flexión) o cerca de los apoyos (cortante)."
+      ]
+    },
+    {
+      "id": "procedimiento-paso-a-paso-en-obra",
+      "heading": "Procedimiento paso a paso para medir la flecha con distanciómetro láser",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener lecturas repetibles con margen de error inferior a 2 mm, lo ideal es combinar el distanciómetro láser con un nivel láser horizontal autonivelante (o utilizar un trípode con cabezal nivelado y sensor de inclinación en el propio medidor). Si no dispones de nivel láser auxiliar, puedes apoyar el distanciómetro sobre un trípode bien nivelado y desplazarlo en paralelo o medir sobre una regla perfectamente horizontal.",
+        "Sigue esta secuencia ordenada debajo de cada vigueta o jácena a estudiar:"
+      ],
+      "bullets": [
+        "Paso 1 (Luz libre L): Mide la distancia horizontal exacta entre las caras internas de ambos apoyos o muros de carga.",
+        "Paso 2 (Plano horizontal): Proyecta un plano láser horizontal a media altura o nivela el trípode de referencia bajo la viga. Si el suelo está irregular, apoya el medidor siempre sobre la misma cota horizontal marcada en las paredes o en una mira.",
+        "Paso 3 (Lectura en apoyos h₁ y h₂): Dispara verticalmente (inclinómetro a 90,0°) hacia la cara inferior de la viga justo junto al apoyo izquierdo y junto al apoyo derecho.",
+        "Paso 4 (Barrido en L/4, L/2 y 3L/4): Toma tres lecturas intermedias a lo largo del eje de la viga, prestando especial atención al centro del vano (L/2) donde suele darse la flecha máxima.",
+        "Paso 5 (Cálculo de flecha): Calcula la cota teórica en el centro como (h₁ + h₂) / 2 y réstale la lectura central h_centro. El resultado positivo en milímetros es la flecha geométrica hacia abajo."
+      ],
+      "callout": {
+        "label": "Precaución con la verticalidad",
+        "text": "Un disparo inclinado apenas 3° a una altura de 3,5 metros introduce un error por coseno de casi 5 mm. Activa siempre el inclinómetro digital de tu distanciómetro para verificar que el ángulo marca 90,0° exactos antes de pulsar el botón."
+      }
+    },
+    {
+      "id": "limites-normativos-de-flecha-cte",
+      "heading": "Tabla de referencia rápida: límites habituales de flecha según la luz (L)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez calculada la flecha en milímetros, el técnico debe valorar si resulta admisible respecto a la luz libre (L) de la viga. En edificación (como referencia orientativa del Código Técnico de la Edificación DB-SE), se manejan ratios de L/300 para apariencia de la obra, L/400 cuando hay tabiquería frágil apoyada y L/500 en casos muy sensibles a fisuración.",
+        "Esta tabla te permite contrastar al instante en obra la deformación medida con el límite teórico según la longitud de la viga:"
+      ],
+      "table": {
+        "caption": "Flecha límite orientativa en milímetros según la luz libre de la viga",
+        "headers": ["Luz libre (L)", "Límite L/300 (apariencia)", "Límite L/400 (tabiquería)", "Límite L/500 (estricto)"],
+        "rows": [
+          ["3,00 m", "10,0 mm", "7,5 mm", "6,0 mm"],
+          ["4,00 m", "13,3 mm", "10,0 mm", "8,0 mm"],
+          ["5,00 m", "16,7 mm", "12,5 mm", "10,0 mm"],
+          ["6,00 m", "20,0 mm", "15,0 mm", "12,0 mm"],
+          ["7,00 m", "23,3 mm", "17,5 mm", "14,0 mm"]
+        ]
+      }
+    },
+    {
+      "id": "como-reducir-errores-en-vigas-de-madera-y-acero",
+      "heading": "Cómo evitar lecturas falsas en vigas de madera vieja o acero",
+      "level": 2,
+      "paragraphs": [
+        "Las vigas de madera antigua suelen presentar nudos, fendas de secado o restos de yeso de antiguos falsos techos que alteran localmente la superficie inferior en 3 o 4 milímetros. Antes de disparar el láser, inspecciona visualmente el punto de impacto o apoya una pequeña tablilla plana contra la cara inferior de la viga para promediar la lectura.",
+        "En perfiles metálicos IPE o HEB pintados con esmalte brillante, el haz puede sufrir ligeras dispersiones si incide sobre una arista o un cordón de soldadura. Apunta siempre al centro del ala inferior y realiza dos mediciones consecutivas en cada estación para confirmar que la repetibilidad no supera ±1 mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir la flecha de una viga apoyando el láser directamente en el suelo?",
+      "answer": "Solo si has comprobado previamente con un nivel láser que el suelo está completamente plano y nivelado. En rehabilitaciones, lo habitual es que el pavimento tenga pendientes o asientos de 1 a 3 cm, lo que invalidaría por completo la medición."
+    },
+    {
+      "question": "¿Qué precisión mínima necesita un distanciómetro para inspeccionar vigas?",
+      "answer": "Se recomienda un equipo con precisión certificada ISO 16331-1 de ±1,0 mm o como máximo ±1,5 mm, además de sensor de inclinación integrado para garantizar la verticalidad de cada disparo."
+    },
+    {
+      "question": "¿La medición láser distingue entre flecha instantánea y flecha diferida?",
+      "answer": "No. Un levantamiento puntual mide la deformación geométrica total existente en el momento de la inspección. Para saber si una viga sigue cediendo (flecha activa), es necesario repetir exactamente el mismo barrido de cotas sobre puntos fijos marcados tras un intervalo de semanas o meses."
+    },
+    {
+      "question": "¿Es mejor usar un medidor láser con cámara o un nivel láser rotativo para vigas largas?",
+      "answer": "Para vigas puntuales de hasta 7-8 metros en interiores, un distanciómetro con inclinómetro apoyado en referencia nivelada es muy rápido. En naves industriales con cerchas de 15 a 25 metros, resulta más cómodo combinar un nivel láser rotativo o de líneas 360° con una mira graduada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

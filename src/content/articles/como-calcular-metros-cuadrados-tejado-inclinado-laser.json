@@ -1,0 +1,168 @@
+{
+  "id": 66,
+  "slug": "como-calcular-metros-cuadrados-tejado-inclinado-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Calcular Metros Cuadrados de un Tejado Inclinado con Láser",
+  "metaDescription": "Fórmulas con factor de pendiente y medición indirecta desde el suelo para presupuestar tejas, paneles sándwich o impermeabilización.",
+  "primaryKeyword": "como calcular metros cuadrados de un tejado con laser",
+  "secondaryKeywords": [
+    "como calcular metros cuadrados de un tejado con laser guia",
+    "como calcular metros cuadrados de un tejado con laser trucos obra",
+    "como calcular metros cuadrados de un tejado con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como calcular metros cuadrados de un tejado con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO D5",
+    "Bosch GLM 150-27 C"
+  ],
+  "laserSpecBadge": {
+    "category": "Medición de Cubiertas y Pendientes",
+    "range": "Hasta 150 m en exterior (con visor cámara)",
+    "precision": "±1,0 mm a ±1,5 mm + Inclinómetro 360°",
+    "beamType": "Visor digital con retícula + Sensor de ángulo",
+    "powerSource": "Trípode recomendado 1/4\""
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular los metros cuadrados de un tejado inclinado con medidor láser sin subir a la cubierta, mide primero la superficie proyectada en planta (largo × ancho horizontal del edificio, incluyendo aleros) y multiplícala por el factor de pendiente correspondiente al ángulo o porcentaje de inclinación del faldón. Alternativamente, usa un distanciómetro con cámara e inclinómetro para medir directamente la longitud inclinada desde el suelo por triangulación.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch Professional GLM 150-27 C",
+      "badge": "Óptimo para Cubiertas desde el Suelo",
+      "bestFor": "Instaladores de panel sándwich, teja y energía solar fotovoltaica que miden desde la calle",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser rojo + Cámara digital zoom 3x",
+      "powerSpec": "Batería integrada Li-Ion USB-C",
+      "priceRange": "295–345 € / $320–$370",
+      "keySpecs": ["Inclinómetro 360°", "Visor cámara exterior", "Cálculo de altura y pendiente"],
+      "pros": [
+        "Su visor con zoom 3x permite apuntar al alero y a la cumbrera a pleno sol sin escalera",
+        "El inclinómetro calcula directamente la pendiente y la distancia horizontal proyectada"
+      ],
+      "cons": [
+        "Para mediciones indirectas de cumbreras altas es muy recomendable apoyarlo en trípode"
+      ],
+      "analysis": "El Bosch GLM 150-27 C combina alcance de 150 metros, visor digital de tres aumentos e inclinómetro de 360° para resolver la medición de tejados inclinados desde el suelo con seguridad y sin andamios.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM400C Blaze Outdoor Laser Measure"
+    },
+    {
+      "name": "Leica DISTO D5",
+      "badge": "Precisión Topográfica en Cubiertas",
+      "bestFor": "Arquitectos, peritos y empresas de cubiertas industriales que miden faldones complejos",
+      "rangeSpec": "200 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser rojo + Pointfinder 4x",
+      "powerSpec": "Batería Li-Ion integrada",
+      "priceRange": "520–590 € / $550–$620",
+      "keySpecs": ["Alcance 200 m", "Smart Horizontal Mode", "Seguimiento de inclinación"],
+      "pros": [
+        "Visor Pointfinder 4x de altísima nitidez para localizar limatesas y cumbreras lejanas",
+        "Modo de perfil de cubierta y cálculo directo de áreas inclinadas desde dos disparos"
+      ],
+      "cons": [
+        "Precio elevado pensado para uso técnico diario"
+      ],
+      "analysis": "Con 200 metros de alcance y un visor Pointfinder 4x, el Leica DISTO D5 permite medir la pendiente exacta de un tejado desde la acera opuesta o desde el interior del bajo cubierta en segundos.",
+      "queryES": "Leica DISTO D5 Medidor laser",
+      "queryUS": "Leica DISTO D5 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-medir-en-planta",
+      "heading": "Por qué la superficie en planta siempre infravalora un tejado inclinado",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos al presupuestar tejas, láminas impermeabilizantes o paneles sándwich es tomar la superficie de la vivienda en planta (por ejemplo, 100 m²) y pedir esa misma cantidad de material. En cuanto un faldón tiene pendiente, la hipotenusa real del tejado es sensiblemente más larga que su proyección horizontal.",
+        "En una cubierta habitual con inclinación de 30° (57,7 % de pendiente), la superficie real del tejado es un 15,5 % mayor que la superficie en planta. Además, es obligatorio sumar los vuelos o aleros perimetrales que sobresalen de los muros de fachada."
+      ]
+    },
+    {
+      "id": "metodo-1-superficie-planta-factor-pendiente",
+      "heading": "Método 1: calcular el tejado desde el interior o planta usando el factor de pendiente",
+      "level": 2,
+      "paragraphs": [
+        "Si puedes acceder al desván o bajo cubierta, o conoces las dimensiones exteriores de la planta, este método es el más rápido y fiable porque no requiere apuntar al cielo desde la calle.",
+        "Primero, mide con el láser el largo total del edificio más ambos aleros (L) y el ancho total más ambos aleros (A) para obtener la superficie proyectada en planta (L × A). Segundo, apoya el medidor láser con inclinómetro directamente sobre una viga o cabrio de la cubierta para leer el ángulo en grados (α). Por último, multiplica la superficie en planta por el factor de pendiente (que matemáticamente equivale a 1 / cos α)."
+      ],
+      "table": {
+        "caption": "Tabla rápida de factores de pendiente para multiplicar la superficie en planta",
+        "headers": ["Ángulo (grados)", "Pendiente (%)", "Factor multiplicador", "Incremento real sobre planta"],
+        "rows": [
+          ["15°", "26,8 %", "1,035", "+3,5 % de superficie"],
+          ["20°", "36,4 %", "1,064", "+6,4 % de superficie"],
+          ["25°", "46,6 %", "1,103", "+10,3 % de superficie"],
+          ["30°", "57,7 %", "1,155", "+15,5 % de superficie"],
+          ["35°", "70,0 %", "1,221", "+22,1 % de superficie"],
+          ["40°", "83,9 %", "1,305", "+30,5 % de superficie"],
+          ["45°", "100,0 %", "1,414", "+41,4 % de superficie"]
+        ]
+      }
+    },
+    {
+      "id": "metodo-2-medicion-exterior-sin-subir",
+      "heading": "Método 2: medir la longitud del faldón desde el suelo con visor con cámara",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no hay acceso al bajo cubierta y tampoco quieres subir al tejado por seguridad, necesitas un distanciómetro exterior con cámara digital e inclinómetro de 360°, como el Bosch GLM 150-27 C o el Leica DISTO D5. Un medidor rojo estándar sin cámara es inútil en este escenario porque no verás el punto sobre la teja a pleno día.",
+        "Coloca el equipo sobre un trípode frente a uno de los laterales de la casa (viendo el perfil triangular del tejado) o frente al alero. Dispara primero al borde inferior del alero (punto 1) y luego a la cumbrera superior (punto 2) usando la función de medición indirecta de altura y distancia horizontal. Conociendo la altura entre alero y cumbrera (H) y el semiancho horizontal (B), la longitud inclinada del faldón es √(H² + B²). Multiplica esa longitud por el largo del tejado para obtener los metros cuadrados exactos del faldón."
+      ],
+      "callout": {
+        "label": "Precaución de visibilidad en cumbreras",
+        "text": "Desde la acera cercana a la fachada, el propio alero suele tapar la cumbrera. Aléjate hacia la acera de enfrente (entre 15 y 30 metros) y utiliza el zoom 3x o 4x de la cámara del medidor para tener línea de visión directa tanto al alero como a la línea de cumbrera."
+      }
+    },
+    {
+      "id": "cubiertas-cuatro-aguas-limatesas",
+      "heading": "Cómo proceder en tejados a cuatro aguas o con buhardillas",
+      "level": 2,
+      "paragraphs": [
+        "Un tejado a dos aguas consta de dos rectángulos inclinados idénticos (si la cumbrera está centrada). Sin embargo, en cubiertas a cuatro aguas los faldones tienen forma de trapecio o triángulo, y aparecen limatesas y limahoyas.",
+        "La buena noticia matemática es que el factor de pendiente se aplica exactamente igual sobre la proyección en planta siempre que todos los faldones compartan el mismo ángulo de inclinación. Es decir, si la planta total con aleros mide 120 m² y todos los faldones caen a 25°, la superficie real sumada de los cuatro faldones será 120 × 1,103 = 132,36 m², sin importar que unos paños sean triangulares y otros trapezoidales."
+      ],
+      "bullets": [
+        "Si los faldones tienen pendientes distintas, calcula la proyección en planta de cada faldón por separado y aplica su factor correspondiente.",
+        "Añade un 10 % a 15 % extra de material en cubiertas a cuatro aguas por los cortes en diagonal de las limatesas y limahoyas.",
+        "Descuenta únicamente lucernarios o chimeneas de más de 1 m² si el fabricante de teja o panel no exige solapes adicionales alrededor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un medidor láser normal sin cámara para medir un tejado desde el suelo?",
+      "answer": "En interiores bajo cubierta sí puedes medir las vigas y el ancho del desván sin problema. Sin embargo, desde el exterior a pleno sol es prácticamente imposible ver el punto láser sobre tejas a más de 10 metros sin una cámara digital con retícula."
+    },
+    {
+      "question": "¿Cómo mido la pendiente de mi tejado si no tengo inclinómetro?",
+      "answer": "Coloca un nivel de burbuja horizontal de 1 metro de longitud apoyando un extremo en el faldón o viga del desván, y mide con el láser o un metro la caída vertical hasta la viga en el otro extremo. Si cae 40 cm en 1 metro, la pendiente es del 40 % (equivale a unos 21,8°)."
+    },
+    {
+      "question": "¿Qué porcentaje de desperdicio debo añadir al comprar tejas o panel sándwich?",
+      "answer": "Para un tejado recto a dos aguas añade entre un 5 % y un 8 % por roturas y remates. Para cubiertas a cuatro aguas con limahoyas y chimeneas, sube el margen de seguridad al 12 % o 15 %."
+    },
+    {
+      "question": "¿El ángulo del tejado cambia si mido desde la viga interior o sobre la teja?",
+      "answer": "No. La inclinación del tablero estructural interior es paralela a la pendiente exterior de la cubierta, por lo que apoyar el medidor láser sobre un cabrio en el desván ofrece el mismo ángulo exacto que medir sobre el faldón exterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

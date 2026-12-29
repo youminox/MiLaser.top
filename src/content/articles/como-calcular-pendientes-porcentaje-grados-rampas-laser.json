@@ -1,0 +1,255 @@
+{
+  "id": 90,
+  "slug": "como-calcular-pendientes-porcentaje-grados-rampas-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Calcular Pendientes en Porcentaje (%) y Grados (°) para Rampas",
+  "metaDescription": "Tabla de conversión grados a porcentaje y medición directa con inclinómetro láser para rampas de garaje y normativa de accesibilidad.",
+  "primaryKeyword": "como calcular pendiente rampa en porcentaje con laser",
+  "secondaryKeywords": [
+    "como calcular pendiente rampa en porcentaje con laser guia",
+    "como calcular pendiente rampa en porcentaje con laser trucos obra",
+    "como calcular pendiente rampa en porcentaje con laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como calcular pendiente rampa en porcentaje con laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica DISTO X3",
+    "Makita LD080PI"
+  ],
+  "laserSpecBadge": {
+    "category": "Inclinometría Láser y Rampas",
+    "range": "0,05 – 80 / 150 m",
+    "precision": "±0,2° (sensor 360°)",
+    "beamType": "Láser Rojo 635 nm / Verde 515 nm",
+    "powerSource": "2× AA / Li-Ion 3,7 V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la pendiente de una rampa en porcentaje (%) con un distanciómetro láser, divide el desnivel vertical (altura) entre la distancia horizontal en planta y multiplica por 100. Si tu medidor integra inclinómetro de 360° (como el Leica DISTO X3 o Makita LD080PI), cambia las unidades de grados (°) a porcentaje (%) y apoya la base del equipo sobre una regla de aluminio de al menos 2 metros para obtener la lectura directa sin errores locales del hormigón.",
+  "products": [
+    {
+      "name": "Leica DISTO X3",
+      "badge": "Referencia en Inclinometría",
+      "bestFor": "Arquitectos, jefes de obra y replanteo de rampas con desniveles exactos",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm / ±0,2°",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AA (4.000 mediciones)",
+      "priceRange": "280–330 €/$",
+      "keySpecs": [
+        "Inclinómetro 360°",
+        "IP65 resistente a caídas de 2 m",
+        "Bluetooth Smart + Disto Plan"
+      ],
+      "pros": [
+        "Sensor de inclinación de 360° calibrable en grados y porcentaje directo",
+        "Cálculo automático de distancia horizontal real aunque apuntes inclinado",
+        "Carcasa sellada IP65 ideal para polvo de obra y soleras húmedas"
+      ],
+      "cons": [
+        "No incluye cámara apuntadora para exterior a plena luz del sol",
+        "Precio superior frente a telémetros básicos de bricolaje"
+      ],
+      "analysis": "El Leica DISTO X3 destaca en cálculo de pendientes porque su sensor de inclinación de 360° trabaja en tándem con el distanciómetro óptico. Al medir desde la parte superior de una rampa hasta un objetivo en la base, el equipo descompone al instante la hipotenusa en distancia horizontal real y desnivel vertical en milímetros. Además, permite conmutar la pantalla de grados (°) a porcentaje (%) y milímetros por metro (mm/m), evitando conversiones manuales en obra.",
+      "queryES": "Leica DISTO X3 medidor laser",
+      "queryUS": "Leica DISTO X3 Laser Distance Measure"
+    },
+    {
+      "name": "Makita LD080PI",
+      "badge": "Equilibrio Obra y Taller",
+      "bestFor": "Albañiles, soladores e instaladores de accesibilidad",
+      "rangeSpec": "80 m",
+      "precisionSpec": "±1,5 mm / ±0,2°",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "155–190 €/$",
+      "keySpecs": [
+        "Inclinómetro 360°",
+        "IP54",
+        "Modo Pitágoras y altura indirecta"
+      ],
+      "pros": [
+        "Incluye inclinómetro de 360° fiable a un coste muy contenido",
+        "Punta trasera abatible de 90° para apoyar en cantos de forjado",
+        "Lectura clara de ángulos y pendientes con iluminación de pantalla"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth para exportar croquis al móvil",
+        "Alcance limitado a 80 m en condiciones favorables de interior"
+      ],
+      "analysis": "El Makita LD080PI resuelve el cálculo de pendientes y desniveles sin complicaciones de software. Su inclinómetro integrado permite apoyar el cuerpo del medidor sobre una regla larga para verificar caídas de garajes, vierteaguas o rampas peatonales, mostrando el porcentaje de inclinación en tiempo real. También calcula distancias horizontales corregidas cuando existen obstáculos intermedios que impiden medir a ras de suelo.",
+      "queryES": "Makita LD080PI medidor laser",
+      "queryUS": "Makita LD080PI Laser Distance Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-porcentaje-vs-grados",
+      "heading": "Diferencia matemática entre pendiente en porcentaje (%) y en grados (°)",
+      "level": 2,
+      "paragraphs": [
+        "Confundir grados con porcentaje es uno de los errores más costosos al hormigonar una rampa de garaje o ejecutar un acceso adaptado. Mientras que los grados (°) miden el ángulo de apertura respecto a la horizontal (donde 45° equivalen a una diagonal perfecta), el porcentaje (%) expresa cuántos centímetros sube o baja la rampa por cada 100 centímetros de recorrido horizontal en planta.",
+        "La fórmula exacta para pasar de medidas lineales a porcentaje es: Pendiente (%) = (Altura vertical / Distancia horizontal) × 100. Si deseas convertir grados a porcentaje sin calculadora científica, debes aplicar la tangente del ángulo multiplicada por 100: Pendiente (%) = tan(α) × 100. Así, una pendiente de 45° no es un 50 %, sino un 100 %, porque por cada metro horizontal asciende exactamente un metro vertical."
+      ],
+      "bullets": [
+        "Porcentaje (%): relación entre desnivel vertical y proyección horizontal multiplicada por 100.",
+        "Grados (°): ángulo geométrico medido entre la superficie inclinada y el plano horizontal.",
+        "Milímetros por metro (mm/m): muy habitual en fontanería y desagües; un 2 % equivale a 20 mm/m.",
+        "Relación rápida en pendientes bajas: entre 1 % y 12 %, dividir el porcentaje entre 1,75 da una aproximación muy cercana a los grados."
+      ],
+      "callout": {
+        "label": "Dato normativo clave",
+        "text": "En España (CTE DB-SUA) y en la mayoría de normativas de accesibilidad de Latinoamérica, las rampas peatonales accesibles de hasta 3 metros se limitan al 10 %, entre 3 y 6 metros al 8 %, y más largas al 6 %. Las rampas de garaje suelen admitir hasta un 16 % en tramos rectos y un 12 % en curvas."
+      }
+    },
+    {
+      "id": "tabla-conversion-grados-porcentaje",
+      "heading": "Tabla de conversión rápida: grados (°), porcentaje (%) y caída en cm/m",
+      "level": 2,
+      "paragraphs": [
+        "Tener a mano las equivalencias habituales ahorra cálculos repetitivos cuando el proyecto viene acotado en grados pero la cuadrilla trabaja con reglas de caída en centímetros por metro. La siguiente tabla recoge los valores más frecuentes en edificación, saneamiento y obra civil."
+      ],
+      "table": {
+        "caption": "Equivalencia exacta entre porcentaje de pendiente, ángulo en grados y desnivel por metro",
+        "headers": [
+          "Pendiente (%)",
+          "Ángulo (°)",
+          "Desnivel (cm por cada metro)",
+          "Aplicación habitual en obra"
+        ],
+        "rows": [
+          [
+            "1,0 %",
+            "0,57°",
+            "1,0 cm/m",
+            "Terrazas transitables y cubiertas planas"
+          ],
+          [
+            "2,0 %",
+            "1,15°",
+            "2,0 cm/m",
+            "Colectores de saneamiento, platos de ducha y patios"
+          ],
+          [
+            "6,0 %",
+            "3,43°",
+            "6,0 cm/m",
+            "Rampas accesibles de gran longitud (> 6 m)"
+          ],
+          [
+            "8,0 %",
+            "4,57°",
+            "8,0 cm/m",
+            "Rampas peatonales accesibles (3 a 6 m)"
+          ],
+          [
+            "10,0 %",
+            "5,71°",
+            "10,0 cm/m",
+            "Rampas cortas (< 3 m) y accesos de carga ligera"
+          ],
+          [
+            "12,0 %",
+            "6,84°",
+            "12,0 cm/m",
+            "Rampas de garaje en tramo curvo o transición"
+          ],
+          [
+            "16,0 %",
+            "9,09°",
+            "16,0 cm/m",
+            "Pendiente máxima habitual en rampa de garaje recta"
+          ],
+          [
+            "20,0 %",
+            "11,31°",
+            "20,0 cm/m",
+            "Rampas de vehículos todoterreno o maquinaria agrícola"
+          ],
+          [
+            "45,0 %",
+            "24,23°",
+            "45,0 cm/m",
+            "Taludes de excavación y cubiertas inclinadas"
+          ],
+          [
+            "100,0 %",
+            "45,00°",
+            "100,0 cm/m",
+            "Cubiertas de alta pendiente en zonas de nieve"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medir-pendiente-directa-inclinometro",
+      "heading": "Método 1: Medición directa con inclinómetro láser sobre regla de obra",
+      "level": 2,
+      "paragraphs": [
+        "Si la rampa ya está ejecutada o estás comprobando los listones maestros del encofrado, la forma más rápida de medir es usar el inclinómetro digital del distanciómetro láser. Nunca apoyes el medidor directamente sobre el hormigón fratasado o sobre baldosas con relieve: su base mide apenas 10 cm, por lo que cualquier grano de árido o ceja alterará la lectura en más de 0,5°.",
+        "Para obtener una lectura representativa, coloca una regla de aluminio rectificada de 2 metros (o un nivel de burbuja largo) siguiendo la línea de máxima pendiente de la rampa. Sitúa el medidor láser encima de la regla, selecciona el modo de inclinación en porcentaje (%) y realiza tres lecturas: arranque superior, tramo central y desembarco inferior."
+      ],
+      "bullets": [
+        "Comprueba antes la calibración del cero del inclinómetro apoyándolo sobre una superficie nivelada y girándolo 180°.",
+        "Asegúrate de que el medidor esté alineado con el eje longitudinal de la regla para evitar errores de alabeo.",
+        "En rampas con transición (acuerdo vertical superior e inferior), mide por separado la zona de transición y el tramo recto principal."
+      ]
+    },
+    {
+      "id": "medir-distancia-inclinada-pitagoras",
+      "heading": "Método 2: Cálculo de pendiente y desnivel a distancia (sin caminar la rampa)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesitas replantear una rampa antes de hormigonar, o medir un talud inaccesible, el inclinómetro combinado con el rayo láser resuelve el triángulo rectángulo en un solo disparo. Coloca el medidor sobre un trípode o una referencia estable en la cota superior y apunta a una diana situada a la misma altura del eje del trípode en el punto inferior.",
+        "Al pulsar medir, el distanciómetro registra la distancia inclinada (hipotenusa) y el ángulo α respecto a la horizontal. Con esos dos datos, equipos como el Leica DISTO X3 calculan internamente la distancia horizontal proyectada (D × cos α) y el desnivel vertical exacto (D × sin α). Dividiendo ese desnivel entre la distancia horizontal y multiplicando por 100 obtienes la pendiente real total entre ambos extremos."
+      ],
+      "callout": {
+        "label": "Truco de precisión en obra",
+        "text": "Mide siempre hasta un objetivo colocado a la misma altura exacta a la que se encuentra el medidor láser respecto al suelo (por ejemplo, apoyando el láser sobre un taco de 10 cm y apuntando a la marca de 10 cm de un flexómetro en el extremo opuesto). Si disparas directo al suelo, sumarás la altura del propio aparato al desnivel."
+      }
+    },
+    {
+      "id": "errores-frecuentes-rampas-garaje",
+      "heading": "Errores críticos al replantear rampas de garaje y exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más habituales en rampas de garaje es olvidar las zonas de acuerdo (transición). Si un tramo recto tiene un 16 % de pendiente y enlaza de golpe con el forjado plano (0 %), los bajos del vehículo tocarán en la arista superior o el paragolpes delantero rozará al llegar abajo. Por ello, los primeros y últimos 2 metros deben suavizarse al 6–8 %.",
+        "Otro error frecuente es confundir la longitud real de la rampa (hipotenusa) con la longitud en planta del plano arquitectónico. En una rampa de 10 metros horizontales al 16 %, la longitud inclinada de pavimento es de 10,127 metros: 12,7 cm más larga. Aunque en tramos cortos parezca despreciable, en rampas de varias plantas o al modular piezas cerámicas rectificadas genera descuadres al final del tramo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo se pasa de grados a porcentaje de pendiente rápidamente?",
+      "answer": "Multiplica la tangente del ángulo en grados por 100: Pendiente (%) = tan(grados) × 100. Por ejemplo, un ángulo de 5° equivale a tan(5°) × 100 = 8,75 %. Si tu medidor láser tiene inclinómetro, suele incluir un botón de unidades para cambiar de grados a porcentaje al instante."
+    },
+    {
+      "question": "¿Qué porcentaje de pendiente es recomendable para una rampa de garaje?",
+      "answer": "Lo ideal para comodidad de cualquier turismo sin rozar los bajos es mantenerse entre el 12 % y el 15 % en tramos rectos, con acuerdos suaves del 6 % al 8 % en los dos primeros metros de entrada y salida. El límite normativo habitual en tramos rectos es del 16 %."
+    },
+    {
+      "question": "¿Puedo calcular la pendiente de una rampa con un medidor láser sin inclinómetro?",
+      "answer": "Sí, aunque requiere dos mediciones. Mide primero la longitud horizontal aproximada (L) y luego el desnivel vertical (H) entre el punto alto y el bajo usando un nivel láser o una referencia horizontal. Divide H entre L y multiplica por 100 para obtener el porcentaje."
+    },
+    {
+      "question": "¿Por qué cambia la lectura del inclinómetro si lo apoyo directo en el suelo?",
+      "answer": "Porque la base de un medidor láser mide entre 10 y 12 cm. Cualquier irregularidad, chino del hormigón o junta de baldosa altera la inclinación local en varios grados. Apoyarlo sobre una regla de aluminio de 2 metros promedia la superficie y da la pendiente real del tramo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

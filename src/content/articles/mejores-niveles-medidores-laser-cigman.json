@@ -1,0 +1,214 @@
+{
+  "id": 311,
+  "slug": "mejores-niveles-medidores-laser-cigman",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Mejores Niveles y Medidores Láser Cigman: Análisis de Gama",
+  "metaDescription": "Comparativa de la marca Cigman en Amazon: niveles 3×360° CM-701 y CM-801, modelo compacto CM-720SE y medidor bilateral verde CD-60G.",
+  "primaryKeyword": "niveles y medidores laser cigman",
+  "secondaryKeywords": [
+    "niveles y medidores laser cigman amazon",
+    "niveles y medidores laser cigman precio",
+    "niveles y medidores laser cigman comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en niveles y medidores laser cigman con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Cigman CM-701",
+    "Cigman CM-801",
+    "Cigman CD-60G",
+    "Cigman CM-720SE"
+  ],
+  "laserSpecBadge": {
+    "category": "Catálogo Cigman (Niveles + Medidores)",
+    "range": "30 m (niveles) / 120 m total (CD-60G)",
+    "precision": "±3 mm a 10 m / ±2 mm (CD-60G)",
+    "beamType": "Láser Verde 505–520 nm",
+    "powerSource": "Batería Li-Ion USB-C / Pilas AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de la marca Cigman, el CM-701 (3×360° verde USB-C con mando a distancia) es el superventas indiscutible para reformas y bricolaje avanzado por debajo de 120 €. El CM-801 mejora la batería extraíble de alta capacidad (5200 mAh) y la base magnética fina, el CM-720SE ofrece un formato compacto de cruz + 1×360° más económico, y el CD-60G destaca como medidor láser bilateral de doble haz verde hasta 120 metros.",
+  "comparisonTable": {
+    "caption": "Comparativa de niveles y medidores láser Cigman más populares en Amazon",
+    "headers": ["Modelo Cigman", "Tipo / Cobertura", "Alcance", "Precisión", "Alimentación y extras"],
+    "rows": [
+      ["Cigman CM-701", "Nivel 3×360° (12 líneas verdes)", "30 m (50 m rec.)", "±0,3 mm/m (±3 mm/10 m)", "Batería interna 4000 mAh USB-C + mando + soporte"],
+      ["Cigman CM-801", "Nivel 3×360° (12 líneas verdes)", "30 m (50 m rec.)", "±0,3 mm/m", "Batería extraíble 5200 mAh USB-C + mando + IP54"],
+      ["Cigman CM-720SE", "Nivel 1×360° H + 1×120° V (o cruz)", "30 m", "±0,3 mm/m", "Batería USB-C 2000 mAh · Muy compacto"],
+      ["Cigman CD-60G", "Medidor láser bilateral (doble haz)", "120 m total (60+60 m)", "±2 mm", "Li-Ion 850 mAh USB-C · Haz verde bilateral"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cigman CM-701",
+      "badge": "Superventas Calidad-Precio",
+      "bestFor": "Reformas integrales domésticas, pladur ocasional y alicatado",
+      "rangeSpec": "30 m (50 m rec.)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Verde 520 nm",
+      "powerSpec": "Li-Ion 4000 mAh USB-C",
+      "priceRange": "95–130 €/$",
+      "keySpecs": ["12 líneas 3×360°", "Mando a distancia", "4 niveles de brillo", "Carga USB-C"],
+      "pros": [
+        "Precio muy agresivo para incluir 3 planos de 360°, soporte magnético, plataforma elevadora y mando",
+        "Cuatro niveles de regulación de brillo para ahorrar batería en estancias pequeñas",
+        "Carga directa por puerto USB-C estándar sin cargadores propietarios"
+      ],
+      "cons": [
+        "La batería de 4000 mAh va integrada dentro del chasis (no es intercambiable en segundos)",
+        "Carcasa plástica menos gruesa que la de marcas profesionales como DeWalt o Bosch"
+      ],
+      "analysis": "El Cigman CM-701 es uno de los niveles 3×360° con más valoraciones positivas en Amazon España y USA por una razón sencilla: ofrece cobertura completa de suelo, techo y paredes con una nitidez de haz verde más que digna por alrededor de 100 euros. Su mando a distancia incluido resulta muy práctico cuando colocas el láser en una pértiga cerca del techo y quieres apagar el plano vertical sin bajar de la escalera. También incorpora modo pulso compatible con receptor externo y regulación de brillo en 4 pasos. Su principal limitación frente al CM-801 es la batería fija interna, aunque puede funcionar enchufado a un powerbank USB-C.",
+      "queryES": "Cigman CM-701 nivel laser",
+      "queryUS": "CIGMAN CM-701 3x360 Green Laser Level"
+    },
+    {
+      "name": "Cigman CM-801",
+      "badge": "Mejor Batería Extraíble",
+      "bestFor": "Jornadas largas de obra donde necesitas cambiar batería o ajustar fino",
+      "rangeSpec": "30 m (50 m rec.)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3×360° Verde",
+      "powerSpec": "Li-Ion extraíble 5200 mAh",
+      "priceRange": "125–160 €/$",
+      "keySpecs": ["Batería extraíble 5200 mAh", "3×360°", "Mando RF", "Soporte magnético L"],
+      "pros": [
+        "Batería extraíble de 5200 mAh (hasta 12 h reales de uso) que se carga fuera o dentro del láser",
+        "Construcción algo más robusta y soporte magnético mejorado frente al CM-701",
+        "Incluye modo pulso para trabajar con receptor hasta 50 metros"
+      ],
+      "cons": [
+        "Cuesta unos 30–35 € más que el CM-701 ofreciendo el mismo bloque óptico 3×360°"
+      ],
+      "analysis": "El Cigman CM-801 corrige el único punto débil del CM-701 para uso intensivo: sustituye la batería interna por un paquete extraíble de 5200 mAh con puerto USB-C directo en la propia batería. Esto permite tener una batería de repuesto cargándose en la furgoneta mientras trabajas, además de estirar la autonomía base por encima de las 10–12 horas según los planos encendidos. En precisión y visibilidad mantiene el mismo rendimiento de ±0,3 mm/m en haz verde.",
+      "queryES": "Cigman CM-801 nivel laser",
+      "queryUS": "CIGMAN CM-801 3x360 Green Laser Level"
+    },
+    {
+      "name": "Cigman CM-720SE",
+      "badge": "Compacto 1×360°",
+      "bestFor": "Instalación de cocinas, cuadros, estanterías y baños pequeños",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "1×360° H + Cruz V Verde",
+      "powerSpec": "Li-Ion 2000 mAh USB-C",
+      "priceRange": "65–85 €/$",
+      "keySpecs": ["Plano horizontal 360°", "Tamaño bolsillo", "USB-C", "IP54"],
+      "pros": [
+        "Proyecta una línea horizontal continua en las 4 paredes a la vez por menos de 80 €",
+        "Muy ligero para sujetarlo con soportes magnéticos ligeros o trípodes de fotografía"
+      ],
+      "cons": [
+        "La línea vertical es frontal (no de 360°) y la batería de 2000 mAh dura unas 5 horas"
+      ],
+      "analysis": "El CM-720SE es la opción lógica para quienes no necesitan 12 líneas 3D pero se quedan cortos con un nivel de cruz tradicional. Al ofrecer un plano horizontal de 360° completo, puedes marcar toda la línea de muebles altos de cocina, enchufes o rodapiés de una habitación sin mover el trípode, manteniendo un tamaño minúsculo. Su carcasa ligera de menos de 400 gramos permite colgarlo con el soporte magnético incluido directamente sobre perfiles de pladur o marcos metálicos sin que cabecee, y su batería de 2000 mAh recargable por USB-C cubre sin problema una tarde completa de montaje.",
+      "queryES": "Cigman CM-720SE nivel laser",
+      "queryUS": "CIGMAN CM-720SE 360 Green Laser Level"
+    },
+    {
+      "name": "Cigman CD-60G",
+      "badge": "Mejor Medidor Bilateral",
+      "bestFor": "Medir pasillos, naves, falsos techos y huecos desde el centro",
+      "rangeSpec": "120 m (60+60 m)",
+      "precisionSpec": "±2 mm",
+      "beamSpec": "Doble Haz Verde Bilateral",
+      "powerSpec": "Li-Ion 850 mAh USB-C",
+      "priceRange": "55–75 €/$",
+      "keySpecs": ["Doble haz simultáneo 120 m", "Láser verde", "Nivel burbuja electrónico", "USB-C"],
+      "pros": [
+        "Mide izquierda y derecha (o suelo y techo) a la vez sin tener que apoyarte en la pared",
+        "Haz verde mucho más fácil de localizar en naves que los bilaterales rojos"
+      ],
+      "cons": [
+        "Algo más largo que un medidor unidireccional de bolsillo",
+        "Sin conectividad Bluetooth hacia apps de planos"
+      ],
+      "analysis": "El Cigman CD-60G es uno de los medidores bilaterales más populares de Amazon gracias a que combina doble emisión opuesta (hasta 60 metros por cada lado, 120 metros totales) con diodos láser verdes. Incorpora inclinómetro electrónico en pantalla para asegurarte de que sostienes el medidor perfectamente horizontal o vertical al disparar entre dos paredes opuestas, evitando errores por ángulo.",
+      "queryES": "Cigman CD-60G medidor laser bilateral",
+      "queryUS": "CIGMAN CD-60G Bilateral Green Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-se-situa-cigman-frente-a-huepar-y-bosch",
+      "heading": "Dónde se sitúa Cigman frente a Huepar, Bosch y DeWalt",
+      "level": 2,
+      "paragraphs": [
+        "Cigman compite en el segmento de acceso y gama media de Amazon con una estrategia muy directa: incluir kits completísimos (mando a distancia, soporte magnético, plataforma elevadora, funda y cable USB-C) a un precio entre un 15 % y un 25 % inferior al de modelos equivalentes de Huepar, y hasta tres veces más barato que Bosch o DeWalt.",
+        "En precisión óptica de interior (±0,3 mm/m), un Cigman CM-701 o CM-801 cumple sin problemas para tabiquería seca, alicatado y carpintería. Donde se nota la diferencia de precio frente a una marca profesional tradicional es en el grosor de la goma exterior, el sellado frente a caídas de más de 1 metro y la disponibilidad de servicio técnico físico en tu ciudad."
+      ],
+      "bullets": [
+        "Para uso doméstico intensivo, reformas propias y autónomos que cuidan su herramienta: Cigman ofrece un retorno de inversión altísimo.",
+        "Para cuadrillas de obra grande donde las herramientas reciben golpes diarios: Bosch, DeWalt o Leica siguen teniendo ventaja en robustez estructural."
+      ]
+    },
+    {
+      "id": "diferencias-clave-cm-701-vs-cm-801",
+      "heading": "Cigman CM-701 vs CM-801: cuál compensa comprar",
+      "level": 2,
+      "paragraphs": [
+        "La duda más repetida dentro de la marca está entre el CM-701 y el CM-801. Ambos proyectan exactamente las mismas 12 líneas verdes (3×360°), comparten el mismo alcance de 30 metros (50 m con receptor) y la misma precisión de ±0,3 mm/m.",
+        "La diferencia real está en la gestión energética y el soporte: el CM-701 lleva una batería integrada de 4000 mAh, mientras que el CM-801 monta una batería extraíble de 5200 mAh. Si vas a usar el láser de forma puntual los fines de semana o en reformas cortas, el CM-701 es más que suficiente. Si trabajas 8 horas seguidas en obra y no quieres depender de un cable enchufado cuando baja la batería, paga la diferencia por el CM-801."
+      ],
+      "callout": {
+        "label": "Modo pulso en Cigman",
+        "text": "Tanto el CM-701 como el CM-801 tienen modo pulso para exteriores, pero recuerda que necesitarás un receptor compatible de 10 kHz (como el propio receptor Cigman) que suele venderse por separado."
+      }
+    },
+    {
+      "id": "compatibilidad-tripodes-y-autonomia-cigman",
+      "heading": "Compatibilidad de trípodes (1/4\" y 5/8\") y autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "Todos los niveles láser Cigman de esta comparativa montan rosca estándar de 1/4\"-20 en la base del cuerpo y suelen incluir un adaptador o base magnética con doble rosca 1/4\" y 5/8\" para trípodes pesados de obra. Conviene comprobar en el listado de Amazon si el pack elegido incluye este soporte en L o solo la funda.",
+        "En autonomía real, encender las tres torres de 360° al máximo brillo reduce la duración de la batería aproximadamente a la mitad respecto a trabajar con un solo plano activo. Usar el nivel de brillo 2 o 3 en interiores normales alarga la jornada sin perder nitidez en la pared."
+      ]
+    },
+    {
+      "id": "por-que-destaca-el-medidor-bilateral-cd-60g",
+      "heading": "El punto fuerte en medición: el bilateral Cigman CD-60G",
+      "level": 2,
+      "paragraphs": [
+        "Además de sus niveles, Cigman ha ganado mucho terreno con el distanciómetro bilateral CD-60G. Al disparar simultáneamente en dos direcciones opuestas con haz verde, te permite plantarte en mitad de un pasillo lleno de cajas o muebles y medir de pared a pared sin tener que despejar los rodapiés.",
+        "También puedes alternar entre medición bilateral (120 m máx.) y medición unidireccional tradicional (60 m máx.) con un botón, lo que lo convierte en una herramienta dos en uno muy versátil para presupuestos y mediciones de naves."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en la ficha de Cigman antes de hacer clic en comprar",
+    "paragraphs": [
+      "Comprueba en las opciones del producto si el paquete incluye el trípode de aluminio o solo el soporte magnético y la plataforma elevadora. Muchos trípodes incluidos en packs económicos miden solo 100–120 cm; si vas a pasar cotas de techos o ventanas a 1,50 m, puede interesarte comprar el láser solo y acompañarlo de un trípode de 1,50 m o una pértiga telescópica.",
+      "Guarda siempre el nivel con el interruptor lateral en posición de bloqueo (OFF) antes de meterlo en el maletín para proteger el péndulo de vibraciones en el maletero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es preciso el nivel láser Cigman CM-701 para alicatar y montar pladur?",
+      "answer": "Sí. Su tolerancia declarada es de ±0,3 mm/m (±3 mm a 10 metros), que es el mismo estándar que ofrecen muchos niveles de cruz y 360° de marcas profesionales para obra interior."
+    },
+    {
+      "question": "¿Se puede usar el Cigman CM-701 mientras se está cargando?",
+      "answer": "Sí, admite carga directa por puerto USB-C incluso conectado a un powerbank o a la red eléctrica mientras proyecta las líneas, lo que evita parones si te quedas sin batería a mitad de jornada."
+    },
+    {
+      "question": "¿El medidor Cigman CD-60G sirve también para medir en un solo sentido?",
+      "answer": "Sí. Mediante su botón de modo puedes cambiar en un segundo entre medición bilateral (ambos haces a la vez) y medición unidireccional clásica desde la base o el lateral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

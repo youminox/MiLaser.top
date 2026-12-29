@@ -1,0 +1,222 @@
+{
+  "id": 195,
+  "slug": "dewalt-dcle34031d1-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "DeWalt DCLE34031D1: Análisis Nivel 3×360° Batería 18V/20V",
+  "metaDescription": "Análisis del DeWalt DCLE34031D1 compatible con baterías 18V XR / 20V MAX, alcance de 40 m (100 m con detector) y carcasa blindada de obra.",
+  "primaryKeyword": "dewalt dcle34031d1 analisis",
+  "secondaryKeywords": [
+    "dewalt dcle34031d1 analisis amazon",
+    "dewalt dcle34031d1 analisis precio",
+    "dewalt dcle34031d1 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dewalt dcle34031d1 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DeWalt DCLE34031D1",
+    "DeWalt DCE089D1G",
+    "Bosch GLL 18V-120-33 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser 3×360° Pro",
+    "range": "40 m (100 m con detector)",
+    "precision": "±3 mm / 10 m",
+    "beamType": "Láser Verde 3×360°",
+    "powerSource": "Batería 18V XR / 20V MAX"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DCLE34031D1 es el nivel láser 3×360° de nueva generación diseñado para integrarse directamente en la plataforma de baterías 18V XR (Europa) / 20V MAX (América) sin adaptadores. Ofrece un alcance de 40 metros en interior (100 m con receptor DW0892G), precisión de ±3 mm a 10 metros, ajuste fino de pivote en la base magnética y una carcasa blindada IP54 pensada para instaladores de pladur, tabiquería seca y carpintería pesada.",
+  "comparisonTable": {
+    "caption": "Comparativa del DeWalt DCLE34031D1 frente a rivales de 12V y 18V",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Batería",
+      "Protección / Extra"
+    ],
+    "rows": [
+      [
+        "DeWalt DCLE34031D1",
+        "40 m (100 m c/ detector)",
+        "±3 mm / 10 m",
+        "18V XR / 20V MAX (2.0 Ah incl.)",
+        "IP54 / Ajuste fino pivote"
+      ],
+      [
+        "DeWalt DCE089D1G",
+        "30 m (50 m c/ detector)",
+        "±3 mm / 10 m",
+        "12V XR Li-Ion",
+        "IP65 / Sin ajuste fino rotativo"
+      ],
+      [
+        "Bosch GLL 18V-120-33 CG",
+        "35 m (120 m c/ detector)",
+        "±0,3 mm / m",
+        "18V AMPShare / AA (adaptador)",
+        "IP65 / Bluetooth + CAL Guard"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCLE34031D1",
+      "badge": "Modelo Analizado",
+      "bestFor": "Profesionales de pladur, estructura metálica y obra que ya usan herramientas DeWalt 18V/20V",
+      "rangeSpec": "40 m (100 m con detector)",
+      "precisionSpec": "±3 mm / 10 m",
+      "beamSpec": "Láser Verde 3×360° (1 H + 2 V)",
+      "powerSpec": "Batería 18V XR / 20V MAX 2.0 Ah",
+      "priceRange": "460–540 €/$",
+      "keySpecs": [
+        "Compatibilidad nativa 18V XR / 20V MAX",
+        "Dial de ajuste fino giratorio en soporte",
+        "Modo pulso continuo para detector",
+        "Roscas 1/4\" y 5/8\" + imanes potentes"
+      ],
+      "pros": [
+        "Aprovechas las mismas baterías de tu taladro y amoladora DeWalt 18V/20V",
+        "Alcance mejorado de 40 metros en interior sin receptor frente a los 30 m del DCE089",
+        "Dial de microajuste lateral muy cómodo para cuadrar líneas verticales a larga distancia"
+      ],
+      "cons": [
+        "Certificación IP54 frente al IP65 del modelo anterior DCE089D1G",
+        "Voluminoso si montas baterías de gran capacidad (5.0 Ah)"
+      ],
+      "analysis": "El DeWalt DCLE34031D1 responde a una petición histórica de los usuarios de la marca amarilla: poder alimentar su nivel láser 3×360° con las mismas baterías 18V XR / 20V MAX que ya llevan en la furgoneta para el atornillador de pladur o la sierra circular, evitando cargar con un cargador específico de 12V. Además de esa ventaja logística, DeWalt ha mejorado el alcance visible hasta 40 metros (100 metros con el receptor verde DW0892G) y ha añadido un dial de ajuste fino en el soporte magnético integrado que permite girar los planos verticales milímetro a milímetro sobre un punto de plomada sin mover los imanes de la perfilería. El kit D1 incluye una batería de 2.0 Ah compacta, cargador, tarjeta de puntería y maletín TSTAK apilable.",
+      "queryES": "DeWalt DCLE34031D1 nivel laser 18V",
+      "queryUS": "DeWalt DCLE34031D1 20V MAX 3x360 laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Alternativa 12V IP65",
+      "bestFor": "Quienes prefieren un cuerpo algo más ligero con sellado IP65 contra lluvia intensa",
+      "rangeSpec": "30 m (50 m con detector)",
+      "precisionSpec": "±3 mm / 10 m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería 12V XR 2.0 Ah",
+      "priceRange": "360–430 €/$",
+      "keySpecs": [
+        "Sellado IP65 contra agua y polvo",
+        "Base magnética pivotante",
+        "Carcasa sobremoldeada gruesa"
+      ],
+      "pros": [
+        "Precio habitualmente 80–100 € más económico que el DCLE34031D1",
+        "Mayor resistencia a salpicaduras y polvo fino (IP65)"
+      ],
+      "cons": [
+        "Menor alcance (30 m / 50 m) y te obliga a llevar baterías de 12V aparte"
+      ],
+      "analysis": "El veterano DeWalt DCE089D1G sigue siendo una opción muy sólida si buscas ahorrar dinero o trabajas en obra húmeda donde el IP65 marca la diferencia, aunque su alcance es inferior y depende de la plataforma de 12V.",
+      "queryES": "DeWalt DCE089D1G nivel laser",
+      "queryUS": "DeWalt DW089LG 12V green laser"
+    },
+    {
+      "name": "Bosch GLL 18V-120-33 CG",
+      "badge": "Rival Directo 18V",
+      "bestFor": "Instaladores que usan ecosistema Bosch 18V y valoran el control por app",
+      "rangeSpec": "35 m (120 m con detector)",
+      "precisionSpec": "±0,3 mm / m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería 18V ProCORE / AA",
+      "priceRange": "520–620 €/$",
+      "keySpecs": [
+        "Triple fuente de energía (18V / 12V / AA con adaptador)",
+        "IP65",
+        "Bluetooth + sensor de golpes"
+      ],
+      "pros": [
+        "Mayor alcance con detector (120 m) y protección IP65",
+        "Aviso inteligente en móvil si alguien golpea el trípode"
+      ],
+      "cons": [
+        "Precio más elevado cuando se adquiere con batería y cargador"
+      ],
+      "analysis": "El equivalente directo en azul es el Bosch GLL 18V-120-33 CG, que suma certificación IP65, receptor hasta 120 metros y conectividad Bluetooth, a cambio de un desembolso mayor.",
+      "queryES": "Bosch GLL 18V-120-33 CG",
+      "queryUS": "Bosch GLL 18V-120-33 CG laser level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ecosistema-baterias-18v-xr-20v-max-y-autonomia",
+      "heading": "La gran ventaja práctica: baterías 18V XR / 20V MAX sin adaptadores",
+      "level": 2,
+      "paragraphs": [
+        "Hasta hace poco, tener todas tus herramientas en plataforma de 18V/20V no te libraba de llevar un cargador distinto exclusivamente para el nivel láser de 12V. El DeWalt DCLE34031D1 elimina ese problema al aceptar directamente cualquier batería deslizante 18V XR o 20V MAX de la marca.",
+        "Con la batería compacta de 2.0 Ah incluida en el kit D1 (cuyo peso mantiene el conjunto equilibrado sobre soportes magnéticos), obtienes en torno a 10–12 horas de autonomía continua con las tres líneas encendidas. Si un día necesitas trabajar una semana entera sin pasar por el enchufe y lo montas en un trípode de 5/8\", puedes acoplarle una batería de 5.0 Ah y olvidarte de recargar."
+      ]
+    },
+    {
+      "id": "visibilidad-ajuste-fino-y-uso-en-pladur",
+      "heading": "Visibilidad hasta 40 metros y dial de ajuste fino para tabiquería",
+      "level": 2,
+      "paragraphs": [
+        "El diodo verde de 515 nm ofrece una línea limpia y muy brillante que DeWalt especifica hasta 40 metros de radio (80 metros de diámetro total desde el centro de una nave). Con el detector opcional DW0892G en modo pulso, el alcance útil se extiende hasta los 100 metros en exteriores.",
+        "Un detalle que agradecen enormemente los instaladores de pladur y mamparas es el nuevo dial de ajuste fino en la base giratoria: cuando colocas la cruz de plomada inferior sobre una marca en el suelo y quieres alinear la línea vertical con otra marca a 12 metros en la pared opuesta, basta con girar la rueda lateral suavemente para clavar el haz sin que los imanes den saltos bruscos sobre la chapa."
+      ],
+      "bullets": [
+        "Proyecta 1 plano horizontal de 360° y 2 planos verticales de 360° que forman 6 cruces a 90°.",
+        "La base magnética integrada cuenta con imanes de neodimio potentes y orificio para colgar de un tornillo en pared.",
+        "Incluye roscas metálicas de 1/4\" y 5/8\" para adaptarse tanto a trípodes fotográficos como a trípodes pesados de topografía."
+      ]
+    },
+    {
+      "id": "construccion-ip54-y-maletin-tstak",
+      "heading": "Construcción blindada, protección IP54 y transporte en TSTAK",
+      "level": 2,
+      "paragraphs": [
+        "El chasis mantiene el característico sobremoldeado de goma gruesa amarilla y negra de DeWalt con carcasas empotradas alrededor de las torretas ópticas para proteger los cristales ante golpes laterales. El péndulo se bloquea mecánicamente al deslizar el interruptor a la posición de apagado.",
+        "El único paso atrás sobre el papel respecto al antiguo 12V DCE089D1G es que pasa de IP65 a IP54 (resistente a polvo y salpicaduras ligeras, pero no a chorros de agua directos). En contrapartida, viene servido en un maletín TSTAK con espuma troquelada que se apila y bloquea directamente sobre el resto de cajas de herramientas de la furgoneta."
+      ]
+    },
+    {
+      "id": "conclusion-compra-dewalt-dcle34031d1",
+      "heading": "Para quién es el DeWalt DCLE34031D1 (y cuándo elegir la versión sin batería)",
+      "level": 2,
+      "paragraphs": [
+        "Si ya trabajas con herramientas DeWalt 18V XR o 20V MAX, el DCLE34031D1 es la compra más lógica dentro de la marca porque unifica tus baterías, mejora la visibilidad hasta 40 metros e incorpora ajuste fino rotativo. Si ya tienes varias baterías de 2.0 Ah y cargadores en el taller, puedes ahorrar un buen pellizco buscando la versión 'solo cuerpo' (DCLE34031B / DCLE34031N) en lugar del kit D1."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de pedir tu DeWalt DCLE34031D1",
+    "paragraphs": [
+      "Comprueba en la ficha del vendedor si se trata del kit completo DCLE34031D1 (incluye 1 batería 2.0 Ah, cargador y maletín TSTAK) o de la referencia N / B (herramienta desnuda sin batería ni cargador).",
+      "Si vas a usarlo habitualmente en fachadas o exteriores luminosos, añade al carrito el receptor DeWalt DW0892G específico para haz verde, ya que los detectores de láser rojo antiguos no captan este modelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las baterías grandes de 5.0 Ah o PowerStack en el DeWalt DCLE34031D1?",
+      "answer": "Sí, es compatible con todas las baterías deslizantes DeWalt 18V XR y 20V MAX, incluidas las PowerStack compactas y las de 5.0 Ah, aunque sobre soporte magnético en chapa fina es más recomendable usar baterías de 2.0 Ah por su menor peso."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el DCLE34031D1 y el DCE089D1G?",
+      "answer": "El DCLE34031D1 funciona con baterías de 18V/20V, alcanza 40 m (100 m con detector) y añade ajuste fino giratorio, pero tiene IP54. El DCE089D1G usa baterías de 12V, alcanza 30 m (50 m con detector) y cuenta con IP65."
+    },
+    {
+      "question": "¿Tiene modo manual para proyectar líneas inclinadas en escaleras?",
+      "answer": "Sí, permite bloquear el péndulo o activar el modo de inclinación manual manteniendo pulsado el selector correspondiente para trazar barandillas, rampas o falsos techos inclinados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "diferencia-niveles-laser-2d-3d-12-lineas-4d-16-lineas",
+    "que-es-cota-1-metro-linea-metro-obra-nivel-laser"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 118,
+  "slug": "como-ajustar-dioptrias-enfoque-telemetro-monocular",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Cómo Ajustar las Dioptrías del Ocular de tu Telémetro Láser",
+  "metaDescription": "Calibra el anillo ocular en 30 segundos (con o sin gafas) para ver nítidos tanto la retícula digital como el objetivo a 500 metros.",
+  "primaryKeyword": "como enfocar y ajustar dioptrias telemetro laser",
+  "secondaryKeywords": [
+    "como enfocar y ajustar dioptrias telemetro laser guia",
+    "como enfocar y ajustar dioptrias telemetro laser trucos obra",
+    "como enfocar y ajustar dioptrias telemetro laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como enfocar y ajustar dioptrias telemetro laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Mileseey PF260 Tour",
+    "Nikon Forestry Pro II"
+  ],
+  "laserSpecBadge": {
+    "category": "Óptica de Telémetros Monoculares",
+    "range": "500 a 1.600 m",
+    "precision": "±0,3 a ±1 m",
+    "beamType": "Láser IR 905 nm + Óptica 6×",
+    "powerSource": "CR2 / USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar las dioptrías de un telémetro láser monocular, apunta hacia una superficie clara y uniforme (como el cielo despejado o una pared blanca), pulsa el botón de encendido para activar la retícula digital y gira el anillo del ocular hasta que las líneas y los números de la pantalla se vean completamente nítidos. Este ajuste compensa tu graduación visual y solo necesita hacerse una vez por usuario.",
+  "products": [
+    {
+      "name": "Mileseey PF260 Tour",
+      "badge": "Ajuste Suave Económico",
+      "bestFor": "Usuarios de campo, golf y mediciones exteriores que buscan óptica clara 6× con enfoque cómodo",
+      "rangeSpec": "600–1.000 m",
+      "precisionSpec": "±0,5 m",
+      "beamSpec": "Láser 905 nm · Óptica 6×",
+      "powerSpec": "Batería recargable USB-C",
+      "priceRange": "95–130 €/$",
+      "keySpecs": [
+        "Rango dióptrico ±5D",
+        "Óptica multicapa de 6 aumentos",
+        "Pantalla LCD de alto contraste"
+      ],
+      "pros": [
+        "Anillo de dioptrías con buena resistencia mecánica para que no se mueva en el bolsillo",
+        "Retícula fina y fácil de enfocar incluso con luz intensa"
+      ],
+      "cons": [
+        "Ocular sin copa retráctil de clic (tipo twist-up), solo goma plegable básica"
+      ],
+      "analysis": "El Mileseey PF260 Tour incorpora un anillo ocular con un rango de ajuste de ±5 dioptrías y un recorrido progresivo que permite clavar el enfoque de la retícula en segundos. Es un ejemplo claro de cómo una buena mecánica en el ocular marca la diferencia entre medir con rapidez o forzar la vista tras varias lecturas seguidas.",
+      "queryES": "Mileseey PF260 Tour Telemetro Laser",
+      "queryUS": "Mileseey PF260 Tour Laser Rangefinder"
+    },
+    {
+      "name": "Nikon Forestry Pro II",
+      "badge": "Referencia Óptica",
+      "bestFor": "Ingenieros forestales, topógrafos y usuarios con gafas que exigen máxima nitidez óptica",
+      "rangeSpec": "1.600 m",
+      "precisionSpec": "±0,3 m",
+      "beamSpec": "Láser 905 nm · Óptica Nikon 6×",
+      "powerSpec": "1× pila CR2",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Alivio ocular amplio de 18 mm",
+        "Ajuste dióptrico ±4D",
+        "Pantalla interna retroiluminada"
+      ],
+      "pros": [
+        "Alivio ocular largo ideal para usar con gafas graduadas o de seguridad",
+        "Cristales con tratamiento multicapa que evitan reflejos parásitos"
+      ],
+      "cons": [
+        "Precio orientado a uso profesional"
+      ],
+      "analysis": "En modelos profesionales como el Nikon Forestry Pro II, el ajuste de dioptrías se combina con un alivio ocular (eye relief) de 18 mm. Esto significa que puedes apoyar las gafas de protección o de vista graduada sin perder campo de visión ni ver sombras negras en los bordes del ocular.",
+      "queryES": "Nikon Forestry Pro II Telemetro",
+      "queryUS": "Nikon Forestry Pro II Laser Rangefinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-realmente-el-anillo-de-dioptrias",
+      "heading": "Qué hace realmente el anillo de dioptrías (y qué NO hace)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios nuevos giran el anillo del ocular esperando enfocar objetos cercanos frente a objetos lejanos como si fuera el objetivo de una cámara réflex. En un telémetro láser monocular (normalmente de 6× o 7× aumentos con foco fijo al infinito), el anillo de dioptrías NO cambia la distancia de enfoque de la escena, sino que adapta la imagen óptica interna a la graduación de tu ojo.",
+        "Cuando el anillo está mal calibrado, puedes ver borrosos los dígitos de la pantalla LCD/OLED, ver la retícula doble o sufrir fatiga visual tras diez mediciones. Ajustarlo correctamente garantiza que tanto la cruz de puntería como el objetivo a 300 o 500 metros aparezcan nítidos al mismo tiempo."
+      ],
+      "bullets": [
+        "Rango habitual en telémetros: entre -4D / +4D o -5D / +5D, suficiente para cubrir miopía e hipermetropía moderadas sin necesidad de gafas.",
+        "El astigmatismo severo no se corrige girando las dioptrías; en ese caso es mejor medir llevando puestas tus gafas graduadas."
+      ]
+    },
+    {
+      "id": "metodo-30-segundos-paso-a-paso",
+      "heading": "Cómo calibrar el ocular en 30 segundos paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al ajustar el ocular es mirar hacia árboles, cables o edificios con mucho detalle, porque el ojo humano intenta compensar automáticamente el desenfoque esforzando el cristalino. Para evitarlo, sigue este procedimiento:",
+        "Primero, decide si vas a utilizar el telémetro con gafas o sin ellas (el ajuste cambia por completo de un caso a otro). Después, apunta hacia una zona sin detalles —un cielo despejado, una nube uniforme o una pared lisa— a unos metros de distancia y activa la pantalla pulsando brevemente el botón de medición."
+      ],
+      "bullets": [
+        "Paso 1: Gira el anillo de dioptrías completamente hacia un extremo (sentido antihorario) hasta que la retícula se vea borrosa.",
+        "Paso 2: Ve girando despacio en sentido contrario mientras mantienes la vista relajada sobre la cruz central y los números.",
+        "Paso 3: Detente exactamente en el primer punto donde los bordes de la retícula y las cifras se vean cortantes y negros (o rojos en pantallas OLED).",
+        "Paso 4: Apunta ahora a un poste o cartel lejano (a más de 50 metros) para confirmar que tanto la retícula como el fondo están igual de nítidos."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si notas que la nitidez empeora tras mirar unos segundos, aparta la vista del ocular durante 5 segundos hacia el horizonte y vuelve a mirar: así evitas que la acomodación temporal de tu ojo falsee el punto exacto."
+      }
+    },
+    {
+      "id": "usar-telemetro-con-o-sin-gafas",
+      "heading": "Usar el telémetro con gafas graduadas o gafas de obra",
+      "level": 2,
+      "paragraphs": [
+        "Si llevas gafas de seguridad en obra o gafas graduadas por astigmatismo, no tienes que quitártelas para medir, pero sí debes adaptar la copa de goma del ocular y comprobar el alivio ocular (eye relief) de tu equipo.",
+        "En telémetros con copa de goma plegable o retráctil (twist-up), déjala bajada o plegada si usas gafas para acercar la lente lo máximo posible al cristal de tus gafas y ver todo el círculo completo sin efecto túnel. Si mides sin gafas, extiende la copa para apoyar suavemente el arco de la ceja y estabilizar el pulso."
+      ],
+      "table": {
+        "caption": "Configuración recomendada del ocular según el tipo de usuario",
+        "headers": [
+          "Situación del usuario",
+          "Copa del ocular",
+          "Ajuste de dioptrías",
+          "Recomendación clave"
+        ],
+        "rows": [
+          [
+            "Vista normal (emétrope)",
+            "Extendida",
+            "Posición central (0)",
+            "Apoya suavemente la ceja para evitar vibración"
+          ],
+          [
+            "Miopía / hipermetropía sin gafas",
+            "Extendida",
+            "Negativo (-) o Positivo (+)",
+            "Calibra mirando al cielo para no forzar el cristalino"
+          ],
+          [
+            "Con gafas graduadas o de obra",
+            "Plegada / bajada",
+            "Cerca del 0",
+            "Busca equipos con alivio ocular >= 16 mm"
+          ],
+          [
+            "Uso compartido entre operarios",
+            "Según usuario",
+            "Reajustar cada turno",
+            "Marca tu posición con un punto de rotulador blanco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-el-anillo-se-desajusta-o-no-enfoca",
+      "heading": "Qué hacer si el anillo se mueve solo o nada se ve nítido",
+      "level": 2,
+      "paragraphs": [
+        "En telémetros que se guardan y sacan continuamente de una funda estrecha o del bolsillo del chaleco, el roce puede girar ligeramente el anillo del ocular. Si compartes equipo o lo usas siempre tú solo, una pequeña marca de pintura acrílica blanca alineando el anillo con el cuerpo del telémetro te permite comprobar de un vistazo que sigue en tu punto exacto.",
+        "Si tras girar todo el recorrido del anillo de extremo a extremo sigues viendo borroso el objetivo lejano mientras la retícula está nítida (o viceversa), limpia primero ambas lentes externas con una pera de aire y microfibra: la grasa de los dedos o el polvo fino en el ocular generan un velo que parece desenfoque. Si el problema persiste a cualquier distancia, es síntoma de un golpe interno en el prisma."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué veo nítida la retícula pero borroso el objetivo lejano?",
+      "answer": "Los telémetros monoculares suelen tener el enfoque óptico calibrado de fábrica a partir de 15–20 metros hacia el infinito. Si apuntas a un objeto a menos de 5–10 metros, es normal verlo ligeramente desenfocado. Si ocurre a más de 100 metros, limpia las lentes o revisa si tienes astigmatismo no corregido."
+    },
+    {
+      "question": "¿El ajuste de dioptrías afecta a la precisión de la medición láser?",
+      "answer": "No directamente al cálculo electrónico del láser infrarrojo, pero sí a tu puntería: si ves la cruz borrosa sobre un objetivo pequeño (como un poste o la copa de un árbol a 300 m), es mucho más fácil que el haz impacte en el fondo y te dé una lectura errónea."
+    },
+    {
+      "question": "¿Cuántas dioptrías suele corregir un telémetro láser estándar?",
+      "answer": "La inmensa mayoría de modelos de marcas como Nikon, Bushnell, Vortex, Leica o Mileseey ofrecen un rango de entre ±4 y ±5 dioptrías. Si tu graduación supera ese límite, deberás utilizar el telémetro con tus gafas o lentillas puestas."
+    },
+    {
+      "question": "¿Qué significa el término 'eye relief' o alivio ocular en la ficha técnica?",
+      "answer": "Es la distancia en milímetros a la que puedes situar el ojo respecto al cristal del ocular viendo aún la imagen completa sin bordes negros. Para medir cómodamente con gafas puestas, conviene buscar un alivio ocular de al menos 16 a 18 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": 279,
+  "slug": "medidores-laser-100-150-metros-naves-fachadas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Medidores Láser de 100 a 150 Metros para Naves y Fachadas",
+  "metaDescription": "Comparativa de distanciómetros de largo alcance real para naves industriales, solares y edificios: Bosch GLM 150-27 C, Leica X4 y Huepar S120.",
+  "primaryKeyword": "medidores laser 100 a 150 metros",
+  "secondaryKeywords": [
+    "medidores laser 100 a 150 metros amazon",
+    "medidores laser 100 a 150 metros precio",
+    "medidores laser 100 a 150 metros comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en medidores laser 100 a 150 metros con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLM 150-27 C",
+    "Leica DISTO X4",
+    "Bosch GLM 100-25 C",
+    "Huepar S120"
+  ],
+  "laserSpecBadge": {
+    "category": "Largo Alcance 100–150 m",
+    "range": "100 – 150 m",
+    "precision": "±1,0 a ±2,0 mm",
+    "beamType": "Cámara visor digital",
+    "powerSource": "Li-Ion / AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir naves industriales y fachadas entre 100 y 150 metros necesitas obligatoriamente un medidor con cámara visor digital (puntería en pantalla), ya que el ojo humano no ve el punto láser más allá de 30–40 metros con luz diurna. El Bosch GLM 150-27 C es la referencia más equilibrada hasta 150 m; el Leica DISTO X4 lidera en robustez extrema IP65 y precisión (±1,0 mm); y el Huepar S120 ofrece la opción más económica si trabajas en interiores cubiertos.",
+  "comparisonTable": {
+    "caption": "Comparativa de medidores láser de 100 a 150 metros para naves y exteriores",
+    "headers": [
+      "Modelo",
+      "Alcance máximo",
+        "Precisión",
+      "Cámara visor / Puntería",
+      "Protección y Energía"
+    ],
+    "rows": [
+      [
+        "Bosch GLM 150-27 C",
+        "150 m",
+        "±1,5 mm (ISO 16331-1)",
+        "Cámara digital 5 MP con zoom 8×",
+        "IP54 · Li-Ion 3120 mAh USB-C"
+      ],
+      [
+        "Leica DISTO X4",
+        "150 m",
+        "±1,0 mm (ISO 16331-1)",
+        "Visor Pointfinder con zoom 4×",
+        "IP65 (sumergible/lavable) · 2× AA"
+      ],
+      [
+        "Bosch GLM 100-25 C",
+        "100 m",
+        "±1,5 mm (ISO 16331-1)",
+        "Cámara digital con zoom 8×",
+        "IP54 · 3× AA (o batería BA 3.7V)"
+      ],
+      [
+        "Huepar S120",
+        "120 m",
+        "±2,0 mm",
+        "Sin cámara (solo punto rojo)",
+        "IP54 · 2× NiMH AA / USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLM 150-27 C",
+      "badge": "Mejor Calidad-Precio 150 m",
+      "bestFor": "Arquitectos, ingenieros industriales, aparejadores y empresas de cubiertas o fachadas",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Rojo 650 nm + Cámara 5 MP",
+      "powerSpec": "Batería Li-Ion 3120 mAh USB-C",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "Visor de cámara 8×",
+        "Pantalla IPS 2,8\" Gorilla Glass",
+        "Bluetooth MeasureOn",
+        "Inclinómetro 360°"
+      ],
+      "pros": [
+        "Cámara visor de 5 megapíxeles muy nítida para apuntar a cornisas o vigas a 120 metros bajo sol",
+        "Batería interna de 3120 mAh con carga USB-C y autonomía para jornadas completas",
+        "Transfiere cotas y fotos de medición por Bluetooth directamente a Bosch MeasureOn",
+        "Incluye pin desplegable trasero y rosca metálica 1/4\" para trípode"
+      ],
+      "cons": [
+        "Protección IP54: resiste salpicaduras y polvo, pero no es lavable bajo el grifo como el Leica X4",
+        "Algo más voluminoso que un medidor de bolsillo de 50 m"
+      ],
+      "analysis": "El Bosch GLM 150-27 C es el estándar actual para levantamientos de naves industriales, solares y edificios completos. Su pantalla IPS de 2,8 pulgadas protegida con cristal resistente muestra en directo lo que enfoca su cámara trasera con zoom de hasta 8 aumentos y una cruceta en el centro. Gracias a esto, puedes apoyar el medidor en un trípode, apuntar al remate superior de una fachada a 110 metros a pleno mediodía y disparar con total certeza de dónde está midiendo, aunque el punto rojo sea completamente invisible a simple vista. Además, su batería integrada de 3.120 mAh elimina la dependencia de pilas alcalinas y permite descargar las mediciones directamente al portátil o al móvil.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM400CL Blaze Outdoor 400-ft Laser Measure"
+    },
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Máxima Precisión y Blindaje IP65",
+      "bestFor": "Topógrafos, peritos de obra civil y profesionales que trabajan bajo lluvia, barro o máxima exigencia",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Rojo 635 nm + Pointfinder 4×",
+      "powerSpec": "2× pilas AA 1,5 V",
+      "priceRange": "380–450 €/$",
+      "keySpecs": [
+        "Precisión extrema ±1,0 mm",
+        "Sellado IP65 + caída 2 m",
+        "Compatible Leica DST 360 (P2P)",
+        "Bluetooth Leica Plan"
+      ],
+      "pros": [
+        "Precisión superior de ±1,0 mm certificada en todo el rango hasta 150 metros",
+        "Chasis certificado IP65 resistente a chorros de agua y caídas de 2 metros",
+        "Admite el adaptador Leica DST 360 para medir distancias punto a punto (P2P) en 3D desde un solo sitio"
+      ],
+      "cons": [
+        "Precio notablemente más alto que el Bosch GLM 150-27 C",
+        "Funciona con 2 pilas AA en lugar de batería integrada recargable por USB-C"
+      ],
+      "analysis": "El Leica DISTO X4 es la herramienta elegida cuando el presupuesto pasa a segundo plano frente a la exactitud y la resistencia extrema. Rebaja la tolerancia a ±1,0 mm en 150 metros bajo norma ISO 16331-1 y blinda toda su electrónica bajo norma IP65: si se llena de barro en una excavación o se moja bajo un aguacero, puedes limpiarlo directamente bajo un chorro de agua. Además, su visor Pointfinder con zoom 4× optimiza la exposición automática cuando apuntas a fachadas blancas muy soleadas, y si en el futuro necesitas medir la anchura de un tejado inaccesible desde la acera, puedes acoplarlo al adaptador Leica DST 360 para hacer mediciones punto a punto (P2P).",
+      "queryES": "Leica DISTO X4",
+      "queryUS": "Leica DISTO X4 490-ft Laser Distance Meter"
+    },
+    {
+      "name": "Bosch Professional GLM 100-25 C",
+      "badge": "Alternativa 100 m con Cámara",
+      "bestFor": "Rehabilitación de edificios, medición de naves medianas y presupuestos de carpintería exterior",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Rojo 650 nm + Cámara 8×",
+      "powerSpec": "3× AA / BA 3.7V opcional",
+      "priceRange": "210–255 €/$",
+      "keySpecs": [
+        "Alcance real 100 m",
+        "Cámara digital con zoom",
+        "Bluetooth MeasureOn",
+        "Botón lateral de disparo"
+      ],
+      "pros": [
+        "Misma tecnología de cámara visor que el 150-27 C pero por unos 60–80 € menos",
+        "Incluye botón lateral de medición muy cómodo en esquinas o apoyado en marcos",
+        "Compatible con pilas AA estándar de emergencia o batería recargable BA 3.7V"
+      ],
+      "cons": [
+        "Se queda en 100 metros frente a los 150 metros del modelo superior",
+        "Protección IP54 idéntica al 150-27 C (sin estanqueidad total al agua)"
+      ],
+      "analysis": "Si tus proyectos raramente superan los 80 o 90 metros de longitud, el Bosch GLM 100-25 C ofrece prácticamente la misma experiencia de uso que el GLM 150-27 C ahorrando un buen pico de dinero. Mantiene la cámara digital de puntería con zoom de 8 aumentos, el inclinómetro de 360° para alturas indirectas y la conectividad Bluetooth con MeasureOn. Su única diferencia relevante está en el alcance tope (100 m) y en el sistema de energía por 3 pilas AA en lugar de batería sellada.",
+      "queryES": "Bosch Professional GLM 100-25 C",
+      "queryUS": "Bosch GLM100-25C Laser Measure"
+    },
+    {
+      "name": "Huepar S120",
+      "badge": "Opción Económica Interior 120 m",
+      "bestFor": "Medición de naves cerradas, almacenes y garajes con presupuesto ajustado donde no hay sol directo",
+      "rangeSpec": "120 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× NiMH AA recargables USB-C",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Alcance 120 m en interior",
+        "Inclinómetro digital 2 ejes",
+        "Carga directa USB-C",
+        "Rosca trasera 1/4\""
+      ],
+      "pros": [
+        "Cuesta menos de una cuarta parte que los modelos de Bosch o Leica con cámara",
+        "Incluye sensor de ángulo para Pitágoras rápido y baterías recargables por USB-C",
+        "Pantalla retroiluminada grande y clara en naves oscuras"
+      ],
+      "cons": [
+        "Sin cámara visor: imposible apuntar a más de 30–35 metros en exteriores con sol",
+        "Sin certificación ISO 16331-1 ni conectividad Bluetooth"
+      ],
+      "analysis": "El Huepar S120 demuestra por qué es tan importante distinguir entre 120 metros en nave cubierta y 120 metros en fachada exterior. Sobre el papel alcanza los 120 metros por unos 65 euros, y en el interior de un almacén logístico o un garaje subterráneo cumple perfectamente si lo montas sobre un trípode y usas una placa reflectante en el extremo opuesto. Sin embargo, al carecer de cámara visor digital, en cuanto sales a la calle a pleno día no sabrás dónde apunta el láser pasado el umbral de los 30 metros.",
+      "queryES": "Huepar S120 medidor laser 120m",
+      "queryUS": "Huepar S120 393ft Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-obligatoria-la-camara-visor",
+      "heading": "Por qué la cámara visor es obligatoria a partir de los 50 metros",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar un distanciómetro de 100 o 120 metros barato es pensar que, porque el diodo tenga potencia para rebotar a esa distancia, podrás usarlo en la calle. La física óptica juega en contra: bajo la luz solar directa, un punto láser rojo de clase 2 (< 1 mW) desaparece para el ojo humano entre los 20 y los 35 metros.",
+        "Los medidores profesionales como el Bosch GLM 150-27 C, el GLM 100-25 C o el Leica DISTO X4 resuelven esto integrando una cámara fotográfica digital alineada con el eje del láser. En la pantalla ves una imagen ampliada del tejado, la viga o el pilar remoto con una cruceta central: donde pongas la cruceta, ahí impactará el haz invisible."
+      ],
+      "bullets": [
+        "A 80–120 metros en exterior: sin cámara visor vas a ciegas y medirás el cielo o una ventana abierta por error.",
+        "A 80–120 metros en nave cerrada o parking: un modelo sin cámara como el Huepar S120 sí funciona si apuntas sobre paredes claras o placas reflectantes."
+      ]
+    },
+    {
+      "id": "uso-imprescindible-de-tripode-y-placa-reflectante",
+      "heading": "Trípode estable y placa reflectante: los aliados del largo alcance",
+      "level": 2,
+      "paragraphs": [
+        "Sujetar un medidor a mano alzada cuando apuntas a una fachada a 110 metros multiplica cualquier temblor del pulso. Un movimiento de apenas medio grado en la muñeca desplaza el punto láser casi un metro en el extremo opuesto, haciendo que el haz salga de la cornisa o golpee una bajante en lugar del muro.",
+        "Todos los modelos serios de 100 a 150 metros incluyen rosca metálica de 1/4\" para montarse sobre un trípode fotográfico o de nivelación. Si además mides sobre superficies oscuras, metálicas brillantes o ladrillo muy poroso a más de 80 metros, colocar una tarjeta de puntería reflectante en el punto de destino reduce el tiempo de captura y evita errores de señal débil."
+      ],
+      "callout": {
+        "label": "Regla de oro en fachadas",
+        "text": "Para medir la altura exacta de un edificio desde la acera usando el inclinómetro integrado, nunca dispares a través de cristales ni sobre carpintería anodizada oscura; apunta siempre a una zona mate de hormigón, ladrillo o revoco claro."
+      }
+    },
+    {
+      "id": "norma-iso-16331-1-y-reflejos-en-naves",
+      "heading": "Qué garantiza la norma ISO 16331-1 frente a las especificaciones de catálogo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos fabricantes económicos declaran alcances de 120 metros medidos en condiciones de laboratorio ideales (oscuridad total y placa blanca de alta reflectividad). En una nave industrial real con lucernarios y pilares metálicos pintados de gris oscuro, ese alcance efectivo puede caer a la mitad.",
+        "Tanto Bosch Professional (GLM 100-25 C y 150-27 C) como Leica (DISTO X4) certifican sus equipos bajo la norma ISO 16331-1. Este estándar asegura que la precisión (±1,0 o ±1,5 mm) y el alcance declarado se mantienen en condiciones desfavorables de obra real, dándote seguridad jurídica y técnica al firmar mediciones de proyectos o certificaciones."
+      ]
+    },
+    {
+      "id": "flujo-digital-bluetooth-y-registro-fotografico",
+      "heading": "Documentación en obra: Bluetooth, exportación de cotas y fotos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando levantas una nave de 120 metros de fondo con decenas de pórticos, cerchas y muelles de carga, el cuello de botella ya no es disparar el láser, sino anotar sin errores cada lectura en un cuaderno bajo el sol o la lluvia. Los modelos profesionales como el Bosch GLM 150-27 C y el Leica DISTO X4 integran Bluetooth de bajo consumo para volcar cada cota al instante sobre planos o fotografías en la tablet.",
+        "Además, el GLM 150-27 C permite guardar en su memoria interna capturas con la cota sobreimpresa, algo muy útil para justificar mediciones ante direcciones facultativas o clientes sin tener que volver a desplazarse hasta la obra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu medidor de 100 a 150 metros",
+    "paragraphs": [
+      "Si trabajas en exteriores, fachadas, cubiertas o solares a pleno sol, descarta cualquier modelo sin cámara visor. El Bosch GLM 150-27 C es la compra más equilibrada en precio, autonomía USB-C y app MeasureOn; sube al Leica DISTO X4 solo si necesitas sellado IP65 lavable, precisión de ±1,0 mm o ampliación P2P.",
+      "Si tu presupuesto es ajustado pero vas a medir casi siempre dentro de naves industriales cubiertas, almacenes o garajes grandes con poca luz solar directa, el Huepar S120 te dará esos 120 metros de alcance por menos de 75 € si lo acompañas de un trípode básico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre el Bosch GLM 100-25 C y el GLM 150-27 C?",
+      "answer": "Además del alcance máximo (100 m frente a 150 m), el GLM 150-27 C lleva batería integrada de 3120 mAh recargable por USB-C, pantalla ligeramente más grande con cristal Gorilla Glass y memoria para 50 valores, mientras que el 100-25 C funciona con 3 pilas AA."
+    },
+    {
+      "question": "¿Un medidor láser de 150 metros puede medir a través del cristal de una nave?",
+      "answer": "No de forma fiable. El haz láser se refleja parcialmente en la superficie del vidrio y sufre refracción al atravesarlo, por lo que casi siempre te dará la distancia hasta el cristal o una lectura errónea."
+    },
+    {
+      "question": "¿Necesito receptor láser externo para un distanciómetro de 150 metros?",
+      "answer": "No, los receptores láser electrónicos solo se usan con niveles láser rotativos o de líneas, nunca con medidores de distancia. En distanciómetros de largo alcance, la visibilidad se resuelve mediante la cámara visor digital integrada y, opcionalmente, una tarjeta reflectante pasiva en el punto de destino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": 314,
+  "slug": "configurar-unidades-metros-pies-pulgadas-medidor-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-laser-distancia",
+  "title": "Cómo Cambiar de Pulgadas y Pies a Metros en un Medidor Láser",
+  "metaDescription": "Guía rápida por marca (Bosch, Leica, DeWalt, Huepar y Mileseey) para alternar entre metros, milímetros y pulgadas fraccionarias 1/16\".",
+  "primaryKeyword": "cambiar pulgadas a metros medidor laser",
+  "secondaryKeywords": [
+    "cambiar pulgadas a metros medidor laser guia",
+    "cambiar pulgadas a metros medidor laser trucos obra",
+    "cambiar pulgadas a metros medidor laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver cambiar pulgadas a metros medidor laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "DeWalt DW055PL-XJ",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Configuración y Unidades",
+    "range": "Metros / Pies / Pulgadas fraccionarias",
+    "precision": "Lectura en 0,001 m o 1/16\"",
+    "beamType": "Medidores láser de distancia",
+    "powerSource": "Atajos por pulsación larga o menú"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar de pulgadas o pies a metros en la mayoría de medidores láser basta con mantener pulsado durante 2 o 3 segundos el botón de unidades (UNIT), el botón de referencia/engranaje (Func/Setup) o el botón de lectura según la marca. En equipos como Bosch GLM o Leica Disto se accede mediante pulsación prolongada en Func o MENU; en DeWalt, Huepar y Mileseey suele hacerse manteniendo pulsado el botón UNIT o el botón de encendido con el equipo apagado.",
+  "products": [
+    {
+      "name": "Bosch GLM 40",
+      "badge": "Más Sencillo de Configurar",
+      "bestFor": "Reformistas y bricolaje que buscan un medidor directo en metros sin menús complejos",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Cambio rápido de unidad por pulsación larga",
+        "Memoria de últimas 10 mediciones",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Pantalla retroiluminada muy clara en metros con 3 decimales",
+        "Teclado intuitivo sin submenús ocultos"
+      ],
+      "cons": [
+        "No incluye inclinómetro digital ni Bluetooth"
+      ],
+      "analysis": "El Bosch GLM 40 destaca por su rapidez de manejo en obra: permite alternar entre metros, pies y pulgadas manteniendo pulsado el botón de función sin tener que navegar por menús profundos, evitando errores cuando compartes el equipo en cuadrilla.",
+      "queryES": "Bosch GLM 40 medidor laser",
+      "queryUS": "Bosch GLM 40 laser measure"
+    },
+    {
+      "name": "DeWalt DW055PL-XJ",
+      "badge": "Compacto de Bolsillo",
+      "bestFor": "Carpinteros e instaladores que alternan planos en sistema métrico e imperial",
+      "rangeSpec": "16 m",
+      "precisionSpec": "±6 mm a 10 m",
+      "beamSpec": "Láser Rojo",
+      "powerSpec": "Batería Li-Ion recargable USB",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Un solo botón principal de medición",
+        "Cambio de unidades con pulsación prolongada",
+        "Diseño ultraligero de bolsillo"
+      ],
+      "pros": [
+        "Muy cómodo para mediciones rápidas de carpintería y mobiliario",
+        "Batería interna recargable por USB"
+      ],
+      "cons": [
+        "Alcance limitado a 16 m y sin cálculo automático de Pitágoras"
+      ],
+      "analysis": "El DeWalt DW055PL-XJ es un distanciómetro minimalista de bolsillo que suele venir configurado de fábrica en pies/pulgadas en unidades importadas. Con una simple pulsación larga del botón de encendido o unidad pasa de forma permanente a metros.",
+      "queryES": "DeWalt DW055PL-XJ medidor laser",
+      "queryUS": "DeWalt DW055PL laser distance measurer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-de-unidad-el-medidor",
+      "heading": "Por qué tu medidor láser muestra pulgadas o pies de repente",
+      "level": 2,
+      "paragraphs": [
+        "Es una de las consultas más habituales en obra y en talleres de carpintería: compras un medidor láser por internet o se lo prestas a un compañero, y al encenderlo aparece la lectura en pies y pulgadas fraccionarias (por ejemplo, 12' 04\" 5/8) en lugar de metros con milímetros. Esto ocurre por dos motivos principales: equipos procedentes de stock norteamericano que traen el sistema imperial por defecto, o una pulsación prolongada accidental en el bolsillo.",
+        "La buena noticia es que casi todos los distanciómetros digitales fabricados en los últimos diez años guardan la última unidad seleccionada en memoria no volátil. Una vez que cambias a metros (m) o milímetros (mm), el equipo conservará ese formato incluso aunque retires las pilas para sustituirlas, salvo en modelos básicos que se reinician tras varios minutos sin batería."
+      ]
+    },
+    {
+      "id": "tabla-atajos-por-marca",
+      "heading": "Atajos exactos para cambiar unidades según la marca",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante agrupa el cambio de escala en una tecla distinta porque intenta reducir el número de botones en la carcasa. Antes de buscar el manual en papel, revisa la siguiente tabla de procedimientos verificados para las cinco marcas más extendidas en España y Latinoamérica:"
+      ],
+      "table": {
+        "caption": "Combinación de botones para cambiar de pulgadas/pies a metros por fabricante",
+        "headers": [
+          "Marca / Serie",
+          "Botón a pulsar",
+          "Acción requerida",
+          "Unidades disponibles"
+        ],
+        "rows": [
+          [
+            "Bosch Professional (GLM 40 / 50-27)",
+            "Func / Engranaje (Setup)",
+            "Pulsación corta en menú o mantener 3 s el botón Func",
+            "m, cm, mm, ft, in, ft+in (1/16\")"
+          ],
+          [
+            "Leica Disto (D2 / X3 / D510)",
+            "MENU / FUNC",
+            "Entrar en ajustes (icono llave/rueda) y elegir Unit",
+            "0.000 m, 0.00 m, mm, ft, in fraccionaria"
+          ],
+          [
+            "DeWalt (DW055PL / DW099E)",
+            "UNIT o Encendido (según modelo)",
+            "Mantener pulsado 3 s con el equipo encendido o apagado",
+            "m, ft, in, ft-in"
+          ],
+          [
+            "Huepar (LM50A / LM100A / S60)",
+            "UNIT (o botón de referencia largo)",
+            "Mantener pulsado 2–3 s hasta que cambie el símbolo",
+            "m, ft, in, ft+in"
+          ],
+          [
+            "Mileseey (X5 / S2 / D5)",
+            "UNIT",
+            "Mantener pulsado 2 s; cada pulsación larga rota unidad",
+            "m, ft, in, ft+in"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-metros-y-decimales",
+      "heading": "Metros con 3 decimales frente a milímetros o pulgadas fraccionarias",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del propio sistema métrico conviene distinguir entre mostrar 3,452 m (metros con resolución de milímetro) y mostrar 3452 mm. En arquitectura, albañilería y reformas generales, la configuración más práctica es 0.000 m, porque evita errores de lectura rápida al dictar cotas a un ayudante o pasarlas a un croquis en libreta.",
+        "En cambio, los montadores de cocinas, carpinteros metálicos y cristaleros suelen preferir la lectura directa en milímetros (mm) si el equipo lo permite, ya que los herrajes, tableros y perfiles de aluminio trabajan en esa escala. Por último, si colaboras con maquinaria importada o planos de Estados Unidos, verás el formato 1/16\" o 1/32\", que expresa fracciones de pulgada; recuerda que 1 pulgada equivale exactamente a 25,4 mm y 1 pie a 0,3048 m."
+      ],
+      "bullets": [
+        "0.000 m: estándar universal en obra civil, pladur, pintura y mediciones de habitaciones.",
+        "0000 mm: ideal para carpintería, vidriería, cerrajería y fabricación de muebles a medida.",
+        "ft / in (1/16\"): solo recomendable si trabajas sobre planos imperiales sin convertir."
+      ],
+      "callout": {
+        "label": "Truco rápido en modelos sin botón UNIT",
+        "text": "En medidores muy compactos de 1 o 2 botones (como el DeWalt DW055PL), si no ves tecla UNIT, apaga el aparato, mantén pulsado el botón principal durante 4 segundos seguidos hasta que parpadee la unidad en pantalla y suéltalo cuando aparezca la 'm'."
+      }
+    },
+    {
+      "id": "conversion-y-comprobacion-de-referencia",
+      "heading": "Comprueba también el punto de referencia tras cambiar de unidad",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un operario entra en el menú de ajustes para cambiar de pulgadas a metros, es muy frecuente que toque por error el icono de punto de referencia (parte trasera, parte delantera o trípode). Si estás acostumbrado a apoyar la base del distanciómetro contra la pared y el icono marca la punta delantera del equipo, todas tus medidas en metros tendrán un error sistemático igual a la longitud del aparato (normalmente entre 10 y 14 cm).",
+        "Por eso, cada vez que reconfigures las unidades en un Bosch, Leica, Huepar o Mileseey, dedica dos segundos a verificar en la esquina de la pantalla que el pequeño dibujo del medidor señala la base trasera o la pestaña desplegable si estás midiendo desde una esquina interior."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-medidor-no-guarda-la-configuracion",
+      "heading": "Qué hacer si el medidor vuelve siempre a pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Si tras seleccionar metros el equipo vuelve a pies o pulgadas cada vez que lo apagas, revisa dos cosas antes de pensar en una avería. En primer lugar, asegúrate de confirmar el cambio saliendo correctamente del menú (en algunos Leica y Bosch antiguos hay que pulsar el botón de encendido/limpiar 'C/OFF' una vez elegida la unidad, en lugar de dejar que se apague solo por inactividad).",
+        "En segundo lugar, comprueba el estado de las pilas: cuando la tensión cae por debajo de cierto umbral en modelos económicos, la memoria temporal puede corromperse al apagarse el microcontrolador, restaurando los valores de fábrica. Sustituye las pilas por alcalinas nuevas y repite el ajuste una última vez."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo paso un medidor láser Bosch GLM de pulgadas a metros?",
+      "answer": "En la mayoría de modelos Bosch GLM (como el GLM 40 o GLM 50-27), mantén pulsado el botón 'Func' o entra en el menú de engranaje, navega hasta el icono de unidades y selecciona 'm'. Confirma pulsando el botón rojo de medición."
+    },
+    {
+      "question": "¿Se pierden las mediciones guardadas al cambiar de pulgadas a metros?",
+      "answer": "No. La memoria interna almacena el valor bruto calculado por tiempo de vuelo o desplazamiento de fase, por lo que al cambiar la unidad de visualización las mediciones guardadas en el historial suelen actualizarse automáticamente a metros."
+    },
+    {
+      "question": "¿Qué significa el símbolo ft+in con una fracción como 1/16 en pantalla?",
+      "answer": "Indica que el medidor está configurado en sistema imperial combinando pies (ft), pulgadas (in) y fracciones de pulgada con una resolución mínima de un dieciseisavo de pulgada (aproximadamente 1,58 mm)."
+    },
+    {
+      "question": "¿Puedo convertir una medida de superficie de pies cuadrados (sq ft) a metros cuadrados?",
+      "answer": "Sí: si ya tomaste el dato y no puedes repetir la medición, divide los pies cuadrados entre 10,764 para obtener metros cuadrados exactos. Para evitar cálculos manuales en obra, cambia la unidad del medidor a metros antes de activar el modo área."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "bosch-glm-50-27-cg-analisis-opiniones",
+    "leica-disto-d2-analisis-opiniones"
+  ]
+}

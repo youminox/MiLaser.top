@@ -1,0 +1,192 @@
+{
+  "id": 206,
+  "slug": "como-medir-galibo-altura-libre-naves-garajes-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Cómo Medir Altura Libre y Gálibo en Naves Industriales y Garajes",
+  "metaDescription": "Verificación rápida de cerchas, estanterías paletizadas y paso de camiones con distanciómetros de alta visibilidad y láser verde.",
+  "primaryKeyword": "como medir altura libre nave industrial garaje laser",
+  "secondaryKeywords": [
+    "como medir altura libre nave industrial garaje laser guia",
+    "como medir altura libre nave industrial garaje laser trucos obra",
+    "como medir altura libre nave industrial garaje laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir altura libre nave industrial garaje laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLM 100-25 C",
+    "Huepar S120"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Medición Industrial",
+    "range": "Hasta 100 – 120 m",
+    "precision": "±1,5 a ±2,0 mm",
+    "beamType": "Visor Digital / Láser Verde",
+    "powerSource": "Li-Ion / Pilas AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir el gálibo y la altura libre real de una nave industrial o garaje con láser, apoya la base del distanciómetro en el suelo, activa el modo de medición continua con registro de mínimo (tracking) y dispara verticalmente hacia el punto más bajo de la cercha, conducto de ventilación, luminaria o puerta seccional. El valor mínimo capturado garantiza la vertical estricta sin errores de inclinación.",
+  "products": [
+    {
+      "name": "Bosch Professional GLM 100-25 C",
+      "badge": "Recomendado con Visor",
+      "bestFor": "Inspecciones de naves, muelles de carga y rampas con mucha luz natural",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Rojo + Cámara 3x zoom",
+      "powerSpec": "3× Pilas AA / Li-Ion",
+      "priceRange": "210–250 €/$",
+      "keySpecs": [
+        "Visor cámara digital",
+        "Inclinómetro 360°",
+        "Bluetooth MeasureOn",
+        "IP54"
+      ],
+      "pros": [
+        "La cámara permite apuntar con exactitud a una viga estrecha o bandeja de cables a 18 metros",
+        "Inclinómetro de 360° para verificar pendientes de rampas de garaje"
+      ],
+      "cons": [
+        "Precio superior al de un medidor básico sin cámara",
+        "No cuenta con protección IP65 para lluvia fuerte"
+      ],
+      "analysis": "En naves con lucernarios muy luminosos o en bocas de garaje exteriores, el visor digital con zoom del Bosch GLM 100-25 C evita perder tiempo buscando el punto rojo sobre vigas oscuras. Además, su inclinómetro permite comprobar en el mismo recorrido la pendiente reglamentaria de la rampa de acceso.",
+      "queryES": "Bosch Professional GLM 100-25 C",
+      "queryUS": "Bosch GLM100-25C Blaze Outdoor Laser Measure"
+    },
+    {
+      "name": "Huepar S120",
+      "badge": "Opción Láser Verde Económica",
+      "bestFor": "Verificaciones rápidas de almacén y logística con presupuesto contenido",
+      "rangeSpec": "120 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Verde 520 nm",
+      "powerSpec": "2× Ni-MH recargables / AA",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Haz verde alta visibilidad",
+        "Sensor de ángulo electrónico",
+        "USB-C",
+        "IP54"
+      ],
+      "pros": [
+        "Punto verde muy visible sobre estructuras metálicas grises o negras en interior",
+        "Gran alcance de 120 m y batería recargable por USB-C a precio contenido"
+      ],
+      "cons": [
+        "Sin visor de cámara para apuntar bajo sol directo en muelles exteriores",
+        "Carcasa menos robusta que Bosch o Leica"
+      ],
+      "analysis": "Si el trabajo se realiza bajo cubierta en almacenes logísticos o sótanos de garaje, el diodo verde del Huepar S120 destaca mucho mejor sobre chapa galvanizada y pintura oscura que un láser rojo convencional, facilitando localizar exactamente dónde incide el haz.",
+      "queryES": "Huepar S120 medidor laser verde",
+      "queryUS": "Huepar S120 Green Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-altura-cumbrera-galibo-util",
+      "heading": "Diferencia entre altura a cumbrera y gálibo útil real",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al inspeccionar una nave industrial para instalar estanterías paletizadas, puentes grúa o permitir el acceso de camiones tráiler es medir únicamente la altura libre hasta la chapa de cubierta o hasta la base de la cercha principal. En la práctica, el gálibo útil siempre viene limitado por el obstáculo situado a menor cota en todo el recorrido.",
+        "Luminarias suspendidas, tuberías de rociadores contra incendios (sprinklers), bandejas eléctricas, aerotermos o el motor de una puerta seccional abierta pueden reducir entre 40 centímetros y más de 1,5 metros la altura aprovechable. Por eso el levantamiento debe identificar sistemáticamente el punto más bajo de cada vano o calle de circulación."
+      ],
+      "table": {
+        "caption": "Puntos críticos de medición y tolerancias recomendadas en naves y garajes",
+        "headers": [
+          "Elemento a verificar",
+          "Referencia de medición",
+          "Margen de seguridad habitual"
+        ],
+        "rows": [
+          [
+            "Puerta seccional o enrollable en garaje",
+            "Suelo hasta borde inferior de hoja abierta / dintel",
+            "Mínimo 15–20 cm sobre gálibo señalizado"
+          ],
+          [
+            "Cerchas y vigas de cubierta en nave",
+            "Solera hasta cordón inferior de cercha o tirante",
+            "10–15 cm para holgura de montaje o flecha"
+          ],
+          [
+            "Rociadores y bandejas bajo techo",
+            "Solera hasta cabeza de rociador o soporte inferior",
+            "Mínimo 50 cm libres sobre carga superior (normativa PCI)"
+          ],
+          [
+            "Rampa de garaje (efecto panza)",
+            "Base de cambio de rasante hasta techo o viga de boca",
+            "Verificar ángulo y batalla larga de vehículos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-tracking-vertical-exacta",
+      "heading": "Técnica paso a paso para medir altura vertical sin error angular",
+      "level": 2,
+      "paragraphs": [
+        "Cuando disparas un distanciómetro a pulso hacia una viga situada a 10 o 12 metros de altura, cualquier inclinación involuntaria de la muñeca alarga la hipotenusa y falsea la lectura hacia arriba. Para eliminar ese error sin cargar con un trípode en cada punto, el modo de medición continua con registro de mínimo (tracking) es la herramienta más fiable."
+      ],
+      "bullets": [
+        "1. Selecciona la referencia trasera del medidor para que el equipo sume su propia longitud desde la solera.",
+        "2. Apoya firmemente la base trasera contra el pavimento limpio, evitando juntas de dilatación o grava suelta.",
+        "3. Activa el modo continuo (Min/Max) y apunta hacia el elemento inferior de la viga o conducto.",
+        "4. Bascula suavemente el medidor unos 5° hacia delante, atrás, izquierda y derecha manteniendo la base apoyada en el mismo punto.",
+        "5. Lee el valor mínimo (MIN) registrado en pantalla: por geometría, la distancia más corta entre dos planos paralelos es la perpendicular exacta."
+      ],
+      "callout": {
+        "label": "Truco con inclinómetro",
+        "text": "Si tu medidor incorpora inclinómetro digital de 360°, colócalo en 90,0° en pantalla antes de fijar la cota. Te ahorrarás tener que bascular el equipo cuando apuntes a tuberías cilíndricas estrechas."
+      }
+    },
+    {
+      "id": "medicion-vigas-estrechas-y-rampas",
+      "heading": "Cómo apuntar a tirantes estrechos y comprobar rampas de garaje",
+      "level": 2,
+      "paragraphs": [
+        "En naves antiguas con celosías metálicas estrechas o tuberías colgadas de varilla roscada, un punto láser sin visor óptico puede atravesar el obstáculo y rebotar en la chapa de cubierta situada 2 metros más arriba, arrojando una lectura falsamente optimista. Para evitarlo, muévete lateralmente hasta situarte en la vertical del elemento y comprueba visualmente que el punto incide sobre el perfil inferior, o utiliza un modelo con cámara digital y retícula en pantalla.",
+        "En garajes con rampa de acceso, el punto más crítico suele coincidir con el cambio de rasante superior o inferior: aunque el techo sea plano, la inclinación del vehículo eleva su parte delantera o trasera. Mide la altura libre perpendicular al suelo justo en la línea de quiebre de la rampa y verifica que la señalización de gálibo máximo en la entrada incluya un margen conservador respecto a la cota real medida."
+      ]
+    },
+    {
+      "id": "documentacion-cotas-obra",
+      "heading": "Registro ordenado de cotas para logística y licencias",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tomadas las mediciones, anota cada cota asociándola al eje de pilar correspondiente (por ejemplo, Pórtico A-B, calle 2) en lugar de usar referencias ambiguas. En naves de gran superficie, las soleras pueden presentar asentamientos o pendientes hacia sumideros de entre 2 y 5 centímetros entre extremos; medir junto a cada pilar permite detectar si la altura libre varía a lo largo de la nave antes de fabricar estanterías a medida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto error introduce inclinar el medidor 5° al medir una nave de 10 metros?",
+      "answer": "Una desviación de 5° sobre una altura real de 10 metros genera una lectura de 10,038 m (casi 4 cm de error por exceso). Con 10° de inclinación el error supera los 15 cm, motivo por el cual siempre debe usarse el modo de mínimo (MIN) o un inclinómetro a 90°."
+    },
+    {
+      "question": "¿Es mejor láser verde o visor de cámara para medir naves industriales?",
+      "answer": "En interiores cubiertos con iluminación artificial o lucernarios moderados, el láser verde se ve mucho más rápido a simple vista. Si la nave tiene portones abiertos al exterior o mides gálibos de fachadas a pleno sol, un medidor con visor de cámara digital es imprescindible."
+    },
+    {
+      "question": "¿Puedo medir la altura libre hasta una tubería redonda fina con un láser normal?",
+      "answer": "Sí, pero requiere cuidado: el haz divergente puede dar parte en la tubería y parte en el techo. Apoya el equipo, barre lentamente con el modo continuo y comprueba en la lectura que el salto de distancia corresponde al nivel del tubo y no al de la cubierta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "bosch-glm-150-27-c-analisis-opiniones",
+    "leica-disto-x4-analisis-opiniones"
+  ]
+}

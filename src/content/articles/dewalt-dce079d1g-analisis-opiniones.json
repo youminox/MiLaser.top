@@ -1,0 +1,210 @@
+{
+  "id": 69,
+  "slug": "dewalt-dce079d1g-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "DeWalt DCE079D1G: Análisis Rotativo Verde 18V XR 600 m",
+  "metaDescription": "Evaluación del DeWalt DCE079D1G (láser rotativo verde IP67 resistente a caídas de 2 m, plataforma 18V XR y modo doble pendiente).",
+  "primaryKeyword": "dewalt dce079d1g analisis",
+  "secondaryKeywords": [
+    "dewalt dce079d1g analisis amazon",
+    "dewalt dce079d1g analisis precio",
+    "dewalt dce079d1g analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dewalt dce079d1g analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DeWalt DCE079D1G",
+    "DeWalt DCE074D1R",
+    "Bosch GRL 600 CHV"
+  ],
+  "laserSpecBadge": {
+    "category": "Nivel Láser Rotativo de Obra",
+    "range": "75 m (600 m de diámetro con detector)",
+    "precision": "±1,5 mm a 30 m (±0,05 mm/m)",
+    "beamType": "Láser Verde 510–530 nm (Clase 2)",
+    "powerSource": "Batería DeWalt 18V XR (20V MAX USA)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DCE079D1G es un nivel láser rotativo de haz verde para obra civil y construcción pesada con 600 metros de alcance en diámetro (con receptor), precisión de ±1,5 mm a 30 m, protección IP67 contra polvo y agua y resistencia certificada a caídas de 2 metros. Funciona con la plataforma de baterías 18V XR e incluye modo de doble pendiente manual, convirtiéndose en una referencia muy sólida si ya usas herramientas DeWalt.",
+  "comparisonTable": {
+    "caption": "Comparativa del DeWalt DCE079D1G frente a rotativos de obra rivales",
+    "headers": ["Modelo", "Alcance (Diámetro)", "Precisión", "Haz / Óptica", "Protección / Energía"],
+    "rows": [
+      ["DeWalt DCE079D1G", "600 m con detector", "±1,5 mm a 30 m", "Verde 510–530 nm + Doble pendiente ±10°", "IP67 (caída 2 m) / 18V XR 2.0Ah"],
+      ["DeWalt DCE074D1R", "457 m con detector", "±3,0 mm a 30 m", "Rojo 635 nm + Pendiente simple", "IP54 (caída 1 m) / 18V XR 2.0Ah"],
+      ["Bosch GRL 600 CHV", "600 m con detector", "±1,5 mm a 30 m", "Rojo 635 nm + Doble pendiente ±8,5°", "IP68 (caída 2 m) / 18V Bosch o 4× D"]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCE079D1G (Kit Rotativo Verde 18V XR)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Constructores, encofradores, excavación y grandes naves industriales",
+      "rangeSpec": "75 m interior / 600 m diámetro con detector",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Láser Verde 510–530 nm (Rotativo + Plomada)",
+      "powerSpec": "Batería DeWalt 18V XR 2.0Ah (incluida)",
+      "priceRange": "950–1.250 €/$",
+      "keySpecs": [
+        "Protección IP67 y caída de 2 m sobre hormigón",
+        "Autonivelación electrónica ±5° horizontal/vertical",
+        "Incluye detector digital, soporte pared y maletín TSTAK"
+      ],
+      "pros": [
+        "Haz verde muy visible sin detector en interiores de grandes naves y falsos techos",
+        "Compatible con todas tus baterías DeWalt 18V XR / 20V MAX de taladros y sierras",
+        "Cabezal protegido por jaula engomada capaz de sobrevivir a vuelcos de trípode"
+      ],
+      "cons": [
+        "Inversión elevada si no trabajas habitualmente en exteriores o grandes superficies",
+        "Carece de conectividad Bluetooth para ajustar pendientes desde la cabina de la máquina"
+      ],
+      "analysis": "El DeWalt DCE079D1G resuelve uno de los mayores dolores de cabeza de la obra civil: quedarse sin batería propietaria en mitad de una explanación o un hormigonado. Al compartir la plataforma 18V XR de la marca, puedes quitar la batería de un atornillador de impacto y seguir nivelando en segundos. Su precisión electrónica de ±1,5 mm a 30 metros iguala a los equipos topográficos de referencia, mientras que el sellado IP67 permite trabajar bajo lluvia intensa o en zanjas llenas de barro sin contemplaciones. El kit D1G llega muy completo de serie dentro de un maletín TSTAK apilable, incluyendo el receptor digital de largo alcance, gafas verdes de contraste, tarjeta diana y soporte para techo registrable.",
+      "queryES": "DeWalt DCE079D1G",
+      "queryUS": "DeWalt DW079LG 20V MAX Green Rotary Laser"
+    },
+    {
+      "name": "DeWalt DCE074D1R",
+      "badge": "Alternativa Económica",
+      "bestFor": "Reformas de naves pequeñas, patios y soleras de hasta 450 m sin doble pendiente",
+      "rangeSpec": "45 m interior / 457 m diámetro con detector",
+      "precisionSpec": "±3,0 mm a 30 m",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "Batería DeWalt 18V XR 2.0Ah",
+      "priceRange": "580–720 €/$",
+      "keySpecs": [
+        "Misma plataforma de baterías 18V XR",
+        "Protección IP54 y caída de 1 m",
+        "Incluye detector rojo y maletín TSTAK"
+      ],
+      "pros": [
+        "Ahorro de más de 350 euros frente al DCE079D1G",
+        "Sencillo y ligero para trabajos puntuales de cimentación o terrazas",
+        "Mantiene compatibilidad con baterías DeWalt 18V"
+      ],
+      "cons": [
+        "Precisión inferior (±3 mm a 30 m frente a ±1,5 mm)",
+        "Sin doble pendiente ni protección IP67 sumergible"
+      ],
+      "analysis": "El DeWalt DCE074D1R es la puerta de entrada a los láseres rotativos 18V XR de la marca amarilla. Prescinde del diodo verde, reduce la resistencia ambiental a IP54 y ofrece una precisión de ±3 mm a 30 metros en lugar de ±1,5 mm. Si solo nivelas soleras pequeñas, muros de bloque o jardines donde vas a trabajar siempre con el receptor de mano, cumple de sobra ahorrando bastante presupuesto. Pero en obras exigentes de drenaje, naves logísticas o días de lluvia dura, el DCE079D1G juega en otra liga.",
+      "queryES": "DeWalt DCE074D1R",
+      "queryUS": "DeWalt DW074LR 20V MAX Red Rotary Laser"
+    },
+    {
+      "name": "Bosch Professional GRL 600 CHV",
+      "badge": "Rival Conectado",
+      "bestFor": "Empresas de obra civil que buscan control Bluetooth desde la app y doble batería",
+      "rangeSpec": "60 m / 600 m diámetro con receptor LR 60",
+      "precisionSpec": "±1,5 mm a 30 m",
+      "beamSpec": "Láser Rojo 635 nm + Doble pendiente ±8,5°",
+      "powerSpec": "Batería Bosch 18V ProCORE o 4× pilas D",
+      "priceRange": "1.050–1.350 €/$",
+      "keySpecs": [
+        "Bluetooth con app Bosch Levelling Remote",
+        "Certificación IP68 (máxima estanqueidad)",
+        "Receptor LR 60 con lectura milimétrica en pantalla"
+      ],
+      "pros": [
+        "Ajuste remoto de pendientes y encendido/apagado desde el móvil",
+        "Admite tanto baterías Bosch 18V como pilas alcalinas tipo D con adaptador",
+        "Protección IP68 superior en inmersión y polvo"
+      ],
+      "cons": [
+        "Haz rojo menos visible a simple vista en interiores iluminados que el verde de DeWalt",
+        "Precio habitualmente algo más alto según kit"
+      ],
+      "analysis": "El Bosch GRL 600 CHV es el rival natural del DeWalt DCE079D1G en la gama de 600 metros. Igualan la precisión de ±1,5 mm a 30 m y la resistencia a caídas de 2 metros, pero divergen en dos puntos clave: Bosch apuesta por el diodo rojo (más eficiente en frío extremo y suficiente al usar receptor en exterior) añadiendo conectividad Bluetooth y protección IP68, mientras que DeWalt prioriza el haz verde de alta visibilidad interior en el DCE079D1G. La elección suele decidirse por qué ecosistema de baterías 18V ya tienes en la furgoneta.",
+      "queryES": "Bosch Professional GRL 600 CHV",
+      "queryUS": "Bosch GRL2000-40HV / GRL 600 CHV Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-electronica-y-alcance-600m",
+      "heading": "Precisión electrónica de ±1,5 mm a 30 m y alcance real de 600 metros",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los niveles de líneas cruzadas que utilizan un péndulo suspendido por gravedad, el DeWalt DCE079D1G emplea servomotores electrónicos de autonivelación con un rango de ±5° tanto en posición horizontal como vertical. Esto permite alcanzar una precisión de ±1,5 mm a 30 metros (±0,05 mm/m), un requisito habitual en replanteos de cimentación, soleras industriales fratasadas y nivelación de pilares metálicos.",
+        "En interiores sin receptor, el cabezal giratorio proyecta una línea verde continua visible hasta unos 60–75 metros dependiendo de la luz ambiental, apoyada por el modo de escaneo (sectores de 15°, 45° o 90°) que concentra la energía del haz sobre una pared concreta para hacerlo aún más brillante. En exteriores a pleno sol, acoplando el receptor digital incluido sobre una mira topográfica, el diámetro de trabajo alcanza los 600 metros (300 metros de radio desde el trípode)."
+      ],
+      "bullets": [
+        "Cuatro velocidades de rotación seleccionables: 150, 300, 600 y 1200 rpm.",
+        "Alerta de golpe / desnivelación (HI Alert): detiene el giro y avisa si alguien golpea el trípode para evitar errores de cota.",
+        "Haz de plomada superior e inferior a 90° para alinear ejes verticales en naves y montantes."
+      ]
+    },
+    {
+      "id": "resistencia-ip67-caidas-2m-obra-civil",
+      "heading": "Jaula protectora, IP67 y resistencia a caídas de 2 metros",
+      "level": 2,
+      "paragraphs": [
+        "Un trípode con láser rotativo en mitad de una obra es un imán para golpes accidentales de carretillas, mangueras de bombeo o ráfagas de viento fuerte. DeWalt ha blindado el DCE079D1G con una carcasa sobremoldeada en goma gruesa y una jaula superior metálica-polimérica que rodea el prisma giratorio. El fabricante certifica la supervivencia ante caídas de hasta 2 metros sobre hormigón, la altura aproximada de un trípode topográfico desplegado.",
+        "El sellado IP67 garantiza estanqueidad absoluta frente a polvo fino de cemento y capacidad para soportar lluvia intensa o incluso inmersión temporal accidental en un charco de obra. La base cuenta con rosca metálica estándar de 5/8\"-11 compatible con cualquier trípode elevador o de aluminio de obra civil."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Aunque el DCE079D1G sea IP67, tras trabajar con barro o lechada de hormigón limpia suavemente las ventanas de cristal del cabezal con agua limpia y un paño de microfibra antes de secarlo. La suciedad incrustada dispersa el haz y reduce el alcance con el receptor."
+      }
+    },
+    {
+      "id": "doble-pendiente-manual-explanaciones",
+      "heading": "Modo de doble pendiente manual (±10°) para rampas, drenajes y soleras",
+      "level": 2,
+      "paragraphs": [
+        "Una de las funciones que separan a un rotativo de gama alta como el DCE079D1G de los modelos básicos es el modo de doble pendiente (Dual Slope). Permite inclinar electrónicamente el plano de rotación hasta ±10° en los ejes X e Y de forma independiente utilizando los botones direccionales del panel o el mando a distancia.",
+        "En obra práctica, esto resulta indispensable para ejecutar rampas de garaje con pendiente transversal hacia la rejilla de desagüe, soleras de patios con caída hacia dos sumideros, o rasantes de tuberías de saneamiento. En posición vertical, también permite alinear fachadas, encofrados de muros largos o tabiques de gran altura en naves logísticas."
+      ]
+    },
+    {
+      "id": "ecosistema-baterias-18v-xr-y-kit-d1g",
+      "heading": "Ventaja real de la plataforma DeWalt 18V XR y qué trae el kit D1G",
+      "level": 2,
+      "paragraphs": [
+        "Muchos niveles rotativos tradicionales obligan a cargar con paquetes de baterías NiMH propietarios o pilas alcalinas tipo D carísimas que se agotan en el peor momento. El DCE079D1G acepta directamente cualquier batería deslizante DeWalt 18V XR (20V MAX en América), desde la compacta de 2.0Ah incluida en el kit hasta packs de 5.0Ah o FlexVolt.",
+        "Con la batería de 2.0Ah incluida se superan las 15–20 horas de trabajo continuo, suficiente para varios días de replanteo. El paquete D1G comercializado en Amazon y distribuidores autorizados llega en maletín TSTAK con el nivel rotativo, batería 18V 2.0Ah, cargador multivoltaje, receptor digital con mordaza para mira, soporte de pared para falsos techos, gafas verdes de realce y tarjeta diana magnética."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién es el DeWalt DCE079D1G y cuándo elegir otra opción",
+    "paragraphs": [
+      "Compra el DeWalt DCE079D1G si diriges o ejecutas trabajos de obra civil, movimiento de tierras, cimentaciones, pavimentación con pendientes o montaje de grandes naves industriales y ya tienes baterías DeWalt 18V XR. La combinación de IP67, caída de 2 metros, haz verde y doble pendiente lo convierte en un equipo todo terreno sin puntos débiles graves.",
+      "En cambio, si tu trabajo se limita a reformas de viviendas, pisos o locales comerciales de menos de 30 metros, un rotativo de 600 metros es excesivo en peso, tamaño y precio: te compensará mucho más un nivel 3D de líneas 360° como el DeWalt DCE089D1G o el Bosch GLL 3-80 CG."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el DeWalt DCE079D1G y el DW079LG?",
+      "answer": "Son esencialmente el mismo nivel láser rotativo verde adaptado a la nomenclatura regional: DCE079D1G es el código para Europa (plataforma 18V XR), mientras que DW079LG es la denominación equivalente en Estados Unidos y parte de Latinoamérica (plataforma 20V MAX, eléctricamente idéntica)."
+    },
+    {
+      "question": "¿El receptor incluido detecta también la caída de pendiente?",
+      "answer": "El receptor digital indica mediante flechas en pantalla LCD frontal/trasera y pitidos acústicos si debes subir o bajar la mira para encontrar el plano láser (incluido cuando el láser está inclinado en modo doble pendiente), pero la inclinación en grados o porcentaje se ajusta desde el propio nivel láser."
+    },
+    {
+      "question": "¿Puedo usar baterías DeWalt de 5.0Ah o FlexVolt en el DCE079D1G?",
+      "answer": "Sí. El alojamiento de batería es compatible con toda la gama deslizante 18V XR (2.0Ah, 4.0Ah, 5.0Ah) y baterías FlexVolt 18V/54V, multiplicando la autonomía en jornadas continuas de explanación."
+    },
+    {
+      "question": "¿Incluye trípode topográfico y mira graduada en la caja?",
+      "answer": "No en el kit estándar DCE079D1G. El maletín TSTAK incluye el nivel, batería, cargador, receptor con pinza, soporte de pared, gafas y diana. El trípode con rosca de 5/8\" y la mira telescópica deben adquirirse por separado si no dispones ya de ellos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "diferencia-nivel-laser-lineas-360-vs-nivel-rotativo",
+    "como-usar-nivel-laser-rotativo-tripode-receptor-mira"
+  ]
+}

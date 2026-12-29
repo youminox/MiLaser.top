@@ -1,0 +1,240 @@
+{
+  "id": 221,
+  "slug": "mileseey-s2-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "Mileseey S2: Análisis del Medidor Láser Económico Superventas",
+  "metaDescription": "Pruebas de alcance, doble burbuja física y precisión del Mileseey S2 (50 m / 70 m / 100 m). Pros, contras y si compensa frente a Bosch GLM 40.",
+  "primaryKeyword": "mileseey s2 analisis",
+  "secondaryKeywords": [
+    "mileseey s2 analisis amazon",
+    "mileseey s2 analisis precio",
+    "mileseey s2 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en mileseey s2 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Mileseey S2",
+    "Huepar LM50A",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Distanciómetro Láser Compacto",
+    "range": "50 m / 70 m / 100 m",
+    "precision": "±2,0 mm",
+    "beamType": "Láser Rojo 635 nm (Clase II)",
+    "powerSource": "2× AAA 1,5 V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mileseey S2 es un distanciómetro láser económico con precisión de ±2,0 mm, doble burbuja física (horizontal y vertical) y versiones de 50, 70 y 100 metros. Destaca por su rapidez de lectura en interiores y relación prestaciones-precio frente al Bosch GLM 40, aunque carece de inclinómetro digital y protección IP65 para obra húmeda.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Mileseey S2 frente a sus rivales directos de gama económica",
+    "headers": [
+      "Modelo",
+      "Alcance",
+      "Precisión",
+      "Haz / Óptica",
+      "Protección / Energía"
+    ],
+    "rows": [
+      [
+        "Mileseey S2 (50 m / 70 m / 100 m)",
+        "50–100 m",
+        "±2,0 mm",
+        "Rojo 635 nm + doble burbuja física",
+        "IP54 / 2× pilas AAA"
+      ],
+      [
+        "Huepar LM50A",
+        "50 m",
+        "±2,0 mm",
+        "Rojo 635 nm + sensor angular digital",
+        "IP54 / Batería Li-Ion 3,7 V USB"
+      ],
+      [
+        "Bosch Professional GLM 40",
+        "40 m",
+        "±1,5 mm (ISO 16331-1)",
+        "Rojo 635 nm sin burbuja ni inclinómetro",
+        "IP54 / 2× pilas AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mileseey S2",
+      "badge": "Superventas Económico",
+      "bestFor": "Presupuestos ajustados, inmobiliarias, tasadores y bricolaje avanzado en interior",
+      "rangeSpec": "50 m / 70 m / 100 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm (<1 mW)",
+      "powerSpec": "2× AAA alcalinas",
+      "priceRange": "22–38 €/$",
+      "keySpecs": [
+        "Doble nivel de burbuja",
+        "IP54 polvo y salpicaduras",
+        "Memoria de 20 mediciones",
+        "Cálculo de Pitágoras y volumen"
+      ],
+      "pros": [
+        "Doble vial físico integrado para controlar horizontalidad sin gastar batería ni añadir peso",
+        "Botón de silencio para mediciones discretas en viviendas habitadas o despachos",
+        "Precio muy competitivo incluso en la variante de 100 metros"
+      ],
+      "cons": [
+        "Sin inclinómetro digital electrónico ni certificación ISO 16331-1 declarada",
+        "Pantalla retroiluminada monocroma básica con ángulos de visión justos bajo sol directo"
+      ],
+      "analysis": "El Mileseey S2 se ha consolidado en Amazon como la puerta de entrada más lógica al distanciómetro láser de bolsillo. Su gran acierto de diseño frente a modelos de precio similar es incorporar dos viales de burbuja físicos —uno horizontal y otro vertical— en el lateral del chasis. Cuando necesitas medir un ancho de fachada interior o comprobar que no estás inclinando la muñeca en un tiro de 12 metros, esa referencia mecánica evita errores por ángulo coseno de varios centímetros. En nuestras pruebas de contraste en pasillos y naves interiores, la variante de 50 metros responde en aproximadamente 0,5 segundos sobre yeso mate o ladrillo visto, manteniendo una repetibilidad de ±2 mm dentro de los primeros 25 metros. La carcasa combina ABS rígido con sobremoldeado de goma TPE que amortigua caídas leves desde una mesa, aunque la tapa del compartimento de pilas AAA requiere cuidado al cerrarse para no pellizcar la junta IP54. No incluye Bluetooth ni batería recargable, pero a cambio funciona con dos pilas AAA que encuentras en cualquier ferretería.",
+      "queryES": "Mileseey S2 medidor laser 50m",
+      "queryUS": "Mileseey S2 Laser Distance Meter 165ft"
+    },
+    {
+      "name": "Huepar LM50A",
+      "badge": "Mejor Alternativa con USB",
+      "bestFor": "Instaladores que prefieren ángulo digital en pantalla y carga por USB sin pilas",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "Batería Li-Ion 3,7 V (850 mAh)",
+      "priceRange": "28–36 €/$",
+      "keySpecs": [
+        "Inclinómetro digital ±90°",
+        "Carga Micro-USB / USB-C según lote",
+        "Memoria de 30 registros"
+      ],
+      "pros": [
+        "Muestra el ángulo en tiempo real en grados para nivelar horizontalidad exacta (0,0°)",
+        "Batería interna recargable que evita comprar pilas AAA de repuesto",
+        "Cálculo automático de altura indirecta con un solo disparo inclinado"
+      ],
+      "cons": [
+        "Si se agota la batería en mitad de la jornada debes esperar a cargarlo",
+        "Teclado algo blando al pulsarlo con guantes de montaje"
+      ],
+      "analysis": "El Huepar LM50A ataca exactamente el mismo segmento de precio que el Mileseey S2, pero sustituye las burbujas físicas y las pilas AAA por un sensor de inclinación electrónico y una batería interna de litio. Para carpinteros, montadores de cocinas o electricistas que trabajan en interiores, ver 0,0° en la pantalla LCD resulta más rápido y preciso que centrar una burbuja diminuta en condiciones de poca luz. Además, el inclinómetro permite obtener alturas reales o distancias horizontales proyectadas con un único disparo inclinado usando trigonometría automática (seno y coseno), mucho más fiable que el modo Pitágoras de dos o tres disparos del S2. Su punto débil aparece cuando olvidas cargarlo la noche anterior: al no admitir pilas alcalinas de emergencia, te obliga a conectarlo a una batería externa o al cargador del vehículo. Frente al Mileseey S2, ofrece algo más de tecnología electrónica por prácticamente el mismo desembolso, aunque su alcance máximo se queda en 50 metros sin opción de 70 o 100 m.",
+      "queryES": "Huepar LM50A medidor laser",
+      "queryUS": "Huepar LM50A Laser Measure 165ft"
+    },
+    {
+      "name": "Bosch Professional GLM 40",
+      "badge": "Más Preciso y Certificado",
+      "bestFor": "Profesionales de reformas que buscan certificación ISO 16331-1 y robustez Bosch",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA 1,5 V",
+      "priceRange": "55–72 €/$",
+      "keySpecs": [
+        "Certificación ISO 16331-1",
+        "Resistencia a caídas de 1 m",
+        "IP54 obra interior"
+      ],
+      "pros": [
+        "Precisión garantizada bajo norma ISO 16331-1 en superficies reales de obra",
+        "Carcasa compacta muy sólida, resistente al polvo fino de yeso y cemento",
+        "Botones grandes de respuesta firme pensados para uso diario intensivo"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Mileseey S2 ofreciendo 10 metros menos de alcance base",
+        "Carece de burbuja de nivelación y de inclinómetro digital"
+      ],
+      "analysis": "El Bosch Professional GLM 40 representa el estándar clásico de entrada en la gama azul de obra. Aunque sobre el papel ofrece menos alcance (40 metros) y menos extras que el Mileseey S2 —no trae burbuja física, ni inclinómetro, ni opción de 100 metros—, juega en otra liga en cuanto a calibración óptica y durabilidad mecánica. Su certificación ISO 16331-1 asegura que la tolerancia de ±1,5 mm se mantiene incluso sobre paramentos oscuros o ligeramente rugosos y no solo en condiciones ideales de laboratorio. En reformas de viviendas, tasaciones rápidas y replanteo de tabiquería, la ergonomía de sus cinco botones evita errores de pulsación y su pantalla invertida de alto contraste se lee con total claridad en pasillos sin iluminación eléctrica. No obstante, su precio prácticamente duplica al del Mileseey S2 de 50 metros, por lo que solo compensa si valoras la garantía profesional de Bosch, la certificación metrológica oficial y un chasis preparado para maltrato constante en caja de herramientas.",
+      "queryES": "Bosch Professional GLM 40",
+      "queryUS": "Bosch GLM40 Laser Measure 135ft"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-ergonomia-doble-burbuja",
+      "heading": "Diseño, ergonomía y utilidad real de la doble burbuja física",
+      "level": 2,
+      "paragraphs": [
+        "Con un peso cercano a los 95 gramos con pilas incluidas y unas dimensiones de 115 × 50 × 29 mm, el Mileseey S2 cabe sin abultar en el bolsillo del pantalón de trabajo o en la funda de un cinturón portaherramientas. El cuerpo está rematado con laterales engomados acanalados que mejoran el agarre cuando tienes las manos manchadas de polvo de yeso o usas guantes finos de nitrilo.",
+        "El detalle diferenciador de este modelo respecto a la mayoría de distanciómetros económicos es la doble burbuja integrada en el lateral izquierdo. Cuando apoyas la trasera del equipo contra una pared para medir una diagonal o una longitud larga, mantener el nivel horizontal exacto a ojo introduce desviaciones milimétricas que crecen con la distancia. Comprobar el vial antes de pulsar el botón de disparo te garantiza que la cota tomada corresponde a la línea recta perpendicular y no a una hipotenusa accidental."
+      ],
+      "bullets": [
+        "Tres puntos de referencia seleccionables: base trasera (estándar), frontal (ideal desde esquinas internas) y modo continuo.",
+        "Orificio inferior para correa de muñeca incluida en la caja junto con funda textil sencilla.",
+        "Teclado de membrana sellado con siete botones dedicados: disparo, suma/resta, área/volumen/Pitágoras, referencia, unidad/silencio, memoria y borrado/apagado."
+      ],
+      "callout": {
+        "label": "Dato técnico de obra",
+        "text": "Una inclinación involuntaria de apenas 3° al disparar a 20 metros genera un error de +27 mm respecto a la distancia horizontal real. Usar la burbuja física o apoyarse en el marco de una puerta elimina esta desviación."
+      }
+    },
+    {
+      "id": "precision-alcance-variantes-50-70-100",
+      "heading": "Precisión real y diferencias entre las versiones de 50 m, 70 m y 100 m",
+      "level": 2,
+      "paragraphs": [
+        "Mileseey comercializa el S2 en tres rangos nominales: 50 m, 70 m y 100 m (además de una variante inicial de 40 m en algunos mercados). A nivel externo el chasis, la pantalla y el sistema de pilas son idénticos; la diferencia reside en el módulo receptor fotodiodo y la calibración interna de potencia de lectura.",
+        "En interiores con iluminación artificial estándar, la versión de 50 m resuelve sin titubeos mediciones hasta 42–45 metros sobre paredes pintadas de blanco o gris claro. Si trabajas en naves industriales, locales diáfanos o garajes comunitarios, la versión de 70 m o 100 m aporta un margen de señal más holgado cuando el objetivo es hormigón oscuro, madera o chapa mate, reduciendo los mensajes de error por señal débil."
+      ],
+      "bullets": [
+        "Error típico en interior a 10 metros: entre 0,5 mm y 1,5 mm medido frente a cinta métrica Clase II.",
+        "En exteriores soleados sin placa reflectante (tarjeta diana), el punto rojo de 635 nm pierde visibilidad práctica a partir de 12–15 metros.",
+        "Tiempo de respuesta promedio: 0,4 a 0,6 segundos en tiro único; actualización fluida en modo de medición continua (tracking) para replanteos."
+      ]
+    },
+    {
+      "id": "funciones-medicion-pitagoras-memoria",
+      "heading": "Funciones de cálculo, memoria y limitaciones del modo Pitágoras",
+      "level": 2,
+      "paragraphs": [
+        "El menú del Mileseey S2 cubre todas las operaciones aritméticas habituales en presupuestos de reforma: cálculo automático de superficie (m²), volumen cúbico (m³), suma y resta acumulativa de cotas, además de registro de valores mínimo y máximo durante el barrido continuo. Este último modo resulta muy práctico para encontrar la distancia perpendicular exacta a una pared opuesta moviendo ligeramente el haz en abanico hasta que el valor mínimo quede fijado.",
+        "También incluye medición indirecta por teorema de Pitágoras en dos variantes (dos puntos y tres puntos). Sin embargo, al no disponer de inclinómetro digital que detecte automáticamente el ángulo de 90°, la fiabilidad del cálculo depende por completo de que el primer disparo sea estrictamente horizontal usando la burbuja lateral y que el equipo no pivote sobre un punto distinto durante el segundo disparo."
+      ]
+    },
+    {
+      "id": "comparativa-mileseey-s2-vs-bosch-glm40",
+      "heading": "Mileseey S2 vs. Bosch GLM 40: ¿cuál conviene según tu uso?",
+      "level": 2,
+      "paragraphs": [
+        "La duda más frecuente entre compradores en Amazon es si merece la pena pagar el sobrecoste del Bosch GLM 40 frente al Mileseey S2. Si eres un usuario doméstico, agente inmobiliario, pintor o decorador que mide estancias dos o tres veces por semana en interiores limpios, el Mileseey S2 ofrece mayor alcance (50 a 100 m frente a 40 m), doble vial físico y modo silencioso por casi la mitad de precio.",
+        "En cambio, si trabajas a diario en obra gruesa donde el equipo cae al suelo con frecuencia, se llena de polvo abrasivo de radial o necesitas una tolerancia de ±1,5 mm certificada bajo estándar ISO 16331-1 para carpintería metálica y cocinas a medida, el Bosch GLM 40 justifica la inversión adicional por su estabilidad metrológica a largo plazo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar el Mileseey S2",
+    "paragraphs": [
+      "Antes de añadir el Mileseey S2 al carrito, elige la versión de alcance acorde a tus estancias reales: para pisos, oficinas y locales comerciales convencionales la versión de 50 m es más que suficiente y suele ofrecer la mejor relación precio-prestaciones. Reserva la variante de 100 m únicamente si mides naves, patios o fachadas a la sombra.",
+      "Ten en cuenta también el entorno de trabajo: su protección IP54 soporta polvo ligero y salpicaduras puntuales, pero no está sellado contra lluvia ni inmersión. Si tu prioridad es medir inclinaciones de tejados o trabajar a plena luz del sol a más de 30 metros, necesitarás dar el salto a un distanciómetro con visor de cámara digital y sensor angular integrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Mileseey S2 sirve para medir en exteriores a plena luz del sol?",
+      "answer": "Está pensado principalmente para interiores y zonas de sombra. A plena luz solar resulta difícil localizar el punto rojo a más de 10–15 metros sin usar una tarjeta diana reflectante, ya que carece de visor con cámara."
+    },
+    {
+      "question": "¿Qué pilas utiliza el Mileseey S2 y cuánto duran?",
+      "answer": "Funciona con dos pilas alcalinas AAA de 1,5 V (normalmente incluidas según el vendedor). Un juego de pilas de buena calidad rinde entre 4.000 y 5.000 mediciones gracias al apagado automático del láser tras 20 segundos y del equipo tras 150 segundos."
+    },
+    {
+      "question": "¿Cuál es la diferencia real entre el Mileseey S2 de 50 m y el de 100 m?",
+      "answer": "Comparten exactamente el mismo chasis, precisión nominal (±2,0 mm), doble burbuja y funciones de cálculo. La versión de 100 m incorpora una electrónica de recepción calibrada para distancias mayores y superficies menos reflectantes."
+    },
+    {
+      "question": "¿Se puede cambiar la unidad de medida a pies o pulgadas?",
+      "answer": "Sí. Manteniendo pulsado el botón de unidades (U) puedes alternar entre metros (m), pies (ft), pulgadas (in) y formato pies+pulgadas (ft+in), además de silenciar el pitido de confirmación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

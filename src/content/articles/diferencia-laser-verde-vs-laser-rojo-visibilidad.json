@@ -1,0 +1,182 @@
+{
+  "id": 47,
+  "slug": "diferencia-laser-verde-vs-laser-rojo-visibilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Láser Verde vs Láser Rojo: Visibilidad Real, Batería y Precio",
+  "metaDescription": "Explicación óptica (515 nm vs 635 nm): por qué el ojo humano ve el haz verde 4 veces más brillante y cuándo sigue ganando el láser rojo.",
+  "primaryKeyword": "diferencia entre nivel laser verde y rojo",
+  "secondaryKeywords": [
+    "diferencia entre nivel laser verde y rojo guia",
+    "diferencia entre nivel laser verde y rojo trucos obra",
+    "diferencia entre nivel laser verde y rojo paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver diferencia entre nivel laser verde y rojo con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 2-15 G",
+    "DeWalt DW088K-XJ"
+  ],
+  "laserSpecBadge": {
+    "category": "Comparativa Óptica",
+    "range": "15–30 m (sin receptor)",
+    "precision": "±0,3 mm/m",
+    "beamType": "Verde 515 nm vs Rojo 635 nm",
+    "powerSource": "AA / Li-Ion 3,7–12 V"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1125,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre un nivel láser verde (515 nm) y uno rojo (635–650 nm) es la visibilidad: el ojo humano percibe el haz verde hasta 4 veces más brillante a igual potencia, duplicando su alcance visual en interiores luminosos. A cambio, el diodo verde consume más batería, soporta peor el frío extremo y suele costar entre un 20 % y un 40 % más.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 2-15 G",
+      "badge": "Referencia en Láser Verde",
+      "bestFor": "Pladuristas, carpinteros, electricistas y reformas en locales muy iluminados",
+      "rangeSpec": "15 m (hasta 50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 500–540 nm",
+      "powerSpec": "4× AA (compatible soporte LB 10)",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "IP64 resistente a polvo y salpicaduras",
+        "Líneas cruzadas de alta nitidez",
+        "Bloqueo de péndulo para pendientes"
+      ],
+      "pros": [
+        "Línea verde nítida junto a ventanales sin bajar persianas",
+        "Carcasa engomada robusta diseñada para golpes de obra"
+      ],
+      "cons": [
+        "Autonomía moderada con pilas alcalinas (~4 horas continuas)"
+      ],
+      "analysis": "El Bosch GLL 2-15 G demuestra por qué el láser verde ha conquistado las reformas interiores. Su diodo directo de 515 nm proyecta una cruz verde limpia y fina sobre yeso blanco o ladrillo incluso con focos LED de obra encendidos, ahorrando tiempo al no tener que buscar sombras artificiales para trazar.",
+      "queryES": "Bosch Professional GLL 2-15 G",
+      "queryUS": "Bosch GLL30-40G Green Cross-Line Laser"
+    },
+    {
+      "name": "DeWalt DW088K-XJ",
+      "badge": "Clásico Fiable en Láser Rojo",
+      "bestFor": "Interiores estándar, uso con receptor exterior y presupuestos ajustados",
+      "rangeSpec": "15 m (50 m con detector DE0892)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Rojo 630–680 nm",
+      "powerSpec": "3× AA (hasta 20+ horas autonomía)",
+      "priceRange": "140–175 €/$",
+      "keySpecs": [
+        "Base magnética pivotante integrada",
+        "Modo pulso para receptor",
+        "Carcasa sobremoldeada IP54"
+      ],
+      "pros": [
+        "Autonomía de batería muy superior al equivalente verde",
+        "Estabilidad térmica excelente en naves frías o invierno"
+      ],
+      "cons": [
+        "La línea roja se pierde antes frente a luz natural directa"
+      ],
+      "analysis": "Aunque el verde domina las ventas actuales, el DeWalt DW088K-XJ de haz rojo sigue siendo un caballo de batalla en obra. Su consumo energético es casi la mitad, aguanta jornadas completas con tres pilas AA y, cuando se combina con un detector láser en exteriores, ofrece exactamente la misma precisión de ±0,3 mm/m que un modelo verde.",
+      "queryES": "DeWalt DW088K-XJ",
+      "queryUS": "DeWalt DW088K Self-Leveling Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "explicacion-optica-515-nm-vs-635-nm",
+      "heading": "La ciencia detrás del color: 515 nm frente a 635 nm",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cree que un nivel láser verde es más potente que uno rojo, pero la normativa de seguridad obliga a ambos a mantenerse por debajo de 1 mW (Clase 2). La diferencia real está en la sensibilidad fotópica del ojo humano: nuestros fotorreceptores alcanzan su pico máximo de sensibilidad alrededor de los 555 nanómetros (zona verde-amarilla del espectro visible).",
+        "Un diodo verde emite entre 515 y 520 nm, muy cerca de ese pico óptimo, mientras que un diodo rojo tradicional emite entre 635 y 650 nm, cerca del límite donde el ojo pierde sensibilidad. El resultado práctico es que, con exactamente la misma energía luminosa proyectada sobre una pared, nuestro cerebro interpreta el haz verde como unas 4 veces más brillante que el rojo."
+      ],
+      "bullets": [
+        "El láser rojo NO tiene menos precisión ni menos alcance físico que el verde.",
+        "La ventaja del verde es puramente de visibilidad ocular sin accesorios.",
+        "Si trabajas con receptor (detector electrónico), el fotodiodo del receptor lee igual de bien el rojo que el verde."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-verde-vs-rojo",
+      "heading": "Comparativa técnica directa: visibilidad, autonomía, temperatura y precio",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el color adecuado depende de si trabajas en viviendas con grandes ventanales, en sótanos poco iluminados o en exteriores con receptor. Esta tabla resume el comportamiento real de ambas tecnologías en obra:"
+      ],
+      "table": {
+        "caption": "Láser verde vs. láser rojo en niveles autonivelantes de líneas cruzadas",
+        "headers": ["Parámetro", "Láser Verde (515 nm)", "Láser Rojo (635 nm)", "Ganador"],
+        "rows": [
+          ["Visibilidad en interior luminoso", "Excelente (hasta 25–30 m)", "Media (hasta 10–15 m)", "Láser Verde"],
+          ["Autonomía con pilas AA", "4 a 7 horas continuas", "15 a 25 horas continuas", "Láser Rojo"],
+          ["Comportamiento bajo 0 °C", "Pierde intensidad o tarda en estabilizar", "Estable hasta -10 °C", "Láser Rojo"],
+          ["Precisión nominal", "±0,2 a ±0,3 mm/m", "±0,2 a ±0,3 mm/m", "Empate"],
+          ["Precio medio equivalente", "20 % a 40 % más caro", "Más económico", "Láser Rojo"]
+        ]
+      }
+    },
+    {
+      "id": "impacto-en-bateria-y-temperatura",
+      "heading": "El precio oculto del láser verde: consumo de batería y frío",
+      "level": 2,
+      "paragraphs": [
+        "Para generar luz verde de 515 nm, el diodo semiconductor requiere mayor tensión de alimentación y disipa más calor que un diodo rojo de 635 nm. En niveles básicos alimentados por pilas AA, un equipo verde puede agotar un juego de cuatro pilas alcalinas en una sola tarde de montaje de pladur, mientras que su hermano rojo aguanta toda la semana.",
+        "Por este motivo, si vas a comprar un nivel láser verde para uso profesional diario (especialmente modelos 360° de 3 planos o 12 líneas), conviene priorizar modelos con batería recargable de ion-litio de alta capacidad (como 12 V o baterías USB-C intercambiables) en lugar de depender de pilas desechables."
+      ],
+      "callout": {
+        "label": "Dato importante en obra de invierno",
+        "text": "Si trabajas en naves sin calefacción por debajo de 0 °C, los diodos verdes antiguos con conversión de cristal (DPSS) perdían mucha luminosidad en frío. Los diodos verdes directos modernos (515 nm) resisten mejor, pero el láser rojo sigue siendo el más estable en temperaturas bajo cero."
+      }
+    },
+    {
+      "id": "cuando-sigue-ganando-laser-rojo",
+      "heading": "Cuándo sigue siendo mejor compra un nivel láser rojo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el marketing empuja hacia el láser verde, existen escenarios concretos donde pagar el sobrecoste del verde no aporta ventaja real:",
+        "En primer lugar, en trabajos de albañilería exterior, cimentaciones o terrazas: bajo la luz directa del sol, tanto el haz rojo como el verde desaparecen a los pocos metros, y en ambos casos es obligatorio usar un receptor electrónico (modo pulso). En segundo lugar, para bricolaje doméstico ocasional (colgar cuadros, estanterías o muebles de cocina en habitaciones con luz controlada), un nivel rojo de marca fiable ofrece la misma exactitud por menos dinero y con pilas que duran meses."
+      ],
+      "bullets": [
+        "Obras exteriores con detector láser: el receptor detecta la frecuencia modulada sin importar el color.",
+        "Bricolaje en interiores con persianas o luz moderada: ahorro de 30–60 €/$ frente al modelo verde.",
+        "Equipos de reserva o trabajos en climas muy fríos."
+      ]
+    },
+    {
+      "id": "cuidado-con-grosor-de-linea-y-calidad-optica",
+      "heading": "Más importante que el color: el grosor de la línea y la calidad del prisma",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comparar niveles baratos es fijarse solo en que el haz sea verde. Algunos niveles económicos de haz verde proyectan una línea gruesa y difusa de 3 o 4 milímetros a 10 metros de distancia, con halos verdes alrededor del trazo principal que dificultan saber exactamente dónde marcar con el lápiz.",
+        "Un buen nivel láser rojo de marca reconocida proyecta una línea fina y nítida de menos de 2 mm a 10 metros. Al elegir, busca siempre un equilibrio entre visibilidad (verde si trabajas con mucha luz ambiente) y nitidez óptica de la lente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El láser verde daña más la vista que el láser rojo?",
+      "answer": "No si ambos están certificados como Clase 2 (<1 mW). El reflejo natural de parpadeo del ojo protege la retina ante impactos accidentales breves en ambos colores, aunque la sensación subjetiva de deslumbramiento del verde es mayor precisamente porque el ojo es más sensible a esa longitud de onda."
+    },
+    {
+      "question": "¿Se ve un nivel láser verde al aire libre a plena luz del día?",
+      "answer": "En sombra o días muy nublados puede verse hasta 8–12 metros, pero bajo sol directo ninguna línea láser continua (ni verde ni roja) es visible a ojo desnudo. Para exteriores necesitas activar el modo pulso y usar un receptor compatible."
+    },
+    {
+      "question": "¿Puedo usar gafas verdes para ver mejor un láser verde?",
+      "answer": "Sí, las gafas de realce verdes filtran parte del resto de colores del espectro y aumentan el contraste de la línea verde en interiores muy iluminados, aunque no hacen milagros bajo sol directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

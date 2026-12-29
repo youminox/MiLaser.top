@@ -1,0 +1,196 @@
+{
+  "id": 294,
+  "slug": "como-interpretar-especificaciones-tecnicas-hoja-nivel-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Cómo Leer la Ficha Técnica de un Nivel Láser sin Caer en Marketing",
+  "metaDescription": "Aprende a distinguir alcance con y sin receptor, precisión real, clase de diodo, ángulo de apertura y tipo de autonivelación.",
+  "primaryKeyword": "como leer especificaciones tecnicas nivel laser",
+  "secondaryKeywords": [
+    "como leer especificaciones tecnicas nivel laser guia",
+    "como leer especificaciones tecnicas nivel laser trucos obra",
+    "como leer especificaciones tecnicas nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como leer especificaciones tecnicas nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Huepar S04CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía de Metrología y Fichas",
+    "range": "20–30 m (sin) / 60–120 m (con receptor)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "Clase 2 (<1 mW) 515 nm / 635 nm",
+    "powerSource": "Péndulo magnético vs Servo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 978,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para interpretar la ficha técnica de un nivel láser sin caer en marketing, separa siempre el alcance visual (20–30 m en interior) del alcance con receptor (60–120 m), convierte la precisión a milímetros por metro (±0,2–0,3 mm/m), verifica que sea Clase 2 (<1 mW) y revisa el rango de autonivelación (±3° a ±4°) y la certificación IP real.",
+  "products": [
+    {
+      "name": "Bosch GLL 3-80 CG",
+      "badge": "Ficha Transparente Profesional",
+      "bestFor": "Profesionales que exigen tolerancias verificadas de ±0,2 mm/m y control de calibración",
+      "rangeSpec": "30 m / 120 m",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3×360° Verde 500-540 nm",
+      "powerSpec": "12V Li-Ion / Dual Power AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Precisión ±0,2 mm/m especificada",
+        "Alcance real 30 m sin receptor / 120 m con LR 7",
+        "Sensor CAL Guard de golpes"
+      ],
+      "pros": [
+        "Especificaciones honestas y comprobables en obra",
+        "Mayor alcance con receptor (120 m diámetro)",
+        "Aviso activo si el péndulo sufre descalibración"
+      ],
+      "cons": [
+        "Precio profesional alto",
+        "Sin pantalla LCD de ángulos en el cuerpo"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG es un ejemplo claro de ficha técnica rigurosa: declara por separado sus 30 metros de visibilidad interior y los 120 metros con el receptor LR 7, además de expresar su precisión en ±0,2 mm/m (apenas 2 mm de error máximo a 10 metros). Esta claridad permite calcular de antemano si cumple las tolerancias de un proyecto de carpintería o fachada.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG Green Laser"
+    },
+    {
+      "name": "Huepar S04CG",
+      "badge": "4×360° con Pantalla LCD",
+      "bestFor": "Alicatadores y reformistas que buscan 4 planos completos y buena relación prestaciones-precio",
+      "rangeSpec": "30 m / 60 m",
+      "precisionSpec": "±2 mm @ 10 m",
+      "beamSpec": "4×360° Verde 505-520 nm",
+      "powerSpec": "Li-Ion 7,4V 2600 mAh + AA",
+      "priceRange": "200–250 €/$",
+      "keySpecs": [
+        "Precisión ±2 mm a 10 m (±0,2 mm/m)",
+        "Pantalla LCD con lectura de inclinación",
+        "Mando Bluetooth + puerto USB-C"
+      ],
+      "pros": [
+        "Incluye plano horizontal inferior pegado al suelo",
+        "Mando a distancia útil al trabajar solo en naves",
+        "Doble alimentación Li-Ion y adaptador AA"
+      ],
+      "cons": [
+        "Alcance con receptor limitado a 60 m frente a 120 m de Bosch",
+        "Más voluminoso por su cuarta torre inferior"
+      ],
+      "analysis": "El Huepar S04CG ilustra cómo leer una ficha de gama media-alta asiática: anuncia ±2 mm a 10 metros (equivalente a ±0,2 mm/m), diodo verde de 505–520 nm y 4 planos de 360°. Al revisar la letra pequeña, ves que sus 30 metros son en interior estándar y que para alcanzar 60 metros necesitas activar el modo pulso y usar un receptor compatible Huepar.",
+      "queryES": "Huepar S04CG nivel laser 4D",
+      "queryUS": "Huepar S04CG 4x360 Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alcance-visual-vs-alcance-con-receptor",
+      "heading": "Alcance visual vs alcance con receptor: el truco comercial más común",
+      "level": 2,
+      "paragraphs": [
+        "El primer reclamo en las tiendas online suele ser un número enorme: 'Alcance de 60 metros' o 'Alcance de 120 metros'. Si compras un nivel láser de líneas pensando que verás la línea verde brillar a 60 metros en una terraza a mediodía, te llevarás una decepción. Casi ningún nivel de líneas Clase 2 es visible a simple vista más allá de 25–30 metros en interior, y al sol directo apenas se distingue a 3–5 metros.",
+        "Cuando una ficha técnica anuncia 60, 80 o 120 metros, se refiere casi siempre al alcance en modo pulso utilizando un receptor electrónico (detector láser). El receptor capta la frecuencia modulada del diodo aunque el ojo humano no vea absolutamente nada."
+      ],
+      "table": {
+        "caption": "Traducción real de los datos clave en una ficha técnica de nivel láser",
+        "headers": [
+          "Dato en ficha",
+          "Cómo lo maquilla el marketing",
+          "Qué significa realmente en obra",
+          "Valor recomendable"
+        ],
+        "rows": [
+          [
+            "Alcance (Range)",
+            "\"Hasta 60 m / 120 m\"",
+            "20–30 m visibles en interior; el resto solo con receptor",
+            "≥25 m sin receptor / ≥60 m con él"
+          ],
+          [
+            "Precisión",
+            "\"±1,5 mm\" (sin decir distancia)",
+            "Si no indica a cuántos metros (ej. @ 5 m o @ 10 m), es incompleto",
+            "±0,2 a ±0,3 mm/m (±2–3 mm @ 10 m)"
+          ],
+          [
+            "Longitud de onda",
+            "\"Láser súper brillante\"",
+            "510–520 nm (verde, 4× más visible) vs 635–650 nm (rojo)",
+            "515 nm verde (Clase 2, <1 mW)"
+          ],
+          [
+            "Autonivelación",
+            "\"Autonivelante automático\"",
+            "Rango máximo de inclinación del péndulo antes de pitar",
+            "±3,5° a ±4° con estabilización <4 s"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-interpretar-la-precision-mm-m",
+      "heading": "Cómo calcular la precisión real en mm/m",
+      "level": 2,
+      "paragraphs": [
+        "La precisión nunca es un número fijo absoluto; crece de forma proporcional con la distancia. Algunas marcas la expresan en milímetros por metro (±0,2 mm/m o ±0,3 mm/m), mientras que otras la indican para una distancia fija (±3 mm a 10 m, o ±1,5 mm a 5 m).",
+        "Para comparar dos equipos en igualdad de condiciones, divide los milímetros entre los metros. Un nivel que declara '±1,5 mm a 5 metros' tiene exactamente la misma precisión que uno que declara '±3 mm a 10 metros' (±0,3 mm/m). En una habitación de 4 metros de largo, ese ±0,3 mm/m supone un error máximo teórico de 1,2 milímetros, totalmente asumible para alicatado, pladur y mobiliario."
+      ],
+      "callout": {
+        "label": "Ojo con el grosor del haz",
+        "text": "Una línea verde a 15 metros puede tener 3 o 4 mm de grosor. Mide siempre tomando como referencia el centro del haz luminoso, no el borde superior o inferior."
+      }
+    },
+    {
+      "id": "clase-laser-angulo-apertura-y-pendulo",
+      "heading": "Clase de diodo, ángulo de apertura y tipo de autonivelación",
+      "level": 2,
+      "paragraphs": [
+        "En Europa y América, todos los niveles láser de obra seguros para uso sin gafas protectoras obligatorias pertenecen a la Clase 2 (potencia inferior a 1 mW). Desconfía de equipos genéricos sin marca que presumen de 'Clase 3R' o 'alta potencia' para brillar más: además de ser peligrosos para la retina ante un reflejo accidental en un azulejo o cristal, suelen calentar el diodo y perder nitidez.",
+        "El ángulo de apertura define cuánto abarca cada línea sin mover el aparato. Un nivel de cruz estándar proyecta unos 110°–130° (cubre una pared y parte del techo), mientras que los modelos de conos cónicos proyectan 360° completos alrededor de toda la habitación. Por último, distingue entre autonivelación por péndulo magnético (rápida, económica y fiable en interiores) y autonivelación electrónica por servomotores (presente en láseres rotativos y equipos de alta gama, inmune a vibraciones de viento)."
+      ],
+      "bullets": [
+        "Tiempo de estabilización: busca modelos que nivelen en menos de 4 segundos tras recibir un pequeño roce en el trípode.",
+        "Protección IP: IP54 es el mínimo exigible para polvo de obra y salpicaduras; IP65 si trabajas en exteriores bajo lluvia.",
+        "Rosca de trípode: la estándar fotográfica es 1/4\", pero los trípodes elevadores de obra usan 5/8\". Comprueba si trae ambas."
+      ]
+    },
+    {
+      "id": "checklist-rapido-antes-de-comprar",
+      "heading": "Checklist de 30 segundos antes de añadir al carrito",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cerrar la compra, lee las últimas tres líneas de la tabla de especificaciones del fabricante. Comprueba que la batería sea extraíble o compatible con pilas AA (Dual Power), que el receptor de exteriores sea compatible con la frecuencia exacta de ese modelo (no todos los receptores sirven para todos los niveles verdes) y que la precisión esté expresada con su distancia de referencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un láser verde tiene más alcance real que uno rojo?",
+      "answer": "En visibilidad a simple vista sí: el ojo humano percibe la longitud de onda verde (515 nm) hasta cuatro veces más brillante que la roja (635 nm) a igual potencia. Con receptor electrónico, el alcance depende del detector y la modulación, no del color."
+    },
+    {
+      "question": "¿Qué significa exactamente ±4° de rango de autonivelación?",
+      "answer": "Significa que puedes apoyar el nivel en un suelo o trípode inclinado hasta 4 grados y el péndulo interno corregirá la desviación automáticamente. Si supera esos 4°, el haz parpadeará o pitará para avisarte de que no está nivelado."
+    },
+    {
+      "question": "¿Por qué algunos niveles dicen 3×360° y otros 12 líneas?",
+      "answer": "Es exactamente lo mismo explicado de otra forma: cada plano de 360° proyecta una línea continua sobre las 4 superficies de la habitación (4 paredes, o 2 paredes + suelo + techo), por lo que 3 planos × 4 lados = 12 líneas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

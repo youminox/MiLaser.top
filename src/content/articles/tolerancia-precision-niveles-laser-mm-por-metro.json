@@ -1,0 +1,232 @@
+{
+  "id": 246,
+  "slug": "tolerancia-precision-niveles-laser-mm-por-metro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-lineas-cruzadas",
+  "title": "Precisión de Niveles Láser (±0,2 vs ±0,5 mm/m): Error Real a 20 m",
+  "metaDescription": "Aprende a calcular la desviación acumulada a 5, 10, 15 y 30 metros y por qué colocar el láser en el centro de la sala divide el error a la mitad.",
+  "primaryKeyword": "como interpretar precision nivel laser mm por metro",
+  "secondaryKeywords": [
+    "como interpretar precision nivel laser mm por metro guia",
+    "como interpretar precision nivel laser mm por metro trucos obra",
+    "como interpretar precision nivel laser mm por metro paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como interpretar precision nivel laser mm por metro con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Leica Lino L2G"
+  ],
+  "laserSpecBadge": {
+    "category": "Metrología y Tolerancias Láser",
+    "range": "5 m a 30 m (sin receptor)",
+    "precision": "±0,2 a ±0,5 mm/m",
+    "beamType": "Línea Horizontal y Vertical",
+    "powerSource": "Péndulo magnético / Electrónico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tolerancia en milímetros por metro (±mm/m) indica el desvío máximo acumulado respecto a la horizontal o vertical perfecta por cada metro de distancia desde el diodo emisor. Un nivel de ±0,2 mm/m puede desviarse hasta 4 mm a 20 metros, mientras que uno de ±0,5 mm/m alcanza 10 mm a la misma distancia. Colocar el equipo en el centro de la estancia reduce el tramo máximo a la mitad y divide el error por dos.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Alta Precisión ±0,2 mm/m",
+      "bestFor": "Replanteos exigentes de pladur, cocinas y carpintería en salas grandes",
+      "rangeSpec": "30 m (120 m con receptor LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3 × 360° Láser Verde (500–540 nm)",
+      "powerSpec": "Batería 12V GBA o 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "±0,2 mm/m en los 3 planos",
+        "Autonivelación ±4° en < 4 s",
+        "Calibración asistida por app CAL Guard"
+      ],
+      "pros": [
+        "Desvío máximo de solo 2 mm a 10 metros reales",
+        "Alerta automática de descalibración por golpe o temperatura",
+        "Diodo verde de alta visibilidad en naves iluminadas"
+      ],
+      "cons": [
+        "Inversión elevada para bricolaje ocasional",
+        "Requiere adaptador AA1 si usas pilas alcalinas"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG ejemplifica el estándar profesional de ±0,2 mm/m en niveles de tres planos completos. A 15 metros de distancia, su error máximo teórico es de 3 mm frente a los 7,5 mm de un equipo básico de ±0,5 mm/m, una diferencia decisiva al nivelar muebles altos de cocina o perfiles primarios de techo continuo. Además, su sistema CAL Guard registra impactos y cambios térmicos bruscos para avisar antes de arrastrar un error a toda la obra.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "Leica Lino L2G",
+      "badge": "Óptica Suiza ±0,2 mm/m",
+      "bestFor": "Alicatadores, electricistas y montadores que buscan precisión compacta en 2 líneas",
+      "rangeSpec": "35 m (80 m con receptor RGR 200)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Cruz Láser Verde (525 nm)",
+      "powerSpec": "Batería Li-Ion / 3× AA / Red",
+      "priceRange": "260–310 €/$",
+      "keySpecs": [
+        "±0,2 mm/m garantizados",
+        "Triple alimentación Li-Ion + AA + cable",
+        "Protección IP54"
+      ],
+      "pros": [
+        "Línea sumamente fina y nítida sin ensanchamiento excesivo a 15 m",
+        "Base magnética Twist 250 de ajuste milimétrico",
+        "Excelente estabilidad térmica del péndulo"
+      ],
+      "cons": [
+        "No proyecta planos de 360°, solo cruz frontal amplia",
+        "Precio superior a modelos de 2 líneas de gama media"
+      ],
+      "analysis": "El Leica Lino L2G demuestra que no hace falta irse a un láser 3D si solo necesitas cruz frontal con tolerancia milimétrica. Su precisión de ±0,2 mm/m combinada con una óptica de haz muy delgado evita el error visual típico de los diodos baratos cuyo trazo supera los 4 mm de grosor a partir de los 12 metros. Resulta ideal para alicatados rectificados con junta de 1,5 mm donde cada milímetro cuenta.",
+      "queryES": "Leica Lino L2G",
+      "queryUS": "Leica Lino L2G Green Cross Line Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-mm-por-metro-ficha-tecnica",
+      "heading": "Qué significa realmente ±0,2 o ±0,5 mm/m en la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un fabricante declara una precisión de ±0,3 mm/m está definiendo el ángulo máximo de inclinación residual que puede presentar el haz láser una vez que el péndulo o los servomotores completan la autonivelación. El símbolo más-menos (±) indica que la desviación puede producirse tanto por encima como por debajo de la cota horizontal verdadera.",
+        "Es un error frecuente pensar que una tolerancia de ±0,5 mm/m equivale a medio milímetro de error total en toda la habitación. En realidad se trata de una magnitud lineal acumulativa: por cada metro que te alejas del trípode, el margen de error crece de forma proporcional. Si colocas el láser en una esquina de un salón de 12 metros y marcas en la pared opuesta, ese ±0,5 mm/m se multiplica por 12 y permite hasta 6 mm de desnivel dentro de especificaciones de fábrica."
+      ],
+      "bullets": [
+        "Fórmula directa: Error máximo (mm) = Tolerancia (mm/m) × Distancia desde el láser (m).",
+        "Diferencia entre extremos: si marcas dos puntos opuestos desde un extremo a otro, el error acumulado solo afecta al punto lejano; si ambos puntos están a distinta distancia, el desfase relativo es la diferencia entre ambos errores.",
+        "Grosor del haz: a partir de 15 m, el propio ancho de la línea láser (2 a 4 mm) se suma a la tolerancia angular del péndulo si no marcas siempre por el centro exacto del trazo."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Muchos fabricantes especifican dos cifras distintas: ±0,2 mm/m para la línea horizontal y ±0,3 mm/m para la vertical (o viceversa). Comprueba ambos valores si vas a levantar tabiques altos o puertas correderas."
+      }
+    },
+    {
+      "id": "tabla-desviacion-acumulada-distancias",
+      "heading": "Tabla de desviación acumulada a 5, 10, 15, 20 y 30 metros",
+      "level": 2,
+      "paragraphs": [
+        "Para valorar si necesitas invertir en un equipo de gama profesional o te basta con un modelo doméstico, conviene traducir la especificación del catálogo a milímetros reales sobre pared o regla graduada. La siguiente tabla muestra el error máximo admisible según el estándar habitual de cada categoría."
+      ],
+      "table": {
+        "caption": "Error máximo acumulado (± mm) según distancia al punto de estación",
+        "headers": [
+          "Tolerancia de catálogo",
+          "A 5 metros",
+          "A 10 metros",
+          "A 15 metros",
+          "A 20 metros",
+          "A 30 metros"
+        ],
+        "rows": [
+          [
+            "±0,1 mm/m (Rotativo alta gama)",
+            "±0,5 mm",
+            "±1,0 mm",
+            "±1,5 mm",
+            "±2,0 mm",
+            "±3,0 mm"
+          ],
+          [
+            "±0,2 mm/m (Líneas Pro: Bosch/Leica)",
+            "±1,0 mm",
+            "±2,0 mm",
+            "±3,0 mm",
+            "±4,0 mm",
+            "±6,0 mm"
+          ],
+          [
+            "±0,3 mm/m (Gama media 360°)",
+            "±1,5 mm",
+            "±3,0 mm",
+            "±4,5 mm",
+            "±6,0 mm",
+            "±9,0 mm"
+          ],
+          [
+            "±0,5 mm/m (Bricolaje / Entrada)",
+            "±2,5 mm",
+            "±5,0 mm",
+            "±7,5 mm",
+            "±10,0 mm",
+            "±15,0 mm"
+          ],
+          [
+            "±0,8 mm/m (Láser básico económico)",
+            "±4,0 mm",
+            "±8,0 mm",
+            "±12,0 mm",
+            "±16,0 mm",
+            "±24,0 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-estacionar-centro-sala",
+      "heading": "Por qué colocar el láser en el centro divide el error a la mitad",
+      "level": 2,
+      "paragraphs": [
+        "El método más efectivo para mejorar la precisión real en obra sin cambiar de herramienta consiste en estacionar el trípode en el centro geométrico de la estancia en lugar de pegarlo a una pared. Al trabajar desde el centro de una nave de 20 metros, la distancia máxima hacia cualquier muro pasa de 20 m a solo 10 m.",
+        "Con un nivel de ±0,3 mm/m, estacionar en un extremo genera hasta 6 mm de desvío en el muro opuesto. Si colocas el mismo equipo en el centro, la desviación en ambos extremos cae a ±3 mm; pero además, como la línea horizontal de un nivel 360° comparte un mismo plano de inclinación, los puntos opuestos a igual distancia tienden a compensar su cota relativa cuando el error es de inclinación del plano completo."
+      ],
+      "bullets": [
+        "Paso 1: Mide aproximadamente el largo de la sala y sitúa el trípode en el punto medio.",
+        "Paso 2: Si usas un láser de cruz frontal (no 360°), gira el cuerpo sobre su base giratoria sin mover las patas del trípode para proyectar hacia ambas paredes.",
+        "Paso 3: Toma siempre la referencia en el centro del haz proyectado, ayudándote de una tarjeta reflectante si hay mucha luz ambiental."
+      ]
+    },
+    {
+      "id": "prueba-campo-comprobar-calibracion",
+      "heading": "Cómo comprobar en 3 minutos si tu nivel láser está dentro de tolerancia",
+      "level": 2,
+      "paragraphs": [
+        "Un golpe en la furgoneta o una caída del trípode puede desviar el péndulo magnético sin que el diodo deje de encender. Antes de replantear una cocina o un techo continuo, ejecuta la prueba de los dos muros en un pasillo o habitación de al menos 10 metros de largo.",
+        "Coloca el nivel a unos 50 cm de la pared A y marca en la pared A el centro del haz horizontal como punto A1. Sin mover el trípode, gira el láser 180° hacia la pared B (a 10 m) y marca el punto B1. Después, traslada el trípode a 50 cm de la pared B, enciende el láser y ajusta su altura hasta que el haz coincida exactamente con B1. Vuelve a girar 180° hacia la pared A y marca el nuevo centro del haz como A2."
+      ],
+      "callout": {
+        "label": "Regla de validación en obra",
+        "text": "Mide la distancia vertical entre A1 y A2. Para una sala de 10 m con un láser de ±0,2 mm/m, la diferencia máxima admisible entre A1 y A2 es de 4 mm (2 × 10 m × 0,2 mm/m). Si supera esa cifra, el equipo requiere recalibración en servicio técnico."
+      }
+    },
+    {
+      "id": "que-tolerancia-exigir-segun-oficio",
+      "heading": "Qué tolerancia exigir según tu oficio y distancia de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tareas exigen la misma precisión metrológica. Colgar cuadros, alinear estanterías domésticas o marcar tomas de corriente en tabiques de 4 metros se resuelve perfectamente con ±0,4 o ±0,5 mm/m, porque el error real en esa distancia ronda los 1,5 a 2 mm, imperceptible a simple vista.",
+        "En cambio, el alicatado con porcelánico rectificado de gran formato, el montaje de muebles altos de cocina en L de más de 5 metros y la carpintería de puertas enrasadas requieren ±0,2 a ±0,3 mm/m. En exteriores y soleras de más de 25 metros con receptor, conviene saltar a un láser rotativo con tolerancia de ±0,05 a ±0,1 mm/m."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un nivel láser de ±0,2 mm/m es siempre mejor que uno de ±0,3 mm/m?",
+      "answer": "En precisión pura sí, porque a 20 metros el primero garantiza un desvío máximo de 4 mm frente a 6 mm del segundo. Sin embargo, en habitaciones pequeñas de 4 o 5 metros la diferencia práctica es de apenas 0,5 mm, donde pesa más el grosor del haz y la estabilidad del trípode."
+    },
+    {
+      "question": "¿Por qué la línea láser parece más gruesa cuanto más lejos está?",
+      "answer": "Todo haz láser tiene una divergencia óptica natural: suele medir entre 1,5 y 2 mm a 5 metros, pero se ensancha hasta 3,5–5 mm a 20 metros. Para no sumar ese grosor a la tolerancia del equipo, marca siempre exactamente en la línea central del trazo."
+    },
+    {
+      "question": "¿La temperatura afecta a la precisión en mm/m de un nivel?",
+      "answer": "Sí. Los cambios bruscos de temperatura entre el interior de una furgoneta fría y una obra soleada dilatan ligeramente los soportes del diodo y alteran la viscosidad del amortiguamiento magnético. Deja que el equipo se aclimate 10 minutos antes de hacer marcas críticas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-autonivelantes",
+    "mejores-niveles-laser-bricolaje-hogar",
+    "bosch-gll-2-15-g-analisis-opiniones",
+    "bosch-gll-2-10-analisis-opiniones"
+  ]
+}

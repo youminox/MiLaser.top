@@ -1,0 +1,222 @@
+{
+  "id": 277,
+  "slug": "makita-ld050p-vs-dewalt-dw03050",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "medidores-laser-distancia",
+  "title": "Makita LD050P vs DeWalt DW03050: Medidores de Obra 50 m",
+  "metaDescription": "Comparativa directa entre Makita LD050P y DeWalt DW03050-XJ: resistencia IP, ergonomía con guantes, funciones Pitágoras y precio.",
+  "primaryKeyword": "makita ld050p vs dewalt dw03050",
+  "secondaryKeywords": [
+    "makita ld050p vs dewalt dw03050 amazon",
+    "makita ld050p vs dewalt dw03050 precio",
+    "makita ld050p vs dewalt dw03050 comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en makita ld050p vs dewalt dw03050 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Makita LD050P",
+    "DeWalt DW03050-XJ"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor de Obra 50 m",
+    "range": "0,05 – 50 m",
+    "precision": "±2,0 mm vs ±1,5 mm",
+    "beamType": "Láser Rojo 635 nm",
+    "powerSource": "2× AAA 1,5 V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DW03050-XJ se impone en entornos de obra dura gracias a su sellado IP65 frente a polvo y chorros de agua, mejor precisión nominal (±1,5 mm) y carcasa sobremoldeada resistente a caídas de 2 metros. El Makita LD050P es más compacto, ligero (100 g) y económico (80–100 €), ideal para técnicos de mantenimiento, carpinteros e instaladores que buscan bolsillo y simplicidad.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Makita LD050P vs DeWalt DW03050-XJ",
+    "headers": [
+      "Especificación",
+      "Makita LD050P",
+      "DeWalt DW03050-XJ"
+    ],
+    "rows": [
+      [
+        "Alcance de medición",
+        "0,05 – 50 m",
+        "0,05 – 50 m"
+      ],
+      [
+        "Precisión típica",
+        "±2,0 mm",
+        "±1,5 mm"
+      ],
+      [
+        "Protección IP (polvo y agua)",
+        "IP54 (salpicaduras y polvo limitado)",
+        "IP65 (estanco al polvo y chorros de agua)"
+      ],
+      [
+        "Resistencia a impactos",
+        "Carcasa estándar con goma lateral",
+        "Caída probada a 2 metros sobre hormigón"
+      ],
+      [
+        "Funciones de cálculo",
+        "Área, volumen, Pitágoras (2 y 3 puntos), suma/resta",
+        "Área, volumen, Pitágoras indirecto, suma/resta"
+      ],
+      [
+        "Memoria interna",
+        "5 últimas mediciones",
+        "5 últimas mediciones"
+      ],
+      [
+        "Alimentación",
+        "2× pilas AAA 1,5 V (hasta 3.000 mediciones)",
+        "2× pilas AAA 1,5 V"
+      ],
+      [
+        "Peso con pilas",
+        "100 g (muy compacto)",
+        "150 g (más voluminoso y blindado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DW03050-XJ",
+      "badge": "Más Resistente y Preciso",
+      "bestFor": "Albañiles, estructuristas, fontaneros y obras con polvo, lluvia o trabajo frecuente con guantes",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA 1,5 V",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Sellado IP65 completo",
+        "Precisión ±1,5 mm",
+        "Botones grandes para guantes",
+        "Caída 2 m sobre hormigón"
+      ],
+      "pros": [
+        "Carcasa sobremoldeada con goma gruesa que absorbe caídas de hasta 2 metros",
+        "Certificación IP65: se puede limpiar con un paño húmedo tras trabajar con yeso o cemento",
+        "Precisión de ±1,5 mm en los 50 metros de alcance",
+        "Botón central sobredimensionado muy fácil de pulsar con guantes gruesos"
+      ],
+      "cons": [
+        "Más ancho y pesado (150 g) que el Makita LD050P",
+        "No incluye Bluetooth ni rosca para trípode"
+      ],
+      "analysis": "El DeWalt DW03050-XJ está construido con la misma filosofía que las atornilladoras de la marca: aguantar maltrato diario en obra sin miramientos. Al sostenerlo en la mano se nota inmediatamente más ancho y robusto que el Makita, con un recubrimiento de goma amarilla y negra que protege las esquinas y el cristal receptor ante caídas accidentales desde una escalera de mano. Su precisión de ±1,5 mm y su grado IP65 lo sitúan un peldaño por encima en fiabilidad bajo lluvia ligera o ambientes cargados de polvo de corte radial. Además, sus botones planos de gran tamaño están separados lo suficiente para no pulsar dos teclas a la vez cuando trabajas con guantes anticorte.",
+      "queryES": "DeWalt DW03050-XJ medidor laser",
+      "queryUS": "DeWalt DW03050 165-ft Laser Distance Measurer"
+    },
+    {
+      "name": "Makita LD050P",
+      "badge": "Mejor Ligereza y Precio",
+      "bestFor": "Carpinteros, instaladores de aire acondicionado, técnicos de mantenimiento y usuarios de Makita",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±2,0 mm",
+      "beamSpec": "Láser Rojo 635 nm",
+      "powerSpec": "2× AAA 1,5 V",
+      "priceRange": "75–98 €/$",
+      "keySpecs": [
+        "Solo 100 gramos de peso",
+        "Protección IP54",
+        "Pitágoras 2 y 3 puntos",
+        "Funda de cinturón incluida"
+      ],
+      "pros": [
+        "Formato estrecho y ligero que cabe sin abultar en el bolsillo de la camisa",
+        "Menú directo con teclas dedicadas para Pitágoras y referencia delantera/trasera",
+        "Suele encontrarse entre 15 y 25 € más barato que el DeWalt en Amazon",
+        "Incluye funda textil de buena calidad y correa de muñeca"
+      ],
+      "cons": [
+        "Protección IP54 inferior al IP65 del DeWalt frente a polvo fino o agua",
+        "Precisión estándar de ±2,0 mm (suficiente para obra general, menos fina que ±1,5 mm)"
+      ],
+      "analysis": "El Makita LD050P (basado en plataforma óptica Leica/Geo-Fennel clásica) es un distanciómetro honesto, rápido y sumamente cómodo de llevar encima todo el día. Con apenas 100 gramos y un grosor reducido, no molesta en el cinturón ni en el bolsillo del chaleco cuando subes y bajas de falsos techos. Su teclado de membrana es claro y permite lanzar mediciones de área, volumen y cálculos indirectos de Pitágoras en dos pulsaciones, sin curvas de aprendizaje. Si trabajas principalmente en interiores, mantenimiento de instalaciones, carpintería o climatización donde el aparato no va a rodar por el barro ni recibir golpes constantes, el ahorro frente al DeWalt está totalmente justificado.",
+      "queryES": "Makita LD050P medidor laser",
+      "queryUS": "Makita LD050P 164-ft Laser Distance Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-con-guantes-y-tamano-de-bolsillo",
+      "heading": "Ergonomía en obra: tamaño de bolsillo frente a manejo con guantes",
+      "level": 2,
+      "paragraphs": [
+        "Poner el Makita LD050P junto al DeWalt DW03050 deja clara la diferencia de enfoque desde el primer vistazo. El Makita mide apenas 116 × 45 × 29 mm y pesa 100 gramos: desaparece en el bolsillo delantero del pantalón y resulta comodísimo para mediciones rápidas con una mano en carpintería o electricidad.",
+        "El DeWalt DW03050 crece en anchura y peso (150 g) debido a su armadura de goma perimetral. A cambio, ofrece un agarre mucho más firme con manos húmedas o sucias, y su botón de disparo rojo central es imposible de fallar incluso llevando guantes gruesos de piel o anticorte."
+      ],
+      "bullets": [
+        "Si priorizas portabilidad ligera en interiores: gana el Makita LD050P.",
+        "Si trabajas con guantes de obra gruesos y en andamios: gana el DeWalt DW03050."
+      ]
+    },
+    {
+      "id": "resistencia-ip54-vs-ip65-y-caidas",
+      "heading": "Protección IP54 vs IP65 y resistencia real a caídas",
+      "level": 2,
+      "paragraphs": [
+        "En obras de albañilería, reformas integrales o naves en construcción, el enemigo silencioso de cualquier medidor láser es el polvo fino de sílice y yeso entrando por las rendijas del teclado o del compartimento de pilas. El Makita LD050P cuenta con certificación IP54, válida contra salpicaduras suaves y polvo moderado, pero vulnerable ante lluvia intensa o caídas en charcos.",
+        "El DeWalt DW03050 sube la apuesta a IP65: está completamente sellado contra la entrada de polvo y soporta chorros de agua a baja presión. Además, DeWalt certifica caídas de 2 metros sobre hormigón, un margen de tranquilidad importante si sueles medir apoyado en escaleras."
+      ]
+    },
+    {
+      "id": "funciones-pitagoras-y-precision-practica",
+      "heading": "Precisión de ±1,5 mm vs ±2,0 mm y cálculo de Pitágoras",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos cubren de 0,05 a 50 metros con láser rojo de 635 nm y comparten un paquete de funciones prácticamente idéntico: medición continua (mínimo/máximo para sacar diagonales reales en habitaciones descuadradas), áreas, volúmenes, suma/resta y Pitágoras simple y doble para estimar alturas de fachada sin subir.",
+        "En precisión nominal, el DeWalt DW03050 marca ±1,5 mm frente a los ±2,0 mm del Makita LD050P. En mediciones de tabiquería o pintura esa diferencia de medio milímetro es imperceptible, pero en montaje de carpintería metálica o vidriería a más de 20 metros, contar con ese margen extra del DeWalt se agradece."
+      ],
+      "callout": {
+        "label": "Detalle a tener en cuenta",
+        "text": "Ninguno de estos dos modelos clásicos incluye inclinómetro digital ni Bluetooth. Si necesitas medir ángulos de tejados o pasar planos al móvil dentro de esta misma gama de precios, conviene mirar alternativas como el Bosch GLM 50-27 C."
+      }
+    },
+    {
+      "id": "referencia-de-medicion-y-accesorios-incluidos",
+      "heading": "Referencia de medición, accesorios en caja y relación calidad-precio",
+      "level": 2,
+      "paragraphs": [
+        "A la hora de medir desde el fondo de un armario o desde el borde de un peldaño, tanto el Makita LD050P como el DeWalt DW03050 permiten conmutar la referencia entre la base trasera y el frontal del aparato. Ninguno de los dos incorpora pin metálico desplegable para esquinas profundas, por lo que en diagonales de marcos conviene apoyar con cuidado la arista trasera.",
+        "En contenido de caja y precio final, el Makita LD050P suele ofrecer una ventaja clara para quien cuida su presupuesto: incluye funda de cinturón textil bien acolchada y correa de muñeca por unos 75–95 €, mientras que el DeWalt DW03050-XJ suele rondar los 95–125 € justificando ese sobreprecio exclusivamente en su blindaje IP65, mayor resistencia a caídas y precisión nominal de ±1,5 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuál elegir según tu oficio",
+    "paragraphs": [
+      "Compra el DeWalt DW03050-XJ si trabajas en albañilería, reformas sucias, exteriores cubiertos o entornos donde el medidor va a sufrir polvo de obra, humedad y golpes frecuentes. La diferencia de precio se amortiza en durabilidad IP65 y precisión de ±1,5 mm.",
+      "Compra el Makita LD050P si buscas un medidor de 50 metros ligero, estrecho, fiable y algo más económico para interiores, instalaciones técnicas, mantenimiento industrial o carpintería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Makita LD050P o el DeWalt DW03050 tienen pantalla a color?",
+      "answer": "No. Ambos utilizan pantallas LCD monocromáticas retroiluminadas de alto contraste (3 líneas de lectura), optimizadas para consumir poca batería y leerse bien con luz ambiental."
+    },
+    {
+      "question": "¿Se puede medir desde la parte delantera o trasera en ambos?",
+      "answer": "Sí. Tanto el Makita LD050P como el DeWalt DW03050 permiten cambiar el punto de referencia (parte trasera para apoyar en pared, o parte delantera para medir desde el borde de una mesa o repisa) con un botón dedicado."
+    },
+    {
+      "question": "¿Cuántas mediciones duran las 2 pilas AAA?",
+      "answer": "En ambos modelos un juego de pilas alcalinas AAA de buena calidad ofrece entre 3.000 y 4.000 mediciones puntuales en interiores, activándose el apagado automático tras unos minutos de inactividad para ahorrar energía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

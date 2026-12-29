@@ -1,0 +1,188 @@
+{
+  "id": 68,
+  "slug": "como-replantear-tabiques-pladur-plomo-nivel-laser-3d",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Replantear Tabiques de Pladur a Plomo Perfecto con Láser 3D",
+  "metaDescription": "Alinea canales de suelo, techo y montantes verticales simultáneamente proyectando dos planos verticales a 90° en toda la habitación.",
+  "primaryKeyword": "como replantear tabiques pladur con nivel laser 360",
+  "secondaryKeywords": [
+    "como replantear tabiques pladur con nivel laser 360 guia",
+    "como replantear tabiques pladur con nivel laser 360 trucos obra",
+    "como replantear tabiques pladur con nivel laser 360 paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como replantear tabiques pladur con nivel laser 360 con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "DeWalt DCE089D1G",
+    "Huepar B03CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Técnica de Obra · Tabiquería Seca",
+    "range": "Hasta 30–40 m en interior (3× 360°)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "3 planos 360° verdes (1 H + 2 V a 90°)",
+    "powerSource": "Batería Li-Ion 10.8V/12V o USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para replantear un tabique de pladur a plomo perfecto con un nivel láser 3D (3× 360°), proyecta el plano vertical paralelo al eje del tabique con un desplazamiento fijo de 10 cm (offset) respecto a la cara del canal. Así la línea recorre simultáneamente el suelo, el techo y las paredes laterales sin quedar tapada por los perfiles, permitiéndote atornillar los canales superior e inferior y comprobar el plomo de los montantes con una simple galga de 10 cm.",
+  "products": [
+    {
+      "name": "DeWalt DCE089D1G (Nivel Láser 3× 360° Verde)",
+      "badge": "Estándar Profesional",
+      "bestFor": "Equipos de pladuristas y reformistas de uso intensivo diario",
+      "rangeSpec": "30 m (50 m con detector)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "3 planos 360° verdes (12V XR)",
+      "powerSpec": "Batería Li-Ion 10.8V/12V 2.0Ah incluida",
+      "priceRange": "410–480 €/$",
+      "keySpecs": [
+        "Dial de ajuste fino manual integrado",
+        "Carcasa IP65 resistente a caídas de 2 m",
+        "Diadema magnética para perfiles metálicos"
+      ],
+      "pros": [
+        "Péndulo muy estable incluso con vibraciones leves de obra",
+        "Ajuste fino giratorio para alinear el segundo plano a 90° con precisión milimétrica",
+        "Soporta polvo de yeso y golpes gracias al sellado IP65"
+      ],
+      "cons": [
+        "Precio elevado para reformas esporádicas",
+        "Batería propietaria DeWalt 12V"
+      ],
+      "analysis": "El DeWalt DCE089D1G es uno de los niveles 3D más habituales en cuadrillas profesionales de tabiquería seca. Su mayor ventaja al replantear tabiques largos es la ruleta de ajuste fino incorporada en la propia base magnética, que permite desplazar lateralmente los planos verticales unos milímetros hasta clavar la cota exacta en el extremo opuesto de la estancia sin mover el aparato. Su haz verde de 510–530 nm se ve con claridad incluso en naves con buena entrada de luz natural.",
+      "queryES": "DeWalt DCE089D1G",
+      "queryUS": "DeWalt DW089LG 12V Green 3x360 Laser"
+    },
+    {
+      "name": "Huepar B03CG (Nivel Láser 3× 360° Verde)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Autónomos y reformistas que buscan 3 planos 360° con presupuesto contenido",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±0,3 mm/m (3 mm a 10 m)",
+      "beamSpec": "3 planos 360° verdes Osram 520 nm",
+      "powerSpec": "Batería Li-Ion 3.7V 5200 mAh USB-C",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Diodo alemán Osram de alta visibilidad",
+        "Carga directa por USB-C",
+        "Base magnética elevadora incluida"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que las marcas tradicionales manteniendo ±0,3 mm/m",
+        "Batería de 5200 mAh con carga USB-C estándar",
+        "Proyección completa de 360° en suelo, techo y dos paredes a 90°"
+      ],
+      "cons": [
+        "Protección IP54 más básica frente al polvo fino de lijado",
+        "Requiere un trato algo más cuidadoso ante caídas"
+      ],
+      "analysis": "El Huepar B03CG democratizó el replanteo 3D para instaladores independientes y pequeños equipos de reforma. Con sus tres conos emisores de 360° y diodo verde Osram, permite trazar la cruz en el techo y el suelo al mismo tiempo para replantear particiones en L o T de una sola tirada. Su batería USB-C de 5200 mAh aguanta sin problemas una jornada completa alternando planos, y la base magnética incluida facilita elevar el equipo sobre un recorte de perfil.",
+      "queryES": "Huepar B03CG nivel laser 360",
+      "queryUS": "Huepar B03CG 3x360 Green Laser Level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-laser-3d-supera-plomada-manual",
+      "heading": "Por qué un láser 3D (3× 360°) acelera el replanteo de pladur frente a la plomada clásica",
+      "level": 2,
+      "paragraphs": [
+        "El método tradicional de bota de azulete en el suelo, plomada de gravedad hacia el techo y tiralíneas requiere dos operarios y acumula pequeños errores en cada transferencia, especialmente cuando el forjado tiene más de 3 metros de altura o hay corrientes de aire. Un nivel láser de dos líneas convencionales tampoco resuelve el problema por completo, porque su haz vertical no da la vuelta completa al techo y el suelo detrás del aparato.",
+        "Un nivel láser 3D proyecta tres planos cerrados de 360°: uno horizontal y dos verticales perpendiculares entre sí a 90° exactos. Al colocarlo en la estancia, obtienes instantáneamente una línea continua que sube por la pared de arranque, cruza todo el techo, baja por la pared opuesta y vuelve por el suelo hasta el punto de partida. Además, el segundo plano vertical dibuja al mismo tiempo la escuadra perfecta para tabiques en L o en T."
+      ],
+      "bullets": [
+        "Un solo operario puede marcar y atornillar canales de suelo y techo sin ayuda.",
+        "Elimina el descuadre de puertas prefabricadas y encuentro de placas en las esquinas.",
+        "Permite comprobar al instante si los pilares o muros existentes están desplomados antes de atornillar."
+      ]
+    },
+    {
+      "id": "metodo-offset-10cm-paso-a-paso",
+      "heading": "Paso a paso: la técnica del desplazamiento (offset) a 10 cm para no tapar el haz",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al empezar con un láser 3D es alinear el haz exactamente sobre el borde del canal. En cuanto colocas el primer tramo de canal en el suelo o levantas un montante, el propio perfil metálico bloquea la luz y deja a oscuras el resto de la pared y el techo. La solución profesional universal es trabajar con una línea paralela desplazada (offset), habitualmente a 10 cm (100 mm) de la cara exterior del canal.",
+        "Sigue esta secuencia en obra para dejar el tabique completamente a plomo:"
+      ],
+      "bullets": [
+        "1. Define la línea del tabique en el suelo midiendo desde las paredes maestras o pilares de referencia y marca dos puntos en los extremos.",
+        "2. Mide 10 cm exactos hacia el lado despejado de la habitación desde ambos puntos (esa será tu línea de referencia láser).",
+        "3. Coloca el nivel láser 3D en el suelo o sobre un soporte bajo en uno de los extremos, a unos 15–20 cm de la pared, y alinea el primer plano vertical 360° exactamente sobre tus dos marcas de 10 cm.",
+        "4. Usando un taco de madera cortado a 10 cm exactos o la pestaña del flexómetro, presenta el canal inferior en el suelo manteniendo 10 cm constantes entre el haz verde y el ala del canal. Fija con tacos y tornillos cada 50–60 cm.",
+        "5. Sube a la escalera y repite la operación en el forjado superior: la misma línea láser recorre el techo exactamente a plomo sobre el suelo. Mide 10 cm con la misma galga y atornilla el canal superior.",
+        "6. Al insertar los montantes verticales (cada 40 o 60 cm), comprueba con la galga de 10 cm a media altura que ninguno quede revirado o abombado antes de atornillar las placas de yeso."
+      ],
+      "callout": {
+        "label": "Truco de pladurista",
+        "text": "Corta dos trozos de canal o tablero DM a exactamente 100 mm (o pega una cinta métrica cortada en una tabla pequeña). Verificar 10 cm a ojo con una galga física es el doble de rápido y mucho más fiable que leer milímetros en un metro flexible."
+      }
+    },
+    {
+      "id": "escuadras-90-grados-tabiques-l-t",
+      "heading": "Cómo sacar encuentros en L o en T a 90° exactos con el segundo plano vertical",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el proyecto incluye un pasillo, un vestidor o un baño con tabiques perpendiculares, el segundo plano vertical del láser 3D sustituye por completo a la escuadra de albañil y al triángulo 3-4-5. Sitúa el nivel láser justo en la intersección teórica desplazada (a 10 cm de ambos tabiques, es decir, en la esquina interior del desplazamiento paralelo).",
+        "Alinea el primer plano vertical paralelo al tabique principal usando tus marcas de 10 cm. Automáticamente, el segundo plano vertical proyectará una línea a 90° exactos en suelo, techo y pared lateral, también desplazada 10 cm respecto al tabique perpendicular. Solo tienes que medir los 10 cm hacia el interior desde esa segunda línea para clavar canales y montantes a escuadra perfecta."
+      ],
+      "table": {
+        "caption": "Resumen de comprobaciones con los 3 planos del láser 3D en tabiquería seca",
+        "headers": ["Plano del láser 3D", "Elemento que replantea", "Distancia offset recomendada", "Tolerancia admisible en obra"],
+        "rows": [
+          ["Vertical 1 (360°)", "Canal suelo, canal techo y montantes eje principal", "10 cm (100 mm)", "±1,5 mm en 3 m de altura"],
+          ["Vertical 2 (360° a 90°)", "Tabiques perpendiculares, esquinas en L / T y jambas", "10 cm (100 mm)", "±2 mm en 5 m de longitud"],
+          ["Horizontal (360°)", "Cota +1,00 m, cajas eléctricas y nivel de falso techo", "Directo sobre perfil / pared", "±1 mm entre extremos de estancia"]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-replantear-pladur",
+      "heading": "Cuatro errores frecuentes al usar láser 3D en tabiques de yeso laminado",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un equipo de ±0,3 mm/m, un descuido en el manejo introduce desviaciones visibles al colocar las puertas o al encintar las juntas. El fallo más habitual es olvidar comprobar la calibración del péndulo tras un golpe en la furgoneta: antes de replantear una planta entera, proyecta una línea vertical a 5 metros y compárala contra una plomada física de hilo.",
+        "También conviene vigilar la superficie donde apoyas el láser. Si lo dejas directamente sobre un suelo con restos de mortero o arena, cualquier vibración al caminar cerca hará oscilar el péndulo. Apóyalo siempre sobre un trípode estable o sobre una base magnética firme, y bloquea el péndulo antes de cambiarlo de habitación."
+      ],
+      "bullets": [
+        "No uses dos flexómetros distintos para medir el offset de 10 cm: usa siempre la misma galga física.",
+        "Revisa que el LED de aviso de fuera de nivel no esté parpadeando (ocurre si el suelo tiene más de 4° de pendiente).",
+        "No dejes el láser encendido apuntando a una sola pared durante horas innecesariamente; apaga los planos que no estés usando para ahorrar batería."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no colocar el láser justo en la línea del canal en lugar de desplazarlo 10 cm?",
+      "answer": "Porque en cuanto atornillas el primer canal metálico en el suelo o colocas un montante vertical, la chapa bloquea el haz láser y ya no puedes ver la referencia en el techo ni en la pared opuesta. Trabajar con un desplazamiento paralelo de 10 cm mantiene el rayo libre durante toda la instalación."
+    },
+    {
+      "question": "¿Sirve un nivel láser 2D (solo líneas cruzadas) para replantear tabiques de pladur?",
+      "answer": "Puede servir en habitaciones muy pequeñas girando el aparato manualmente, pero es mucho más lento e impreciso porque la línea vertical no llega al suelo justo debajo del láser ni cierra el anillo de 360° en el techo. Para tabiquería habitual, un 3D (3× 360°) ahorra más de la mitad del tiempo."
+    },
+    {
+      "question": "¿Qué precisión mínima necesita un láser 3D para pladur?",
+      "answer": "Un estándar profesional fiable es ±0,3 mm/m (3 milímetros de desviación máxima a 10 metros). Niveles económicos de bricolaje con ±0,5 mm/m o más pueden generar problemas al cuadrar hojas de puerta prefabricadas."
+    },
+    {
+      "question": "¿El plano horizontal del láser 3D sirve también para marcar los enchufes?",
+      "answer": "Sí. Una vez levantada la primera cara de los montantes, enciende únicamente el plano horizontal de 360° a la altura de proyecto (habitualmente +30 cm o +100 cm desde el suelo terminado) para marcar todas las cajas de mecanismos e interruptores de la habitación a la vez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

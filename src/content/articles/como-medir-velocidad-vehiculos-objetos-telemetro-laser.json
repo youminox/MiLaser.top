@@ -1,0 +1,209 @@
+{
+  "id": 134,
+  "slug": "como-medir-velocidad-vehiculos-objetos-telemetro-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "telemetros-laser-opticos-exteriores",
+  "title": "Cómo Funciona el Modo Velocímetro (km/h) en Telémetros Láser",
+  "metaDescription": "Física del muestreo rápido de pulsos, margen de error según el ángulo de incidencia (efecto coseno) y usos prácticos permitidos.",
+  "primaryKeyword": "como medir velocidad con telemetro laser",
+  "secondaryKeywords": [
+    "como medir velocidad con telemetro laser guia",
+    "como medir velocidad con telemetro laser trucos obra",
+    "como medir velocidad con telemetro laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como medir velocidad con telemetro laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Mileseey PF210",
+    "Aofar HX-1200T"
+  ],
+  "laserSpecBadge": {
+    "category": "Medición óptica de velocidad por tiempo de vuelo",
+    "range": "0–300 km/h (alcance 600–1200 m)",
+    "precision": "±1 a ±5 km/h (según ángulo de incidencia)",
+    "beamType": "Láser infrarrojo pulsado 905 nm (Clase 1)",
+    "powerSource": "CR2 3V o batería Li-Ion USB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo velocímetro (Speed) de un telémetro láser no utiliza efecto Doppler como un radar policial, sino muestreo rápido de distancia por tiempo de vuelo (ToF). Al mantener pulsado el botón de disparo mientras sigues un objeto en movimiento, el procesador emite ráfagas de pulsos infrarrojos de 905 nm, calcula la variación de distancia dividida entre el intervalo de tiempo y muestra la velocidad radial en km/h o mph en el visor.",
+  "products": [
+    {
+      "name": "Mileseey PF210",
+      "badge": "Compacto y Preciso",
+      "bestFor": "Medición recreativa de velocidad hasta 300 km/h, caza y seguimiento de maquinaria",
+      "rangeSpec": "600 m (velocidad 0–300 km/h)",
+      "precisionSpec": "±0,5 m / ±5 km/h",
+      "beamSpec": "Láser 905 nm Clase 1 + Óptica 6x",
+      "powerSpec": "Batería Li-Ion recargable / CR2 según versión",
+      "priceRange": "85–115 €/$",
+      "keySpecs": [
+        "Modo Speed dedicado 0–300 km/h",
+        "Óptica multicapa de 6 aumentos",
+        "Lectura rápida en menos de 0,5 s"
+      ],
+      "pros": [
+        "Muy ligero (175 g) para seguir objetos en movimiento a pulso",
+        "Cambia entre km/h, m/s o yardas con un botón",
+        "Excelente relación precio-prestaciones para uso técnico y deportivo"
+      ],
+      "cons": [
+        "Sin estabilización óptica de imagen a gran distancia",
+        "Pierde retorno en superficies negras mates más allá de 250 m"
+      ],
+      "analysis": "El Mileseey PF210 integra un procesador de tiempo de vuelo rápido capaz de realizar barridos continuos en modo Speed desde los 18 hasta los 300 km/h. Su retícula limpia y sus 6 aumentos facilitan mantener el centro del visor sobre el frontal de un vehículo o una embarcación durante el segundo que dura el muestreo, entregando lecturas estables sin menús complejos.",
+      "queryES": "Mileseey PF210 telemetro laser velocidad",
+      "queryUS": "Mileseey PF210 Laser Rangefinder Speed Mode"
+    },
+    {
+      "name": "Aofar HX-1200T",
+      "badge": "Mayor Alcance",
+      "bestFor": "Seguimiento a larga distancia en campo abierto y entornos forestales",
+      "rangeSpec": "1200 yardas (~1100 m)",
+      "precisionSpec": "±1 yarda / ±3 km/h",
+      "beamSpec": "Láser 905 nm Clase 1 + Óptica 6x",
+      "powerSpec": "1× CR2 3V",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "Modo velocidad + modo rango y ángulo",
+        "Carcasa resistente a lluvia ligera",
+        "Alcance extendido hasta 1100 m en blancos reflectantes"
+      ],
+      "pros": [
+        "Capta vehículos y blancos grandes a distancias superiores a 500 m",
+        "Incluye funda rígida y correa de muñeca",
+        "Visor claro en condiciones de amanecer o atardecer"
+      ],
+      "cons": [
+        "Usa pila CR2 no recargable",
+        "La precisión de velocidad cae si se mide con ángulo lateral acusado"
+      ],
+      "analysis": "El Aofar HX-1200T amplía el alcance útil del muestreo de pulsos frente a los modelos básicos de 600 metros. Resulta muy práctico cuando necesitas medir la velocidad de aproximación de maquinaria agrícola, trenes o vehículos desde una posición elevada y segura fuera de la vía.",
+      "queryES": "Aofar HX-1200T telemetro laser",
+      "queryUS": "Aofar HX-1200T Rangefinder Speed"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-muestreo-por-tiempo-de-vuelo",
+      "heading": "Cómo calcula la velocidad un telémetro láser (sin radar Doppler)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los cinemómetros de microondas que miden el desplazamiento de frecuencia por efecto Doppler, un telémetro láser óptico mide velocidad de forma puramente cinemática. Al activar el modo Speed (representado habitualmente por el icono de un coche o las siglas SPD) y mantener presionado el botón de medición, el diodo de 905 nanómetros emite cientos de pulsos infrarrojos por segundo.",
+        "El microcontrolador interno registra la distancia exacta en el instante t1 (D1) y la vuelve a medir décimas de segundo después en el instante t2 (D2). La velocidad calculada es simplemente la diferencia espacial dividida por el tiempo transcurrido: V = (D1 - D2) / (t2 - t1), convertida automáticamente a kilómetros por hora (km/h) o millas por hora (mph)."
+      ],
+      "bullets": [
+        "Funciona tanto cuando el objeto se acerca directamente hacia ti como cuando se aleja en línea recta.",
+        "No requiere que el objeto tenga superficie metálica: basta con que refleje luz infrarroja (carrocerías, cascos, velas de barcos, maquinaria).",
+        "El tiempo de captura suele oscilar entre 0,4 y 1,2 segundos de seguimiento continuo."
+      ]
+    },
+    {
+      "id": "efecto-coseno-y-margen-de-error-angular",
+      "heading": "El efecto coseno: por qué el ángulo de disparo cambia la lectura",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil de cualquier telémetro láser usado desde el arcén es que solo mide la componente radial de la velocidad, es decir, qué tan rápido cambia la distancia entre tu ojo y el vehículo. Si estás situado perpendicularmente a la carretera (ángulo de 90° respecto a la trayectoria), la distancia apenas varía durante medio segundo y el telémetro marcará 0 km/h o un error absurdo.",
+        "Matemáticamente, la velocidad mostrada en pantalla es V_medida = V_real × cos(θ), donde θ es el ángulo entre tu línea de visión y la dirección real de desplazamiento del objeto. Como el coseno siempre es menor o igual que 1, un telémetro óptico colocado de lado siempre subestima la velocidad real, nunca la exagera."
+      ],
+      "table": {
+        "caption": "Error introducido por el efecto coseno según el ángulo respecto a la trayectoria (vehículo a 100 km/h reales)",
+        "headers": [
+          "Ángulo de incidencia (θ)",
+          "Factor cos(θ)",
+          "Lectura en telémetro",
+          "Error de subestimación"
+        ],
+        "rows": [
+          [
+            "0° (de frente o atrás)",
+            "1,000",
+            "100,0 km/h",
+            "0% (Lectura exacta)"
+          ],
+          [
+            "10° (arcén lejano)",
+            "0,985",
+            "98,5 km/h",
+            "-1,5% (Aceptable)"
+          ],
+          [
+            "20° (lateral moderado)",
+            "0,940",
+            "94,0 km/h",
+            "-6,0% (Desvío visible)"
+          ],
+          [
+            "30° (lateral pronunciado)",
+            "0,866",
+            "86,6 km/h",
+            "-13,4% (Lectura no válida)"
+          ],
+          [
+            "45° (diagonal)",
+            "0,707",
+            "70,7 km/h",
+            "-29,3% (Error grave)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-correcta-medicion-paso-a-paso",
+      "heading": "Técnica correcta paso a paso para obtener lecturas fiables",
+      "level": 2,
+      "paragraphs": [
+        "Para reducir el error del efecto coseno por debajo del 2%, colócate en un punto seguro elevado o en una recta larga donde puedas apuntar al vehículo a más de 150 metros de distancia con un ángulo inferior a 10 grados respecto a su carril.",
+        "Apunta a una zona plana, vertical y con buena reflectancia, como la matrícula, la calandra frontal o la puerta trasera de una furgoneta. Evita apuntar al parabrisas inclinado, ya que el vidrio desvía el pulso láser hacia el cielo y provoca fallos de lectura (---)."
+      ],
+      "bullets": [
+        "Selecciona el modo Speed (SPD) con el botón Mode.",
+        "Encuadra el objetivo en la retícula central antes de pulsar el disparo.",
+        "Mantén pulsado el botón de medición mientras sigues suavemente el blanco durante 1 segundo completo.",
+        "Usa ambos codos apoyados o un monopié si mides a más de 300 metros para evitar que el pulso salte fuera de la carrocería."
+      ],
+      "callout": {
+        "label": "Uso legal y limitaciones",
+        "text": "Un telémetro láser comercial de consumo no está homologado ni certificado metrológicamente como cinemómetro sancionador. Sirve para pruebas técnicas, control interno de flotas en recintos privados, deportes de motor, náutica y cinegética."
+      }
+    },
+    {
+      "id": "usos-practicos-en-obra-industria-y-deporte",
+      "heading": "Usos prácticos reales en obra, industria y deporte",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la curiosidad de medir coches en una recta, el modo velocímetro resulta muy útil en seguridad vial interna de grandes obras civiles y canteras para verificar que los dúmperes respetan los límites de 20 o 30 km/h en pistas de acarreo sin instalar pórticos fijos.",
+        "En logística portuaria y ferroviaria también se emplea para comprobar velocidades de aproximación de grúas pórtico, embarcaciones de servicio y vagonetas, así como en automovilismo amateur o karting para registrar velocidades de paso en final de recta cuando no se dispone de telemetría GPS a bordo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi telémetro láser no marca nada cuando apunto a un coche que pasa rápido frente a mí?",
+      "answer": "Si pasa perpendicularmente frente a ti (a 90°), su distancia radial casi no cambia y el telémetro no detecta desplazamiento válido. Además, si la carrocería es muy oscura o curvas muy rápidas impiden que varios pulsos seguidos reboten en el mismo punto, el visor mostrará guiones."
+    },
+    {
+      "question": "¿Un telémetro láser de golf sirve para medir la velocidad de los coches?",
+      "answer": "Solo si incluye específicamente el modo Speed (SPD) en su menú. Muchos telémetros exclusivos de golf priorizan el primer blanco (PinSeeker / Flag Lock) y omiten el cálculo de velocidad para cumplir reglamentos de torneo."
+    },
+    {
+      "question": "¿Los detectores de radar de los coches detectan un telémetro láser comercial?",
+      "answer": "Los telémetros usan pulsos infrarrojos de 905 nm similares en longitud de onda a los láseres policiales (Lidar), aunque con distinta frecuencia de repetición. Un inhibidor o detector láser específico puede saltar si apuntas directamente al frontal del vehículo, por lo que nunca debe usarse en vías públicas para distraer a conductores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-telemetros-laser-largo-alcance",
+    "mejores-telemetros-laser-topografia-forestal",
+    "nikon-forestry-pro-ii-analisis-opiniones",
+    "nikon-coolshot-proii-stabilized-analisis"
+  ]
+}

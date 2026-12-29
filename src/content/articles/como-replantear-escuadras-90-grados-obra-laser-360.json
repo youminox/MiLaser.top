@@ -1,0 +1,180 @@
+{
+  "id": 124,
+  "slug": "como-replantear-escuadras-90-grados-obra-laser-360",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Sacar Escuadras de 90° Exactas en Obra con Láser 3D/4D",
+  "metaDescription": "Aprovecha la intersección perpendicular de los dos planos verticales 360° para alinear islas de cocina, tabiques y particiones.",
+  "primaryKeyword": "como sacar escuadra 90 grados con nivel laser",
+  "secondaryKeywords": [
+    "como sacar escuadra 90 grados con nivel laser guia",
+    "como sacar escuadra 90 grados con nivel laser trucos obra",
+    "como sacar escuadra 90 grados con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como sacar escuadra 90 grados con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch GLL 3-80 CG",
+    "Huepar B03CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Replanteo 90° con Láser 3D/4D",
+    "range": "20–30 m (hasta 120 m con receptor)",
+    "precision": "±0,2 a ±0,3 mm/m",
+    "beamType": "3× 360° Verde (2 planos verticales a 90°)",
+    "powerSource": "Batería Li-Ion 12V / 3.7V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar escuadras de 90° exactas en obra con un nivel láser 3D o 4D, activa los dos planos verticales de 360° y coloca el equipo cerca de la intersección de tus ejes de trabajo. Alinea uno de los planos verticales paralelo a la pared maestra midiendo la misma distancia en dos puntos separados con el metro; automáticamente, el segundo plano vertical 360° trazará una perpendicular exacta en suelo, paredes y techo para replantear tabiques o islas de cocina.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Precisión de Referencia 3×360°",
+      "bestFor": "Tabiquería seca (pladur), montadores de cocinas y reformas integrales",
+      "rangeSpec": "30 m (120 m con LR 7)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "3× 360° Láser Verde",
+      "powerSpec": "Batería 12V Li-Ion o 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "Precisión ±0,2 mm/m",
+        "Conectividad Bluetooth CAL Guard",
+        "Alimentación dual 12V / AA"
+      ],
+      "pros": [
+        "Desviación mínima de ±0,2 mm/m en los planos verticales de escuadra",
+        "Alerta CAL Guard si el láser ha sufrido un golpe que afecte a los 90°"
+      ],
+      "cons": [
+        "Inversión elevada frente a modelos 3D semiprofesionales",
+        "El plato giratorio fino RM 2 o BM 1 suele comprarse aparte según el kit"
+      ],
+      "analysis": "Cuando sacas escuadras largas para tabiques de 6 o 8 metros, la ortogonalidad entre los dos prismas cónicos verticales es crítica. El Bosch GLL 3-80 CG ofrece ±0,2 mm/m de tolerancia y tecnología CAL Guard para detectar golpes que hayan podido desajustar la perpendicularidad interna.",
+      "queryES": "Bosch Professional GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG Green 360 Laser"
+    },
+    {
+      "name": "Huepar B03CG",
+      "badge": "Mejor Calidad-Precio 3×360°",
+      "bestFor": "Reformas, carpinteros e instaladores que buscan 3 planos 360° sin gastar 400 €",
+      "rangeSpec": "25 m (50 m con receptor)",
+      "precisionSpec": "±3 mm a 10 m",
+      "beamSpec": "3× 360° Láser Verde",
+      "powerSpec": "Batería Li-Ion USB-C",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "3 planos completos de 360°",
+        "Base magnética pivotante incluida",
+        "Carga directa por USB-C"
+      ],
+      "pros": [
+        "Permite hacer exactamente las mismas escuadras suelo-techo por menos de la mitad de precio",
+        "Puerto USB-C muy cómodo para cargar en la furgoneta"
+      ],
+      "cons": [
+        "Tolerancia algo más abierta (±0,3 mm/m) que el Bosch GLL 3-80 CG",
+        "Sin sistema de base micrométrica integrada de serie"
+      ],
+      "analysis": "El Huepar B03CG democratiza el replanteo ortogonal 3D completo. Con dos planos verticales de 360° cruzándose en techo y suelo, permite encajar muebles en L, islas de cocina y canales de acero galvanizado con rapidez, manteniendo una precisión muy sólida de ±3 mm cada 10 metros.",
+      "queryES": "Huepar B03CG nivel laser 360",
+      "queryUS": "Huepar B03CG 3x360 Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-de-los-dos-planos-verticales",
+      "heading": "Cómo genera la escuadra de 90° un nivel láser 3D o 4D",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja de un nivel láser 3×360° (3D) o 4×360° (4D) frente a un láser de líneas cruzadas convencional es que cuenta con dos diodos y prismas cónicos verticales independientes situados a 90° exactos entre sí. Al encender ambos planos verticales, el aparato dibuja una cruz continua en el techo y otra en el suelo, además de cuatro líneas verticales en las paredes opuestas.",
+        "Esto significa que no solo obtienes un ángulo recto en el suelo para atornillar los canales de pladur: al mismo tiempo ves esa misma escuadra proyectada en el techo para fijar los canales superiores sin usar plomada de gravedad ni trasladar medidas con cinta."
+      ],
+      "bullets": [
+        "Cruce superior en techo: sirve como punto de referencia para encajar falsos techos e iluminación.",
+        "Proyección simultánea en suelo y paredes: permite comprobar que el tabique nace a escuadra y sube a plomo.",
+        "En modelos 4D, el segundo plano horizontal inferior facilita el trabajo cerca del pavimento."
+      ]
+    },
+    {
+      "id": "metodo-paralelo-al-muro-maestro",
+      "heading": "Paso a paso para alinear tabiques e islas de cocina sin errores",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al replantear con un láser 3D es colocarlo en el suelo y girarlo «a ojo» hasta que la línea parece paralela a la pared existente. Si la línea está desviada apenas un centímetro en cuatro metros respecto al muro de referencia, la isla de cocina o el tabique nuevo quedará visiblemente torcido respecto a los muebles o baldosas del suelo.",
+        "Para clavar el paralelismo y sacar una escuadra perfecta en menos de tres minutos, sigue este protocolo de obra:"
+      ],
+      "bullets": [
+        "Paso 1: Define la línea de referencia (por ejemplo, la pared trasera de la cocina o la fachada principal) y marca dos puntos separados a la misma distancia exacta del muro (por ejemplo, a 60,0 cm).",
+        "Paso 2: Sitúa el nivel láser 3D cerca de la esquina de trabajo, activa los dos planos verticales de 360° y espera a que el péndulo se estabilice.",
+        "Paso 3: Gira el láser suavemente (idealmente sobre una base micrométrica con tornillo de ajuste fino) hasta que el plano vertical nº 1 pase exactamente por las dos marcas de 60,0 cm.",
+        "Paso 4: Sin tocar ya el equipo, el plano vertical nº 2 proyecta de forma automática la línea perpendicular a 90° en el suelo, la pared lateral y el techo."
+      ],
+      "callout": {
+        "label": "Truco de montaje rápido",
+        "text": "Si trabajas sobre un suelo de gres ya colocado, no alinees el plano vertical directamente sobre la junta oscura porque es difícil apreciar el desvío; coloca dos escuadras o metros idénticos apoyados en la pared y ajusta el haz hasta que incida en la misma marca milimétrica de ambos."
+      }
+    },
+    {
+      "id": "verificacion-triangulo-3-4-5",
+      "heading": "Comprobación rápida de los 90° del láser con la regla 3-4-5",
+      "level": 2,
+      "paragraphs": [
+        "Los prismas verticales de un nivel láser pueden sufrir pequeños desajustes si la herramienta ha recibido un golpe fuerte dentro de la furgoneta. Antes de replantear una estructura metálica grande o una partición de oficina, dedica un minuto a verificar que los dos planos verticales mantienen su ángulo recto de fábrica.",
+        "Mide 3 metros exactos sobre el suelo siguiendo el plano vertical A desde el punto de cruce y haz una marca. Mide 4 metros siguiendo el plano vertical B desde el mismo punto de cruce y haz otra marca. La distancia diagonal en línea recta entre ambas marcas debe ser exactamente 5,00 metros (tolerancia aceptable en obra de ±1,5 mm). Si supera los 3 mm de error, el equipo necesita calibración."
+      ]
+    },
+    {
+      "id": "impacto-de-la-falsa-escuadra-por-distancia",
+      "heading": "Cuánto error genera una pequeña desviación según la longitud del tabique",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces se subestima una desviación de medio milímetro por metro al iniciar un tabique corto, pero el error lineal crece de forma proporcional con la distancia. Al montar muebles de cocina en U o cerrar un vestidor, una falsa escuadra de 0,5° acaba generando holguras imposibles de disimular en las encimeras.",
+        "La siguiente tabla muestra la desviación lateral acumulada en milímetros según la precisión del láser o un pequeño error de alineación inicial:"
+      ],
+      "table": {
+        "caption": "Desviación lateral acumulada según longitud de replanteo y precisión angular",
+        "headers": ["Longitud del tabique / eje", "Láser ±0,2 mm/m", "Láser ±0,3 mm/m", "Error manual de 0,5° (a ojo)"],
+        "rows": [
+          ["2,0 metros (isla cocina)", "0,4 mm", "0,6 mm", "17,5 mm"],
+          ["4,0 metros (dormitorio)", "0,8 mm", "1,2 mm", "34,9 mm"],
+          ["6,0 metros (salón)", "1,2 mm", "1,8 mm", "52,4 mm"],
+          ["10,0 metros (local comercial)", "2,0 mm", "3,0 mm", "87,3 mm"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un nivel láser 2D (una línea horizontal y una vertical) para sacar escuadras en el suelo?",
+      "answer": "No de forma directa. Un nivel 2D estándar solo tiene un plano vertical, por lo que no puede cruzar dos líneas perpendiculares de 90° en el pavimento. Necesitas al menos un nivel 3D (3×360°) o una escuadra láser específica de suelo."
+    },
+    {
+      "question": "¿Es mejor una base rotativa micrométrica para alinear escuadras?",
+      "answer": "Sí, marca una diferencia enorme. Girar un nivel láser con la mano sobre el suelo hace que te pases de la marca por varios milímetros cada vez que lo sueltas. Una base giratoria con tornillo micrométrico te permite clavar el paralelismo al milímetro en segundos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre usar un láser 3D y un 4D para sacar escuadras?",
+      "answer": "Para sacar escuadras de 90° mediante los dos planos verticales el resultado es idéntico, ya que ambos modelos proyectan dos planos verticales de 360°. La ventaja del 4D es añadir un segundo plano horizontal muy cerca del suelo para nivelar zócalos o baldosas al mismo tiempo."
+    },
+    {
+      "question": "¿Puedo sacar escuadras de 90° en exteriores con el nivel láser 3D?",
+      "answer": "Sí, siempre que actives el modo pulso de tu nivel 3D y utilices un receptor láser compatible en cada punto de referencia, ya que a plena luz del día el ojo humano no distinguirá las líneas verdes en el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones",
+    "huepar-s04cg-analisis-opiniones"
+  ]
+}

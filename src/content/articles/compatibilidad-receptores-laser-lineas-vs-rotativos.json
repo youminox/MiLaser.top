@@ -1,0 +1,187 @@
+{
+  "id": 63,
+  "slug": "compatibilidad-receptores-laser-lineas-vs-rotativos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "receptores-accesorios-medicion-laser",
+  "title": "Compatibilidad de Receptores Láser: Por Qué No Todos Sirven",
+  "metaDescription": "Por qué un receptor de nivel rotativo NO detecta un láser de líneas y tabla de compatibilidad entre Bosch, Huepar, DeWalt y Makita.",
+  "primaryKeyword": "compatibilidad receptor laser marcas modelos",
+  "secondaryKeywords": [
+    "compatibilidad receptor laser marcas modelos guia",
+    "compatibilidad receptor laser marcas modelos trucos obra",
+    "compatibilidad receptor laser marcas modelos paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver compatibilidad receptor laser marcas modelos con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Bosch LR 7",
+    "Huepar LR-6RG",
+    "DeWalt DE0892G-XJ"
+  ],
+  "laserSpecBadge": {
+    "category": "Compatibilidad Receptores",
+    "range": "Líneas vs Rotativos",
+    "precision": "Frecuencia y Longitud de onda",
+    "beamType": "Rojo (635 nm) / Verde (515 nm)",
+    "powerSource": "Electrónica sintonizada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un receptor de nivel láser rotativo no sirve para un láser de líneas (y viceversa) porque trabajan con principios físicos distintos: el rotativo emite un haz continuo que barre el sensor por rotación (a 300–600 rpm), mientras que el láser de líneas modula su diodo en modo pulso a una frecuencia fija (normalmente 10 kHz). Además, cada marca ajusta sus filtros ópticos al color del diodo (rojo o verde) y a su propia modulación.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Bosch LR 7",
+      "badge": "Líneas Bosch Rojo/Verde",
+      "bestFor": "Niveles láser de líneas Bosch GLL (rojos y verdes) con modo receptor",
+      "rangeSpec": "5 m – 50 m",
+      "precisionSpec": "±1 mm / ±3 mm",
+      "beamSpec": "Rojo y Verde (Líneas)",
+      "powerSpec": "2× AA",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Compatible con GLL 3-80, GLL 3-80 CG, GLL 2-15 G",
+        "No compatible con rotativos GRL",
+        "Ventana receptora de 8 cm"
+      ],
+      "pros": [
+        "Un solo receptor sirve tanto para niveles Bosch rojos como verdes",
+        "Lectura muy rápida y estable bajo sol intenso"
+      ],
+      "cons": [
+        "No detecta niveles rotativos Bosch GRL (necesitan LR 1 o LR 1G)",
+        "No garantiza compatibilidad con láseres de líneas de otras marcas"
+      ],
+      "analysis": "El Bosch LR 7 ilustra perfectamente la separación dentro de una misma marca: es compatible con casi toda la gama de líneas GLL de Bosch tanto en haz rojo como verde, pero no detecta los niveles rotativos GRL de la propia Bosch, que requieren receptores específicos como el LR 1.",
+      "queryES": "Bosch Professional LR 7 Receptor Laser",
+      "queryUS": "Bosch LR7 Laser Receiver"
+    },
+    {
+      "name": "DeWalt DE0892G-XJ",
+      "badge": "Específico DeWalt Verde",
+      "bestFor": "Niveles láser de líneas verdes DeWalt (DW088CG, DCE089D1G, etc.)",
+      "rangeSpec": "Hasta 50 m",
+      "precisionSpec": "±1 mm / ±2 mm",
+      "beamSpec": "Solo Láser Verde (Líneas)",
+      "powerSpec": "9V",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Sintonizado exclusivamente para haz verde DeWalt",
+        "No sirve para láseres rojos DW088K (usa DE0892)",
+        "Carcasa reforzada resistente a caídas"
+      ],
+      "pros": [
+        "Filtrado óptico muy selectivo para evitar falsos pitidos por reflejos",
+        "Pinza robusta incluida para regla de nivelación"
+      ],
+      "cons": [
+        "No detecta láseres rojos de la propia DeWalt",
+        "Usa pila de 9V en lugar de pilas AA estándar"
+      ],
+      "analysis": "El DeWalt DE0892G-XJ muestra la importancia del color del diodo: aunque estéticamente es casi idéntico al modelo DE0892 para láser rojo, su filtro óptico delantero está calibrado para los ~515 nm del haz verde, por lo que no reaccionará ante un nivel láser rojo.",
+      "queryES": "DeWalt DE0892G Receptor Laser Verde",
+      "queryUS": "DeWalt DW0892G Green Line Laser Detector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-receptor-rotativo-no-detecta-lineas",
+      "heading": "Por qué un receptor de láser rotativo no detecta un láser de líneas",
+      "level": 2,
+      "paragraphs": [
+        "Es uno de los errores más frecuentes al equiparse para exteriores: comprar un receptor genérico de nivel rotativo pensando que \"todos los láseres son iguales\" y descubrir en la obra que no emite ni un solo pitido frente a un láser de líneas cruzadas.",
+        "La razón está en cómo espera recibir la energía el fotodiodo del receptor. Un nivel láser rotativo proyecta un único punto láser muy concentrado que gira a 300, 600 o 900 revoluciones por minuto. Cada vez que el punto barre la ventana del receptor, genera un pico breve de luz continua seguido de oscuridad. En cambio, un nivel láser de líneas no gira: reparte la luz en todo un abanico estático (con mucha menos densidad de energía por milímetro cuadrado) y enciende y apaga el diodo a una frecuencia de entre 5 y 10 kHz."
+      ],
+      "bullets": [
+        "Receptor rotativo: busca pulsos lentos de barrido mecánico (5–15 Hz equivalentes a 300–900 rpm) de un punto intenso.",
+        "Receptor de líneas: busca una portadora modulada electrónicamente (normalmente 10 kHz PWM) en una línea estática.",
+        "Resultado: los circuitos de filtrado de cada tipo rechazan la señal del otro como si fuera ruido ambiental."
+      ]
+    },
+    {
+      "id": "los-tres-factores-que-deciden-la-compatibilidad",
+      "heading": "Los 3 factores que determinan si un receptor sirve para tu láser",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir cualquier detector al carrito, debes comprobar tres variables técnicas concretas. Si falla una sola de las tres, el receptor no funcionará."
+      ],
+      "bullets": [
+        "1. Arquitectura del láser (Líneas vs Rotativo): nunca mezcles receptores de rotativo con niveles de líneas o 3x360° de diodo fijo.",
+        "2. Longitud de onda / Color (Rojo ~635 nm vs Verde ~515 nm): muchos receptores antiguos solo llevan filtro para luz roja y son ciegos al láser verde. Los receptores modernos duales (como Bosch LR 7 o Huepar LR-6RG) sí admiten ambos colores.",
+        "3. Frecuencia de modulación (Hz / kHz): aunque 10 kHz es el estándar más extendido en marcas como Huepar, Bosch (líneas) o Leica Lino, algunos fabricantes emplean frecuencias propietarias o ciclos de trabajo distintos que impiden el emparejamiento cruzado fiable."
+      ],
+      "callout": {
+        "label": "Regla práctica de compra",
+        "text": "Si tu láser es de una marca principal (Bosch, DeWalt, Makita, Leica, Hilti), compra el receptor oficial recomendado en su manual. Solo en láseres chinos o multimarca con modo pulso estándar a 10 kHz funciona bien un receptor universal como los de Huepar o Firecore."
+      }
+    },
+    {
+      "id": "tabla-compatibilidad-marcas-modelos",
+      "heading": "Tabla de compatibilidad entre marcas y modelos populares",
+      "level": 2,
+      "paragraphs": [
+        "Esta matriz resume los emparejamientos confirmados entre los niveles láser de líneas y receptores más habituales del mercado."
+      ],
+      "table": {
+        "caption": "Guía rápida de compatibilidad de receptores por marca y tipo de haz",
+        "headers": ["Marca / Gama", "Tipo de láser", "Receptor compatible", "Notas de compatibilidad"],
+        "rows": [
+          ["Bosch GLL (Líneas)", "Rojo y Verde (PWM)", "Bosch LR 7 / LR 6 (solo rojo)", "El LR 6 antiguo no detecta líneas verdes; el LR 7 sí detecta ambos"],
+          ["Bosch GRL (Rotativos)", "Rojo / Verde rotativo", "Bosch LR 1 / LR 1G", "Incompatibles con la serie GLL de líneas"],
+          ["Huepar (901CG, 603CG, S04CG)", "Rojo y Verde 10 kHz", "Huepar LR-6RG / LR-5RG", "Compatibilidad cruzada frecuente con otros láseres de 10 kHz"],
+          ["DeWalt (DW088K / DW089K)", "Rojo (Líneas)", "DeWalt DE0892-XJ", "No detecta los modelos verdes de la marca"],
+          ["DeWalt (DW088CG / DCE089)", "Verde (Líneas)", "DeWalt DE0892G-XJ", "Específico para longitud de onda verde DeWalt"],
+          ["Makita (SK105 / SK700)", "Rojo y Verde (Líneas)", "Makita LE00855702", "Diseñado para la modulación específica de Makita"]
+        ]
+      }
+    },
+    {
+      "id": "el-caso-de-los-receptores-universales",
+      "heading": "Qué esperar realmente de los receptores \"universales\" de 10 kHz",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas online abundan receptores económicos anunciados como \"universales para cualquier láser rojo o verde\". Conviene leer la letra pequeña: casi todos están calibrados para una modulación estándar de 10 kHz con ciclo de trabajo cercano al 50 %.",
+        "Funcionan muy bien con niveles láser de Huepar, Clubiona, Firecore, Hilda o Kaiweets que integran ese mismo chip de pulso. Sin embargo, si los pruebas con un DeWalt, un Hilti o ciertos modelos de Stanley, es muy probable que no detecten la señal o que solo funcionen a menos de 10 metros con lecturas erráticas."
+      ]
+    },
+    {
+      "id": "que-revisar-si-tu-laser-no-tiene-modo-receptor",
+      "heading": "Cómo comprobar si tu nivel láser admite receptor antes de gastar dinero",
+      "level": 2,
+      "paragraphs": [
+        "Antes de buscar compatibilidades, confirma que tu propio nivel láser dispone de modo pulso. Busca en el teclado del equipo un botón con el icono de un pequeño receptor cuadrado, una onda o las siglas \"Pulse\" / \"Receiver\".",
+        "Si tu nivel láser únicamente tiene interruptor de encendido/bloqueo y botón para cambiar entre línea horizontal, vertical o cruz, carece de modulación electrónica para exteriores. En ese caso, ningún receptor del mercado —ni oficial ni universal— podrá detectar su haz bajo la luz del sol."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Sirve un receptor de láser verde para un láser rojo?",
+      "answer": "Solo si el receptor es explícitamente dual (Rojo/Verde), como el Bosch LR 7 o el Huepar LR-6RG. Un receptor diseñado exclusivamente para haz verde (como el DeWalt DE0892G) lleva un filtro óptico que bloquea la luz roja, y viceversa."
+    },
+    {
+      "question": "¿Puedo usar un receptor Bosch LR 7 con un nivel láser Huepar o DeWalt?",
+      "answer": "Aunque ambos trabajen con líneas moduladas, las frecuencias y ciclos de pulso varían ligeramente entre fabricantes. El Bosch LR 7 está optimizado para los niveles GLL de Bosch; no es recomendable comprarlo para otra marca si buscas alcance fiable a 40–50 metros."
+    },
+    {
+      "question": "¿Existen receptores que detecten tanto niveles rotativos como láseres de líneas?",
+      "answer": "Son extremadamente raros en gamas comerciales estándar, aunque algunos receptores topográficos de gama alta multimodo permiten conmutar entre detección rotativa y de líneas pulsadas. En la práctica diaria, cada tecnología usa su propio receptor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-receptores-detectores-laser-exteriores",
+    "mejores-niveles-laser-azulejos-suelos",
+    "bosch-lr-7-receptor-laser-analisis",
+    "bosch-lr-6-receptor-laser-analisis"
+  ]
+}

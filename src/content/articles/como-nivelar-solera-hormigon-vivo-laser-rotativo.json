@@ -1,0 +1,164 @@
+{
+  "id": 164,
+  "slug": "como-nivelar-solera-hormigon-vivo-laser-rotativo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-rotativos-obra",
+  "title": "Cómo Nivelar una Solera de Hormigón en Vivo con Láser Rotativo",
+  "metaDescription": "Controla el espesor y rasante de la losa durante el vertido con receptor en mira o regla vibrante sin interrumpir a los operarios.",
+  "primaryKeyword": "como nivelar solera de hormigon con laser rotativo",
+  "secondaryKeywords": [
+    "como nivelar solera de hormigon con laser rotativo guia",
+    "como nivelar solera de hormigon con laser rotativo trucos obra",
+    "como nivelar solera de hormigon con laser rotativo paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como nivelar solera de hormigon con laser rotativo con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Leica Rugby 610",
+    "Bosch GRL 400 H"
+  ],
+  "laserSpecBadge": {
+    "category": "Guía Técnica de Obra",
+    "range": "Hasta 400–600 m (diámetro)",
+    "precision": "±0,05 – ±0,1 mm/m",
+    "beamType": "Láser Rotativo Horizontal + Receptor",
+    "powerSource": "Batería NiMH / Li-Ion + 9V/AA receptor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para nivelar una solera de hormigón en vivo con láser rotativo debes estacionar el emisor en un trípode firme fuera de la zona de vertido, fijar el receptor en una mira graduada a la cota exacta de rasante (descontando la altura del plano láser respecto al nivel terminado) y comprobar cada metro cuadrado conforme avanza la bomba y la regla vibrante, sin clavar maestras físicas que estorben el paso.",
+  "products": [
+    {
+      "name": "Leica Rugby 610",
+      "badge": "Estándar en Soleras",
+      "bestFor": "Cuadrillas de hormigón y soleras industriales que buscan un único botón y máxima resistencia IP67",
+      "rangeSpec": "600 m (con RE140)",
+      "precisionSpec": "±2,2 mm a 30 m",
+      "beamSpec": "Rotativo Rojo 635 nm",
+      "powerSpec": "Batería Li-Ion / Alcalinas",
+      "priceRange": "690–820 €/$",
+      "keySpecs": ["Un solo botón de encendido", "Sellado IP67 sumergible", "Alerta de golpe HI"],
+      "pros": [
+        "Imposible desconfigurarlo por error en mitad del vertido al tener un único botón",
+        "Sellado IP67 real frente a lechada de cemento y lluvia"
+      ],
+      "cons": [
+        "Solo trabaja en plano horizontal sin pendientes digitales"
+      ],
+      "analysis": "En un vertido de hormigón en vivo no hay margen para menús complejos: si el camión cuba está descargando, el equipo tiene que encenderse y estabilizarse en segundos. El Leica Rugby 610 destaca por su simplicidad extrema, protección IP67 contra agua y cemento fresco y función de alerta de altura (HI) que detiene el giro si alguien golpea el trípode.",
+      "queryES": "Leica Rugby 610",
+      "queryUS": "Leica Rugby 610 Rotary Laser"
+    },
+    {
+      "name": "Bosch GRL 400 H",
+      "badge": "Opción Calidad-Precio",
+      "bestFor": "Constructores y albañiles que ejecutan losas de hormigón, zapatas y nivelación de patios",
+      "rangeSpec": "400 m (con LR 1)",
+      "precisionSpec": "±0,08 mm/m",
+      "beamSpec": "Rotativo Rojo 635 nm",
+      "powerSpec": "2× D / NiMH",
+      "priceRange": "520–630 €/$",
+      "keySpecs": ["Alcance 400 m diámetro", "Protección IP56", "Incluye receptor LR 1 en kit"],
+      "pros": [
+        "Excelente relación coste-prestaciones en kit completo con receptor y maletín",
+        "Advertencia automática de choque (ADS) que evita arrastrar errores tras un tropiezo"
+      ],
+      "cons": [
+        "Menor alcance y protección IP frente a la serie Rugby de Leica"
+      ],
+      "analysis": "El Bosch Professional GRL 400 H cubre sobradamente naves medianas, garajes y soleras residenciales gracias a sus 400 metros de diámetro con el receptor LR 1. Su sistema ADS bloquea el cabezal si el trípode sufre una vibración fuerte por paso de maquinaria, protegiendo la rasante de toda la losa.",
+      "queryES": "Bosch GRL 400 H",
+      "queryUS": "Bosch GRL 400 H Rotary Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-estacionamiento-tripode",
+      "heading": "1. Estacionamiento seguro del láser fuera de la zona de vertido",
+      "level": 2,
+      "paragraphs": [
+        "El primer error habitual al nivelar hormigón fresco es colocar el trípode demasiado cerca del perímetro de la losa o sobre terreno blando recién rellenado. El paso de la manguera de la bomba, las carretillas o la propia vibración de la regla transmiten microgolpes al suelo que pueden sacar de nivel al equipo o disparar la alarma de choque.",
+        "Sitúa el trípode de aluminio pesado (idealmente con patas de puntera clavadas en tierra compacta o sobre solera ya curada) a una distancia mínima de 3 a 5 metros del borde del encofrado, siempre en una zona donde no circulen operarios ni vehículos. Activa la función de alerta de altura o choque (ADS/HI) para que el rotor se detenga si recibe un impacto accidental."
+      ],
+      "bullets": [
+        "Comprueba que el cabezal gira a 600 rpm constantes (velocidad recomendada para lectura fluida con receptor).",
+        "Verifica la cota de referencia contra un hito fijo (un pilar o una marca en el muro perimetral) antes de iniciar la descarga.",
+        "Evita orientar el trípode junto a reflectores metálicos o cristales grandes que puedan generar falsos rebotes en el receptor."
+      ]
+    },
+    {
+      "id": "calculo-cota-mira-telescopica",
+      "heading": "2. Cálculo de la cota en la mira y calibración del receptor",
+      "level": 2,
+      "paragraphs": [
+        "Una vez encendido el láser rotativo, su haz dibuja un plano horizontal invisible a una altura fija sobre el suelo (el plano de referencia). Para trasladar ese plano a la rasante deseada de tu solera necesitas una mira telescópica con mordaza y receptor electrónico.",
+        "Apoya la base de la mira sobre una marca física que represente el nivel exacto de hormigón terminado (por ejemplo, la parte superior de la tabla de encofrado o un clavo de cota en un pilar). Desliza el receptor por la mira arriba o abajo hasta que emita el pitido continuo y muestre la flecha o barra horizontal centrada (cota cero). Aprieta la mordaza en ese punto exacto y anota la lectura en centímetros de la mira como medida de control."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de receptor y tolerancias según el tipo de solera",
+        "headers": ["Tipo de Solera", "Ancho de banda (Receptor)", "Velocidad Rotor", "Frecuencia de chequeo"],
+        "rows": [
+          ["Solera exterior / rampa / acera", "Grueso (±2,5 a ±3 mm)", "300–600 rpm", "Cada 2,5 m en cuadrícula"],
+          ["Losa industrial / nave pulida", "Fino (±1,0 mm)", "600 rpm", "Cada 1,5 m y en perímetro de pilares"],
+          ["Base previa a suelo radiante", "Fino (±1,0 mm)", "600 rpm", "Cada 1,5 m antes de fratasar"]
+        ]
+      }
+    },
+    {
+      "id": "control-en-vivo-durante-vertido",
+      "heading": "3. Control en vivo durante el extendido y rastrillado",
+      "level": 2,
+      "paragraphs": [
+        "Con el receptor fijado a la altura exacta en la mira, el operario de control camina por delante de la regla vibrante (o junto al rastrillo de aluminio) apoyando la base de la mira directamente sobre la superficie del hormigón fresco recién extendido. Conviene acoplar una zapata ancha o plato base en la punta de la mira para evitar que el aluminio se hunda por su propio peso dentro de la masa húmeda.",
+        "Si el receptor pita con tono intermitente rápido y marca flecha hacia abajo, sobra hormigón y hay que retirar material con el rastrillo; si pita lento marcando flecha hacia arriba, falta espesor. Este método elimina por completo las tradicionales maestras de tubo o mortero que luego dejan juntas débiles o retrasan el fratasado."
+      ],
+      "callout": {
+        "label": "Truco de obra para regla vibrante",
+        "text": "Si montas el soporte del receptor directamente sobre el mástil de una regla vibrante o láser screed, selecciona el ancho de banda grueso (±2,5 mm) durante el primer pase de desbaste para evitar pitidos nerviosos por la vibración del motor, y pasa a banda fina solo en el repaso final."
+      }
+    },
+    {
+      "id": "errores-frecuentes-hormigonado",
+      "heading": "4. Errores críticos que arruinan la planimetría de una losa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un láser rotativo de gama alta, pequeños descuidos en obra provocan charcos tras el curado. El más común es olvidar limpiar la zapata de la mira: el hormigón que se pega debajo añade fácilmente 5 u 8 milímetros falsos a todas las lecturas posteriores.",
+        "Otro fallo frecuente es comprobar la nivelación únicamente después de que la regla ha pasado y el hormigón empieza a tirar. El chequeo en vivo debe hacerse detrás del vertido inmediato para corregir excesos o faltas mientras la masa sigue plástica y trabajable."
+      ],
+      "bullets": [
+        "Revisa el hito fijo de control cada 30 minutos para confirmar que el trípode no ha cedido por el peso o la humedad del terreno.",
+        "En soleras con pendiente hacia sumidero, utiliza un rotativo de doble pendiente o calcula el desnivel progresivo moviendo la mordaza del receptor tantos milímetros por metro como indique el proyecto.",
+        "Lava la mira y el receptor con agua limpia nada más terminar el vertido antes de que fragüe la lechada en los botones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede nivelar una solera de hormigón con un láser de líneas 360° en modo pulso?",
+      "answer": "En interiores pequeños o garajes cerrados de hasta 15 metros puede servir, pero en exteriores o naves grandes un láser rotativo es muy superior porque su alcance alcanza 400–600 metros y su precisión a larga distancia (±0,08 mm/m frente a ±0,3 mm/m) evita ondulaciones en la losa."
+    },
+    {
+      "question": "¿Qué hago si necesito dar pendiente a una rampa o patio hacia un desagüe?",
+      "answer": "Tienes dos opciones: usar un láser rotativo con inclinación manual/digital de un eje para inclinar el plano directamente, o mantener el láser horizontal a 0° y ir subiendo o bajando la posición del receptor en la mira según la distancia al sumidero (por ejemplo, +1 cm por cada metro si la pendiente es del 1%)."
+    },
+    {
+      "question": "¿Es mejor una mira de 2,4 metros o de 5 metros para soleras?",
+      "answer": "Para soleras y losas planas la mira de 2,4 metros (como la Bosch GR 240) es mucho más manejable, ligera y rápida de leer al tener una sola unión telescópica y escala de desviación cero en milímetros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-rotativos-obra",
+    "mejores-niveles-laser-nivelacion-terrenos-exteriores",
+    "bosch-grl-400-h-analisis-opiniones",
+    "bosch-grl-600-chv-analisis-opiniones"
+  ]
+}

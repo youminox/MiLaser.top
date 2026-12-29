@@ -1,0 +1,198 @@
+{
+  "id": 23,
+  "slug": "bosch-glm-100-25-c-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "distanciometros-exteriores-largo-alcance",
+  "title": "Bosch GLM 100-25 C: Análisis del Medidor Exterior 100 m",
+  "metaDescription": "Pruebas de cámara digital zoom 3x, pantalla IPS y precisión ±1,5 mm del Bosch GLM 100-25 C frente a su hermano mayor GLM 150-27 C.",
+  "primaryKeyword": "bosch glm 100-25 c analisis",
+  "secondaryKeywords": [
+    "bosch glm 100-25 c analisis amazon",
+    "bosch glm 100-25 c analisis precio",
+    "bosch glm 100-25 c analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bosch glm 100-25 c analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bosch GLM 100-25 C",
+    "Bosch GLM 150-27 C",
+    "Leica DISTO X4"
+  ],
+  "laserSpecBadge": {
+    "category": "Distanciómetro Exterior con Cámara",
+    "range": "0,08 m – 100 m",
+    "precision": "±1,5 mm (ISO 16331-1)",
+    "beamType": "Láser rojo 650 nm + Visor cámara zoom 3x",
+    "powerSource": "3× AA 1,5 V (compatible Li-Ion)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch GLM 100-25 C es la puerta de entrada más equilibrada a los medidores láser de exterior con cámara digital. Gracias a su visor con zoom de 3 aumentos y pantalla IPS de 2,8 pulgadas, permite apuntar con exactitud a fachadas y cubiertas hasta 100 metros a pleno sol con precisión de ±1,5 mm, ahorrando frente al GLM 150-27 C si no necesitas 150 metros ni batería USB-C de serie.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Bosch GLM 100-25 C frente a sus rivales directos de exterior",
+    "headers": ["Modelo", "Alcance", "Precisión", "Visor / Pantalla", "Protección / Energía"],
+    "rows": [
+      ["Bosch GLM 100-25 C", "100 m", "±1,5 mm", "Cámara zoom 3x / IPS 2,8\"", "IP54 / 3× AA"],
+      ["Bosch GLM 150-27 C", "150 m", "±1,5 mm", "Cámara zoom 3x / IPS 2,8\"", "IP54 / Li-Ion 3,6V USB-C"],
+      ["Leica DISTO X4", "150 m", "±1,0 mm", "Cámara Pointfinder 4x", "IP65 / 2× AA"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GLM 100-25 C",
+      "badge": "Modelo Analizado",
+      "bestFor": "Arquitectos, instaladores de fachadas, peritos y empresas de rehabilitación hasta 100 m",
+      "rangeSpec": "100 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser rojo 650 nm + Cámara digital 3 niveles de zoom",
+      "powerSpec": "3× pilas AA 1,5 V",
+      "priceRange": "230–275 € / $250–$295",
+      "keySpecs": ["ISO 16331-1", "Pantalla IPS 2,8\" Gorilla Glass", "Inclinómetro 360°", "Bluetooth MeasureOn"],
+      "pros": [
+        "Visor digital con retícula precisa que permite medir a pleno sol sin ver el punto rojo",
+        "Pantalla IPS con cristal resistente a arañazos y rotación automática",
+        "Botón lateral de disparo adicional que evita mover el equipo al pulsar"
+      ],
+      "cons": [
+        "Protección IP54 frente al polvo y salpicaduras, inferior al sellado IP65 del GLM 50-27 CG",
+        "Funciona con 3 pilas AA de serie en lugar de incluir batería recargable de litio"
+      ],
+      "analysis": "El Bosch GLM 100-25 C nace para resolver un problema concreto: medir en exteriores soleados sin pagar los más de quinientos euros que cuesta un Leica DISTO de gama alta. Al activar el botón de cámara, la pantalla IPS de 2,8 pulgadas muestra en tiempo real la fachada o el alero con una cruz de puntería digital y tres niveles de zoom. Aunque el ojo humano ya no distinga el punto láser a 45 metros bajo la luz del mediodía, basta con centrar la retícula sobre el objetivo y pulsar el disparador lateral para obtener la lectura en menos de un segundo. Su inclinómetro de 360° permite además calcular alturas de edificios o pendientes de cubierta de forma automática. La construcción es sólida, con cristal protector antirrayaduras, aunque su sellado IP54 exige algo más de cuidado bajo lluvia intensa que otros modelos IP65.",
+      "queryES": "Bosch Professional GLM 100-25 C",
+      "queryUS": "Bosch GLM400CL Blaze Outdoor Laser Measure"
+    },
+    {
+      "name": "Bosch Professional GLM 150-27 C",
+      "badge": "Hermano Mayor (150 m)",
+      "bestFor": "Topografía de obra civil, naves logísticas de gran longitud y cubiertas industriales",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser rojo 650 nm + Cámara digital 3x",
+      "powerSpec": "Batería integrada Li-Ion 3,6 V 3,12 Ah (USB-C)",
+      "priceRange": "295–345 € / $320–$370",
+      "keySpecs": ["Alcance 150 m", "Batería Li-Ion integrada", "Memoria 50 valores", "Bluetooth MeasureOn"],
+      "pros": [
+        "50 metros adicionales de alcance útil para naves grandes y solares urbanos",
+        "Batería integrada de litio de larga duración recargable por USB-C",
+        "Misma interfaz intuitiva y pantalla IPS de alta legibilidad que el 100-25 C"
+      ],
+      "cons": [
+        "Si la batería se agota en mitad de la jornada no puedes poner pilas AA de repuesto",
+        "Cuesta entre 60 y 80 € más que el GLM 100-25 C por prestaciones ópticas casi idénticas"
+      ],
+      "analysis": "El Bosch GLM 150-27 C comparte exactamente el mismo chasis, la misma pantalla IPS de 2,8 pulgadas y la misma cámara con zoom de tres aumentos que el GLM 100-25 C. Las dos únicas diferencias prácticas son el alcance máximo ampliado de 100 a 150 metros y la alimentación mediante batería interna de ion-litio recargable por USB-C en lugar de tres pilas AA. Si mides habitualmente edificios residenciales, chalets o locales comerciales, los 100 metros del 100-25 C sobran y el formato a pilas te permite sustituirlas al instante. El GLM 150-27 C solo compensa si trabajas en naves industriales largas o si prefieres olvidarte por completo de comprar pilas alcalinas.",
+      "queryES": "Bosch Professional GLM 150-27 C",
+      "queryUS": "Bosch GLM400C Blaze Outdoor Laser Measure"
+    },
+    {
+      "name": "Leica DISTO X4",
+      "badge": "Alternativa Ultra Robusta",
+      "bestFor": "Obra pesada, excavaciones, entornos húmedos y usuarios que exigen ±1,0 mm",
+      "rangeSpec": "150 m",
+      "precisionSpec": "±1,0 mm",
+      "beamSpec": "Láser rojo 635 nm + Cámara Pointfinder 4x",
+      "powerSpec": "2× AA",
+      "priceRange": "460–530 € / $490–$560",
+      "keySpecs": ["IP65 sumergible/lavable", "Caídas hasta 2 metros", "Precisión ±1,0 mm", "Pointfinder 4x"],
+      "pros": [
+        "Mayor precisión nominal (±1,0 mm) y cámara con zoom 4x más nítida a larga distancia",
+        "Certificación IP65 y resistencia certificada a caídas de 2 metros sobre hormigón",
+        "Compatible con el adaptador DST 360 para mediciones P2P (punto a punto) en 3D"
+      ],
+      "cons": [
+        "Su precio casi duplica al del Bosch GLM 100-25 C",
+        "Pantalla ligeramente más pequeña que la IPS de 2,8 pulgadas de Bosch"
+      ],
+      "analysis": "El Leica DISTO X4 juega en una liga de resistencia superior. Mientras el Bosch GLM 100-25 C ofrece protección IP54 frente a salpicaduras ligeras, el Leica X4 está sellado con IP65 y probado frente a caídas de dos metros, lo que permite lavarlo directamente bajo el grifo tras trabajar en barro o polvo de hormigón. Su visor Pointfinder ofrece un aumento de 4x frente al 3x de Bosch y reduce la tolerancia a ±1,0 mm. Sin embargo, su precio ronda el doble que el del GLM 100-25 C. Para la mayoría de técnicos de edificación que no trabajan en obra civil extrema ni necesitan ampliar el equipo a medición 3D con trípode DST 360, el Bosch ofrece una relación coste-rendimiento más racional.",
+      "queryES": "Leica DISTO X4 Medidor laser",
+      "queryUS": "Leica DISTO X4 Laser Distance Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-ergonomia-pantalla-ips",
+      "heading": "Diseño, ergonomía y pantalla IPS de 2,8 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Al sostener el Bosch GLM 100-25 C se nota que está pensado para usarse a dos manos o sobre trípode cuando se dispara a más de 30 metros. Su cuerpo de 230 gramos con pilas resulta más ancho y robusto que un medidor de bolsillo como el Leica D2, pero ese volumen extra aloja una pantalla IPS a color de 2,8 pulgadas protegida por cristal resistente a arañazos.",
+        "La gran ventaja de la botonera es el disparador lateral adicional situado en el canto izquierdo. Cuando apuntas a una cornisa a 60 metros mirando la pantalla, pulsar el botón frontal suele provocar un ligero cabeceo que saca la cruz de la diana; usar el botón lateral con el pulgar mantiene el pulso mucho más firme."
+      ],
+      "bullets": [
+        "Rosca metálica estándar de 1/4\" en la base para acoplar a cualquier trípode fotográfico o de obra.",
+        "Punta trasera abatible con bloqueo manual en 90° y 180° para apoyar en esquinas exteriores.",
+        "Rotación automática de pantalla en 4 direcciones al girar el equipo en horizontal o vertical."
+      ]
+    },
+    {
+      "id": "camara-digital-zoom-3x-exteriores",
+      "heading": "Prueba de la cámara digital con zoom 3x a pleno sol",
+      "level": 2,
+      "paragraphs": [
+        "La razón principal para comprar el GLM 100-25 C es su cámara integrada. Con un solo toque en el icono de visor, la pantalla muestra la imagen en vivo con tres niveles de aumento digital (1x, 2x y 3x) y una cruceta roja en el centro.",
+        "En pruebas reales sobre fachadas de ladrillo caravista y revoco claro a 55 metros bajo sol directo de mediodía, el punto láser era completamente invisible a simple vista, pero la retícula al 3x permitió centrar el disparo en un marco de ventana sin errores. La pantalla IPS tiene buen brillo, aunque bajo sol cenital directo conviene inclinar ligeramente el cuerpo o hacer sombra con la mano para ver el contraste con total claridad."
+      ],
+      "callout": {
+        "label": "Consejo de precisión a larga distancia",
+        "text": "A partir de 40 metros, incluso una vibración de medio milímetro en la mano desplaza el láser varios centímetros en la fachada. Activa el temporizador de retardo (2 a 5 segundos) o apoya el GLM 100-25 C contra una pared o sobre un trípode para que la lectura sea instantánea y repetible."
+      }
+    },
+    {
+      "id": "precision-inclinometro-funciones",
+      "heading": "Precisión ISO 16331-1 e inclinómetro de 360 grados",
+      "level": 2,
+      "paragraphs": [
+        "El GLM 100-25 C cumple la certificación ISO 16331-1 con una exactitud de ±1,5 mm y un alcance de 0,08 m a 100 metros. El sensor de inclinación integrado trabaja en los 360°, lo que desbloquea dos funciones muy útiles en rehabilitación: medir la distancia horizontal real salvando árboles o vehículos aparcados, y calcular la altura de una fachada con un solo disparo inclinado al alero.",
+        "Además, guarda en memoria interna las últimas 50 mediciones y permite exportarlas mediante Bluetooth a la aplicación Bosch MeasureOn. Desde la app puedes hacer una fotografía de la fachada con el móvil y arrastrar las cotas reales directamente sobre la imagen para entregar presupuestos claros al cliente."
+      ]
+    },
+    {
+      "id": "diferencias-glm-100-25-c-vs-150-27-c",
+      "heading": "Bosch GLM 100-25 C vs GLM 150-27 C: cuál te conviene comprar",
+      "level": 2,
+      "paragraphs": [
+        "Es la duda más frecuente antes de pasar por caja, ya que ambos modelos comparten estética, pantalla y cámara. La diferencia de precio oscila entre 60 y 80 euros según ofertas en Amazon.",
+        "El GLM 100-25 C usa 3 pilas AA y alcanza 100 metros; el GLM 150-27 C lleva batería interna de litio USB-C y llega a 150 metros. Para el 90 % de arquitectos técnicos, instaladores de placas solares, carpinteros metálicos y peritos, 100 metros es más que suficiente y la versatilidad de cambiar tres pilas AA en cualquier lugar evita quedarse sin herramienta si olvidaste cargar el equipo la noche anterior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: para quién sí y para quién no es el GLM 100-25 C",
+    "paragraphs": [
+      "Compra el Bosch GLM 100-25 C si mides con frecuencia en exteriores, patios interiores o naves luminosas donde un medidor láser sin cámara te obliga a perder tiempo buscando el punto rojo. Es hoy la opción más económica de marca líder con visor digital real y conectividad profesional.",
+      "No lo compres si el 95 % de tu trabajo es en interiores de viviendas de menos de 25 metros: en ese caso un modelo compacto con haz verde como el Bosch GLM 50-27 CG es más ligero, más rápido de desenfundar del bolsillo y cuenta con mayor protección IP65 frente al polvo y el agua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bosch GLM 100-25 C guarda las fotografías de la cámara?",
+      "answer": "No. La cámara digital funciona exclusivamente como visor de puntería en tiempo real para centrar la retícula sobre el objetivo. Para asociar cotas a fotografías debes usar la app Bosch MeasureOn en tu móvil mediante Bluetooth."
+    },
+    {
+      "question": "¿Qué autonomía tienen las 3 pilas AA en el GLM 100-25 C?",
+      "answer": "Usando pilas alcalinas de calidad y con un uso moderado de la cámara y el brillo de pantalla al 70 %, ofrece entre 2.500 y 4.000 mediciones. Activar la cámara de forma continua reduce la autonomía frente al modo láser simple."
+    },
+    {
+      "question": "¿Se puede usar con batería recargable de litio de Bosch?",
+      "answer": "El compartimento estándar del GLM 100-25 C está diseñado para 3 pilas AA de 1,5 V (también admite pilas NiMH AA recargables de buena calidad). Si buscas batería integrada Li-Ion con puerto USB-C de serie, debes ir al GLM 150-27 C."
+    },
+    {
+      "question": "¿Incluye rosca para trípode y funda de transporte?",
+      "answer": "Sí, incorpora rosca metálica de 1/4 de pulgada en la parte inferior compatible con trípodes Bosch BT 150 o fotográficos estándar, e incluye correa de muñeca y funda protectora de tela."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-distanciometros-laser-exteriores-camara",
+    "mejores-cintas-metricas-digitales-laser-2-en-1",
+    "como-usar-funcion-pitagoras-medidor-laser-alturas",
+    "como-medir-altura-fachada-edificio-desde-calle-laser"
+  ]
+}

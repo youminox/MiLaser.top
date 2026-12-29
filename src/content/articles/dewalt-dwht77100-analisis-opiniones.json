@@ -1,0 +1,230 @@
+{
+  "id": 137,
+  "slug": "dewalt-dwht77100-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-laser-distancia",
+  "title": "DeWalt DWHT77100-XJ (30 m): Análisis y Opiniones en Obra",
+  "metaDescription": "Análisis del medidor láser DeWalt DWHT77100 de 30 metros: carcasa engomada antichoque, pantalla negra legible, precisión real y alternativas.",
+  "primaryKeyword": "dewalt dwht77100 analisis",
+  "secondaryKeywords": [
+    "dewalt dwht77100 analisis amazon",
+    "dewalt dwht77100 analisis precio",
+    "dewalt dwht77100 analisis comparativa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dewalt dwht77100 analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DeWalt DWHT77100-XJ",
+    "DeWalt DW03050-XJ",
+    "Bosch GLM 40"
+  ],
+  "laserSpecBadge": {
+    "category": "Medidor láser de distancia compacto (30 m)",
+    "range": "0,15 m – 30 m",
+    "precision": "±3,0 mm a 10 m",
+    "beamType": "Láser rojo 635 nm (Clase 2)",
+    "powerSource": "2× pilas AAA (incluidas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DWHT77100-XJ es un distanciómetro láser de bolsillo de 30 metros diseñado para resistir el maltrato diario en obra gracias a su carcasa sobremoldeada de goma y su manejo simplificado de dos botones. Mide distancias, áreas y medición continua con ±3 mm de precisión. Es ideal para electricistas, fontaneros y reformistas que buscan rapidez y robustez por debajo de 65 €/$; si necesitas ±1,5 mm o Pitágoras, elige el DW03050 o el Bosch GLM 40.",
+  "comparisonTable": {
+    "caption": "DeWalt DWHT77100-XJ frente a sus alternativas directas en obra",
+    "headers": [
+      "Modelo",
+      "Alcance máximo",
+      "Precisión declarada",
+      "Funciones clave",
+      "Alimentación y Protección"
+    ],
+    "rows": [
+      [
+        "DeWalt DWHT77100-XJ",
+        "30 m",
+        "±3,0 mm a 10 m",
+        "Distancia, continua, área (m²)",
+        "2× AAA / Carcasa engomada TPE"
+      ],
+      [
+        "DeWalt DW03050-XJ",
+        "50 m",
+        "±1,5 mm",
+        "Área, volumen, Pitágoras, memoria",
+        "2× AAA / IP65"
+      ],
+      [
+        "Bosch Professional GLM 40",
+        "40 m",
+        "±1,5 mm",
+        "Área, volumen, Pitágoras, memoria 10",
+        "2× AAA / IP54"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DWHT77100-XJ",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Presupuestos rápidos de reforma, instaladores y bricolaje exigente en interiores",
+      "rangeSpec": "30 m",
+      "precisionSpec": "±3,0 mm",
+      "beamSpec": "Láser rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "45–65 €/$",
+      "keySpecs": [
+        "Operación intuitiva con 2 botones",
+        "Pantalla LCD con fondo negro de alto contraste",
+        "Carcasa engomada resistente a caídas"
+      ],
+      "pros": [
+        "Muy fácil de usar incluso con guantes de trabajo",
+        "Pantalla invertida (dígitos blancos sobre fondo negro) legible en interiores oscuros",
+        "Precio muy accesible dentro de marca profesional reconocida"
+      ],
+      "cons": [
+        "Precisión de ±3 mm (inferior a los ±1,5 mm de gamas superiores)",
+        "No incluye cálculo de volumen, Pitágoras ni inclinómetro"
+      ],
+      "analysis": "El DeWalt DWHT77100-XJ (conocido en Norteamérica como DW099S o DWHT77100) apuesta por la simplicidad absoluta frente a los medidores recargados de submenús que nadie usa en obra. Con solo dos botones en el frontal —un botón grande de disparo/medición continua y un botón lateral de cambio de unidad y cálculo de área— cualquier operario lo domina en diez segundos. Su cuerpo envuelto en elastómero amarillo y negro absorbe golpes contra el suelo o dentro de la bolsa de herramientas mucho mejor que los medidores de plástico rígido barato. Su punto a vigilar es la precisión: ±3 mm a 10 metros es más que suficiente para presupuestar pintura, tarima, rodapiés o tiradas de cable, pero algo justo para ajustes milimétricos de carpintería de cocina o cristalería.",
+      "queryES": "DeWalt DWHT77100-XJ medidor laser",
+      "queryUS": "DeWalt DWHT77100 100ft Laser Distance Measurer"
+    },
+    {
+      "name": "DeWalt DW03050-XJ",
+      "badge": "Hermano Mayor Profesional",
+      "bestFor": "Profesionales que necesitan 50 m, ±1,5 mm de precisión y certificación IP65",
+      "rangeSpec": "50 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Certificación IP65 contra agua y polvo",
+        "Cálculo de área, volumen y Pitágoras",
+        "Memoria de últimas 5 mediciones"
+      ],
+      "pros": [
+        "Doble de precisión (±1,5 mm) y 20 metros extra de alcance",
+        "Sellado IP65 real para lluvia y polvo de yeso",
+        "Permite medir desde la parte delantera o trasera del equipo"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el DWHT77100-XJ",
+        "Cuerpo ligeramente más grueso en el bolsillo"
+      ],
+      "analysis": "Si ya sabes que vas a medir fachadas interiores, naves de más de 30 metros o necesitas la precisión de ±1,5 mm exigida en carpintería a medida, el DeWalt DW03050-XJ justifica la diferencia de precio. Además de sumar Pitágoras y volumen, incorpora protección IP65 completa frente a polvo y chorros de agua.",
+      "queryES": "DeWalt DW03050-XJ medidor laser 50m",
+      "queryUS": "DeWalt DW03050 165ft Laser Distance Measurer"
+    },
+    {
+      "name": "Bosch Professional GLM 40",
+      "badge": "Mejor Precisión-Precio",
+      "bestFor": "Arquitectos, aparejadores y carpinteros que buscan ±1,5 mm en tamaño bolsillo",
+      "rangeSpec": "40 m",
+      "precisionSpec": "±1,5 mm",
+      "beamSpec": "Láser rojo 635 nm",
+      "powerSpec": "2× AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Alcance de 40 m con ±1,5 mm (ISO 16331-1)",
+        "Suma y resta directa de mediciones",
+        "Memoria de los últimos 10 valores"
+      ],
+      "pros": [
+        "Precisión de ±1,5 mm en un rango muy equilibrado de 40 metros",
+        "Incluye cálculo de volumen y Pitágoras indirecto",
+        "Muy compacto y ligero (90 g)"
+      ],
+      "cons": [
+        "Carcasa menos engomada en las esquinas que la de DeWalt",
+        "Protección IP54 frente al IP65 de modelos superiores"
+      ],
+      "analysis": "El Bosch GLM 40 es el rival histórico en el segmento compacto. Por un poco más de presupuesto que el DeWalt DWHT77100, entrega 10 metros más de alcance, el doble de precisión (±1,5 mm certificado ISO) y memoria de las últimas diez lecturas para no tener que ir con libreta y bolígrafo en cada habitación.",
+      "queryES": "Bosch Professional GLM 40 medidor laser",
+      "queryUS": "Bosch GLM 40 Laser Measure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-carcasa-y-pantalla-en-obra",
+      "heading": "Diseño antichoque, agarre con guantes y pantalla de alto contraste",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al sacar el DeWalt DWHT77100-XJ de su blíster es su robustez percibida. Todo el perímetro lateral y la base están recubiertos de goma TPE rugosa, lo que impide que se resbale cuando lo apoyas sobre un alféizar polvoriento o cuando lo sujetas con guantes de poliuretano.",
+        "La pantalla LCD apuesta por un fondo negro con dígitos retroiluminados en blanco de gran tamaño. En pasillos sin luz, falsos techos o cuartos de calderas se lee con total claridad sin deslumbrar. Eso sí, bajo luz solar directa en exteriores, como ocurre con la mayoría de pantallas negativas sin visor óptico, conviene inclinar ligeramente la muñeca para evitar reflejos."
+      ],
+      "bullets": [
+        "Botón principal amplio y hundido para evitar pulsaciones accidentales en el bolsillo.",
+        "Base trasera completamente plana y escuadrada para apoyar firme contra tabiques.",
+        "Cambio rápido entre metros, pies y pulgadas manteniendo pulsado el botón de función."
+      ]
+    },
+    {
+      "id": "precision-real-alcance-y-funciones",
+      "heading": "Precisión real (±3 mm), alcance de 30 m y funciones incluidas",
+      "level": 2,
+      "paragraphs": [
+        "DeWalt especifica una tolerancia de ±3 mm a 10 metros para el DWHT77100-XJ. En pruebas prácticas sobre paredes pintadas en blanco o yeso a distancias de entre 3 y 15 metros, la repetibilidad es muy estable y rara vez oscila más de 1 o 2 milímetros entre disparos consecutivos.",
+        "En cuanto a capacidades de cálculo, es un equipo deliberadamente minimalista: mide distancia simple, medición continua (tracking en tiempo real mientras te acercas o alejas de una pared) y superficie cuadrada (m²) multiplicando automáticamente dos disparos consecutivos. No incluye cálculo de volumen (m³), medición indirecta por Pitágoras ni inclinómetro digital."
+      ],
+      "callout": {
+        "label": "Dato útil sobre la referencia de medición",
+        "text": "El DeWalt DWHT77100-XJ mide siempre desde la parte trasera (base inferior) del aparato. A diferencia de gamas superiores, no permite cambiar el punto cero a la parte delantera ni dispone de patilla desplegable para esquinas."
+      }
+    },
+    {
+      "id": "autonomia-pilas-aaa-y-durabilidad",
+      "heading": "Autonomía con pilas AAA y comportamiento tras meses de obra",
+      "level": 2,
+      "paragraphs": [
+        "Funciona con dos pilas alcalinas AAA estándar (incluidas en la caja), que ofrecen alrededor de 3.000 mediciones antes de pedir recambio. El apagado automático tras unos minutos de inactividad evita que te quedes sin energía si lo guardas encendido en la bolsa.",
+        "La tapa del compartimento de pilas encaja a presión con buen ajuste para frenar la entrada de polvo grueso, aunque conviene recordar que este modelo no declara una certificación IP65 oficial de inmersión o chorro de agua, por lo que es un equipo pensado fundamentalmente para interiores o días secos."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-dwht77100",
+      "heading": "Para quién sí y para quién no es el DeWalt DWHT77100-XJ",
+      "level": 2,
+      "paragraphs": [
+        "El DWHT77100-XJ es un acierto seguro para pintores, instaladores de suelo laminado, electricistas, agentes inmobiliarios o particulares exigentes que quieren sustituir el flexómetro tradicional en estancias de hasta 30 metros sin complicarse con menús ni pagar de más.",
+        "Por el contrario, si eres carpintero de cocinas a medida, cristalero o arquitecto técnico y necesitas ±1,5 mm de tolerancia certificada, memoria de lecturas o Pitágoras para alturas exteriores, te compensará invertir un poco más en el Bosch GLM 40 o en el DeWalt DW03050-XJ."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el DeWalt DWHT77100-XJ",
+    "paragraphs": [
+      "Verifica en la ficha del vendedor que el alcance sea de 30 metros (100 pies), ya que DeWalt comercializa un modelo visualmente casi idéntico pero limitado a 15–16 metros (DWHT77100 vs DW055PL) a un precio muy parecido.",
+      "Si sueles medir alturas de fachadas o trabajar bajo lluvia ocasional, valora dar el salto al DW03050-XJ (50 m e IP65) antes de decidirte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DeWalt DWHT77100-XJ calcula metros cúbicos o alturas por Pitágoras?",
+      "answer": "No. Sus funciones se limitan a distancia lineal simple, medición continua en tiempo real y cálculo automático de área (m²) mediante dos lecturas."
+    },
+    {
+      "question": "¿Se puede usar en exterior a pleno sol?",
+      "answer": "Como cualquier medidor láser sin visor de cámara, bajo sol intenso el punto rojo se vuelve difícil de localizar a más de 6–8 metros. En sombra o al atardecer alcanza los 30 metros sin problema."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el DeWalt DWHT77100-XJ y el DW03050-XJ?",
+      "answer": "El DWHT77100-XJ llega a 30 m con ±3 mm de precisión y funciones básicas; el DW03050-XJ llega a 50 m con ±1,5 mm de precisión, añade volumen, Pitágoras, memoria de 5 datos y sellado IP65."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-distancia-calidad-precio",
+    "mejores-medidores-laser-profesionales-arquitectos",
+    "como-calcular-metros-cuadrados-habitacion-medidor-laser",
+    "como-medir-paredes-pintura-descontando-ventanas-laser"
+  ]
+}

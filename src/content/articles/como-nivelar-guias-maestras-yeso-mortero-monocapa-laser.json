@@ -1,0 +1,190 @@
+{
+  "id": 220,
+  "slug": "como-nivelar-guias-maestras-yeso-mortero-monocapa-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "niveles-laser-360-3d-4d",
+  "title": "Cómo Aplomar Guías Maestras para Proyectar Yeso o Monocapa",
+  "metaDescription": "Sitúa el plano vertical láser paralelo a la pared a 15 mm y clava reglas maestras completamente a plomo reduciendo gasto de material.",
+  "primaryKeyword": "como poner maestras de yeso con nivel laser",
+  "secondaryKeywords": [
+    "como poner maestras de yeso con nivel laser guia",
+    "como poner maestras de yeso con nivel laser trucos obra",
+    "como poner maestras de yeso con nivel laser paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver como poner maestras de yeso con nivel laser con pasos prácticos, tablas y recomendación contextual.",
+  "amazonBrandsModels": [
+    "DeWalt DCE089D1G",
+    "Bosch GLL 3-80 CG"
+  ],
+  "laserSpecBadge": {
+    "category": "Maestreado y Yeso",
+    "range": "30 – 120 m (receptor)",
+    "precision": "±0,2 – 0,3 mm/m",
+    "beamType": "Láser Verde 3×360°",
+    "powerSource": "Li-Ion 12V / 18V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aplomar guías maestras de yeso o mortero monocapa con láser, proyecta un plano vertical de 360° paralelo a la pared a la distancia exacta del espesor deseado (habitualmente 15 mm desde el punto más saliente del ladrillo), coloca las miras o guardavivos cada 1,5 metros y ajústalos hasta que un calzo o regla testigo toque el haz luminoso en toda su altura.",
+  "products": [
+    {
+      "name": "Bosch Professional GLL 3-80 CG",
+      "badge": "Favorito Yesaires",
+      "bestFor": "Aplicadores de yeso proyectado y albañiles que buscan ajuste fino cerca de pared",
+      "rangeSpec": "30 m (120 m receptor)",
+      "precisionSpec": "±0,2 mm/m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería 12V / 4× AA",
+      "priceRange": "420–490 €/$",
+      "keySpecs": [
+        "3 planos 360°",
+        "Soporte BM 1",
+        "IP54"
+      ],
+      "pros": [
+        "Torre frontal muy próxima al canto de la carcasa para situar el plano a pocos centímetros del muro",
+        "Bluetooth con aviso de golpes (CAL Guard) si alguien roza el trípode durante el maestreado"
+      ],
+      "cons": [
+        "Requiere proteger las lentes si se deja encendido durante el proyectado mecánico"
+      ],
+      "analysis": "El Bosch GLL 3-80 CG destaca en trabajos de yeso y enfoscado por su precisión de ±0,2 mm/m y su sistema CAL Guard, que avisa al móvil si un operario golpea accidentalmente el trípode mientras amasa o coloca reglas. Su soporte BM 1 con ajuste micrométrico permite desplazar el plano vertical milímetro a milímetro hasta dejarlo paralelo al paramento.",
+      "queryES": "Bosch GLL 3-80 CG",
+      "queryUS": "Bosch GLL3-330CG 360 Green Laser"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Máxima Resistencia",
+      "bestFor": "Fachadistas de mortero monocapa y cuadrillas de obra gruesa",
+      "rangeSpec": "30 m (50 m receptor)",
+      "precisionSpec": "±0,3 mm/m",
+      "beamSpec": "Láser Verde 3×360°",
+      "powerSpec": "Batería 12V/18V XR",
+      "priceRange": "390–460 €/$",
+      "keySpecs": [
+        "IP65 polvo y agua",
+        "Ajuste fino base",
+        "Carcasa engomada"
+      ],
+      "pros": [
+        "Certificación IP65 real frente a polvo de cemento, yeso y salpicaduras de manguera",
+        "Rueda de ajuste fino integrada en la propia base magnética giratoria"
+      ],
+      "cons": [
+        "Algo más pesado y voluminoso que otros modelos 3D compactos"
+      ],
+      "analysis": "El DeWalt DCE089D1G es el compañero natural en obras de albañilería pesada y fachadas con mortero monocapa. Su sellado IP65 soporta el ambiente agresivo de las máquinas de proyectar, y la ruleta de ajuste fino en la base agiliza muchísimo alinear el plano láser paralelo a fachadas de 10 o 15 metros.",
+      "queryES": "DeWalt DCE089D1G",
+      "queryUS": "DeWalt DW089LG 3x360 Green Laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ahorro-material-y-tiempo-maestras",
+      "heading": "Por qué maestreado con láser ahorra sacos de yeso y horas de regla",
+      "level": 2,
+      "paragraphs": [
+        "El método tradicional con plomada de cordel y reglas clavadas obliga a ir arrastrando errores de un paño al siguiente y consume mucho tiempo comprobando diagonales. Si el albañil calcula mal la panza más saliente de la fábrica de ladrillo, acaba cargando 25 o 30 milímetros de yeso o mortero en toda la pared para no quedar corto en un pilar.",
+        "Con un nivel láser 3×360° proyectando un plano vertical paralelo al muro, visualizas al instante dónde está el punto más prominente de toda la pared y fijas el plano de acabado exactamente a 12 o 15 mm por delante de ese punto crítico. Solo esa optimización reduce entre un 15% y un 25% el consumo de material en obras medianas."
+      ]
+    },
+    {
+      "id": "paso-a-paso-aplomado-maestras",
+      "heading": "Método paso a paso para colocar miras o perfiles maestros con láser",
+      "level": 2,
+      "paragraphs": [
+        "Este procedimiento sirve tanto para maestras de yeso manual/proyectado con pasta como para perfiles junquillo de PVC/aluminio en fachadas de mortero monocapa:",
+        "1. Escanea la pared buscando la barriga máxima: sitúa el nivel láser paralelo a la pared (a unos 8-10 cm de distancia para trabajar cómodo con el metro) y mide en cinco o seis puntos altos y bajos la distancia desde la pared hasta la línea láser."
+      ],
+      "bullets": [
+        "2. Identifica la distancia mínima medida (el punto donde la pared sobresale más) y ajusta la posición del láser o calcula la cota de referencia restando el espesor mínimo de guarnecido (por ejemplo, si el punto más saliente está a 80 mm del láser y quieres 15 mm de yeso, tu plano terminado estará a 65 mm del láser).",
+        "3. Si usas un láser 3D con dos planos verticales a 90°, alinea también la pared contigua para garantizar escuadras perfectas en esquinas de cocinas y baños.",
+        "4. Prepara una plantilla o taco de madera cortado exactamente a la medida de distancia entre el láser y la cara vista de la maestra (en nuestro ejemplo, 65 mm) o usa un flexómetro apoyado perpendicularmente.",
+        "5. Fija los pellizcos de yeso o mortero rápido y presiona la maestra metálica o tira de yeso hasta que la cara exterior de la plantilla toque exactamente el rayo verde arriba, en el centro y abajo."
+      ],
+      "callout": {
+        "label": "Usa una distancia de seguridad de 8-10 cm",
+        "text": "No intentes pegar el haz láser a solo 15 mm de la pared si el paramento es largo: cualquier barriga del ladrillo tapará el rayo y te dejará a ciegas en el resto del paño. Trabaja con un plano desplazado a 8-10 cm y un taco testigo calibrado."
+      }
+    },
+    {
+      "id": "tabla-espesores-y-separacion-maestras",
+      "heading": "Espesores recomendados y distancia entre maestras según revestimiento",
+      "level": 2,
+      "paragraphs": [
+        "Antes de fijar la cota del plano láser respecto al punto más saliente del soporte, ten en cuenta los espesores normativos mínimos de cada material:"
+      ],
+      "table": {
+        "caption": "Parámetros técnicos de maestreado con plano láser",
+        "headers": [
+          "Revestimiento",
+          "Espesor mínimo en punto saliente",
+          "Separación entre maestras"
+        ],
+        "rows": [
+          [
+            "Yeso proyectado / guarnecido interior",
+            "10 – 15 mm",
+            "1,20 – 1,50 m (según regla)"
+          ],
+          [
+            "Mortero de cemento (enfoscado)",
+            "15 – 20 mm",
+            "1,20 – 1,50 m"
+          ],
+          [
+            "Mortero monocapa en fachada",
+            "12 – 15 mm",
+            "Según despiece de junquillos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-equipo-y-fachadas",
+      "heading": "Precauciones en obra húmeda y fachadas exteriores con monocapa",
+      "level": 2,
+      "paragraphs": [
+        "Durante el proyectado mecánico de yeso o monocapa, las salpicaduras de pasta fina se adhieren con fuerza al cristal del láser y pueden rayar los prismas si se limpian en seco. Una vez clavadas y comprobadas todas las maestras de la habitación o del paño de andamio, guarda el nivel láser en su maletín antes de encender la máquina de proyectar.",
+        "En fachadas exteriores con luz solar intensa donde el haz verde pierde visibilidad a partir de 6 metros, acopla un receptor láser compatible en la propia plantilla testigo: el pitido continuo te confirmará el punto exacto de la maestra sin forzar la vista bajo el sol."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Características clave en un láser para yesaires y fachadistas",
+    "paragraphs": [
+      "El requisito indispensable es que proyecte planos verticales de 360° (nivel 3D) para cubrir de suelo a techo incluso colocando el trípode muy cerca de la pared, y que incluya una base con ajuste fino micrométrico para alinear el rayo paralelo a la fachada en segundos.",
+      "Prioriza equipos con certificación IP54 o IP65 y alimentación por batería de litio de herramienta (12V o 18V), ya que permiten trabajar jornadas completas y comparten cargador con el resto de máquinas de la cuadrilla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un nivel láser de líneas cruzadas normal para poner maestras?",
+      "answer": "Sirve para paños pequeños si lo colocas centrado frente a la pared, pero al tener un ángulo de apertura limitado (unos 120°), te obliga a alejar mucho el trípode para abarcar del suelo al techo. Un nivel 360° 3D permite trabajar en pasillos estrechos pegado a la pared."
+    },
+    {
+      "question": "¿A qué distancia de la pared conviene colocar el plano láser?",
+      "answer": "Lo más práctico es situar el plano vertical entre 8 y 12 centímetros separado de la pared. Así el haz nunca queda bloqueado por salientes de ladrillo o pilares y puedes usar un taco testigo cómodo."
+    },
+    {
+      "question": "¿Cómo aplomo las dos paredes de una esquina a 90° exactos?",
+      "answer": "Activa simultáneamente los dos planos verticales a 90° del nivel 3D, alinea uno con la pared principal y utiliza el segundo plano perpendicular como referencia para las maestras del tabique contiguo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-niveles-laser-360-3d-4d",
+    "mejores-niveles-laser-pladur-falsos-techos",
+    "bosch-gll-3-80-cg-analisis-opiniones",
+    "huepar-b03cg-analisis-opiniones"
+  ]
+}
