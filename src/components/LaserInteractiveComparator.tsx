@@ -10,7 +10,24 @@ import {
   type LaserPowerKey,
 } from "@/lib/laser-comparator-data";
 import { COMPARATOR_PRESET_EVENT } from "@/lib/chat-constants";
+import {
+  detectUserAmazonRegion,
+  REGION_EVENT,
+  type AmazonRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonCreatorsBundle,
+  pickBestSearchMatch,
+  type AmazonLiveProduct,
+} from "@/lib/amazon-creators-client";
 import AmazonButton from "@/components/AmazonButton";
+
+const TIER_LABELS: Record<BudgetBandKey, string> = {
+  "under-60": "Gama Entrada",
+  "60-150": "Gama Media",
+  "150-350": "Gama Avanzada",
+  "over-350": "Gama Pro",
+};
 
 interface LaserInteractiveComparatorProps {
   publishedSlugs?: string[];
@@ -35,6 +52,22 @@ export default function LaserInteractiveComparator({
     "leica-disto-d2",
     "huepar-b03cg",
   ]);
+  const [region, setRegion] = useState<AmazonRegion>("ES");
+  const [comparedLiveMap, setComparedLiveMap] = useState<
+    Record<string, AmazonLiveProduct | null>
+  >({});
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (e: Event) => {
+      const custom = e as CustomEvent<AmazonRegion>;
+      if (custom.detail === "ES" || custom.detail === "US") {
+        setRegion(custom.detail);
+      }
+    };
+    window.addEventListener(REGION_EVENT, onRegion);
+    return () => window.removeEventListener(REGION_EVENT, onRegion);
+  }, []);
 
   useEffect(() => {
     const onPreset = (e: Event) => {
@@ -89,6 +122,28 @@ export default function LaserInteractiveComparator({
     () => LASER_COMPARATOR_MODELS.filter((m) => selectedIds.includes(m.id)),
     [selectedIds]
   );
+
+  useEffect(() => {
+    if (region !== "ES" || comparedModels.length === 0) {
+      setComparedLiveMap({});
+      return;
+    }
+    let cancelled = false;
+    fetchAmazonCreatorsBundle({
+      searchQueries: comparedModels.map((m) => m.queryES),
+      region: "ES",
+    }).then((bundle) => {
+      if (cancelled) return;
+      const next: Record<string, AmazonLiveProduct | null> = {};
+      for (const m of comparedModels) {
+        next[m.id] = pickBestSearchMatch(bundle.searches[m.queryES]);
+      }
+      setComparedLiveMap(next);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region, comparedModels]);
 
   function toggleCompare(id: string) {
     setSelectedIds((prev) => {
@@ -218,18 +273,18 @@ export default function LaserInteractiveComparator({
 
           <div>
             <label className="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#ff878e]">
-              Presupuesto
+              Gama / Nivel
             </label>
             <select
               value={budgetFilter}
               onChange={(e) => setBudgetFilter(e.target.value as "all" | BudgetBandKey)}
               className="mt-2 w-full rounded-xl border border-white/15 bg-[#1a1615] px-3 py-2.5 text-sm font-bold text-white focus:border-[#c8101a] focus:outline-none"
             >
-              <option value="all">Todos los precios</option>
-              <option value="under-60">Menos de 60 €/$</option>
-              <option value="60-150">60 – 150 €/$</option>
-              <option value="150-350">150 – 350 €/$</option>
-              <option value="over-350">Gama Pro (&gt; 350 €/$)</option>
+              <option value="all">Todas las gamas</option>
+              <option value="under-60">Gama Entrada / Bricolaje</option>
+              <option value="60-150">Gama Media</option>
+              <option value="150-350">Gama Avanzada</option>
+              <option value="over-350">Gama Profesional</option>
             </select>
           </div>
 
@@ -351,20 +406,58 @@ export default function LaserInteractiveComparator({
                   ))}
                 </tr>
                 <tr>
-                  <td className="py-2.5 pr-4 font-mono text-xs text-[#ece0d8]/60">Precio Orientativo</td>
-                  {comparedModels.map((m) => (
-                    <td key={m.id} className="px-4 py-2.5 font-black text-white">
-                      ~{m.priceEurApprox} €/$
-                    </td>
-                  ))}
+                  <td className="py-2.5 pr-4 font-mono text-xs text-[#ece0d8]/60">
+                    {region === "ES" ? "Amazon.es" : "Gama"}
+                  </td>
+                  {comparedModels.map((m) => {
+                    const live = region === "ES" ? comparedLiveMap[m.id] : null;
+                    const hasLive = Boolean(live && live.price_display && !live.is_out_of_stock);
+                    return (
+                      <td key={m.id} className="px-4 py-2.5">
+                        {hasLive && live ? (
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            <span className="font-black text-white">{live.price_display}</span>
+                            {live.savings_percentage && live.savings_percentage > 0 && (
+                              <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 font-mono text-[10px] font-black text-white">
+                                -{live.savings_percentage}%
+                              </span>
+                            )}
+                            <span className="font-mono text-[10px] font-bold text-[#34e89e]">
+                              ✓ En stock
+                            </span>
+                          </div>
+                        ) : region === "ES" && live?.is_out_of_stock ? (
+                          <span className="font-mono text-xs font-bold text-amber-400">
+                            Temporalmente sin stock
+                          </span>
+                        ) : (
+                          <span className="font-mono text-xs text-[#ece0d8]/75">
+                            {TIER_LABELS[m.budgetBand]} · Ver en Amazon
+                          </span>
+                        )}
+                      </td>
+                    );
+                  })}
                 </tr>
                 <tr>
                   <td className="py-3 pr-4 font-mono text-xs text-[#ece0d8]/60">Comprar en Amazon</td>
-                  {comparedModels.map((m) => (
-                    <td key={m.id} className="px-4 py-3">
-                      <AmazonButton queryES={m.queryES} queryUS={m.queryUS} label="Ver oferta" />
-                    </td>
-                  ))}
+                  {comparedModels.map((m) => {
+                    const live = region === "ES" ? comparedLiveMap[m.id] : null;
+                    return (
+                      <td key={m.id} className="px-4 py-3">
+                        <AmazonButton
+                          queryES={m.queryES}
+                          queryUS={m.queryUS}
+                          asinES={live?.asin}
+                          liveUrl={live?.detail_page_url}
+                          isLiveES={Boolean(live)}
+                          isOutOfStock={Boolean(live?.is_out_of_stock)}
+                          regionOverride={region}
+                          label="Ver oferta"
+                        />
+                      </td>
+                    );
+                  })}
                 </tr>
               </tbody>
             </table>
@@ -394,8 +487,8 @@ export default function LaserInteractiveComparator({
                       {m.name}
                     </h3>
                   </div>
-                  <span className="shrink-0 rounded-xl bg-[#c8101a] px-2.5 py-1 font-mono text-xs font-black text-white">
-                    ~{m.priceEurApprox}€
+                  <span className="shrink-0 rounded-xl bg-white/12 px-2.5 py-1 font-mono text-[11px] font-bold text-[#ece0d8]">
+                    {TIER_LABELS[m.budgetBand]}
                   </span>
                 </div>
 

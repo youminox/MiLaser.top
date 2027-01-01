@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelLaserScrollFilm from "@/components/home/RavelLaserScrollFilm";
 import RavelLaserShowcaseSection from "@/components/home/RavelLaserShowcaseSection";
 import LaserInteractiveComparator from "@/components/LaserInteractiveComparator";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Laser Measurement Comparator */}
       <LaserInteractiveComparator publishedSlugs={publishedSlugs} />
+
+      {/* 3.5 Live Amazon Creators API ES Flagship Showcase (Strict Hybrid Mode) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
